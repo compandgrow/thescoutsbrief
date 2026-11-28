@@ -201,6 +201,25 @@
   "Commentary covers 71'+ only.",
   "'Ninth straight Ligue 1 win' and '200th appearance' are single-source (PA via ESPN).",
   "Doué and Kvaratskhelia long-term injuries (ESPN headline): red line, not part of this match.",
-  "No research searches used by the analyst (0 Firecrawl credits); ESPN report + commentary were free local fetches."
- ]
+  "No research searches used by the analyst (0 Firecrawl credits); ESPN report + commentary were free local fetches.",
+  "'Biggest chance' means the biggest single shot by ESPN xG (the penalty). ESPN team stats list big chances created 3 v 0 (Lorient big chances missed 1), so say 'biggest chance' with xG, never 'Lorient created more big chances'."
+ ],
+ "biggest_chances": {
+  "LOR": {
+   "player": "Ibrahima Baldé",
+   "minute": "85'",
+   "xg": 0.79,
+   "situation": "Penalty",
+   "outcome": "Off Target (missed)"
+  },
+  "PSG": {
+   "player": "Maghnes Akliouche",
+   "minute": "90'+2'",
+   "xg": 0.49,
+   "situation": "Fast Break",
+   "outcome": "Saved"
+  },
+  "fact": "The biggest single chance of the match by xG was Lorient's: Baldé's 85' penalty, 0.79 xG, missed. PSG's biggest was 0.49 (Akliouche 90'+2', saved by Mvogo).",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401876387/lorient-paris-saint-germain (data/research/scrape_1e76b6901850.json) shot map shots 28 and 31 of 32; data/matches/lorient-paris-saint-germain-2026-11-28/derived.json biggest_single_chance"
+ }
 }

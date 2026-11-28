@@ -1,0 +1,108 @@
+{
+ "id": "alaves-real-madrid-2026-11-28",
+ "format_version": 5,
+ "trend_used": "t1",
+ "experiment": "format v5 (beat 1 = one sentence, one card row, <= 6 s: the reason behind the hook's paradox, the 0.12 xG opener from Huijsen's mistake); use_for-hook trend (t1, Bellingham's dive) in the hook; two-name question (Bellingham or Huijsen) as beat 2 starting by ~8 s, repeated as outro and caption first line",
+ "angle_source": "talking_point",
+ "fan_question": "Bellingham or Huijsen: who cost Madrid this one?",
+ "match": {
+  "pill": "RMA 1–2 ALA · LALIGA",
+  "league": "LALIGA"
+ },
+ "beats": [
+  {
+   "say": "Forget the dive. Alavés scored with both shots on target.",
+   "emotion": "shocked",
+   "hit": true,
+   "card": {
+    "type": "hook",
+    "kicker": "RMA 1–2 ALA · BERNABÉU",
+    "text": "ALAVÉS: *2* ON TARGET\n*2* GOALS",
+    "size": 112,
+    "source": "BBC Sport (Opta) match stats · ESPN"
+   }
+  },
+  {
+   "say": "The opener came from Huijsen's mistake: a nought point one two chance.",
+   "emotion": "disappointed",
+   "slam": [2.6],
+   "card": {
+    "type": "stat",
+    "kicker": "ALAVÉS' OPENER · 22'",
+    "value": "0.12",
+    "unit": "xG",
+    "label": "Huijsen's mistake, *22'*",
+    "source": "ESPN shot map · BBC Sport report"
+   }
+  },
+  {
+   "say": "Bellingham's red came at eighty-eight, already one-two down. So who cost Madrid: Bellingham, or Huijsen?",
+   "emotion": "disappointed",
+   "emote": [[3.6, "neutral"]],
+   "card": {
+    "type": "stat",
+    "kicker": "BELLINGHAM OR HUIJSEN?",
+    "value": "88'",
+    "unit": "BELLINGHAM SENT OFF",
+    "label": "Madrid already *1–2* down",
+    "sub": "Huijsen's mistake: 22'",
+    "source": "BBC Sport · ESPN · The Guardian"
+   }
+  },
+  {
+   "say": "It ended ten straight wins in all competitions. First home defeat of the season.",
+   "emotion": "disappointed",
+   "card": {
+    "type": "stat",
+    "kicker": "REAL MADRID · ALL COMPETITIONS",
+    "value": "10",
+    "unit": "WINS IN A ROW · ENDED",
+    "label": "First *home defeat* of the season",
+    "source": "ESPN · The Guardian · BBC Sport"
+   }
+  },
+  {
+   "say": "Credit to Sivera: six saves, nought point six one goals prevented.",
+   "emotion": "happy",
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "BEST ON THE PITCH · SCOUT'S PICK",
+    "name": "Antonio Sivera",
+    "team": "Alavés",
+    "stats": [
+     ["saves", "6"],
+     ["on target faced", "7"],
+     ["goals prevented", "+0.61"],
+     ["big chance saves", "1"]
+    ],
+    "source": "ESPN player stats"
+   }
+  },
+  {
+   "say": "Seventy-five touches in their box. Forty-one crosses. One goal. Even I can't defend that.",
+   "emotion": "angry",
+   "slam": [3.8],
+   "emote": [[4.6, "disappointed"]],
+   "card": {
+    "type": "stat",
+    "kicker": "REAL MADRID IN ALAVÉS' BOX",
+    "value": "41",
+    "unit": "CROSSES",
+    "label": "*75* box touches · *1* goal",
+    "source": "BBC Sport (Opta) match stats"
+   }
+  },
+  {
+   "say": "Bellingham or Huijsen? Tell me below.",
+   "emotion": "happy",
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "BELLINGHAM\nOR *HUIJSEN*?",
+    "size": 110,
+    "source": "ESPN · BBC Sport · The Guardian"
+   }
+  }
+ ]
+}

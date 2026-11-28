@@ -1,0 +1,127 @@
+{
+ "id": "lorient-paris-saint-germain-2026-11-28",
+ "format_version": 5,
+ "trend_used": "t1",
+ "experiment": "format v5 (first v5 reel): beat 1 = one sentence, one card row, <=6 s (the missed penalty as the reason behind the hook's paradox); two-name question (Dembélé or Mvogo) as beat 2 by 10 s, repeated as outro and caption first line",
+ "angle_source": "data",
+ "fan_question": "Dembélé or Mvogo: who was the best?",
+ "match": {
+  "pill": "PSG 2–0 LOR · LIGUE 1",
+  "league": "Ligue 1"
+ },
+ "beats": [
+  {
+   "say": "Twenty-six shots to six. Lorient still had the biggest chance.",
+   "emotion": "shocked",
+   "hit": true,
+   "card": {
+    "type": "hook",
+    "kicker": "PSG 2–0 LORIENT",
+    "text": "SHOTS\nPSG *26*\nLORIENT *6*",
+    "size": 130,
+    "source": "ESPN team stats · BBC Sport (Opta)"
+   }
+  },
+  {
+   "say": "A penalty: nought point seven nine xG. Baldé missed it.",
+   "emotion": "smug",
+   "emote": [
+    [
+     2.6,
+     "laughing"
+    ]
+   ],
+   "card": {
+    "type": "stat",
+    "kicker": "BIGGEST CHANCE · LORIENT PENALTY 85'",
+    "value": "0.79",
+    "unit": "xG",
+    "label": "*missed* · PSG's biggest: 0.49",
+    "source": "ESPN shot map"
+   }
+  },
+  {
+   "say": "Dembélé: nine shots, five on target. Mvogo: ten saves. Who was the best?",
+   "emotion": "neutral",
+   "emote": [
+    [
+     4.4,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "compare",
+    "kicker": "WHO WAS THE BEST?",
+    "teams": [
+     "DEMBÉLÉ",
+     "MVOGO"
+    ],
+    "rows": [
+     {
+      "label": "SHOTS ON TARGET · SAVES",
+      "a": 5,
+      "b": 10,
+      "fa": "5",
+      "fb": "10"
+     }
+    ],
+    "source": "ESPN match leaders"
+   }
+  },
+  {
+   "say": "PSG's two goals? Point one expected goals, combined. Even I can't explain that finishing.",
+   "emotion": "smug",
+   "card": {
+    "type": "stat",
+    "kicker": "PSG GOALS",
+    "value": "0.10",
+    "unit": "xG · BOTH GOALS",
+    "label": "Mayulu *0.04* · Dembélé *0.06*",
+    "sub": "other 24 shots: 2.61 xG, 0 goals",
+    "source": "ESPN shot map"
+   }
+  },
+  {
+   "say": "Scout's pick: Dembélé. Nine shots, five on target, nought point seven one xG, and the second goal.",
+   "emotion": "excited",
+   "hit": true,
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "SCOUT'S PICK",
+    "name": "Ousmane Dembélé",
+    "team": "Paris Saint-Germain",
+    "stats": [
+     [
+      "shots",
+      "9"
+     ],
+     [
+      "on target",
+      "5"
+     ],
+     [
+      "xG",
+      "0.71"
+     ],
+     [
+      "goals",
+      "1"
+     ]
+    ],
+    "source": "ESPN match leaders · shot map"
+   }
+  },
+  {
+   "say": "Six points clear at the top. Dembélé or Mvogo: who was the best?",
+   "emotion": "happy",
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "DEMBÉLÉ\nOR *MVOGO*?",
+    "size": 120,
+    "source": "ESPN · BBC Sport table"
+   }
+  }
+ ]
+}

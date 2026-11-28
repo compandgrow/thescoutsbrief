@@ -40,6 +40,8 @@ for gk, opp in (("Safonov (PSG)", lor), ("Mvogo (LOR)", psg)):
     ot = [s for s in opp if s["outcome"] in ("Saved", "Goal")]
     out[f"GK {gk}"] = {"on_target_faced": len(ot), "saved": sum(s["outcome"] == "Saved" for s in ot),
                        "conceded": sum(s["outcome"] == "Goal" for s in ot), "xgot_faced": round(sum(s["xgot"] for s in ot), 2)}
+best = lambda sh: max(sh, key=lambda s: s["xg"])
+out["biggest_single_chance"] = {t: [b["n"], b["player"], b["minute"], b["xg"], b["outcome"], b["situation"]] for t, b in (("PSG", best(psg)), ("LOR", best(lor)))}
 out["PSG_shots_before_first_goal"] = sum(1 for s in psg if s["n"] < goals[0]["n"])
 out["check"] = {"PSG_shots_map_vs_team_stats": [out["PSG_all"]["shots"], 26], "LOR_shots": [out["LOR_all"]["shots"], 6],
                 "PSG_on_target": [out["PSG_all"]["on_target"], 12], "LOR_on_target": [out["LOR_all"]["on_target"], 1],
