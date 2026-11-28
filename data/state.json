@@ -344,6 +344,15 @@
    "mode": "auto",
    "at": "2026-11-26",
    "scheduled_for": "2026-11-26T19:40:00Z"
+  },
+  {
+   "reel": "story-jude-bellingham-2026-11-28",
+   "series": "scout-files",
+   "zernio_post": "6b0b2c49c68f00162044fcef",
+   "status": "draft",
+   "mode": "escalated (review round 2 FIX, captions fixed after; awaiting user)",
+   "at": "2026-11-28",
+   "scheduled_for": null
   }
  ],
  "skipped": [
@@ -359,12 +368,12 @@
   },
   {
    "espn_id": "401882822",
-   "reason": "Barcelona 6-1 Alav\u00e9s: rival didn't lose to an unwatched club",
+   "reason": "Barcelona 6-1 Alavés: rival didn't lose to an unwatched club",
    "at": "2026-11-02"
   },
   {
    "espn_id": "401882820",
-   "reason": "Levante 0-2 Atl\u00e9tico: rival didn't lose to an unwatched club",
+   "reason": "Levante 0-2 Atlético: rival didn't lose to an unwatched club",
    "at": "2026-11-02"
   },
   {
@@ -404,7 +413,7 @@
   },
   {
    "espn_id": "401882803",
-   "reason": "Getafe 0-3 Atl\u00e9tico: rival didn't lose to an unwatched club",
+   "reason": "Getafe 0-3 Atlético: rival didn't lose to an unwatched club",
    "at": "2026-11-22"
   },
   {
@@ -429,7 +438,7 @@
   },
   {
    "espn_id": "401915291",
-   "reason": "Atl\u00e9tico 2-0 Viking FK: rival didn't lose to an unwatched club",
+   "reason": "Atlético 2-0 Viking FK: rival didn't lose to an unwatched club",
    "at": "2026-11-26"
   }
  ]

@@ -55,6 +55,14 @@
    "club_key": "LIV",
    "zernio_post": "6b087d059f2ecb7e8a86c678",
    "scheduled_for": "2026-11-26T19:40:00Z"
+  },
+  {
+   "id": "jude-bellingham-2026-11-28",
+   "player": "Jude Bellingham",
+   "club_key": "RMA",
+   "zernio_post": "6b0b2c49c68f00162044fcef",
+   "scheduled_for": "2026-11-28T19:33:00Z",
+   "status": "draft (awaiting user approval; scheduled_for = draft time for cadence)"
   }
  ],
  "skipped": []
