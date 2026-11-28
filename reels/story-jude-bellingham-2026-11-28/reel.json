@@ -13,7 +13,7 @@
  "beats": [
   {
    "say": "World's best midfielder? Eleventh.",
-   "caption": "\"Best midfielder in the world.\" The voters? 11th.",
+   "caption": "World's best midfielder? 11th.",
    "emotion": "smug",
    "hit": true,
    "card": {
@@ -43,7 +43,7 @@
   },
   {
    "say": "One-nil down at half-time, on he came. Then a volley. Five-one.",
-   "caption": "1-0 down at half-time, on he came. Then this volley. 5-1.",
+   "caption": "1-0 down at half-time, on he came. Then a volley. 5-1.",
    "emotion": "excited",
    "hit": true,
    "card": {
@@ -58,7 +58,7 @@
   },
   {
    "say": "Mourinho called his eleventh place outrageous. Seven World Cup goals. Lovely voting.",
-   "caption": "And that's not the wild part. Mourinho called his 11th place outrageous. 7 World Cup goals. Lovely voting.",
+   "caption": "Mourinho called his 11th place outrageous. 7 World Cup goals. Lovely voting.",
    "emotion": "angry",
    "hit": true,
    "card": {
@@ -84,7 +84,7 @@
   },
   {
    "say": "Going into this weekend: four goals in five club games. Not bad for eleventh.",
-   "caption": "4 goals in his last 5 club games. Tension: created.",
+   "caption": "Going into this weekend: 4 goals in 5 club games. Not bad for 11th.",
    "emotion": "smug",
    "hit": true,
    "card": {
