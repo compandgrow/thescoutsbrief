@@ -600,7 +600,7 @@
   ]
  },
  "2026-11": {
-  "credits": 327,
+  "credits": 334,
   "calls": [
    {
     "at": "2026-11-01T17:48:22Z",
@@ -3640,6 +3640,71 @@
    {
     "at": "2026-11-28T17:49:26Z",
     "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401876387/lorient-paris-saint-germain",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-28T17:50:31Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-28T17:50:40Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/articles/cmkgdjkr2y70o",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-28T17:50:41Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-28T17:51:11Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/articles/c893r9kdwl91o",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-28T17:51:37Z",
+    "what": "search Mourinho Bellingham best midfielder in the world PSV Ballon d'Or",
+    "credits": 2
+   },
+   {
+    "at": "2026-11-28T17:51:44Z",
+    "what": "local scrape https://www.espn.co.uk/football/story/_/id/50603609/real-madrid-vs-alaves-tv-channel-how-watch-uk-kickoff-live-stream-team-news-referee-predicted-lineups",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-28T17:51:53Z",
+    "what": "scrape https://www.realmadrid.com/en-US/news/football/first-team/press-conference/rueda-de-prensa-de-mourinho-post-real-madrid-psv-j5-champions-24-11-2026",
+    "credits": 1
+   },
+   {
+    "at": "2026-11-28T17:52:02Z",
+    "what": "search Ballon d'Or 2026 full ranking Bellingham 11th",
+    "credits": 2
+   },
+   {
+    "at": "2026-11-28T17:52:19Z",
+    "what": "scrape https://www.espn.com/soccer/story/_/id/50289067/ballon-dor-2026-results-full-rankings-all-award-winners",
+    "credits": 1
+   },
+   {
+    "at": "2026-11-28T17:52:37Z",
+    "what": "scrape https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-madrid-psv-j5-champions-league-24-11-2026",
+    "credits": 1
+   },
+   {
+    "at": "2026-11-28T17:52:47Z",
+    "what": "local scrape https://www.espn.co.uk/football/player/_/id/291281/jude-bellingham",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-28T17:53:05Z",
+    "what": "local scrape https://www.espn.co.uk/football/story/_/id/50591878/jude-bellingham-champions-league-real-madrid-ballon-dor",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-28T17:53:06Z",
+    "what": "local scrape https://www.espn.co.uk/football/story/_/id/50586644/bellingham-mourinho-real-madrid-stunner",
     "credits": 0
    }
   ]
