@@ -1,0 +1,115 @@
+{
+ "id": "jude-bellingham-2026-11-28",
+ "player": "Jude Bellingham",
+ "club_key": "RMA",
+ "angle": "His own manager calls him 'without any doubt, the best midfielder in the world' and says it was 'outrageous' he wasn't in the Ballon d'Or top ten; the voters had him 11th, one place behind Fabián Ruiz. And the night Mourinho said it, Mourinho had started him on the bench. Bellingham's answer: 'I don't care about the Ballon d'Or, honestly.'",
+ "why_now": "In the news this week: came off the bench at half-time with Real Madrid 1-0 down to PSV on 24 Nov 2026, scored a 60th-minute volley with the outside of his boot in a 5-1 win; Mourinho's 'best midfielder in the world' and 'outrageous' Ballon d'Or comments (Real Madrid official press conference, BBC Sport); BBC Sport ran ''Best midfielder in the world' - where does Bellingham rank?' on 25 Nov, still on the BBC football index today. Reddit digest unavailable today (reddit.com 404/403; newest trends file 2026-11-17, stale), so picked via the News route (BBC Sport football index + Firecrawl search). Last Scout File was Liverpool (Isak); Real Madrid has not had a Scout File yet. Real Madrid play Alavés tonight (28 Nov), not finished at research time: all numbers are as of the PSV game.",
+ "open_loop": "Ballon d'Or voters ranked him 11th. Five weeks later his manager calls him the best midfielder in the world, and calls the vote outrageous, on a night he'd left him on the bench. Who is right?",
+ "hook_suggestion": "'Best midfielder in the world.' The voters ranked him eleventh.",
+ "two_sides": "Mourinho ('outrageous he wasn't among the top ten') vs the Ballon d'Or ranking (11th); Bellingham himself says the Ballon d'Or is for journalists. Viewer question: best in the world, or rightly 11th?",
+ "beats": [
+  {
+   "slot": "cold_open",
+   "fact": "Real Madrid manager José Mourinho, after the 5-1 win over PSV on 24 November 2026: 'For me, without any doubt, he's the best midfielder in the world.' At the 2026 Ballon d'Or (ceremony in London, 26 October 2026) Bellingham was ranked 11th.",
+   "year": "2026",
+   "numbers": {"ballon_dor_2026_rank": 11, "date_quote": "24 November 2026", "date_ballon_dor": "26 October 2026"},
+   "quote": "For me, without any doubt, he's the best midfielder in the world.",
+   "sources": [
+    {"outlet": "Real Madrid (official, Mourinho press conference)", "url": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/rueda-de-prensa-de-mourinho-post-real-madrid-psv-j5-champions-24-11-2026", "cached": "data/research/scrape_e138f0b7e65f.json"},
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/articles/cmkgdjkr2y70o", "cached": "data/research/scrape_3fc7226339e6.json"},
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/articles/c893r9kdwl91o", "cached": "data/research/scrape_2950f2a773c5.json"},
+    {"outlet": "ESPN (Ballon d'Or 2026 full rankings: 11th)", "url": "https://www.espn.com/soccer/story/_/id/50289067/ballon-dor-2026-results-full-rankings-all-award-winners", "cached": "data/research/scrape_fc12a09597fb.json"}
+   ],
+   "note": "BBC's version of the quote reads 'for me, without any doubt, the best midfielder in the world'; the official Real Madrid translation reads 'For me, without any doubt, he's the best midfielder in the world.' Safe on screen: \"WITHOUT ANY DOUBT, THE BEST MIDFIELDER IN THE WORLD\" (in both)."
+  },
+  {
+   "slot": "setup",
+   "fact": "Voice (max 12 words): 'That night, Mourinho had left him on the bench.' Mourinho left Bellingham out of the starting line-up against PSV at the Bernabéu on 24 November 2026 (ESPN: 'Sub'), and Real Madrid were 1-0 down at half-time.",
+   "year": "2026",
+   "numbers": {"date": "24 November 2026", "half_time_score": "Real Madrid 0-1 PSV", "started": false},
+   "quote": null,
+   "sources": [
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/articles/c893r9kdwl91o", "cached": "data/research/scrape_2950f2a773c5.json"},
+    {"outlet": "ESPN", "url": "https://www.espn.co.uk/football/story/_/id/50586644/bellingham-mourinho-real-madrid-stunner", "cached": "data/research/scrape_c86e414f04d4.json"},
+    {"outlet": "ESPN (player page, last 5 matches: PSV 'Sub', 1 goal, 1 assist)", "url": "https://www.espn.co.uk/football/player/_/id/291281/jude-bellingham", "cached": "data/research/scrape_9f03e9adba74.json"},
+    {"outlet": "Real Madrid (official match report: 0-1 at half-time)", "url": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-madrid-psv-j5-champions-league-24-11-2026", "cached": "data/research/scrape_bfd7610b959f.json"}
+   ]
+  },
+  {
+   "slot": "conflict",
+   "fact": "Mourinho made a triple substitution at half-time, including Bellingham. Valverde equalised in the 50th minute; in the 60th minute Bellingham lifted the ball with his left foot, kept it up with his right and volleyed it with the outside of his right foot past PSV keeper Matej Kovář. Real Madrid won 5-1 (Mbappé 2, Vinícius Jr 1). ESPN: 1 goal, 1 assist off the bench.",
+   "year": "2026",
+   "numbers": {"goal_minute": 60, "final_score": "Real Madrid 5-1 PSV", "half_time": "0-1", "bellingham_goals": 1, "bellingham_assists": 1},
+   "quote": "Today, he has changed how the game was evolving.",
+   "sources": [
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/articles/c893r9kdwl91o", "cached": "data/research/scrape_2950f2a773c5.json"},
+    {"outlet": "ESPN", "url": "https://www.espn.co.uk/football/story/_/id/50586644/bellingham-mourinho-real-madrid-stunner", "cached": "data/research/scrape_c86e414f04d4.json"},
+    {"outlet": "ESPN", "url": "https://www.espn.co.uk/football/story/_/id/50591878/jude-bellingham-champions-league-real-madrid-ballon-dor", "cached": "data/research/scrape_3192f46bcd0e.json"},
+    {"outlet": "Real Madrid (official match report)", "url": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-madrid-psv-j5-champions-league-24-11-2026", "cached": "data/research/scrape_bfd7610b959f.json"}
+   ],
+   "note": "Assist is from ESPN's player page only: card-safe as 'ESPN stats', or leave it out."
+  },
+  {
+   "slot": "conflict",
+   "fact": "Mourinho then went further, about the Ballon d'Or: 'That's why I said, when the Ballon d'Or was discussed, that it was outrageous he wasn't among the top ten.' The 2026 men's ranking: 11th Jude Bellingham; 10th Fabián Ruiz (PSG). He scored seven goals at the 2026 World Cup.",
+   "year": "2026",
+   "numbers": {"ballon_dor_rank": 11, "tenth_place": "Fabián Ruiz (Paris Saint-Germain and Spain)", "world_cup_2026_goals": 7},
+   "quote": "That's why I said, when the Ballon d'Or was discussed, that it was outrageous he wasn't among the top ten.",
+   "sources": [
+    {"outlet": "Real Madrid (official, Mourinho press conference)", "url": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/rueda-de-prensa-de-mourinho-post-real-madrid-psv-j5-champions-24-11-2026", "cached": "data/research/scrape_e138f0b7e65f.json"},
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/articles/cmkgdjkr2y70o", "cached": "data/research/scrape_3fc7226339e6.json"},
+    {"outlet": "ESPN (Ballon d'Or 2026 full rankings)", "url": "https://www.espn.com/soccer/story/_/id/50289067/ballon-dor-2026-results-full-rankings-all-award-winners", "cached": "data/research/scrape_fc12a09597fb.json"},
+    {"outlet": "ESPN (seven World Cup goals)", "url": "https://www.espn.co.uk/football/story/_/id/50586644/bellingham-mourinho-real-madrid-stunner", "cached": "data/research/scrape_c86e414f04d4.json"}
+   ],
+   "note": "BBC writes 'top 10', official translation 'top ten'. Fabián Ruiz 10th is in ESPN's ranking and BBC ('Ruiz, who finished 10th in this year's Ballon d'Or'). Seven World Cup goals: BBC ('scored seven times') and ESPN ('scored seven goals'). Any jab goes at the vote, never at Ruiz."
+  },
+  {
+   "slot": "twist",
+   "fact": "Bellingham's own answer, after the PSV game: he doesn't care about the Ballon d'Or; it's for journalists to vote on; he wants team titles.",
+   "year": "2026",
+   "numbers": {},
+   "quote": "I don't care about the Ballon d'Or, honestly. I want to win a lot of titles with the team, the Champions League, the League.",
+   "sources": [
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/articles/c893r9kdwl91o", "cached": "data/research/scrape_2950f2a773c5.json"},
+    {"outlet": "ESPN", "url": "https://www.espn.co.uk/football/story/_/id/50591878/jude-bellingham-champions-league-real-madrid-ballon-dor", "cached": "data/research/scrape_3192f46bcd0e.json"}
+   ]
+  },
+  {
+   "slot": "now",
+   "fact": "The PSV volley was his fourth goal in his past five club appearances (as of 24 Nov 2026, before tonight's Alavés game). Real Madrid have won all five Champions League games (top of the league phase on 15 points) and ten official games in a row.",
+   "year": "2026",
+   "numbers": {"goals_last_5_club_games": 4, "ucl_wins": 5, "ucl_points": 15, "wins_in_a_row": 10, "as_of": "24 November 2026"},
+   "quote": "Mourinho. Full stop.",
+   "sources": [
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/articles/c893r9kdwl91o", "cached": "data/research/scrape_2950f2a773c5.json"},
+    {"outlet": "ESPN", "url": "https://www.espn.co.uk/football/story/_/id/50591878/jude-bellingham-champions-league-real-madrid-ballon-dor", "cached": "data/research/scrape_3192f46bcd0e.json"},
+    {"outlet": "ESPN", "url": "https://www.espn.co.uk/football/story/_/id/50586644/bellingham-mourinho-real-madrid-stunner", "cached": "data/research/scrape_c86e414f04d4.json"},
+    {"outlet": "Real Madrid (official match report: five from five in UCL, 10 straight wins)", "url": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-madrid-psv-j5-champions-league-24-11-2026", "cached": "data/research/scrape_bfd7610b959f.json"}
+   ],
+   "note": "'Four in five' is BBC ('fourth goal in his past five appearances for Real') + ESPN ('fourth goal in his past five club appearances'). Pin the card to the PSV date; Alavés (28 Nov) may change it. 'Mourinho. Full stop.' is ESPN only (two ESPN articles): quote card ok as ESPN, not a fact."
+  }
+ ],
+ "quotes": [
+  {"text": "For me, without any doubt, he's the best midfielder in the world.", "who": "José Mourinho, Real Madrid manager", "when": "24 November 2026", "where": "post-match press conference, Bernabéu, after Real Madrid 5-1 PSV (realmadrid.com; BBC Sport: 'for me, without any doubt, the best midfielder in the world')", "source_url": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/rueda-de-prensa-de-mourinho-post-real-madrid-psv-j5-champions-24-11-2026"},
+  {"text": "That's why I said, when the Ballon d'Or was discussed, that it was outrageous he wasn't among the top ten.", "who": "José Mourinho, Real Madrid manager", "when": "24 November 2026", "where": "post-match press conference, Bernabéu (realmadrid.com; BBC Sport writes 'top 10')", "source_url": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/rueda-de-prensa-de-mourinho-post-real-madrid-psv-j5-champions-24-11-2026"},
+  {"text": "He has physicality, he understands the game, he has absolutely everything. Today, he has changed how the game was evolving.", "who": "José Mourinho, Real Madrid manager", "when": "24 November 2026", "where": "after Real Madrid 5-1 PSV, reported by BBC Sport", "source_url": "https://www.bbc.co.uk/sport/football/articles/c893r9kdwl91o"},
+  {"text": "I don't care about the Ballon d'Or, honestly. I want to win a lot of titles with the team, the Champions League, the League.", "who": "Jude Bellingham", "when": "24 November 2026", "where": "after Real Madrid 5-1 PSV, Bernabéu, reported by BBC Sport and ESPN", "source_url": "https://www.bbc.co.uk/sport/football/articles/c893r9kdwl91o"},
+  {"text": "The Ballon d'Or is something for you, journalists, to vote and create a bit of tension. But for me it's more important that the team win.", "who": "Jude Bellingham", "when": "24 November 2026", "where": "after Real Madrid 5-1 PSV, Bernabéu, reported by BBC Sport and ESPN", "source_url": "https://www.espn.co.uk/football/story/_/id/50591878/jude-bellingham-champions-league-real-madrid-ballon-dor"},
+  {"text": "Mourinho. Full stop.", "who": "Jude Bellingham, asked to explain his form", "when": "24 November 2026", "where": "Bernabéu, reported by ESPN", "source_url": "https://www.espn.co.uk/football/story/_/id/50586644/bellingham-mourinho-real-madrid-stunner"},
+  {"text": "I think Zidane is much better than me. He's much more elegant and he's my idol.", "who": "Jude Bellingham", "when": "24 November 2026", "where": "after Real Madrid 5-1 PSV, reported by BBC Sport", "source_url": "https://www.bbc.co.uk/sport/football/articles/c893r9kdwl91o"}
+ ],
+ "outro_question": "Best midfielder in the world, or rightly eleventh? Mourinho or the voters: whose side are you on? Follow for the next Scout File.",
+ "rejected": [
+  {"claim": "Seven goals and four assists in 18 appearances this season; leads Real for possession won, duels won, fouls won, final-third passes, carries", "reason": "one source only (BBC Sport 25 Nov); ESPN's LaLiga-only line (5 goals, 3 assists) is a different scope; use neither"},
+  {"claim": "Harry Kane won the 2026 Ballon d'Or, first Englishman in 25 years", "reason": "fetched from ESPN only this run (not needed; Kane was Scout File #7)"},
+  {"claim": "Mourinho 'trying to manage the Englishman's minutes'", "reason": "BBC interpretation, not on record; use only the fact he started on the bench"},
+  {"claim": "Fans chanted 'Hey Jude' / arms-out celebration", "reason": "one source only (BBC), and not needed"},
+  {"claim": "Speaking Spanish makes him nervous; loving living in Spain", "reason": "personal life angle, not needed"},
+  {"claim": "Brother Jobe teased him ('Off his shin!')", "reason": "family: private-life red line"},
+  {"claim": "Bellingham 'swears a lot' (Courtois)", "reason": "not fetched/verified, and cheap framing"},
+  {"claim": "Mourinho showed clips on a screen at half-time; 'The dressing room is like Vegas'", "reason": "official + ESPN, true, but off-angle; leave out for length"},
+  {"claim": "Birmingham gave him the No 22 shirt to reflect he could play 10, 8 or 4", "reason": "one source only (BBC) in this run; not needed"}
+ ],
+ "credits_used": 7,
+ "credits_note": "Month total 327 -> 334/800. 2 searches (2 + 2 credits), 3 Firecrawl scrapes (realmadrid.com press conference + match report, espn.com Ballon d'Or rankings; local fetch blocked by the proxy with 403). BBC and espn.co.uk pages fetched free locally."
+}

@@ -1,0 +1,114 @@
+{
+ "id": "story-jude-bellingham-2026-11-28",
+ "series": "scout-files",
+ "story_id": "jude-bellingham-2026-11-28",
+ "format_version": "story-2",
+ "experiment": "setup-plain-sentence #3 of 3: beat 1 = the strongest new decision not in the hook (Mourinho started him on the bench), 9 words; this week's news in a contradiction hook; side-taking outro; 30-40 s",
+ "presenter": "frog3d",
+ "music": "noir",
+ "match": {
+  "pill": "SCOUT FILES #9 · JUDE BELLINGHAM",
+  "league": "STORY"
+ },
+ "beats": [
+  {
+   "say": "Best midfielder in the world. The voters? Eleventh.",
+   "caption": "\"Best midfielder in the world.\" The voters? 11th.",
+   "emotion": "smug",
+   "hit": true,
+   "card": {
+    "type": "hook",
+    "kicker": "REAL MADRID · JUDE BELLINGHAM",
+    "text": "\"BEST MIDFIELDER\nIN THE WORLD.\"\nVOTERS: *11TH*.",
+    "size": 105,
+    "source": "Real Madrid, BBC Sport, ESPN"
+   }
+  },
+  {
+   "say": "That night, Mourinho had left him on the bench.",
+   "caption": "That night, Mourinho had left him on the bench.",
+   "emotion": "shocked",
+   "card": {
+    "type": "chapter",
+    "kicker": "CHAPTER 1",
+    "year": "24 NOV 2026 · BERNABÉU",
+    "text": "THE BEST IN THE WORLD…\nSTARTED ON\nTHE *BENCH*.",
+    "size": 100,
+    "sub": "Real Madrid 0-1 PSV at half-time",
+    "source": "BBC Sport, ESPN"
+   },
+   "slam": [
+    0.3
+   ]
+  },
+  {
+   "say": "One-nil down at half-time, on he came. Then this volley. Five-one.",
+   "caption": "1-0 down at half-time, on he came. Then this volley. 5-1.",
+   "emotion": "excited",
+   "hit": true,
+   "card": {
+    "type": "chapter",
+    "kicker": "CHAPTER 2",
+    "year": "60' · REAL MADRID 5-1 PSV",
+    "text": "OFF THE BENCH.\nOUTSIDE OF THE BOOT.\n*VOLLEY*.",
+    "size": 100,
+    "sub": "Mourinho: \"Today, he has changed how the game was evolving.\"",
+    "source": "BBC Sport, ESPN, Real Madrid"
+   }
+  },
+  {
+   "say": "And that's not the wild part. Mourinho called his eleventh place outrageous. Seven World Cup goals. Lovely voting.",
+   "caption": "And that's not the wild part. Mourinho called his 11th place outrageous. 7 World Cup goals. Lovely voting.",
+   "emotion": "angry",
+   "hit": true,
+   "card": {
+    "type": "quote",
+    "kicker": "ON THE RECORD",
+    "text": "\"…IT WAS *OUTRAGEOUS* HE\nWASN'T AMONG THE TOP TEN.\"",
+    "who": "José Mourinho, Real Madrid press conference, 2026",
+    "source": "Real Madrid, BBC Sport, ESPN"
+   }
+  },
+  {
+   "say": "Jude's verdict? I don't care about the Ballon d'Or, honestly.",
+   "caption": "Jude's verdict? \"I don't care about the Ballon d'Or, honestly.\"",
+   "emotion": "excited",
+   "card": {
+    "type": "quote",
+    "kicker": "THE TWIST",
+    "text": "\"I DON'T CARE ABOUT\nTHE BALLON D'OR,\n*HONESTLY*.\"",
+    "who": "Jude Bellingham, BBC Sport, 2026",
+    "sub": "\"…something for you, journalists, to vote and create a bit of tension.\"",
+    "source": "BBC Sport, ESPN"
+   }
+  },
+  {
+   "say": "Going into this weekend: four goals in five club games. Tension: created.",
+   "caption": "4 goals in his last 5 club games. Tension: created.",
+   "emotion": "smug",
+   "hit": true,
+   "card": {
+    "type": "stat",
+    "kicker": "TO 24 NOV 2026 · REAL MADRID",
+    "value": 4,
+    "unit": " GOALS",
+    "label": "in his last *5 club games*",
+    "sub": "Real Madrid: 10 wins in a row · 5 from 5 in the Champions League",
+    "source": "BBC Sport, ESPN, Real Madrid"
+   }
+  },
+  {
+   "say": "Best in the world, or rightly eleventh? Mourinho or the voters? Follow for the next Scout File.",
+   "caption": "Best in the world, or rightly 11th? Mourinho or the voters? Follow for the next Scout File.",
+   "emotion": "happy",
+   "card": {
+    "type": "outro",
+    "kicker": "SCOUT FILES #9",
+    "text": "BEST IN THE WORLD,\nOR RIGHTLY *11TH*?",
+    "size": 105,
+    "sub": "Mourinho: \"outrageous\" · Ballon d'Or 2026: 11th · 7 World Cup goals",
+    "source": "Real Madrid, BBC Sport, ESPN"
+   }
+  }
+ ]
+}
