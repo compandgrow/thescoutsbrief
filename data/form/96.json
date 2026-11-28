@@ -1,0 +1,73 @@
+{
+ "team_id": "96",
+ "source": "https://www.espn.co.uk/football/team/results/_/id/96",
+ "fetched_at": "2026-11-28T23:53:18Z",
+ "last": [
+  {
+   "date": "2026-11-21",
+   "opponent": "Deportivo",
+   "venue": "H",
+   "score": "3-1",
+   "result": "W",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882806"
+  },
+  {
+   "date": "2026-11-10",
+   "opponent": "Anaitasuna",
+   "venue": "A",
+   "score": "6-1",
+   "result": "W",
+   "pens": false,
+   "competition": "Spanish Copa del Rey",
+   "game_id": "401928514"
+  },
+  {
+   "date": "2026-11-06",
+   "opponent": "Sevilla",
+   "venue": "A",
+   "score": "0-0",
+   "result": "D",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882809"
+  },
+  {
+   "date": "2026-10-31",
+   "opponent": "Barcelona",
+   "venue": "A",
+   "score": "1-6",
+   "result": "L",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882822"
+  },
+  {
+   "date": "2026-10-23",
+   "opponent": "M\u00e1laga",
+   "venue": "H",
+   "score": "1-1",
+   "result": "D",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882836"
+  },
+  {
+   "date": "2026-10-18",
+   "opponent": "Celta Vigo",
+   "venue": "A",
+   "score": "1-2",
+   "result": "L",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882845"
+  }
+ ],
+ "run_newest_first": "WWDLDL",
+ "wins": 2,
+ "draws": 2,
+ "losses": 2,
+ "gaps": [],
+ "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
+}

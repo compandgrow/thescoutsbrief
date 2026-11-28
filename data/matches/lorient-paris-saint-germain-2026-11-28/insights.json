@@ -1,0 +1,206 @@
+{
+ "match": {
+  "home": "Paris Saint-Germain",
+  "away": "Lorient",
+  "home_short": "PSG",
+  "away_short": "LOR",
+  "score": "2-0",
+  "competition": "French Ligue 1",
+  "date": "2026-11-28",
+  "venue": "Parc des Princes"
+ },
+ "data_mode": "web (ESPN match page, ESPN team stats, BBC Sport match page with Opta stats, ESPN commentary 71'+ and PA report); no player ratings, best/worst are Scout's pick.",
+ "headline": "PSG had 26 shots, 12 on target and 2.70 xG to Lorient's 6 shots and 1 on target, but needed Lorient keeper Yvon Mvogo's 10 saves to be beaten only twice, and both goals came from shots worth 0.10 xG combined.",
+ "goals": [
+  {
+   "minute": "32'",
+   "player": "Senny Mayulu",
+   "team": "Paris Saint-Germain",
+   "xg": 0.04,
+   "xgot": 0.23,
+   "situation": "Regular Play",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401876387/lorient-paris-saint-germain (data/research/scrape_1e76b6901850.json) shot map shot 13 of 32; derived.json goals"
+  },
+  {
+   "minute": "67'",
+   "player": "Ousmane Dembélé",
+   "team": "Paris Saint-Germain",
+   "xg": 0.06,
+   "xgot": 0.15,
+   "situation": "Regular Play",
+   "assist": "Mika Godts",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401876387/lorient-paris-saint-germain (data/research/scrape_1e76b6901850.json) shot map shot 22 of 32; set-up: https://www.espn.co.uk/football/report/_/gameId/401876387 (data/research/scrape_a698706b729c.json) 'Godts cut through a couple of Lorient defenders before setting up Dembélé'"
+  }
+ ],
+ "team_story": [
+  {
+   "label": "Shots",
+   "home": 26,
+   "away": 6,
+   "why_it_matters": "PSG shot more than four times as often.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401876387 (data/research/scrape_d3af314aa5bf.json) Shots; BBC Opta Shots 26 v 6 (https://www.bbc.com/sport/football/live/cw62pv527p9gt (data/research/scrape_118965a365ba.json) Match Stats)"
+  },
+  {
+   "label": "Shots on target",
+   "home": 12,
+   "away": 1,
+   "why_it_matters": "Lorient tested Safonov once all game.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401876387 (data/research/scrape_d3af314aa5bf.json) Shots on Goal 12 v 1; BBC Opta Shots on target 12 v 1"
+  },
+  {
+   "label": "xG",
+   "home": 2.7,
+   "away": 1.39,
+   "why_it_matters": "PSG created far more; 0.79 of Lorient's xG is the missed 85' penalty, leaving 0.60 from open play and set pieces.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401876387/lorient-paris-saint-germain (data/research/scrape_1e76b6901850.json) Team Stats Expected Goals 2.70 v 1.39; penalty xG 0.79 shot map shot 28; data/matches/lorient-paris-saint-germain-2026-11-28/derived.json LOR_xg_without_penalty"
+  },
+  {
+   "label": "Touches in opposition box",
+   "home": 46,
+   "away": 8,
+   "why_it_matters": "Territory: PSG lived in Lorient's box.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401876387 (data/research/scrape_d3af314aa5bf.json) Attack Touches In Opposition Box 46 v 8; BBC Opta 46 v 8"
+  },
+  {
+   "label": "Possession %",
+   "home": 65.4,
+   "away": 34.6,
+   "why_it_matters": "Context for the control.",
+   "source": "https://www.bbc.com/sport/football/live/cw62pv527p9gt (data/research/scrape_118965a365ba.json) Match Stats Overall possession"
+  }
+ ],
+ "tactical_change": {
+  "team": "Lorient",
+  "minute": 62,
+  "before": "3-4-2-1 (Koné, Faye, Makengo up front)",
+  "after": "3-4-2-1 (shape unchanged in source) with Baldé, Bernardeau (62'), Le Bris, Kuzmić (71') and Mbamba (76') on",
+  "trigger": "subs at 0-1 / 0-2 (score state)",
+  "effect": "The late Lorient surge: Lorient had 1 shot (0.11 xG) up to 82', then 5 shots (1.28 xG incl. the 0.79 penalty) from 83' to 87', all involving subs (Mbamba x2, Le Bris, Baldé penalty, Sylla post assisted by Bernardeau).",
+  "evidence": [
+   {
+    "label": "Lorient shots",
+    "before": 1,
+    "after": 5,
+    "source": "data/matches/lorient-paris-saint-germain-2026-11-28/derived.json LOR_before_80 / LOR_80_on (ESPN shot map; minutes 31', 83', 83', 84', 85', 87')"
+   },
+   {
+    "label": "Lorient xG",
+    "before": 0.11,
+    "after": 1.28,
+    "source": "data/matches/lorient-paris-saint-germain-2026-11-28/derived.json LOR_before_80 / LOR_80_on"
+   },
+   {
+    "label": "PSG shots by half",
+    "before": 13,
+    "after": 13,
+    "source": "data/matches/lorient-paris-saint-germain-2026-11-28/derived.json PSG_1H / PSG_2H"
+   }
+  ],
+  "confidence": "medium (sub minutes and shot minutes are sourced; no source states a formation change, the link between subs and the surge is inferred from who took the shots)"
+ },
+ "best_player": {
+  "name": "Ousmane Dembélé",
+  "team": "Paris Saint-Germain",
+  "rating": null,
+  "stats": [
+   [
+    "shots",
+    "9"
+   ],
+   [
+    "on target",
+    "5"
+   ],
+   [
+    "xG",
+    "0.71"
+   ],
+   [
+    "goals",
+    "1"
+   ]
+  ],
+  "why": "Scout's pick: most shots on the pitch (9, 5 on target), scored the second, hit the crossbar 11'. Played 75'.",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401876387/lorient-paris-saint-germain (data/research/scrape_1e76b6901850.json) Match Leaders (O. Dembélé 9 shots, 5 SOG, 0.71 xG); crossbar: https://www.espn.co.uk/football/report/_/gameId/401876387 (data/research/scrape_a698706b729c.json); sub 75': https://www.bbc.com/sport/football/live/cw62pv527p9gt (data/research/scrape_118965a365ba.json) lineups"
+ },
+ "opponent_star": {
+  "name": "Yvon Mvogo",
+  "team": "Lorient",
+  "stats": [
+   [
+    "saves",
+    "10"
+   ],
+   [
+    "shots on target faced",
+    "12"
+   ],
+   [
+    "xGOT faced",
+    "1.45"
+   ]
+  ],
+  "why": "Lorient's keeper kept the score down: 10 saves from 12 on target.",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401876387/lorient-paris-saint-germain (data/research/scrape_1e76b6901850.json) Match Leaders (Y. Mvogo 10 saves, 12 SOGA, 2.70 xGC); BBC Opta Goalkeeper saves 1 v 10; xGOT data/matches/lorient-paris-saint-germain-2026-11-28/derived.json 'GK Mvogo (LOR)'"
+ },
+ "worst_player": {
+  "name": "Mamadou Koné",
+  "team": "Lorient",
+  "rating": null,
+  "stats": [
+   [
+    "minutes",
+    "62"
+   ],
+   [
+    "shots",
+    "0"
+   ],
+   [
+    "Lorient shots while on",
+    "1"
+   ]
+  ],
+  "why": "Scout's pick, weak case: Lorient's starting striker had no shot in 62 minutes; Lorient managed 1 shot (a defender's header) while he was on. Not anger-worthy: rival, no ratings, the whole team was pinned back.",
+  "anger_worthy": false,
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401876387/lorient-paris-saint-germain (data/research/scrape_1e76b6901850.json) shot map (no Koné shot; LOR shots at 31' Adjei, then 83'+); sub 62': https://www.bbc.com/sport/football/live/cw62pv527p9gt (data/research/scrape_118965a365ba.json) lineups 'M. Koné I. Baldé 62''"
+ },
+ "surprise_stat": {
+  "value": "0.10",
+  "label": "combined xG of PSG's two goals",
+  "context": "Mayulu 0.04 (32') and Dembélé 0.06 (67'). PSG's other 24 shots were worth 2.61 xG and none went in.",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401876387/lorient-paris-saint-germain (data/research/scrape_1e76b6901850.json) shot map shots 13 and 22; data/matches/lorient-paris-saint-germain-2026-11-28/derived.json PSG_xg_of_the_two_goals / PSG_non_goal_xg"
+ },
+ "late_drama": {
+  "fact": "Lorient missed a penalty at 85' (Baldé, 0.79 xG, wide left) after Ndjantou fouled Sylla; Sylla hit the post at 87'.",
+  "source": "https://www.espn.co.uk/football/commentary/_/gameId/401876387 (data/research/scrape_d6799969b32e.json) 84'-87'; https://www.espn.co.uk/football/match/_/gameId/401876387/lorient-paris-saint-germain (data/research/scrape_1e76b6901850.json) shot map shot 28; https://www.espn.co.uk/football/report/_/gameId/401876387 (data/research/scrape_a698706b729c.json)"
+ },
+ "table_context": {
+  "fact": "PSG 1st on 29 points after 12 games, Paris FC 2nd on 23: six points clear. ESPN/PA: 'ninth straight Ligue 1 win'.",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401876387/lorient-paris-saint-germain (data/research/scrape_1e76b6901850.json) French Ligue 1 Table; BBC table (Last Updated 28th November 2026 at 21:48) https://www.bbc.com/sport/football/live/cw62pv527p9gt (data/research/scrape_118965a365ba.json); quote https://www.espn.co.uk/football/report/_/gameId/401876387 (data/research/scrape_a698706b729c.json)"
+ },
+ "milestone": {
+  "fact": "Warren Zaïre-Emery made his 200th PSG appearance.",
+  "source": "https://www.espn.co.uk/football/report/_/gameId/401876387 (data/research/scrape_a698706b729c.json) 'Zaire-Emery, making his 200th PSG appearance'",
+  "note": "one source (PA)"
+ },
+ "result_context": {
+  "winner": "Paris Saint-Germain",
+  "loser": "Lorient",
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [],
+ "caveats": [
+  "No player ratings on the web path: best/worst are Scout's pick from ESPN Match Leaders and the shot map.",
+  "ESPN shot map marks Dembélé's 11' shot 'Off Target'; the PA report says it hit the crossbar (team stats: PSG hit woodwork 2). Say 'crossbar' only with the report as source.",
+  "xG: ESPN header 2.70 v 1.39; shot-map sum 2.71 (rounding). Use 2.70.",
+  "ESPN Match Leaders 'xGC 2.70' for Mvogo is xG conceded, not xGOT; xGOT faced from the shot map is 1.45.",
+  "Duels won favoured Lorient 39 v 25 (ESPN Team Stats); not used in the story.",
+  "Commentary covers 71'+ only.",
+  "'Ninth straight Ligue 1 win' and '200th appearance' are single-source (PA via ESPN).",
+  "Doué and Kvaratskhelia long-term injuries (ESPN headline): red line, not part of this match.",
+  "No research searches used by the analyst (0 Firecrawl credits); ESPN report + commentary were free local fetches."
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "match": {"home": "Real Madrid", "away": "Alavés", "home_short": "RMA", "away_short": "ALA", "score": "1-2", "competition": "Spanish LALIGA", "date": "2026-11-28", "espn_id": "401882789", "venue": "Santiago Bernabéu"},
+ "data_mode": "web (ESPN + BBC cached); no official player ratings, best/worst are Scout's pick",
+ "headline": "Real Madrid had 74% of the ball, 24 shots and 2.01 xG at home, but Alavés scored with both of their 2 shots on target and ended Madrid's 10-game winning run; Bellingham was sent off for diving at 88'.",
+ "team_story": [
+  {"label": "Possession", "home": "74%", "away": "26%", "why_it_matters": "Madrid had the ball for almost three quarters of the match and still lost at home", "source": "data/research/scrape_e76878a19ce7.json (ESPN match page https://www.espn.co.uk/football/match/_/gameId/401882789, Team Stats: Possession 74% / 26%); BBC Match Stats 74.3% / 25.7% (data/research/scrape_449ca86cb309.json, https://www.bbc.com/sport/football/live/cwdd12qdyrpmt)"},
+  {"label": "Shots (on target)", "home": "24 (7)", "away": "8 (2)", "home_shots": 24, "away_shots": 8, "home_on_target": 7, "away_on_target": 2, "why_it_matters": "Alavés hit the target twice and scored twice; Madrid hit it seven times and scored once", "source": "data/research/scrape_449ca86cb309.json (BBC Match Stats: Shots 24 / 8, Shots on target 7 / 2; live text 'Alaves hardly threatened and registered just two shots on goal, but both ended up in the back of the net'); ESPN Team Stats 'Shots on Goal 7 (29%) / 2 (25%)' (scrape_e76878a19ce7.json); shot map count 24 / 8 (shots_espn.json, analysis.py -> derived.json RMA_all / ALA_all)"},
+  {"label": "xG", "home": 2.01, "away": 1.41, "why_it_matters": "Madrid made more, but the gap is only 0.6: Alavés had the single best chance of the game (Pérez, 0.81 xG)", "source": "data/research/scrape_e76878a19ce7.json (ESPN Team Stats: Expected Goals 2.01 / 1.41); BBC live text 'accumulated an xG of 2.01' (scrape_449ca86cb309.json); shot n=20 Á. Pérez 61' xg 0.81 Goal (shots_espn.json)"},
+  {"label": "Touches in the opposition box", "home": 75, "away": 20, "why_it_matters": "Madrid camped in Alavés' box (plus 41 crosses and 13 corners) but Sivera made 6 saves and Alavés made 52 clearances", "source": "data/research/scrape_449ca86cb309.json (BBC Match Stats: Total touches inside the opposition box 75 / 20; Total crosses 41 / 5; Corners 13 / 1; Goalkeeper saves 0 / 6; Total clearances 21 / 52)"}
+ ],
+ "tactical_change": {
+  "team": "Real Madrid", "minute": 46, "before": "4-2-3-1", "after": "4-2-3-1 (no formation change in source); BBC live text: 'Real Madrid now effectively have a back four and a front six' late on",
+  "trigger": "score state, 0-1 at half-time: Yan Diomande for Brahim Díaz and Bernardo Silva for Tchouaméni at 46'; then Carlos Espí for Arda Güler at 60' (0-1, Pérez's goal came at 61')",
+  "effect": "The second-half shift was small: Madrid went from 11 shots / 0.98 xG to 13 shots / 1.06 xG, and conceded the second goal 15 minutes after the changes. Sub Carlos Espí had 4 shots and 0.47 xG from 9 touches and hit the post.",
+  "evidence": [
+   {"label": "Madrid shots", "before": 11, "after": 13, "source": "shots_espn.json via analysis.py (derived.json RMA_1st / RMA_2nd)"},
+   {"label": "Madrid xG", "before": 0.98, "after": 1.06, "source": "shots_espn.json via analysis.py (derived.json RMA_1st / RMA_2nd)"},
+   {"label": "Madrid shots on target", "before": 3, "after": 4, "source": "shots_espn.json via analysis.py"},
+   {"label": "Subs", "before": null, "after": "Diomande 46', Bernardo Silva 46', Espí 60'", "source": "data/research/scrape_449ca86cb309.json (BBC line-ups: 'B. DíazY. Diomande 46'', 'A. TchouaméniBernardo Silva 46'', 'A. GülerCarlos Espí 60''); BBC report 'Mourinho introduced Yan Diomande and Bernardo Silva at half-time'; ESPN lists HT subs as 45'"},
+   {"label": "Espí (sub, 60')", "before": null, "after": "9 touches, 4 shots, 0.47 xG, hit post", "source": "data/research/scrape_7cc1ae812599.json (ESPN player stats https://www.espn.co.uk/football/player-stats/_/gameId/401882789, Espí row: TCH 9, xG 0.47, SOG 1, SHOT 4); BBC live text 'Carlos Espi hits the post!'; BBC Match Stats 'Hit woodwork 1 / 0'"}
+  ],
+  "confidence": "low (subs are hard data, but the numbers barely moved between halves; no formation change)"
+ },
+ "best_player": {
+  "name": "Antonio Sivera", "team": "Alavés", "rating": null,
+  "stats": [["saves", "6"], ["shots on target faced", "7"], ["goals prevented", "+0.61"], ["big chance saves", "1"]],
+  "why": "Scout's pick. Faced 7 shots on target worth 1.61 xGOT and let in 1: 0.61 goals better than an average keeper (ESPN goals prevented). Madrid's 24 shots met 6 saves and 52 Alavés clearances.",
+  "source": "data/research/scrape_7cc1ae812599.json (ESPN player stats, Sivera row: GA 1, SV 6, SOGA 7, xGC 2.01, xGOTC 1.61, GP 0.61, BCS 1); ESPN Match Leaders 'Saves 6 A. Sivera 7 SOGA, 2.01 xGC' (scrape_e76878a19ce7.json)"
+ },
+ "runner_up_player": {
+  "name": "Kylian Mbappé", "team": "Real Madrid",
+  "stats": [["goals", "1"], ["shots", "5"], ["shots on target", "4"], ["xG", "0.30"]],
+  "source": "data/research/scrape_7cc1ae812599.json (ESPN player stats, Mbappé row: TCH 64, G 1, xG 0.30, SOG 4, SHOT 5); ESPN Match Leaders 'Total Shots 5 K. Mbappé 4 SOG, 0.30 xG'"
+ },
+ "worst_player": {
+  "name": "Dean Huijsen", "team": "Real Madrid", "rating": null,
+  "stats": [["error leading to goal", "1 (22')"], ["defensive interventions", "19"], ["duels won", "12"]],
+  "why": "Scout's pick. His underhit back pass to Courtois gave Toni Martínez the opener at 22'. Otherwise busy (19 defensive interventions, 12 duels won, both Madrid highs), which is why this is about one error, not a whole game.",
+  "anger_worthy": true,
+  "source": "data/research/scrape_449ca86cb309.json (BBC report: 'The Alaves forward broke the deadlock after pouncing on a poor pass from Dean Huijsen in the 22nd minute. The Real Madrid defender's back pass to Thibaut Courtois was severely underhit'); data/research/scrape_7cc1ae812599.json (ESPN player stats, Huijsen row: TCH 88, DINT 19, DUELW 12); ESPN Match Leaders 'Defensive Interventions 19 D. Huijsen 2 TKL, 12 DUELW'"
+ },
+ "key_moment": {
+  "label": "Bellingham sent off for diving", "minute": 88,
+  "fact": "Penalty given for Bellingham going down, overturned after the referee reviewed it on the pitchside monitor; second yellow for diving (first yellow 74' for dissent). Before that: 5 shots, 0 on target, 0.66 xG, 1 assist.",
+  "source": "data/research/scrape_449ca86cb309.json (BBC live: 'The penalty has been ruled out, and Jude Bellingham is shown a second yellow card for diving!!'; report: 'booked for dissent in the 74th minute'; line-ups 'Two Yellow Cards at 88 minutes'); ESPN report https://www.espn.co.uk/football/report/_/gameId/401882789 (scrape_dc6259ce6094.json: 'awarded a penalty in the 86th minute ... overturned his original decision and showed the England midfielder a second yellow card'); ESPN player stats Bellingham row TCH 87, A 1, xG 0.66, SOG 0, SHOT 5 (scrape_7cc1ae812599.json)"
+ },
+ "surprise_stat": {"value": "2 from 2", "label": "Alavés shots on target / goals", "context": "Alavés hit the target twice all night and scored both times; Madrid needed 7 shots on target for 1 goal. Alavés' first goal was a 0.12 xG chance.", "source": "BBC Match Stats 'Shots on target 7 / 2' and live text 'both ended up in the back of the net' (data/research/scrape_449ca86cb309.json); shots_espn.json (ALA goals n=6 T. Martínez 22' xg 0.12, n=20 Á. Pérez 61' xg 0.81; derived.json ALA_goals_per_shot_on_target 2/2)"},
+ "table_context": {"fact": "Real Madrid stay 3rd on 33 points, 3 behind leaders Barcelona (36, a game in hand) and 1 behind Atlético (34). Alavés up to 8th on 19. First home defeat of the season; ended a 10-game winning run in all competitions. Alavés had lost their previous nine LaLiga games against Madrid and won at the Bernabéu for only the second time in their history.", "source": "data/research/scrape_e76878a19ce7.json (ESPN LaLiga table: Barcelona 13 GP 36; Atlético 14 GP 34; Real Madrid 14 GP 33; Alavés 14 GP 19); ESPN report (scrape_dc6259ce6094.json: 'The defeat, a first at home this season, leaves Real Madrid in third, three points behind leaders Barcelona, who have a match in hand'); ESPN headline 'Alavés halt Real Madrid's 10-game winning streak'; BBC live text 'After losing their past nine La Liga games against Real Madrid, Alaves win at the Bernabeu for just the second time in their history' and 'Alaves move up to eighth' (scrape_449ca86cb309.json)"},
+ "manager_quote": {"quote": "Real Madrid lost to Alavés at the Bernabeu. ... You don't have to look for stories. We lost.", "speaker": "José Mourinho, post-match news conference", "source": "https://www.espn.co.uk/football/story/_/id/50626435/jose-mourinho-vinicius-junior-real-madrid-alaves (data/research/scrape_ecf8ee958a9f.json). Single outlet."},
+ "result_context": {"winner": "Alavés", "loser": "Real Madrid", "banter": false, "banter_by_favourite": false, "favourite_lost": true},
+ "banter_material": [],
+ "self_aware_material": [
+  {"fact": "74% possession, 41 crosses, 13 corners, 75 touches in the box: 1 goal", "source": "BBC Match Stats (data/research/scrape_449ca86cb309.json): possession 74.3%, Total crosses 41, Corners taken 13, Touches inside the opposition box 75; score 1-2"},
+  {"fact": "Courtois faced 2 shots on target and made 0 saves", "source": "data/research/scrape_7cc1ae812599.json (ESPN player stats, Courtois row: GA 2, SV 0, SOGA 2); BBC Match Stats 'Goalkeeper saves 0 / 6'"}
+ ],
+ "caveats": [
+  "No official player ratings; best/worst are Scout's pick. Worst-player alternative: Bellingham (0 of 5 shots on target from 0.66 xG, two yellows), but he also had the assist (ESPN A 1), so Huijsen's error leading to a goal is the cleaner data case. Bellingham's red is in key_moment.",
+  "Possession: ESPN 74% vs BBC 74.3% (BBC live text says 74.5%). Use '74%'.",
+  "xG: ESPN team stats 2.01 / 1.41; ESPN shot-map sum 2.04 / 1.35 (rounding). BBC only gives Madrid 2.01. Use 2.01 / 1.41 for full match; half splits from shot map only.",
+  "Penalty minute: ESPN report says 86th minute; BBC report says 'five minutes remaining'; red card listed at 88' (BBC line-ups, ESPN header). Use 88' for the red card only.",
+  "HT sub minute: ESPN 45', BBC 46'. Written as 'at half-time'.",
+  "Barcelona have a game in hand (13 GP vs 14). Don't say Madrid are 'three points off the top' without that.",
+  "Abde Rebbach also had a goal ruled out for offside early in the second half (BBC report); not counted in any stat.",
+  "Firecrawl for analysis: 0 credits (ESPN player stats, report and Mourinho story were free local fetches)."
+ ]
+}

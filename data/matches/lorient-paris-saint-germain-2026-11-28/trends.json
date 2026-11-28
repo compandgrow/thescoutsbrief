@@ -1,0 +1,127 @@
+{
+ "match": "PSG 2-0 LOR",
+ "generated_at": "2026-11-28T23:54:30Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "PSG",
+   "type": "storyline",
+   "claim": "PSG are six points clear at the top of Ligue 1: 29 points from 12 games, Paris FC 2nd on 23.",
+   "numbers": {
+    "psg_points": 29,
+    "second_points": 23,
+    "lead": 6,
+    "games": 12
+   },
+   "strength": "medium",
+   "sources": [
+    {
+     "what": "ESPN match page Ligue 1 table (data/research/scrape_1e76b6901850.json)",
+     "url": "https://www.espn.co.uk/football/match/_/gameId/401876387/lorient-paris-saint-germain"
+    },
+    {
+     "what": "BBC Sport Ligue 1 table, Last Updated 28th November 2026 at 21:48 (data/research/scrape_118965a365ba.json)",
+     "url": "https://www.bbc.com/sport/football/live/cw62pv527p9gt"
+    },
+    {
+     "what": "PA report via ESPN: 'moved six points clear of Paris FC at the top of the table' (data/research/scrape_a698706b729c.json)",
+     "url": "https://www.espn.co.uk/football/report/_/gameId/401876387"
+    }
+   ],
+   "hook_angle": "Six points clear, but it took 26 shots to score twice.",
+   "use_for": "context|outro",
+   "fresh_until": "2026-12-05"
+  },
+  {
+   "id": "t2",
+   "team": "PSG",
+   "type": "form",
+   "claim": "Back to winning after the 2-2 draw with Roma in the Champions League on Wednesday.",
+   "numbers": {
+    "previous_result": "D 2-2 v AS Roma (H, UCL, 2026-11-25)"
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN results via data/form/160.json (newest: 2026-11-25 H D 2-2 v AS Roma, UCL)",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/160"
+    },
+    {
+     "what": "BBC form guide all competitions: 'Paris Saint-Germain draw v Roma 2 2' (data/research/scrape_118965a365ba.json)",
+     "url": "https://www.bbc.com/sport/football/live/cw62pv527p9gt"
+    }
+   ],
+   "hook_angle": "After the Roma draw, PSG bounced back: 26 shots, 12 on target.",
+   "use_for": "context",
+   "fresh_until": "2026-12-02"
+  },
+  {
+   "id": "t3",
+   "team": "PSG",
+   "type": "form",
+   "claim": "PSG's league winning run goes on: BBC's form column shows all six of their last six Ligue 1 games won; PA (via ESPN) calls it a ninth straight Ligue 1 win.",
+   "numbers": {
+    "last6_league": "WWWWWW (BBC)",
+    "straight_league_wins_PA": 9
+   },
+   "strength": "medium",
+   "sources": [
+    {
+     "what": "BBC Sport Ligue 1 table 'Form, Last 6 games': PSG W W W W W W (data/research/scrape_118965a365ba.json)",
+     "url": "https://www.bbc.com/sport/football/live/cw62pv527p9gt"
+    },
+    {
+     "what": "PA report via ESPN: 'close out a ninth straight Ligue 1 win' (data/research/scrape_a698706b729c.json)",
+     "url": "https://www.espn.co.uk/football/report/_/gameId/401876387"
+    }
+   ],
+   "hook_angle": "Ninth straight league win, per PA, and Lorient's keeper made ten saves.",
+   "use_for": "context",
+   "fresh_until": "2026-12-05",
+   "note": "'six league wins in a row' has 2 outlets; 'ninth' is PA only: if used, attribute it ('PA: ninth straight league win') or say 'six in a row' safely."
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": [],
+  "status": "unavailable: `python3 engine/reddit.py match \"Paris Saint-Germain\" \"Lorient\"` -> 'Reddit RSS error 404 on /r/soccer/search'; `python3 engine/reddit.py club PSG` -> 'Reddit RSS error 404 on /r/psg/hot/'. Tried once each, no keys set."
+ },
+ "rejected": [
+  {
+   "claim": "Roma ended PSG's run of 12 consecutive wins midweek (ligue1.com search snippet: 'la Roma a mis fin à sa série de douze victoires consécutives')",
+   "reason": "only a search-result snippet; the official page (https://plus.ligue1.com/live/306962) is JavaScript-only and scraped empty (data/research/scrape_ffab8f128a51.json), so the claim and its scope (all competitions?) can't be read in context; our form file has a gap 2026-11-07 to 2026-11-21 so it can't be computed either"
+  },
+  {
+   "claim": "Warren Zaïre-Emery's 200th PSG appearance",
+   "reason": "one outlet only (PA via ESPN); not confirmed by a second outlet or the club"
+  },
+  {
+   "claim": "PSG unbeaten in N in all competitions",
+   "reason": "form file data/form/160.json has a gap 2026-11-07 to 2026-11-21 and doesn't include today's match yet; no run across the gap"
+  },
+  {
+   "claim": "Doué / Kvaratskhelia long-term injuries (ESPN headline 'Luis Enrique insists PSG won't start crying')",
+   "reason": "not about this match; injury red line"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "data",
+  "fan_question": "PSG won 2-0: comfortable, or did Lorient's keeper keep it close?",
+  "data_answer": "PSG had 26 shots, 12 on target and 2.70 xG; Mvogo made 10 saves; the two goals were worth just 0.10 xG combined. Lorient had 1 shot in the first 82 minutes, then 5 in 5 minutes and missed a penalty.",
+  "evidence": [
+   "insights.json headline",
+   "insights.json team_story shots / shots on target / xG",
+   "insights.json opponent_star (Mvogo 10 saves)",
+   "insights.json surprise_stat (0.10 xG)",
+   "insights.json tactical_change (Lorient 1 shot to 82', 5 from 83')",
+   "trends.json t1 (six points clear)"
+  ],
+  "fan_heat": "no Reddit data (RSS 404)",
+  "hook_angle": "26 shots, 12 on target, and PSG's two goals were worth 0.10 xG.",
+  "why": "no fan theme available; the strongest data story is dominance vs a keeper's 10 saves, set against the table lead (t1)"
+ },
+ "credits_used": 3,
+ "notes": "Credits: 1 search (2) + 1 scrape of plus.ligue1.com (1, returned an empty JS page; local fetch was blocked by the proxy 403). Form files: data/form/160.json (PSG, newest 2026-11-25, today's match not yet on ESPN results), data/form/273.json (Lorient, includes today's L 0-2). Lorient form LDWLDW newest first but gap 2026-11-08 to 2026-11-22, so no Lorient run claimed. Reddit unavailable (RSS 404), so reel_angle falls back to data + t1. Report minutes match insights.json (goals 32', 67'; penalty 85'). Dembélé's 11' shot: crossbar per PA, 'Off Target' on ESPN shot map: say 'hit the bar' only with PA attribution or avoid."
+}

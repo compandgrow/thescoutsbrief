@@ -1,0 +1,75 @@
+{
+ "team_id": "273",
+ "source": "https://www.espn.co.uk/football/team/results/_/id/273",
+ "fetched_at": "2026-11-28T23:52:50Z",
+ "last": [
+  {
+   "date": "2026-11-28",
+   "opponent": "Paris Saint-Germain",
+   "venue": "A",
+   "score": "0-2",
+   "result": "L",
+   "pens": false,
+   "competition": "French Ligue 1",
+   "game_id": "401876387"
+  },
+  {
+   "date": "2026-11-22",
+   "opponent": "Stade Rennais",
+   "venue": "H",
+   "score": "1-1",
+   "result": "D",
+   "pens": false,
+   "competition": "French Ligue 1",
+   "game_id": "401876401"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": "Le Havre AC",
+   "venue": "A",
+   "score": "2-0",
+   "result": "W",
+   "pens": false,
+   "competition": "French Ligue 1",
+   "game_id": "401876409"
+  },
+  {
+   "date": "2026-11-02",
+   "opponent": "Brest",
+   "venue": "H",
+   "score": "0-2",
+   "result": "L",
+   "pens": false,
+   "competition": "French Ligue 1",
+   "game_id": "401876419"
+  },
+  {
+   "date": "2026-10-25",
+   "opponent": "Angers",
+   "venue": "A",
+   "score": "0-0",
+   "result": "D",
+   "pens": false,
+   "competition": "French Ligue 1",
+   "game_id": "401876430"
+  },
+  {
+   "date": "2026-10-18",
+   "opponent": "AS Monaco",
+   "venue": "H",
+   "score": "1-0",
+   "result": "W",
+   "pens": false,
+   "competition": "French Ligue 1",
+   "game_id": "401876435"
+  }
+ ],
+ "run_newest_first": "LDWLDW",
+ "wins": 2,
+ "draws": 2,
+ "losses": 2,
+ "gaps": [
+  "2026-11-08 to 2026-11-22"
+ ],
+ "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
+}

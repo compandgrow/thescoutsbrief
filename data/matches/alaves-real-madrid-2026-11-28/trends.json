@@ -1,0 +1,71 @@
+{
+ "match": "RMA 1-2 ALA (Spanish LALIGA, matchday 14, 2026-11-28)",
+ "generated_at": "2026-11-28T23:56:00Z",
+ "talking_points": [
+  {"id": "t1", "team": "RMA", "type": "storyline",
+   "claim": "Jude Bellingham was sent off for diving at 88': a penalty was awarded, then overturned after the referee checked the pitchside monitor, and he got a second yellow for simulation. Real Madrid were already 1-2 down.",
+   "numbers": {"red_card_minute": 88, "score_when_sent_off": "1-2"},
+   "strength": "strong",
+   "sources": [
+    {"what": "BBC Sport live page: 'The penalty has been ruled out, and Jude Bellingham is shown a second yellow card for diving!!'; line-ups 'Two Yellow Cards at 88 minutes'; report: 'booked for dissent in the 74th minute'", "url": "https://www.bbc.com/sport/football/live/cwdd12qdyrpmt", "cache": "data/research/scrape_449ca86cb309.json"},
+    {"what": "ESPN report: 'Jude Bellingham was sent off for diving late on ... After the referee reviewed the incident on the pitchside monitor, he overturned his original decision and showed the England midfielder a second yellow card'", "url": "https://www.espn.co.uk/football/report/_/gameId/401882789", "cache": "data/research/scrape_dc6259ce6094.json"},
+    {"what": "The Guardian: 'Bellingham was dismissed after picking up a second yellow card in the 88th minute for simulation inside the penalty area'", "url": "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga", "cache": "data/research/scrape_5e73ad5219e5.json"}
+   ],
+   "hook_angle": "Everyone's talking about Bellingham's dive. Madrid were 1-2 down before it.",
+   "use_for": "hook",
+   "fresh_until": "2026-12-01"},
+  {"id": "t2", "team": "RMA", "type": "form",
+   "claim": "The defeat ended Real Madrid's 10-game winning run in all competitions and was their first home defeat of the season",
+   "numbers": {"winning_run_ended": 10, "home_defeats_this_season": 1},
+   "strength": "strong",
+   "sources": [
+    {"what": "The Guardian: 'their 10-game winning run in all competitions ending with their first home defeat this season'", "url": "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga", "cache": "data/research/scrape_5e73ad5219e5.json"},
+    {"what": "ESPN report: 'Real Madrid, who had been looking for an 11th consecutive win in all competitions' and 'The defeat, a first at home this season'; ESPN headline 'Alavés halt Real Madrid's 10-game winning streak'", "url": "https://www.espn.co.uk/football/report/_/gameId/401882789", "cache": "data/research/scrape_dc6259ce6094.json"},
+    {"what": "BBC Sport: 'Los Blancos were looking for 11th consecutive win in all competitions'; 'fell to a first defeat in 11 games'", "url": "https://www.bbc.com/sport/football/live/cwdd12qdyrpmt", "cache": "data/research/scrape_449ca86cb309.json"},
+    {"what": "ESPN results via data/form/86.json: LWWWWW (gap 2026-11-07 to 2026-11-21, international break; the 10-game run is from the three outlets, not counted from the form file)", "url": "https://www.espn.co.uk/football/team/results/_/id/86"}
+   ],
+   "hook_angle": "Ten straight wins. Then 74% possession and a home defeat to Alavés.",
+   "use_for": "context",
+   "fresh_until": "2026-12-05"},
+  {"id": "t3", "team": "RMA", "type": "storyline",
+   "claim": "Real Madrid stay third on 33 points, one behind Atlético Madrid and three behind leaders Barcelona, who have a game in hand",
+   "numbers": {"position": 3, "points": 33, "behind_barcelona": 3, "behind_atletico": 1, "barcelona_games_in_hand": 1},
+   "strength": "strong",
+   "sources": [
+    {"what": "The Guardian: 'leaves Real third on 33 points, one point behind Atlético Madrid and three adrift of leaders Barcelona, who have a game in hand'", "url": "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga", "cache": "data/research/scrape_5e73ad5219e5.json"},
+    {"what": "ESPN report: 'leaves Real Madrid in third, three points behind leaders Barcelona, who have a match in hand, and a point from rivals Atlético Madrid'; ESPN LaLiga table: Barcelona 13 GP 36, Atlético 14 GP 34, Real Madrid 14 GP 33", "url": "https://www.espn.co.uk/football/report/_/gameId/401882789", "cache": "data/research/scrape_dc6259ce6094.json"},
+    {"what": "BBC Sport table: Real Madrid Position 3, Points 33; 'Madrid missed chance to go level on points with leaders Barcelona'", "url": "https://www.bbc.com/sport/football/live/cwdd12qdyrpmt", "cache": "data/research/scrape_449ca86cb309.json"}
+   ],
+   "hook_angle": "Could have gone level with Barcelona. Instead: third, and Barça have a game in hand.",
+   "use_for": "outro",
+   "fresh_until": "2026-11-30"}
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [
+   {"theme": "Bellingham's dive and red card (not from Reddit: Reddit unreachable; every trusted headline leads on it: BBC 'Jude Bellingham sent off as ...', ESPN 'Jude Bellingham sent off as Alavés halt Real Madrid's 10-game winning streak', Guardian 'Jude Bellingham sent off for diving as Real Madrid slip to shock loss')", "share": "lead story in all three trusted outlets", "confirmed_by": "insights.json key_moment (BBC, ESPN, Guardian)", "use_for": "hook + fan question"},
+   {"theme": "Mourinho takes the blame / 'don't invent stories' about Vinícius being whistled and Güler's angry reaction to being subbed", "share": "ESPN story headline; Guardian closing quote", "confirmed_by": "ESPN story (scrape_ecf8ee958a9f.json: 'The coach made mistakes', 'You don't have to look for stories. We lost.'); Guardian (scrape_5e73ad5219e5.json: 'The responsibility is mine, the decisions are mine.')", "use_for": "outro question (whose fault: Mourinho's changes or the finishing?)"}
+  ],
+  "club_subs": [],
+  "note": "Reddit not reachable: `engine/reddit.py match \"Real Madrid\" \"Alavés\"` -> 'Reddit RSS error 404 on /r/soccer/search'; `engine/reddit.py club RMA` -> 'Reddit RSS error 404 on /r/realmadrid/hot/'. No Reddit keys (RSS mode). Alavés is not a watched club, so no club sub check. No fan-opinion claims may be made in the reel; themes above come from trusted headlines."
+ },
+ "rejected": [
+  {"claim": "Alavés had lost their previous nine LaLiga games against Real Madrid and won at the Bernabéu for only the second time in their history", "reason": "only one outlet (BBC live text); fine as analyst context in insights.json but not as a talking point"},
+  {"claim": "Mourinho: 'The responsibility is mine, the decisions are mine'", "reason": "exact quote in one outlet only (Guardian); ESPN has a different quote with the same idea ('The coach made mistakes'). Use at most as an on-pitch-decision theme, not a quoted card"},
+  {"claim": "Vinícius was whistled by Real Madrid fans / Güler angry at being subbed", "reason": "one outlet (ESPN story); also fan-reaction material, not a performance number"},
+  {"claim": "The Bernabéu pitch looked in poor condition (Huijsen slipped)", "reason": "one outlet (Guardian); BBC describes the same moment as an underhit back pass instead"},
+  {"claim": "Alavés have won three in a row in all competitions", "reason": "valid (data/form/96.json W v Deportivo 3-1, W v Anaitasuna 6-1 in the Copa del Rey, plus tonight's win, which ESPN results do not list yet), but one is a Copa del Rey win at a lower-league side; kept out of the top 3 for relevance. Usable as 'third straight win' only with tonight's result counted from insights.json"}
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Did Bellingham's dive cost Real Madrid the game?",
+  "data_answer": "No. He went off at 88' with Madrid already 1-2 down. By then they had 74% of the ball and finished with 24 shots and 2.01 xG, but Alavés scored with both of their 2 shots on target, and the opener came from Huijsen's error at 22'. The red was the last bad moment, not the reason.",
+  "evidence": ["insights.json key_moment (red card 88', score 1-2)", "insights.json team_story (possession 74/26, shots 24 (7) / 8 (2), xG 2.01 / 1.41)", "insights.json surprise_stat (2 from 2)", "insights.json worst_player (Huijsen error 22')", "BBC / ESPN / Guardian reports"],
+  "fan_heat": "Reddit unreachable; lead story in BBC, ESPN and Guardian headlines",
+  "hook_angle": "Everyone's blaming Bellingham's dive. Madrid were losing long before it.",
+  "why": "the biggest storyline of the night, and our numbers can test it: the match was lost on finishing and one error, not the red card"
+ },
+ "credits_used": 4,
+ "notes": "Credits: 2 searches x 2 = 4; form pages for 86 and 96 and the Guardian scrape were free local fetches. Penalty minute: ESPN report and Guardian say the penalty was awarded in the 86th minute; BBC report says 'five minutes remaining'; red card at 88' (BBC line-ups, Guardian, ESPN header). Use 88' for the red only, don't put a minute on the penalty. Huijsen's error: BBC 'severely underhit back pass', Guardian 'slipped under pressure ... surrendering possession'; both name Huijsen's mistake for the 22' goal, so say 'Huijsen's mistake', not 'back pass' or 'slip'. Possession: ESPN 74%, BBC 74.3% (BBC live text 74.5%): say 74%. Mbappé goal minute 69' (ESPN, shot map); BBC/ESPN text say 'with 21 / 20 minutes remaining': consistent."
+}
