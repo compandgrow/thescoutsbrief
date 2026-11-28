@@ -1,6 +1,39 @@
 {
- "generated": "2026-11-27T23:48:44Z",
+ "generated": "2026-11-28T17:49:26Z",
  "ready": [],
- "later_today": [],
+ "later_today": [
+  {
+   "espn_id": "401882789",
+   "slug": "alaves-real-madrid",
+   "date": "2026-11-28",
+   "team": "RMA",
+   "teams_text": [
+    "Real Madrid",
+    "Alav\u00e9s"
+   ],
+   "competition": "Spanish LALIGA",
+   "score": null,
+   "watched": [
+    "RMA"
+   ],
+   "favourite_involved": true
+  },
+  {
+   "espn_id": "401876387",
+   "slug": "lorient-paris-saint-germain",
+   "date": "2026-11-28",
+   "team": "PSG",
+   "teams_text": [
+    "Paris Saint-Germain",
+    "Lorient"
+   ],
+   "competition": "French Ligue 1",
+   "score": null,
+   "watched": [
+    "PSG"
+   ],
+   "favourite_involved": true
+  }
+ ],
  "not_making": []
 }
