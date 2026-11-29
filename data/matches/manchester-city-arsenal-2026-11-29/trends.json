@@ -1,0 +1,181 @@
+{
+ "match": "ARS 2-2 MCI",
+ "generated_at": "2026-11-29T23:58:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "MCI",
+   "type": "storyline",
+   "claim": "Man City were denied a stoppage-time penalty when Gvardiol's header hit Gyökeres' arm; the VAR (Darren England) took no action and City say they will write to PGMOL for an explanation",
+   "numbers": {
+    "minute": "90'+6'"
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "BBC Sport, Dale Johnson VAR analysis (quotes the official City statement and the VAR audio) (data/research/scrape_2322385356cd.json)",
+     "url": "https://www.bbc.com/sport/football/articles/c9m2j7nxg8kmo"
+    },
+    {
+     "what": "ESPN story 'Arsenal rescue draw, Man City denied a late penalty appeal' (data/research/scrape_9c9d9b1b2950.json)",
+     "url": "https://www.espn.com/soccer/story/_/id/50634775/arsenal-draw-man-city-gianluigi-donnarumma"
+    },
+    {
+     "what": "ESPN/AP report (data/research/scrape_1a8227375517.json)",
+     "url": "https://www.espn.co.uk/football/report/_/gameId/401878753"
+    },
+    {
+     "what": "Premier League Match Centre post, quoted on the BBC live page (data/research/scrape_9c5f7cbc0b52.json)",
+     "url": "https://www.bbc.com/sport/football/live/cjr4gwnw4674t"
+    }
+   ],
+   "hook_angle": "City say they were robbed. Arsenal still made 1.92 xG to their 1.10.",
+   "use_for": "hook",
+   "fresh_until": "2026-12-02"
+  },
+  {
+   "id": "t2",
+   "team": "ARS",
+   "type": "form",
+   "claim": "Arsenal and Man City have both drawn three in a row in all competitions; Arsenal stay six points clear of second-placed City at the top",
+   "numbers": {
+    "draws_in_a_row_ARS": 3,
+    "draws_in_a_row_MCI": 3,
+    "lead_points": 6,
+    "ARS_points": 29,
+    "MCI_points": 23
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN results via data/form/359.json (D 2-2 MCI, D 1-1 Dortmund, D 2-2 Newcastle; then W 1-0 Hull before the 7-21 Nov gap)",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/359"
+    },
+    {
+     "what": "ESPN results via data/form/382.json (D 2-2 ARS, D 2-2 Napoli, D 1-1 Fulham; then L 1-3 Forest before the gap)",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/382"
+    },
+    {
+     "what": "ESPN commentary summary 'both sides record their third straight draw'; BBC Arsenal analysis 'A third consecutive draw in all competitions'",
+     "url": "https://www.espn.co.uk/football/match/_/gameId/401878753/manchester-city-arsenal"
+    },
+    {
+     "what": "BBC table 29 Nov 18:27 (ARS 1st 29, MCI 2nd 23) + ESPN/AP 'retain their six-point lead'",
+     "url": "https://www.bbc.com/sport/football/live/cjr4gwnw4674t"
+    }
+   ],
+   "hook_angle": "Three straight draws each. The leaders still haven't shaken off City: six points.",
+   "use_for": "context",
+   "fresh_until": "2026-12-02"
+  },
+  {
+   "id": "t3",
+   "team": "MCI",
+   "type": "pressure",
+   "claim": "Man City are now five Premier League games without a win, and another Donnarumma error cost them (his flap at the 83' corner)",
+   "numbers": {
+    "league_games_without_win": 5
+   },
+   "strength": "medium",
+   "sources": [
+    {
+     "what": "BBC live page Man City analysis 'City have failed to win any of their past five league games' + report 'A late Gianluigi Donnarumma mistake cost Manchester City victory' (data/research/scrape_9c5f7cbc0b52.json)",
+     "url": "https://www.bbc.com/sport/football/live/cjr4gwnw4674t"
+    },
+    {
+     "what": "ESPN/AP 'City are now five games without a win in the league', 'Gianluigi Donnarumma's latest big error' (data/research/scrape_1a8227375517.json)",
+     "url": "https://www.espn.co.uk/football/report/_/gameId/401878753"
+    }
+   ],
+   "hook_angle": "Five league games without a win, and Donnarumma's flap cost City again.",
+   "use_for": "context|outro",
+   "fresh_until": "2026-12-02"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [
+   {
+    "theme": "Was it a penalty? Gyökeres' arm on Gvardiol's 90'+6' header",
+    "share": "not measured on Reddit (unreachable). Heat signal from the trusted outlet instead: BBC live page vote 'So far, 79% of you think it should have been a penalty'",
+    "confirmed_by": "BBC Dale Johnson analysis (likely 'to go down as a mistake'), ESPN story, PL Match Centre VAR audio; insights.json var_context",
+    "use_for": "hook + question"
+   },
+   {
+    "theme": "Donnarumma's flap for Timber's equaliser: foul by Gabriel or keeper error?",
+    "share": "not measured; pundits split (Richards/Given/Keane foul, Wright no foul) per BBC",
+    "confirmed_by": "BBC live page + Dale Johnson; ESPN/AP report; insights.json worst_player",
+    "use_for": "player beat"
+   },
+   {
+    "theme": "Gyökeres' two big misses before the handball row",
+    "share": "not measured",
+    "confirmed_by": "BBC Arsenal analysis ('main culprit'), BBC ratings mark 4, ESPN commentary 69' 'BIG MISS', ESPN story (post, then no contact from 6 yards); insights.json dishonourable_mention (0.74 xG, 0 on target)",
+    "use_for": "outro"
+   }
+  ],
+  "club_subs": [],
+  "status": "Reddit unreachable (keyless RSS mode, no REDDIT_* env vars): `python3 engine/reddit.py match \"Arsenal\" \"Manchester City\"` -> 'Reddit RSS error 404 on /r/soccer/search'; `python3 engine/reddit.py club ARS` -> 'Reddit RSS error 404 on /r/Gunners/hot/'; `python3 engine/reddit.py club MCI` -> 'Reddit RSS error 404 on /r/MCFC/hot/'; fallback `trending --sub soccer` -> 'Reddit RSS error 404 on /r/soccer/hot/'. No thread size or Reddit themes measured; themes above are from trusted outlets."
+ },
+ "rejected": [
+  {
+   "claim": "Haaland ended a goal drought (ESPN story: 'four-game goal drought'; BBC ratings: 'after going two games without scoring')",
+   "reason": "sources disagree on the number; use neither"
+  },
+  {
+   "claim": "Haaland has scored in five consecutive games against Arsenal",
+   "reason": "one outlet only (ESPN story)"
+  },
+  {
+   "claim": "City's longest league winless run since 2009 (seven games, Oct-Nov 2009)",
+   "reason": "one outlet only (BBC); the 'five without a win' part is in t3"
+  },
+  {
+   "claim": "Under Arteta, Arsenal have not beaten City in five PL games when starting the day top (D2 L3); 83 PL goals from corners under Arteta",
+   "reason": "one outlet only (BBC 'Did you know' Opta box)"
+  },
+  {
+   "claim": "City made seven errors leading to goals in their last eight games",
+   "reason": "one outlet only (BBC analysis); kept in insights.json records as single-outlet"
+  },
+  {
+   "claim": "Rayan Cherki left out (Maresca 'didn't like the way he was working')",
+   "reason": "one outlet only (BBC); team-news/dressing-room angle not tied to match data"
+  },
+  {
+   "claim": "Timber should have been sent off for pulling Doku's hair",
+   "reason": "opinion; rule relaxed pre-season (BBC); stating it as fact would be wrong"
+  },
+  {
+   "claim": "Haaland's father called the decision 'crazy' on social media",
+   "reason": "social-media reaction, not a trend; family member (red line)"
+  },
+  {
+   "claim": "City's financial charges / home fans goading City about them",
+   "reason": "off-pitch, single outlet (ESPN/AP), not match data"
+  },
+  {
+   "claim": "Max Dowman, 16, brought on at 80'",
+   "reason": "one outlet for the age (ESPN story); not a talking point"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Were Man City robbed at the Emirates?",
+  "data_answer": "On the late penalty the pundits and BBC's VAR analysis side with City. But over 90 minutes Arsenal made the better chances: xG 1.92 to 1.10, four big chances to one, and from Arteta's 58' triple sub City had 4 shots, 0.27 xG and none on target. Arsenal's sub Gyökeres alone wasted 0.74 xG. City's own goalkeeper flapped for the equaliser.",
+  "evidence": [
+   "insights.json team_story xG and big chances",
+   "insights.json tactical_change (pre/post 58' split)",
+   "insights.json dishonourable_mention",
+   "insights.json worst_player",
+   "insights.json var_context",
+   "BBC Dale Johnson VAR analysis"
+  ],
+  "fan_heat": "BBC live-page vote: 79% think it should have been a penalty; City official statement; Reddit unreachable",
+  "hook_angle": "City say they were robbed. Arsenal still made 1.92 xG to their 1.10.",
+  "why": "the biggest argument of the day (VAR, City statement) that our data can test both ways; Reddit could not be measured, so it comes from the best talking point"
+ },
+ "credits_used": 3,
+ "notes": "Trend-scout credits: form 359 and 382 free (pages already cached by the data-collector, 0 credits); search 'Arsenal Manchester City' --limit 5 --days 2 (2 credits, 1 result: ESPN story); ESPN story scrape (local fetch blocked by proxy 403 -> Firecrawl, 1 credit). Monthly usage 371/800 before this step (46%), 374/800 after; under the 85% cutoff. No second search: no favourite involved and no rival lost (draw). Reddit: match + club ARS + club MCI ran and all returned RSS 404 (see fan_buzz.status). Form gaps: both form files have a gap 2026-11-07 to 2026-11-21 (international break); the three-draw runs (21, 24, 29 Nov) do not span it. Number differences vs insights.json for the scriptwriter: ESPN story says Fernández scored '156 seconds into the second half' (ESPN shot map 48', AP '49th minute'): say 'early in the second half'. ESPN story says Eze's corner hit Timber's 'right hand and thigh', while ESPN commentary, BBC and Timber himself say hip and the VAR let it stand: say only 'off Timber, VAR let it stand'. ESPN story: Haaland 'four-game goal drought' vs BBC ratings 'two games without scoring' (rejected). Banter: false (no favourite, draw); both clubs are rivals, keep VAR talk on the decision, never personal."
+}
