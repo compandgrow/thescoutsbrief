@@ -600,7 +600,7 @@
   ]
  },
  "2026-11": {
-  "credits": 351,
+  "credits": 358,
   "calls": [
    {
     "at": "2026-11-01T17:48:22Z",
@@ -4016,6 +4016,51 @@
     "at": "2026-11-29T17:49:49Z",
     "what": "scrape https://www.espn.com/soccer/team-stats/_/gameId/401884722",
     "credits": 1
+   },
+   {
+    "at": "2026-11-29T17:50:21Z",
+    "what": "scrape https://www.espn.com/soccer/team-stats/_/gameId/401884722",
+    "credits": 1
+   },
+   {
+    "at": "2026-11-29T17:50:30Z",
+    "what": "search Hamburg SV v Bayern Munich BBC Sport",
+    "credits": 2
+   },
+   {
+    "at": "2026-11-29T17:50:32Z",
+    "what": "scrape https://www.bbc.com/sport/football/live/c61wr34wer8wt",
+    "credits": 1
+   },
+   {
+    "at": "2026-11-29T17:50:34Z",
+    "what": "search Manchester United v Brentford",
+    "credits": 2
+   },
+   {
+    "at": "2026-11-29T17:50:39Z",
+    "what": "scrape https://www.bbc.com/sport/football/live/cmn0d5804z76t",
+    "credits": 1
+   },
+   {
+    "at": "2026-11-29T17:51:14Z",
+    "what": "local scrape https://www.espn.co.uk/football/report/_/gameId/401884722",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:51:15Z",
+    "what": "local scrape https://www.espn.co.uk/football/story/_/id/50621629/bayern-munich-joshua-kimmich-sent-hair-pull",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:51:16Z",
+    "what": "local scrape https://www.espn.co.uk/football/story/_/id/50632536/bayern-munich-konrad-laimer-injury-bundesliga",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:51:17Z",
+    "what": "local scrape https://www.espn.co.uk/football/commentary/_/gameId/401884722",
+    "credits": 0
    }
   ]
  }
