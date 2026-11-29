@@ -11,7 +11,7 @@
  },
  "beats": [
   {
-   "say": "United twenty-five shots, Brentford twelve. Brentford won four-nil.",
+   "say": "United twenty-five shots, Brentford twelve. Lost four-nil.",
    "emotion": "shocked",
    "hit": true,
    "card": {
@@ -23,7 +23,7 @@
    }
   },
   {
-   "say": "Brentford scored all four shots on target; United, none of eight.",
+   "say": "Brentford: four on target, four goals. United: eight, none.",
    "emotion": "disappointed",
    "slam": [
     1.6
@@ -65,11 +65,11 @@
     ],
     "rows": [
      {
-      "label": "THE CASE AGAINST",
+      "label": "CONCEDED, 2 LEAGUE GAMES · xG TODAY, 0 GOALS",
       "a": 8,
       "b": 2.39,
-      "fa": "0–8 in 2 league games",
-      "fb": "2.39 xG, 0 goals"
+      "fa": "8",
+      "fb": "2.39"
      }
     ],
     "source": "BBC Sport · ESPN · The Guardian · ESPN results"
@@ -92,7 +92,7 @@
     "team": "Manchester United",
     "stats": [
      [
-      "goal: lost the header",
+      "goal: lost header",
       "3RD"
      ],
      [
