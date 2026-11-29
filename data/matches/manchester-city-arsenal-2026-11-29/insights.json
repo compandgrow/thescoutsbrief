@@ -1,0 +1,303 @@
+{
+ "match": {
+  "home": "Arsenal",
+  "away": "Manchester City",
+  "home_short": "ARS",
+  "away_short": "MCI",
+  "score": "2-2",
+  "competition": "English Premier League",
+  "date": "2026-11-29",
+  "league": "PL",
+  "venue": "Emirates Stadium"
+ },
+ "data_mode": "web (ESPN + BBC cached); no official player ratings, so best/worst are labelled \"Scout's pick\" (BBC journalist marks and BBC user averages are cited as supporting evidence only)",
+ "headline": "Arsenal won the xG 1.92 to 1.10 and created four big chances to City's one, but needed a Donnarumma flap at 83' to draw 2-2: sub Gyökeres alone wasted 0.74 xG.",
+ "team_story": [
+  {
+   "label": "xG",
+   "home": 1.92,
+   "away": 1.1,
+   "why_it_matters": "Arsenal made the better chances; City scored twice from 1.10 xG, Arsenal only matched their xG thanks to a keeper error",
+   "source": "https://www.bbc.com/sport/football/live/cjr4gwnw4674t (data/research/scrape_9c5f7cbc0b52.json) Match Stats 'xG Arsenal 1.9246 Manchester City 1.1012'; https://www.espn.co.uk/football/match/_/gameId/401878753/manchester-city-arsenal (data/research/scrape_67f22c04d60a.json) commentary summary 'Arsenal - who led the xG with 1.92 to Man City's 1.1'"
+  },
+  {
+   "label": "Big chances created / missed",
+   "home": "4 / 4",
+   "away": "1 / 0",
+   "why_it_matters": "Arsenal missed four big chances (ESPN); City created only one and didn't miss it",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401878753 (data/research/scrape_7fdc8d8efa7f.json) Attack '4Big Chances Created1', '4Big Chances Missed0'"
+  },
+  {
+   "label": "Shots / on target",
+   "home": "13 / 5",
+   "away": "15 / 5",
+   "why_it_matters": "City actually shot more; the difference was quality, not volume",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401878753 (data/research/scrape_7fdc8d8efa7f.json) Shots '5Shots on Goal5', '13Shots15'; https://www.bbc.com/sport/football/live/cjr4gwnw4674t (data/research/scrape_9c5f7cbc0b52.json) Match Stats 'Shots Arsenal 13 Manchester City 15', 'Shots on target Arsenal 5 Manchester City 5'"
+  },
+  {
+   "label": "Possession %",
+   "home": 55.8,
+   "away": 44.2,
+   "why_it_matters": "Arsenal had more of the ball overall, and 63% after half-time (ESPN 73') as City sat on the 2-1 lead",
+   "source": "https://www.bbc.com/sport/football/live/cjr4gwnw4674t (data/research/scrape_9c5f7cbc0b52.json) Match Stats 'Overall possession ARS 55.8% MCI 44.2%'; https://www.espn.co.uk/football/commentary/_/gameId/401878753 (data/research/scrape_3383c06d45db.json) 73' 'they've had a 63% share of the ball'"
+  }
+ ],
+ "tactical_change": {
+  "team": "Arsenal",
+  "minute": 58,
+  "before": "4-2-3-1",
+  "after": "4-2-3-1 (no formation change in source)",
+  "trigger": "score state: 1-2 down after Fernández's 48' goal; Arteta's triple change at 58' (Eze for Tzolis, Gyökeres for Ødegaard, Lewis-Skelly for Merino), after Hincapié for the booked Calafiori at half-time",
+  "effect": "From 58' Arsenal had 8 shots worth 1.24 xG to City's 4 shots worth 0.27 xG with none on target (shot map); before 58' it was Arsenal 5 shots 0.76 xG v City 11 shots 0.84 xG. BBC momentum gives Arsenal the most threat in every minute from 57' to 73' and from 77' to 90'+4'. ESPN 73': since half-time 24 final-third entries to City's 10. But the chances fell to Gyökeres (0.74 xG, nothing on target) and the equaliser came from a corner and a goalkeeper error.",
+  "evidence": [
+   {
+    "label": "Arsenal shots",
+    "before": 5,
+    "after": 8,
+    "source": "data/matches/manchester-city-arsenal-2026-11-29/shots_espn.json via analysis.py (derived.json) ARS_pre58 / ARS_58on"
+   },
+   {
+    "label": "Arsenal xG (shot map)",
+    "before": 0.76,
+    "after": 1.24,
+    "source": "data/matches/manchester-city-arsenal-2026-11-29/shots_espn.json via analysis.py (derived.json) ARS_pre58 / ARS_58on"
+   },
+   {
+    "label": "City shots",
+    "before": 11,
+    "after": 4,
+    "source": "data/matches/manchester-city-arsenal-2026-11-29/shots_espn.json via analysis.py (derived.json) MNC_pre58 / MNC_58on"
+   },
+   {
+    "label": "City shots on target",
+    "before": 5,
+    "after": 0,
+    "source": "data/matches/manchester-city-arsenal-2026-11-29/shots_espn.json via analysis.py (derived.json) MNC_pre58 / MNC_58on (outcome Saved/Goal)"
+   },
+   {
+    "label": "Final-third entries since half-time (at 73')",
+    "before": null,
+    "after": "Arsenal 24, City 10",
+    "source": "https://www.espn.co.uk/football/commentary/_/gameId/401878753 (data/research/scrape_3383c06d45db.json) 73' 'Since half-time, Arsenal have recorded 24 final third entries compared to City's 10'"
+   },
+   {
+    "label": "Momentum",
+    "before": "City most threat 47'-56'",
+    "after": "Arsenal most threat 57'-73', 77'-90'+4'",
+    "source": "https://www.bbc.com/sport/football/live/cjr4gwnw4674t (data/research/scrape_9c5f7cbc0b52.json) Match momentum table view"
+   }
+  ],
+  "confidence": "medium (subs and shot split are hard data; shape unchanged per source, so this is a score-state/sub-driven shift, not a formation change)"
+ },
+ "best_player": {
+  "name": "Elliot Anderson",
+  "team": "Manchester City",
+  "rating": null,
+  "label": "Scout's pick",
+  "stats": [
+   [
+    "accurate passes",
+    "39 of 43"
+   ],
+   [
+    "minutes",
+    "90"
+   ],
+   [
+    "BBC user player of the match",
+    "6.48"
+   ],
+   [
+    "BBC mark",
+    "8"
+   ]
+  ],
+  "why": "Anchored City's new double pivot with Bouaddi (BBC: Maresca 'finally seemed to find the right midfield balance'); his pressing with Gvardiol led to Haaland's opener (BBC analysis); 39/43 passes (ESPN match leaders); BBC users' player of the match and BBC mark 8 ('a dominant performance'). Nearly won it with a 90'+2' free-kick 'just inches wide' (ESPN commentary).",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401878753/manchester-city-arsenal (data/research/scrape_67f22c04d60a.json) Match Leaders 'Accurate Passes 39 E. Anderson M 43 PASS'; https://www.bbc.com/sport/football/live/cjr4gwnw4674t (data/research/scrape_9c5f7cbc0b52.json) 'Player of the match Number: 5 E. Anderson Average rating 6.48', Man City analysis 'Haaland's opener came as a direct result of well-coordinated pressing from Anderson and Gvardiol'; https://www.bbc.com/sport/football/articles/cqn7060pjkreo (data/research/scrape_a39758e45789.json) 'Elliot Anderson: ... dominant performance. 8'; https://www.espn.co.uk/football/commentary/_/gameId/401878753 (data/research/scrape_3383c06d45db.json) 90'+2'"
+ },
+ "runner_up_player": {
+  "name": "Jurriën Timber",
+  "team": "Arsenal",
+  "rating": null,
+  "label": "Scout's pick (runner-up)",
+  "stats": [
+   [
+    "goals",
+    "1 (83')"
+   ],
+   [
+    "shots",
+    "3"
+   ],
+   [
+    "xG",
+    "0.56"
+   ],
+   [
+    "defensive interventions",
+    "11 (3 tackles, 8 duels won)"
+   ]
+  ],
+  "why": "Scored the equaliser, led Arsenal's defensive interventions (11, joint-top on the pitch with Khusanov) and had joint-second-highest xG. Counterpoints: 'beaten too easily' for City's opener (BBC mark 6) and the 18' hair-pull row on Doku (no VAR action).",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401878753/manchester-city-arsenal (data/research/scrape_67f22c04d60a.json) Match Leaders 'J. Timber D 2 SOG, 0.56 xG', 'Defensive Interventions 11 J. Timber D 3 TKL, 8 DUELW'; data/matches/manchester-city-arsenal-2026-11-29/shots_espn.json via analysis.py (derived.json) players_by_xg; https://www.bbc.com/sport/football/articles/cqn7060pjkreo (data/research/scrape_a39758e45789.json) 'Jurrien Timber: Beaten too easily ... 6'"
+ },
+ "worst_player": {
+  "name": "Gianluigi Donnarumma",
+  "team": "Manchester City",
+  "rating": null,
+  "label": "Scout's pick",
+  "stats": [
+   [
+    "minutes",
+    "90"
+   ],
+   [
+    "errors leading to a goal",
+    "1 (83')"
+   ],
+   [
+    "BBC user rating",
+    "4.53 (lowest on the pitch)"
+   ],
+   [
+    "BBC mark",
+    "4"
+   ]
+  ],
+  "why": "Flapped at an in-swinging corner and missed the ball, which went in off Timber at 83' (AP: 'latest big error'); booked for dissent at 89'. Lowest BBC user rating of all 31 rated players; BBC mark 4 ('Cost his side all three points'). In fairness he made 4 saves (ESPN) including 'an important save with his leg' (BBC), and City argue Gabriel fouled him (VAR: no foul).",
+  "anger_worthy": true,
+  "source": "https://www.espn.co.uk/football/report/_/gameId/401878753 (data/research/scrape_1a8227375517.json) 'flapped at an in-swinging corner and missed the ball, which bounced off Arsenal defender Jurriën Timber and into the net in the 83rd minute'; https://www.bbc.com/sport/football/live/cjr4gwnw4674t (data/research/scrape_9c5f7cbc0b52.json) 'G. Donnarumma Average Rating: 4.53'; https://www.bbc.com/sport/football/articles/cqn7060pjkreo (data/research/scrape_a39758e45789.json) 'Gianluigi Donnarumma: Cost his side all three points ... 4'; https://www.espn.co.uk/football/commentary/_/gameId/401878753 (data/research/scrape_3383c06d45db.json) 89' yellow card for dissent; https://www.espn.co.uk/football/match/_/gameId/401878753/manchester-city-arsenal (data/research/scrape_67f22c04d60a.json) Match Leaders 'Saves 4 G. Donnarumma'"
+ },
+ "dishonourable_mention": {
+  "name": "Viktor Gyökeres",
+  "team": "Arsenal",
+  "minutes": "32 (on 58')",
+  "eligible_for_worst": false,
+  "stats": [
+   [
+    "shots",
+    "2"
+   ],
+   [
+    "on target",
+    "0"
+   ],
+   [
+    "xG",
+    "0.74 (highest on the pitch)"
+   ],
+   [
+    "BBC mark",
+    "4"
+   ]
+  ],
+  "why": "Not eligible for worst (under 45 minutes), but missed the two biggest Arsenal chances: a 63' free header (0.30 xG) that BBC says hit the post, and a 69' first-time shot from the penalty spot area (0.44 xG) bundled wide; then escaped a 90'+6' handball penalty call.",
+  "source": "data/matches/manchester-city-arsenal-2026-11-29/shots_espn.json via analysis.py (derived.json) players_by_xg ['V. Gyökeres','ARS',2,0,0.74,0], shots n=18 (63', 0.30) and n=21 (69', 0.44); https://www.bbc.com/sport/football/live/cjr4gwnw4674t (data/research/scrape_9c5f7cbc0b52.json) Arsenal analysis 'hitting the post with a free header seven yards from goal'; https://www.espn.co.uk/football/commentary/_/gameId/401878753 (data/research/scrape_3383c06d45db.json) 69' 'BIG MISS!'; https://www.bbc.com/sport/football/articles/cqn7060pjkreo (data/research/scrape_a39758e45789.json) 'Viktor Gyokeres ... Missed two glorious chances to equalise. 4'"
+ },
+ "surprise_stat": {
+  "value": "0.74",
+  "label": "xG wasted by sub Gyökeres in 32 minutes, more than any other player on the pitch, with no shot on target",
+  "context": "Haaland, the league's top scorer (10), had 0.47 xG from four shots and scored.",
+  "source": "data/matches/manchester-city-arsenal-2026-11-29/shots_espn.json via analysis.py (derived.json) players_by_xg; https://www.espn.co.uk/football/match/_/gameId/401878753/manchester-city-arsenal (data/research/scrape_67f22c04d60a.json) Match Leaders 'E. Haaland F 2 SOG, 0.47 xG'; https://www.espn.co.uk/football/report/_/gameId/401878753 (data/research/scrape_1a8227375517.json) 'league-leading 10th goal of the campaign'"
+ },
+ "goals": [
+  {
+   "minute": "34'",
+   "team": "MCI",
+   "scorer": "Erling Haaland",
+   "xg": 0.3,
+   "note": "after pressing by Anderson and Gvardiol; BBC: Madueke gave the ball away",
+   "source": "data/matches/manchester-city-arsenal-2026-11-29/shots_espn.json via analysis.py (derived.json) n=8; https://www.bbc.com/sport/football/live/cjr4gwnw4674t (data/research/scrape_9c5f7cbc0b52.json) Man City analysis; https://www.bbc.com/sport/football/articles/cqn7060pjkreo (data/research/scrape_a39758e45789.json) Madueke"
+  },
+  {
+   "minute": "40'",
+   "team": "ARS",
+   "scorer": "Kai Havertz",
+   "xg": 0.42,
+   "note": "header from Merino's knock-down after Madueke and Tzolis",
+   "source": "data/matches/manchester-city-arsenal-2026-11-29/shots_espn.json via analysis.py (derived.json) n=10; https://www.bbc.com/sport/football/live/cjr4gwnw4674t (data/research/scrape_9c5f7cbc0b52.json) Arsenal analysis"
+  },
+  {
+   "minute": "48'",
+   "team": "MCI",
+   "scorer": "Enzo Fernández",
+   "xg": 0.18,
+   "note": "fast break, Bouaddi's through pass (AP: 49th minute)",
+   "source": "data/matches/manchester-city-arsenal-2026-11-29/shots_espn.json via analysis.py (derived.json) n=13; https://www.bbc.com/sport/football/articles/cqn7060pjkreo (data/research/scrape_a39758e45789.json) Bouaddi 'Beautiful pass threaded through for Enzo Fernandez's goal'"
+  },
+  {
+   "minute": "83'",
+   "team": "ARS",
+   "scorer": "Jurriën Timber",
+   "xg": 0.12,
+   "note": "from a corner, off his hip after Donnarumma flapped; VAR check 3 min 14 s",
+   "source": "data/matches/manchester-city-arsenal-2026-11-29/shots_espn.json via analysis.py (derived.json) n=24; https://www.espn.co.uk/football/commentary/_/gameId/401878753 (data/research/scrape_3383c06d45db.json) 83', 85'; https://www.bbc.com/sport/football/articles/c9m2j7nxg8kmo (data/research/scrape_2322385356cd.json) 'This VAR review took three minutes and 14 seconds'"
+  }
+ ],
+ "records": [
+  {
+   "fact": "City are winless in five Premier League games, their longest winless league run since a seven-game run from 5 October to 28 November 2009",
+   "source": "https://www.bbc.com/sport/football/live/cjr4gwnw4674t (data/research/scrape_9c5f7cbc0b52.json) Man City analysis; https://www.espn.co.uk/football/report/_/gameId/401878753 (data/research/scrape_1a8227375517.json) 'City are now five games without a win in the league' (two outlets for 'five'; 2009 comparison BBC only)"
+  },
+  {
+   "fact": "City made one error leading directly to a goal in their first 12 matches in all competitions this season, and seven in the subsequent eight",
+   "source": "https://www.bbc.com/sport/football/live/cjr4gwnw4674t (data/research/scrape_9c5f7cbc0b52.json) Man City analysis (one outlet)"
+  },
+  {
+   "fact": "Both sides' third straight draw in all competitions",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401878753/manchester-city-arsenal (data/research/scrape_67f22c04d60a.json) commentary summary 'both sides record their third straight draw'; https://www.bbc.com/sport/football/live/cjr4gwnw4674t (data/research/scrape_9c5f7cbc0b52.json) Arsenal analysis 'A third consecutive draw in all competitions'"
+  },
+  {
+   "fact": "Haaland's goal was his league-leading 10th of the season",
+   "source": "https://www.espn.co.uk/football/report/_/gameId/401878753 (data/research/scrape_1a8227375517.json) (one outlet)"
+  },
+  {
+   "fact": "City missed a first away league win at Arsenal since February 2023",
+   "source": "https://www.bbc.com/sport/football/live/cjr4gwnw4674t (data/research/scrape_9c5f7cbc0b52.json) report (one outlet)"
+  },
+  {
+   "fact": "19 fouls in the first half, the second most in a first half of a Premier League match this season; five first-half yellow cards",
+   "source": "https://www.bbc.com/sport/football/live/cjr4gwnw4674t (data/research/scrape_9c5f7cbc0b52.json) report (one outlet)"
+  }
+ ],
+ "var_context": [
+  {
+   "fact": "90'+6': Gvardiol's header blocked by Gyökeres' arm; referee John Brooks: 'It may hit a hand - I don't think it's deliberate'; VAR Darren England: 'It's the left hand, left hand, tucked in'. No penalty. BBC replays: ball hit his outstretched right arm first.",
+   "source": "https://www.bbc.com/sport/football/articles/c9m2j7nxg8kmo (data/research/scrape_2322385356cd.json); https://www.bbc.com/sport/football/live/cjr4gwnw4674t (data/research/scrape_9c5f7cbc0b52.json) Premier League Match Centre post"
+  },
+  {
+   "fact": "Man City will write formally to PGMOL ('Pro Ref') to request a full explanation; Maresca: 'We are going to wait for the apology now.'",
+   "source": "https://www.bbc.com/sport/football/articles/c9m2j7nxg8kmo (data/research/scrape_2322385356cd.json) (official club statement quoted)"
+  },
+  {
+   "fact": "18': no VAR action on Timber's hair pull on Doku (rule amended pre-season: red only with excessive force)",
+   "source": "https://www.bbc.com/sport/football/articles/c9m2j7nxg8kmo (data/research/scrape_2322385356cd.json); https://www.bbc.com/sport/football/live/cjr4gwnw4674t (data/research/scrape_9c5f7cbc0b52.json) report"
+  }
+ ],
+ "table_context": {
+  "fact": "Arsenal 1st on 29 points, six clear of City (2nd, 23) and seven clear of Brighton (3rd, 22) after 12 games",
+  "source": "https://www.bbc.com/sport/football/live/cjr4gwnw4674t (data/research/scrape_9c5f7cbc0b52.json) Premier League table 29 Nov 18:27 'Arsenal, Position 1, Points 29', 'Manchester City, Position 2, Points 23'; https://www.espn.co.uk/football/report/_/gameId/401878753 (data/research/scrape_1a8227375517.json) table"
+ },
+ "result_context": {
+  "winner": null,
+  "loser": null,
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [],
+ "caveats": [
+  "No official player ratings on the web path: best/worst are 'Scout's pick'. BBC user averages (snapshot; live page and ratings article differ by 0.01) and BBC journalist marks are supporting evidence only.",
+  "Team xG: use 1.92 / 1.10 (BBC Opta, ESPN commentary). Shot-map sums are 2.00 / 1.11 (rounding); splits (half, pre/post 58') use the shot map.",
+  "Big chances 4/1 and missed 4/0 are ESPN only; BBC has no big-chances stat.",
+  "Gyökeres played 32 minutes (on 58'), so he is not eligible for worst player; reported as 'dishonourable_mention'.",
+  "Donnarumma: City and several pundits (Richards, Given, Keane) say Gabriel fouled him; Wright and BBC's Dale Johnson say no foul. Don't present the error as uncontested; the flap itself is stated by AP and BBC.",
+  "Gyökeres handball: VAR said no penalty; BBC analysis says it was 'likely to go down as a mistake'. Present as controversy with sources, not as fact that it was a penalty.",
+  "Hair-pull (Timber on Doku): don't call it a red-card offence; the rule was relaxed pre-season.",
+  "Fernández goal minute: ESPN 48', AP 49th.",
+  "Fernández's '£125 million' fee and 'City found guilty of financial rule-breaking' are single-outlet AP lines: not used in insights.",
+  "No favourite involved and no winner: banter false, so banter_material is empty.",
+  "Folder name follows engine/web_data.py (<queue slug>-<date>) = manchester-city-arsenal-2026-11-29, although Arsenal were at home.",
+  "Firecrawl for data/analysis: data-collector fetch (ESPN team-stats 1 + BBC search ~2) and BBC live page (1, JS page); ESPN match page, commentary, report and the three BBC articles were free local fetches."
+ ]
+}
