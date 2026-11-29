@@ -353,6 +353,15 @@
    "mode": "escalated (review round 2 FIX, captions fixed after; awaiting user)",
    "at": "2026-11-28",
    "scheduled_for": null
+  },
+  {
+   "espn_id": "401876387",
+   "reel": "lorient-paris-saint-germain-2026-11-28",
+   "zernio_post": "6b0b6cb6a2fd047d501556e3",
+   "status": "scheduled",
+   "mode": "auto",
+   "at": "2026-11-29",
+   "scheduled_for": "2026-11-29T01:07:00Z"
   }
  ],
  "skipped": [
