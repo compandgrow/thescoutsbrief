@@ -11,7 +11,7 @@
  },
  "beats": [
   {
-   "say": "Forget the dive. Alavés scored with both shots on target.",
+   "say": "Alavés: two on target, two goals. Forget the dive.",
    "emotion": "shocked",
    "hit": true,
    "card": {
@@ -25,7 +25,9 @@
   {
    "say": "The opener came from Huijsen's mistake: a nought point one two chance.",
    "emotion": "disappointed",
-   "slam": [2.6],
+   "slam": [
+    2.6
+   ],
    "card": {
     "type": "stat",
     "kicker": "ALAVÉS' OPENER · 22'",
@@ -36,16 +38,20 @@
    }
   },
   {
-   "say": "Bellingham's red came at eighty-eight, already one-two down. So who cost Madrid: Bellingham, or Huijsen?",
+   "say": "Bellingham's red came at eighty-eight, one-two down. So: Bellingham, or Huijsen?",
    "emotion": "disappointed",
-   "emote": [[3.6, "neutral"]],
+   "emote": [
+    [
+     2.9,
+     "neutral"
+    ]
+   ],
    "card": {
     "type": "stat",
     "kicker": "BELLINGHAM OR HUIJSEN?",
     "value": "88'",
-    "unit": "BELLINGHAM SENT OFF",
-    "label": "Madrid already *1–2* down",
-    "sub": "Huijsen's mistake: 22'",
+    "unit": "RED CARD",
+    "label": "Bellingham · Madrid *1–2* down",
     "source": "BBC Sport · ESPN · The Guardian"
    }
   },
@@ -71,19 +77,34 @@
     "name": "Antonio Sivera",
     "team": "Alavés",
     "stats": [
-     ["saves", "6"],
-     ["on target faced", "7"],
-     ["goals prevented", "+0.61"],
-     ["big chance saves", "1"]
+     [
+      "saves",
+      "6"
+     ],
+     [
+      "on target faced",
+      "7"
+     ],
+     [
+      "goals prevented",
+      "+0.61"
+     ]
     ],
     "source": "ESPN player stats"
    }
   },
   {
-   "say": "Seventy-five touches in their box. Forty-one crosses. One goal. Even I can't defend that.",
+   "say": "Seventy-five box touches. Forty-one crosses. One goal. Even I can't defend that.",
    "emotion": "angry",
-   "slam": [3.8],
-   "emote": [[4.6, "disappointed"]],
+   "slam": [
+    3.3
+   ],
+   "emote": [
+    [
+     4.1,
+     "disappointed"
+    ]
+   ],
    "card": {
     "type": "stat",
     "kicker": "REAL MADRID IN ALAVÉS' BOX",
