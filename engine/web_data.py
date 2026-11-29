@@ -96,6 +96,11 @@ def cmd_fixtures(force):
             print(f"WARN: ESPN id {eid} may not be {NAME[key]} (name not found on its page)")
         for g in parse_table(p["data"]["markdown"], key, "fixtures"):
             games.setdefault(g["espn_id"], {**g, "watched": []})["watched"].append(key)
+    if os.path.exists(path):
+        recent = {(dt.date.today() - dt.timedelta(days=d)).isoformat() for d in (0, 1)}
+        for g in json.load(open(path))["fixtures"]:
+            if g["date"] in recent and g["espn_id"] not in games:
+                games[g["espn_id"]] = g          # already kicked off, so it left the fixtures page; keep it for `due`
     fx = sorted(games.values(), key=lambda g: g["date"])
     json.dump({"generated": dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).isoformat(timespec="seconds") + "Z", "fixtures": fx}, open(path, "w"), indent=1)
     for g in fx[:40]:
@@ -128,12 +133,36 @@ def match_status(eid, slug):
     return ft_i is not None, score, md
 
 
+def recent_results(window):
+    """Finished games of every watched club from its ESPN results page (free local fetch, cached 45 min).
+    A game that kicked off before a fixtures refresh is no longer on the fixtures page, so the fixtures list alone
+    can miss it (Man United 0-4 Brentford, 28 Nov 2026). This catches those."""
+    games = {}
+    for key, eid in ESPN_ID.items():
+        if not eid:
+            continue
+        try:
+            p = page(f"https://www.espn.co.uk/football/team/results/_/id/{eid}", max_age_min=45)
+        except SystemExit as e:
+            print(f"WARN: results page for {NAME[key]} failed: {e}")
+            continue
+        for g in parse_table(p["data"]["markdown"], key, "results"):
+            if g["date"] in window:
+                games.setdefault(g["espn_id"], {**g, "watched": []})["watched"].append(key)
+    return list(games.values())
+
+
 def cmd_due():
     fx = json.load(open(os.path.join(DATA, "fixtures.json")))["fixtures"]
     state = json.load(open(os.path.join(DATA, "state.json"))) if os.path.exists(os.path.join(DATA, "state.json")) else {"done": [], "skipped": []}
     done = {str(x.get("espn_id", x)) if isinstance(x, dict) else str(x) for x in state["done"] + state["skipped"]}
     today = dt.date.today()
     window = {(today - dt.timedelta(days=1)).isoformat(), today.isoformat()}
+    known = {g["espn_id"] for g in fx}
+    extra = [g for g in recent_results(window) if g["espn_id"] not in known]
+    for g in extra:
+        print("FOUND IN RESULTS (missing from fixtures):", g["date"], " v ".join(g["teams_text"]))
+    fx = fx + extra
     ready, later, skipped = [], [], []
     for g in fx:
         if g["date"] not in window or g["espn_id"] in done:
