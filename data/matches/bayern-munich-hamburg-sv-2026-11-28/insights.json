@@ -1,0 +1,166 @@
+{
+ "match": {
+  "home": "Hamburg SV",
+  "away": "Bayern Munich",
+  "home_short": "HSV",
+  "away_short": "BAY",
+  "score": "0-0",
+  "competition": "German Bundesliga",
+  "date": "2026-11-28",
+  "venue": "Volksparkstadion"
+ },
+ "data_mode": "web (ESPN match page, ESPN team stats, BBC Sport live page with Opta stats + lineups, ESPN/AP report, two ESPN stories, ESPN commentary 74'+); no player ratings, best/worst are Scout's pick. NB ESPN labels Bayern 'MUN'.",
+ "headline": "Bayern had 73.2% of the ball and 11 shots but none on target, while Hamburg, with 26.8%, put 3 on target; Hamburg had zero shots until Kimmich's 44th-minute red card and nine after it.",
+ "team_story": [
+  {
+   "label": "Shots on target",
+   "home": 3,
+   "away": 0,
+   "why_it_matters": "Bayern did not test Heuer Fernandes once; Hamburg made Urbig work three times.",
+   "source": "https://www.bbc.com/sport/football/live/c61wr34wer8wt Match Stats 'Shots on target Hamburger SV 3 Bayern Munich 0' (data/research/scrape_73ddabe0a355.json); https://www.espn.com/soccer/team-stats/_/gameId/401884722 Shots 'Shots on Goal 3 / 0' (data/research/scrape_e27c7e8613d6.json)"
+  },
+  {
+   "label": "Possession %",
+   "home": 26.8,
+   "away": 73.2,
+   "why_it_matters": "Bayern had almost three quarters of the ball and still had fewer shots on target. It is the paradox, not the reason.",
+   "source": "https://www.bbc.com/sport/football/live/c61wr34wer8wt Match Stats 'Overall possession HSV 26.8% FCB 73.2%' (ESPN rounds to 27% / 73%)"
+  },
+  {
+   "label": "Attempts outside the box",
+   "home": 4,
+   "away": 10,
+   "why_it_matters": "10 of Bayern's 11 shots came from outside the box; 7 were blocked.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401884722 Shots 'Attempts Outside Box 4 / 10', 'Shots Blocked 1 / 7'; BBC Match Stats 'Attempts out of box 4 / 10'"
+  },
+  {
+   "label": "xG (shot-map sum)",
+   "home": 0.62,
+   "away": 0.48,
+   "why_it_matters": "Hamburg's chances were slightly better in total, on 9 shots to Bayern's 11.",
+   "source": "data/matches/bayern-munich-hamburg-sv-2026-11-28/derived.json HSV_all / BAY_all (from the ESPN shot map, https://www.espn.co.uk/football/match/_/gameId/401884722/bayern-munich-hamburg-sv); HSV total matches ESPN Match Leaders 'J. Urbig 0.62 xGC'. ESPN's Team Stats xG header shows 0.00/0.00 (unfilled)."
+  }
+ ],
+ "tactical_change": {
+  "team": "Bayern Munich",
+  "minute": 44,
+  "before": "4-2-3-1, eleven men",
+  "after": "ten men after Kimmich's straight red (no formation stated in source); Díaz on for Sapoko Ndiaye at half-time, Laimer for Karl 52'",
+  "trigger": "red card: Kimmich, 44', retaliation by pulling Røssing-Lelesiit's hair (ESPN story/report)",
+  "effect": "Before the red, Hamburg had 0 shots and Bayern 8 (0.40 xG, none on target). From the red on, Hamburg had all 9 of their shots (0.62 xG, 3 on target, 0.94 xGOT) and Bayern only 3 (0.08 xG).",
+  "evidence": [
+   {
+    "label": "Hamburg shots",
+    "before": 0,
+    "after": 9,
+    "source": "data/matches/bayern-munich-hamburg-sv-2026-11-28/derived.json HSV_before_red / HSV_after_red (ESPN shot map; Hamburg's first shot was 45'+1')"
+   },
+   {
+    "label": "Bayern xG",
+    "before": 0.4,
+    "after": 0.08,
+    "source": "data/matches/bayern-munich-hamburg-sv-2026-11-28/derived.json BAY_before_red / BAY_after_red"
+   },
+   {
+    "label": "Bayern shots",
+    "before": 8,
+    "after": 3,
+    "source": "data/matches/bayern-munich-hamburg-sv-2026-11-28/derived.json BAY_before_red / BAY_after_red"
+   }
+  ],
+  "confidence": "high for the numbers (shot map matches team stats exactly); the shape after the red is not stated in any source"
+ },
+ "best_player": {
+  "name": "Sebastiaan Bornauw",
+  "team": "Hamburg SV",
+  "rating": null,
+  "stats": [
+   ["defensive interventions", "12"],
+   ["duels won", "5"],
+   ["shots", "2"],
+   ["xG", "0.23"]
+  ],
+  "why": "Scout's pick: the centre-back led the match in defensive interventions (12, most on the pitch per ESPN Match Leaders) against Bayern's 795 passes, and also had the highest xG on the pitch (0.23), including the best chance of the game, a 49' header from a corner saved by Urbig (0.17 xG, 0.84 xGOT).",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401884722/bayern-munich-hamburg-sv Match Leaders 'S. Bornauw 12, 2 TKL, 5 DUELW' and shot map shots 10 and 16; data/matches/bayern-munich-hamburg-sv-2026-11-28/derived.json players_by_xg, HSV_best_xgot"
+ },
+ "worst_player": {
+  "name": "Tom Bischof",
+  "team": "Bayern Munich",
+  "rating": null,
+  "stats": [
+   ["shots", "5"],
+   ["on target", "0"],
+   ["blocked", "3"],
+   ["xG", "0.11"]
+  ],
+  "why": "Scout's pick: Bayern's most frequent shooter (5, most on the pitch) put none on target; 3 were blocked and all five were from 21-31 m per the shot-map distances (ESPN: Bayern had 10 attempts outside the box). He did complete 114 of 126 passes, so this is a blunt night, not a disaster. Kimmich (red card 44') is excluded by the 45-minute rule for worst player.",
+  "anger_worthy": false,
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401884722/bayern-munich-hamburg-sv Match Leaders 'T. Bischof 5 shots, 0 SOG, 0.11 xG' and 'Accurate Passes 114, 126 PASS'; shot map shots 4, 5, 7, 11, 18; data/matches/bayern-munich-hamburg-sv-2026-11-28/derived.json players_by_xg (shot-map sum 0.12, ESPN shows 0.11: use 0.11)"
+ },
+ "surprise_stat": {
+  "value": "0",
+  "label": "Hamburg shots before Kimmich's red card (44')",
+  "context": "Hamburg's first shot came at 45'+1', two minutes after the red; they finished with 9 shots and 3 on target, Bayern with 0 on target.",
+  "source": "ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401884722/bayern-munich-hamburg-sv (shot 9 of 20 is Hamburg's first, 45'+1'); data/matches/bayern-munich-hamburg-sv-2026-11-28/derived.json HSV_before_red"
+ },
+ "extra_facts": [
+  {
+   "fact": "Kimmich was shown a straight red card in the 44th minute after he retaliated against Alexander Røssing-Lelesiit for running into him off the ball: 'He grabbed his hair from behind and pulled the Danish player back.'",
+   "source": "https://www.espn.co.uk/football/story/_/id/50621629/bayern-munich-joshua-kimmich-sent-hair-pull (data/research/scrape_21c4cc519e54.json)"
+  },
+  {
+   "fact": "Bayern were without Harry Kane, Michael Olise, Jamal Musiala, Serge Gnabry and Ismael Saibari among others; the 19-year-old Noah Codjo-Evora made his first start up front.",
+   "source": "https://www.espn.co.uk/football/report/_/gameId/401884722 (data/research/scrape_1e687492e267.json)"
+  },
+  {
+   "fact": "Konrad Laimer (on 52', off injured 87') needs surgery: Bayern said he 'sustained a tendon dislocation in his right ankle and will require surgery'.",
+   "source": "https://www.espn.co.uk/football/story/_/id/50632536/bayern-munich-konrad-laimer-injury-bundesliga (data/research/scrape_4a1a3a7dbb10.json); ESPN commentary 87' 'Nathaniel Brown replaces Konrad Laimer because of an injury'"
+  },
+  {
+   "fact": "Bayern before the red (11 v 11): 8 shots, 0.40 xG, 0 on target, 5 blocked. Best Bayern chance all game: B. Ndiaye 20', 0.16 xG, blocked.",
+   "source": "data/matches/bayern-munich-hamburg-sv-2026-11-28/derived.json BAY_before_red, BAY_best_single_chance"
+  },
+  {
+   "fact": "10 of Bayern's 11 shots were worth under 0.10 xG; xG per shot Bayern 0.044, Hamburg 0.069.",
+   "source": "data/matches/bayern-munich-hamburg-sv-2026-11-28/derived.json BAY_shots_under_0.10_xg, BAY_xg_per_shot, HSV_xg_per_shot"
+  },
+  {
+   "fact": "Passes 795 v 279; successful final-third passes Bayern 208, Hamburg 60; crosses Hamburg 17, Bayern 9; tackles Hamburg 25, Bayern 16; clearances Hamburg 25, Bayern 11.",
+   "source": "https://www.bbc.com/sport/football/live/c61wr34wer8wt Match Stats"
+  },
+  {
+   "fact": "Hamburg's 3 shots on target all came from set pieces (free kick 45'+1', corner 49', corner 90'+2'); set-piece shots 4, 0.31 xG, 0.94 xGOT.",
+   "source": "data/matches/bayern-munich-hamburg-sv-2026-11-28/derived.json HSV_set_piece; ESPN shot map situations"
+  },
+  {
+   "fact": "Hamburg yellow cards 3 (Møller Wolfe 45', El Ouahdi 55', Jatta 77'), Bayern 0; fouls 15 v 8.",
+   "source": "https://www.bbc.com/sport/football/live/c61wr34wer8wt Team Lineups + Match Stats"
+  },
+  {
+   "fact": "Mario Vušković played the whole game in his first start since returning from a doping ban.",
+   "source": "https://www.espn.co.uk/football/report/_/gameId/401884722"
+  }
+ ],
+ "standing": {
+  "fact": "After the match: Dortmund 1st 24 pts from 10, Bayern 2nd 23 from 11 (6-5-0, still unbeaten in the league), Freiburg 3rd 23 from 11; Hamburg 13th 13 from 11. ESPN/AP: Dortmund could go four points clear with a home win over Leverkusen on Sunday.",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401884722/bayern-munich-hamburg-sv German Bundesliga Table; https://www.espn.co.uk/football/report/_/gameId/401884722"
+ },
+ "result_context": {
+  "winner": null,
+  "loser": null,
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [],
+ "caveats": [
+  "No player ratings on the web path: best/worst are Scout's pick from ESPN Match Leaders and shot-map numbers. No kicker grade page cached.",
+  "Kimmich played 44 minutes (red card), so he is excluded from worst player by the 45-minute rule; he is the story, not the player card.",
+  "ESPN Team Stats 'Expected Goals 0.00/0.00' is an unfilled header; xG here is the ESPN shot-map sum (Hamburg 0.62 matches Urbig's 0.62 xGC on Match Leaders).",
+  "Saves vs shots on target disagree: BBC/ESPN give Bayern GK saves 4 and Urbig '4 SOGA', but Hamburg shots on target 3 in both team-stat tables and 3 Saved shots on the shot map. Use 3 on target; do not say 4 saves.",
+  "Bischof xG: shot-map sum 0.12, ESPN Match Leaders 0.11 (rounding). Use 0.11.",
+  "Possession is full-match only (no half split). ESPN commentary in cache starts at 74'; BBC live text only the last 20 entries.",
+  "Formation after the red card is not stated in any source.",
+  "Injuries are context only: never mock them (red line). Favourite drew: no banter; jabs at Bayern only self-aware and on numbers."
+ ]
+}

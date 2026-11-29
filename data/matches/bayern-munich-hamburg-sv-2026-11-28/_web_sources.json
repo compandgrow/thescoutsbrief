@@ -1,0 +1,19 @@
+{
+ "espn_id": "401884722",
+ "slug": "bayern-munich-hamburg-sv-2026-11-28",
+ "date": "2026-11-28",
+ "teams": [
+  "Hamburg SV",
+  "Bayern Munich"
+ ],
+ "competition": "German Bundesliga",
+ "watched": [
+  "BAY"
+ ],
+ "sources": {
+  "espn_match": "https://www.espn.co.uk/football/match/_/gameId/401884722/bayern-munich-hamburg-sv",
+  "espn_team_stats": "https://www.espn.com/soccer/team-stats/_/gameId/401884722",
+  "bbc_match": "https://www.bbc.com/sport/football/live/c61wr34wer8wt"
+ },
+ "shots_parsed": 20
+}

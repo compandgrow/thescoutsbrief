@@ -1,0 +1,226 @@
+{
+ "source": "https://www.espn.co.uk/football/match/_/gameId/401884722/bayern-munich-hamburg-sv",
+ "fetched_at": "2026-11-29T17:48:51Z",
+ "shots": [
+  {
+   "n": 1,
+   "outcome": "Blocked",
+   "player": "L. Karl",
+   "team": "MUN",
+   "pos": "Attacking Midfielder Right",
+   "minute": "3'",
+   "xg": 0.05,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 2,
+   "outcome": "Off Target",
+   "player": "S. Boey",
+   "team": "MUN",
+   "pos": "Right Back",
+   "minute": "5'",
+   "xg": 0.04,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 3,
+   "outcome": "Off Target",
+   "player": "N. Codjo-Evora",
+   "team": "MUN",
+   "pos": "Forward",
+   "minute": "9'",
+   "xg": 0.04,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 4,
+   "outcome": "Blocked",
+   "player": "T. Bischof",
+   "team": "MUN",
+   "pos": "Attacking Midfielder",
+   "minute": "14'",
+   "xg": 0.02,
+   "xgot": 0.0,
+   "situation": "Set Piece"
+  },
+  {
+   "n": 5,
+   "outcome": "Blocked",
+   "player": "T. Bischof",
+   "team": "MUN",
+   "pos": "Attacking Midfielder",
+   "minute": "14'",
+   "xg": 0.02,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 6,
+   "outcome": "Blocked",
+   "player": "B. Ndiaye",
+   "team": "MUN",
+   "pos": "Attacking Midfielder Left",
+   "minute": "20'",
+   "xg": 0.16,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 7,
+   "outcome": "Off Target",
+   "player": "T. Bischof",
+   "team": "MUN",
+   "pos": "Attacking Midfielder",
+   "minute": "25'",
+   "xg": 0.03,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 8,
+   "outcome": "Blocked",
+   "player": "J. Kimmich",
+   "team": "MUN",
+   "pos": "Right Midfielder",
+   "minute": "34'",
+   "xg": 0.04,
+   "xgot": 0.0,
+   "situation": "Set Piece"
+  },
+  {
+   "n": 9,
+   "outcome": "Saved",
+   "player": "A. Gr\u00f8nbaek",
+   "team": "HSV",
+   "pos": "Center Left Forward",
+   "minute": "45'+1'",
+   "xg": 0.04,
+   "xgot": 0.05,
+   "situation": "Free Kick"
+  },
+  {
+   "n": 10,
+   "outcome": "Saved",
+   "player": "S. Bornauw",
+   "team": "HSV",
+   "pos": "Center Right Defender",
+   "minute": "49'",
+   "xg": 0.17,
+   "xgot": 0.84,
+   "situation": "From Corner"
+  },
+  {
+   "n": 11,
+   "outcome": "Off Target",
+   "player": "T. Bischof",
+   "team": "MUN",
+   "pos": "Attacking Midfielder",
+   "minute": "50'",
+   "xg": 0.03,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 12,
+   "outcome": "Blocked",
+   "player": "Z. El Ouahdi",
+   "team": "HSV",
+   "pos": "Right Back",
+   "minute": "52'",
+   "xg": 0.07,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 13,
+   "outcome": "Off Target",
+   "player": "A. Gr\u00f8nbaek",
+   "team": "HSV",
+   "pos": "Center Left Forward",
+   "minute": "52'",
+   "xg": 0.04,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 14,
+   "outcome": "Off Target",
+   "player": "A. R\u00f8ssing-Lelesiit",
+   "team": "HSV",
+   "pos": "Center Right Midfielder",
+   "minute": "54'",
+   "xg": 0.01,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 15,
+   "outcome": "Off Target",
+   "player": "P. Daka",
+   "team": "HSV",
+   "pos": "Center Right Forward",
+   "minute": "66'",
+   "xg": 0.13,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 16,
+   "outcome": "Off Target",
+   "player": "S. Bornauw",
+   "team": "HSV",
+   "pos": "Center Right Defender",
+   "minute": "74'",
+   "xg": 0.06,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 17,
+   "outcome": "Blocked",
+   "player": "L. D\u00edaz",
+   "team": "MUN",
+   "pos": "Substitute",
+   "minute": "75'",
+   "xg": 0.03,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 18,
+   "outcome": "Blocked",
+   "player": "T. Bischof",
+   "team": "MUN",
+   "pos": "Attacking Midfielder",
+   "minute": "75'",
+   "xg": 0.02,
+   "xgot": 0.0,
+   "situation": "From Corner"
+  },
+  {
+   "n": 19,
+   "outcome": "Off Target",
+   "player": "M. Adeline",
+   "team": "HSV",
+   "pos": "Center Midfielder",
+   "minute": "78'",
+   "xg": 0.09,
+   "xgot": 0.0,
+   "situation": "Throw-in Set Piece"
+  },
+  {
+   "n": 20,
+   "outcome": "Saved",
+   "player": "M. Vuskovic",
+   "team": "HSV",
+   "pos": "Center Defender",
+   "minute": "90'+2'",
+   "xg": 0.01,
+   "xgot": 0.05,
+   "situation": "From Corner"
+  }
+ ]
+}

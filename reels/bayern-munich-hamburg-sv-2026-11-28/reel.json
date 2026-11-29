@@ -1,0 +1,125 @@
+{
+ "id": "bayern-munich-hamburg-sv-2026-11-28",
+ "format_version": 5,
+ "trend_used": "t3",
+ "experiment": "format v5: beat 1 = one sentence, one card row, <=6 s (Kimmich's 44' red as the reason: Hamburg 0 shots before it); two-name question (Kimmich or the attack) as beat 2 by 10 s with the counter-number (11 v 11: 8 shots, 0 on target) and t1 youngest XI, repeated as outro and caption first line",
+ "angle_source": "talking_point",
+ "fan_question": "Kimmich's red, or the blunt attack: who cost Bayern?",
+ "match": {
+  "pill": "HSV 0–0 BAY · BUNDESLIGA",
+  "league": "BUNDESLIGA"
+ },
+ "beats": [
+  {
+   "say": "Bayern: zero on target. Hamburg: three, on twenty-seven percent possession.",
+   "emotion": "shocked",
+   "hit": true,
+   "card": {
+    "type": "hook",
+    "kicker": "HAMBURG 0–0 BAYERN · SHOTS ON TARGET",
+    "text": "BAYERN *0*\nHAMBURG *3*",
+    "size": 130,
+    "source": "BBC Sport (Opta) · ESPN team stats"
+   }
+  },
+  {
+   "say": "Kimmich's red at forty-four: until then, Hamburg had zero shots.",
+   "emotion": "disappointed",
+   "slam": [
+    1.6
+   ],
+   "card": {
+    "type": "stat",
+    "kicker": "KIMMICH · STRAIGHT RED 44'",
+    "value": "0",
+    "unit": "HAMBURG SHOTS BEFORE THE RED",
+    "label": "after it: *9* shots, *3* on target",
+    "source": "ESPN shot map · FC Bayern match report"
+   }
+  },
+  {
+   "say": "With eleven men, Bayern's youngest side in over eight years: eight shots, none on target. Kimmich, or the attack?",
+   "emotion": "neutral",
+   "emote": [
+    [
+     5.2,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "stat",
+    "kicker": "KIMMICH, OR THE ATTACK?",
+    "value": "0.40",
+    "unit": "BAYERN xG · 11 v 11",
+    "label": "*8* shots · *0* on target · youngest XI in over 8 years",
+    "source": "ESPN shot map · fcbayern.com"
+   }
+  },
+  {
+   "say": "Ten of eleven shots from outside the box. Lovely passing, though.",
+   "emotion": "smug",
+   "emote": [
+    [
+     2.8,
+     "disappointed"
+    ]
+   ],
+   "card": {
+    "type": "stat",
+    "kicker": "BAYERN · 73% OF THE BALL",
+    "value": "10/11",
+    "unit": "SHOTS FROM OUTSIDE THE BOX",
+    "label": "*7* blocked · *795* passes",
+    "source": "ESPN team stats · BBC Sport (Opta)"
+   }
+  },
+  {
+   "say": "Scout's pick: Bornauw, twelve defensive interventions. Hamburg's most dangerous attacker? A centre-back.",
+   "emotion": "excited",
+   "emote": [
+    [
+     3.4,
+     "smug"
+    ]
+   ],
+   "hit": true,
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "BEST ON THE PITCH · SCOUT'S PICK",
+    "name": "Sebastiaan Bornauw",
+    "team": "Hamburg SV",
+    "stats": [
+     [
+      "def. interventions",
+      "12"
+     ],
+     [
+      "duels won",
+      "5"
+     ],
+     [
+      "shots",
+      "2"
+     ],
+     [
+      "xG",
+      "0.23"
+     ]
+    ],
+    "source": "ESPN match leaders · shot map"
+   }
+  },
+  {
+   "say": "Kimmich's red, or the blunt attack? Tell me below.",
+   "emotion": "happy",
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "KIMMICH\nOR THE *ATTACK*?",
+    "size": 120,
+    "source": "ESPN · BBC Sport · FC Bayern"
+   }
+  }
+ ]
+}

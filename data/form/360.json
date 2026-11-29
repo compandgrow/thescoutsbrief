@@ -1,7 +1,7 @@
 {
  "team_id": "360",
  "source": "https://www.espn.co.uk/football/team/results/_/id/360",
- "fetched_at": "2026-11-29T09:22:14Z",
+ "fetched_at": "2026-11-29T17:48:38Z",
  "last": [
   {
    "date": "2026-11-28",
@@ -62,32 +62,12 @@
    "pens": false,
    "competition": "English Premier League",
    "game_id": "401879248"
-  },
-  {
-   "date": "2026-10-25",
-   "opponent": "AFC Bournemouth",
-   "venue": "H",
-   "score": "0-3",
-   "result": "L",
-   "pens": false,
-   "competition": "English Premier League",
-   "game_id": "401879252"
-  },
-  {
-   "date": "2026-10-21",
-   "opponent": "Como",
-   "venue": "A",
-   "score": "1-4",
-   "result": "L",
-   "pens": false,
-   "competition": "UEFA Champions League",
-   "game_id": "401915395"
   }
  ],
- "run_newest_first": "LDLDWLLL",
+ "run_newest_first": "LDLDWL",
  "wins": 1,
  "draws": 2,
- "losses": 5,
+ "losses": 3,
  "gaps": [
   "2026-11-08 to 2026-11-22"
  ],

@@ -1,0 +1,142 @@
+{
+ "match": "HSV 0-0 BAY (Bundesliga matchday 11)",
+ "generated_at": "2026-11-29T18:00:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "BAY",
+   "type": "storyline",
+   "claim": "With seven first-team players injured, Bayern started their youngest XI in over eight years, with 19-year-old Noah Codjo-Evora making his first start up front",
+   "numbers": {
+    "youngest_xi_in_years": 8,
+    "codjo_evora_age": 19,
+    "injured_unavailable": 7
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "Official club source: fcbayern.com match report ('starting debutant Noah Codjo-Evora up front. It was Bayern's youngest starting XI in over eight years.'), cached data/research/scrape_45ed7170afb0.json",
+     "url": "https://fcbayern.com/en/news/matchreports/2026/11/match-report-bundesliga-hamburger-sv-v-fc-bayern-281126"
+    },
+    {
+     "what": "Official league source: bundesliga.com ('already unable to call upon seven first-team players in Hamburg, with Alphonso Davies, Serge Gnabry, Harry Kane, Jamal Musiala, Manuel Neuer, Michael Olise and Ismael Saibari all unavailable for selection through injury'), cached data/research/scrape_ea9bf5f0193c.json",
+     "url": "https://www.bundesliga.com/en/bundesliga/news/konrad-laimer-bayern-munich-injury-hamburg-matchday-11-kane-olise-40202"
+    },
+    {
+     "what": "ESPN/AP report ('forcing coach Vincent Kompany to give the 19-year-old Noah Codjo-Evora his first start up front'), cached data/research/scrape_1e687492e267.json",
+     "url": "https://www.espn.co.uk/football/report/_/gameId/401884722"
+    }
+   ],
+   "hook_angle": "Bayern's youngest XI in eight years: eight shots, none on target, before the red.",
+   "use_for": "context",
+   "fresh_until": "2026-12-02"
+  },
+  {
+   "id": "t2",
+   "team": "BAY",
+   "type": "form",
+   "claim": "Bayern are three games without a win in all competitions (D 1-1 Cologne, L 1-2 Lille, D 0-0 Hamburg); in the league they are still unbeaten (6-5-0) but now second, one point behind Dortmund, who have a game in hand and host Leverkusen on Sunday",
+   "numbers": {
+    "games_without_win_all_comps": 3,
+    "league_record": "6-5-0",
+    "points": 23,
+    "played": 11,
+    "dortmund_points": 24,
+    "dortmund_played": 10
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "Computed from ESPN results via data/form/132.json (newest first D, L, D; gap 2026-11-07 to 2026-11-20 is before this run, so the run does not span it)",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/132"
+    },
+    {
+     "what": "ESPN Bundesliga table after the match (Dortmund 10 7 3 0 24; Bayern 11 6 5 0 23), cached data/research/scrape_ddaad72b9681.json",
+     "url": "https://www.espn.co.uk/football/match/_/gameId/401884722/bayern-munich-hamburg-sv"
+    },
+    {
+     "what": "Official club source: fcbayern.com ('Bayern have 23 points from 11 matches, one short of Borussia Dortmund, who take on Bayer Leverkusen on Sunday')",
+     "url": "https://fcbayern.com/en/news/matchreports/2026/11/match-report-bundesliga-hamburger-sv-v-fc-bayern-281126"
+    },
+    {
+     "what": "The Guardian (AFP): 'The draw, Bayern's second in two league games, leaves them a point behind the leaders, Borussia Dortmund', cached data/research/scrape_bedab88a87f9.json",
+     "url": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg"
+    }
+   ],
+   "hook_angle": "Three without a win, and Hamburg out-shot Bayern on target three to zero.",
+   "use_for": "context",
+   "fresh_until": "2026-12-01"
+  },
+  {
+   "id": "t3",
+   "team": "BAY",
+   "type": "storyline",
+   "claim": "Captain Joshua Kimmich was sent off with a straight red card in the 44th minute for pulling Alexander Røssing-Lelesiit's hair",
+   "numbers": {
+    "red_card_minute": 44
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "Official club source: fcbayern.com ('Kimmich was shown a straight red card after pulling Alexander Røssing-Lelesiit's hair'; 'Red Cards Kimmich (44')')",
+     "url": "https://fcbayern.com/en/news/matchreports/2026/11/match-report-bundesliga-hamburger-sv-v-fc-bayern-281126"
+    },
+    {
+     "what": "ESPN story ('shown a straight red card in the 44th minute after he retaliated against Alexander Røssing-Lelesiit ... grabbed his hair from behind'), cached data/research/scrape_21c4cc519e54.json",
+     "url": "https://www.espn.co.uk/football/story/_/id/50621629/bayern-munich-joshua-kimmich-sent-hair-pull"
+    },
+    {
+     "what": "The Guardian (AFP): 'Kimmich red card for hair pull'",
+     "url": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg"
+    }
+   ],
+   "hook_angle": "Hamburg had zero shots. Then Kimmich pulled a hair. Then nine.",
+   "use_for": "hook",
+   "fresh_until": "2026-12-01"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": [],
+  "status": "Reddit unreachable: `engine/reddit.py match \"Hamburg\" \"Bayern Munich\"` and `match \"Hamburger SV\" \"Bayern Munich\"` -> 'Reddit RSS error 404 on /r/soccer/search'; `engine/reddit.py club BAY` -> 'Reddit RSS error 404 on /r/fcbayern/hot/' (RSS mode, no API keys)."
+ },
+ "rejected": [
+  {
+   "claim": "Bayern had won 14 of their past 16 matches with Hamburg and had not lost to them since 2009",
+   "reason": "one outlet only (The Guardian/AFP); not on BBC/ESPN head-to-head pages in cache"
+  },
+  {
+   "claim": "Bayern appealed for a stoppage-time penalty for a foul on Luis Díaz",
+   "reason": "one outlet only (The Guardian/AFP); not in ESPN commentary (which lists only Díaz fouls and offside late on)"
+  },
+  {
+   "claim": "Bayern executives criticised over a public campaign for Musiala to take a pay cut while he struggles with a neurological condition",
+   "reason": "off-pitch and health-related: banter red line (mental/physical health, private life); not about this match's football"
+  },
+  {
+   "claim": "Røssing-Lelesiit's nationality (ESPN 'Danish', Guardian 'Norwegian')",
+   "reason": "sources disagree, and nationality is irrelevant / red line for jabs"
+  },
+  {
+   "claim": "Laimer needs ankle surgery",
+   "reason": "confirmed (Bayern statement via ESPN, bundesliga.com), but an injury: context only, never a jab; not needed for the reel"
+  }
+ ],
+ "best_angle": "t3",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Who cost Bayern the win: Kimmich's red, or a blunt young attack?",
+  "data_answer": "Both, in order. Before the 44th-minute red, Hamburg had zero shots; after it, all nine (3 on target, 0.62 xG). But with eleven men Bayern's youngest XI in over eight years took 8 shots worth 0.40 xG and put none on target; 10 of Bayern's 11 shots came from outside the box.",
+  "evidence": [
+   "insights.json tactical_change (derived.json HSV_before_red / HSV_after_red, BAY_before_red)",
+   "insights.json team_story shots on target 3-0, attempts outside box 4-10",
+   "trends.json t1 (fcbayern.com youngest XI in over eight years), t3 (red card, 3 sources)"
+  ],
+  "fan_heat": "no Reddit data (unreachable); the red card leads every cached report headline (ESPN, Guardian, fcbayern.com)",
+  "hook_angle": "Bayern: zero on target. Hamburg: three, on 27% possession.",
+  "why": "the red card is the obvious excuse every report leads on; the shot map both supports it (Hamburg 0 shots before it) and argues against it (Bayern 0 on target at eleven v eleven)"
+ },
+ "credits_used": 6,
+ "notes": "Credits (trend-scout step only): 2 searches x 2 credits + 2 Firecrawl scrapes (fcbayern.com, bundesliga.com) x 1 = 6; the Guardian scrape and both form pages were free local fetches/cache. That is 4 search/scrape Firecrawl calls (plus 1 free), one over the brief's 'at most 3' call guideline, within the 14-credit cap. Reports agree with insights.json on the red-card minute (44'); fcbayern.com lists Hamburg subs at 65' (El Ouahdi, Lemke) where BBC/ESPN say 64': avoid those minutes. Dortmund v Leverkusen (Sunday) was not yet played when cached: say 'one point behind Dortmund, who have a game in hand', not a final gap."
+}

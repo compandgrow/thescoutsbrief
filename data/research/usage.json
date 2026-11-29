@@ -600,7 +600,7 @@
   ]
  },
  "2026-11": {
-  "credits": 358,
+  "credits": 367,
   "calls": [
    {
     "at": "2026-11-01T17:48:22Z",
@@ -4060,6 +4060,76 @@
    {
     "at": "2026-11-29T17:51:17Z",
     "what": "local scrape https://www.espn.co.uk/football/commentary/_/gameId/401884722",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:51:51Z",
+    "what": "local scrape https://www.espn.co.uk/football/commentary/_/gameId/401879226",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:51:52Z",
+    "what": "local scrape https://www.espn.co.uk/football/report/_/gameId/401879226",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:51:56Z",
+    "what": "scrape https://www.espn.co.uk/football/playerstats/_/gameId/401879226",
+    "credits": 1
+   },
+   {
+    "at": "2026-11-29T17:52:21Z",
+    "what": "local scrape https://www.bbc.com/sport/football/articles/c6x2wjegj9nko",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:53:42Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/127",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:53:56Z",
+    "what": "search Hamburg Bayern Munich Kimmich",
+    "credits": 2
+   },
+   {
+    "at": "2026-11-29T17:54:00Z",
+    "what": "local scrape https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:54:11Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/337",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:54:24Z",
+    "what": "search Manchester United Brentford",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:54:26Z",
+    "what": "search Kompany Kimmich red card Hamburg",
+    "credits": 2
+   },
+   {
+    "at": "2026-11-29T17:54:39Z",
+    "what": "scrape https://fcbayern.com/en/news/matchreports/2026/11/match-report-bundesliga-hamburger-sv-v-fc-bayern-281126",
+    "credits": 1
+   },
+   {
+    "at": "2026-11-29T17:54:42Z",
+    "what": "scrape https://www.bundesliga.com/en/bundesliga/news/konrad-laimer-bayern-munich-injury-hamburg-matchday-11-kane-olise-40202",
+    "credits": 1
+   },
+   {
+    "at": "2026-11-29T17:54:43Z",
+    "what": "search Man Utd Brentford Pochettino",
+    "credits": 2
+   },
+   {
+    "at": "2026-11-29T17:54:49Z",
+    "what": "local scrape https://www.theguardian.com/football/2026/nov/28/manchester-united-brentford-premier-league-match-report",
     "credits": 0
    }
   ]

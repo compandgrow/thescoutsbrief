@@ -1,8 +1,18 @@
 {
  "team_id": "132",
  "source": "https://www.espn.co.uk/football/team/results/_/id/132",
- "fetched_at": "2026-11-25T23:53:17Z",
+ "fetched_at": "2026-11-29T17:48:43Z",
  "last": [
+  {
+   "date": "2026-11-28",
+   "opponent": "Hamburg SV",
+   "venue": "A",
+   "score": "0-0",
+   "result": "D",
+   "pens": false,
+   "competition": "German Bundesliga",
+   "game_id": "401884722"
+  },
   {
    "date": "2026-11-25",
    "opponent": "Lille",
@@ -52,21 +62,11 @@
    "pens": false,
    "competition": "German Bundesliga",
    "game_id": "401884754"
-  },
-  {
-   "date": "2026-10-28",
-   "opponent": "1. FC Magdeburg",
-   "venue": "H",
-   "score": "6-1",
-   "result": "W",
-   "pens": false,
-   "competition": "German Cup",
-   "game_id": "401917035"
   }
  ],
- "run_newest_first": "LDWWDW",
- "wins": 3,
- "draws": 2,
+ "run_newest_first": "DLDWWD",
+ "wins": 2,
+ "draws": 3,
  "losses": 1,
  "gaps": [
   "2026-11-07 to 2026-11-20"
