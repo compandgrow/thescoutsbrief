@@ -50,9 +50,10 @@
     "type": "stat",
     "kicker": "KIMMICH, OR THE ATTACK?",
     "value": "0.40",
-    "unit": "BAYERN xG · 11 v 11",
-    "label": "*8* shots · *0* on target · youngest XI in over 8 years",
-    "source": "ESPN shot map · fcbayern.com"
+    "unit": "BAYERN xG",
+    "label": "11 v 11: *8* shots · *0* on target",
+    "source": "ESPN shot map · fcbayern.com",
+    "sub": "youngest XI in over 8 years"
    }
   },
   {
@@ -97,10 +98,6 @@
      [
       "duels won",
       "5"
-     ],
-     [
-      "shots",
-      "2"
      ],
      [
       "xG",
