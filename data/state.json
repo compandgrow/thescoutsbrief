@@ -371,6 +371,15 @@
    "mode": "auto",
    "at": "2026-11-29",
    "scheduled_for": "2026-11-29T01:20:00Z"
+  },
+  {
+   "espn_id": "401884722",
+   "reel": "bayern-munich-hamburg-sv-2026-11-28",
+   "zernio_post": "6b0c6f6e9ad8c0afacb81997",
+   "status": "scheduled",
+   "mode": "auto",
+   "at": "2026-11-29",
+   "scheduled_for": "2026-11-29T19:31:00Z"
   }
  ],
  "skipped": [
