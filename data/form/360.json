@@ -1,8 +1,18 @@
 {
  "team_id": "360",
  "source": "https://www.espn.co.uk/football/team/results/_/id/360",
- "fetched_at": "2026-11-25T23:53:22Z",
+ "fetched_at": "2026-11-29T09:22:14Z",
  "last": [
+  {
+   "date": "2026-11-28",
+   "opponent": "Brentford",
+   "venue": "H",
+   "score": "0-4",
+   "result": "L",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879226"
+  },
   {
    "date": "2026-11-25",
    "opponent": "Sporting CP",
@@ -62,12 +72,22 @@
    "pens": false,
    "competition": "English Premier League",
    "game_id": "401879252"
+  },
+  {
+   "date": "2026-10-21",
+   "opponent": "Como",
+   "venue": "A",
+   "score": "1-4",
+   "result": "L",
+   "pens": false,
+   "competition": "UEFA Champions League",
+   "game_id": "401915395"
   }
  ],
- "run_newest_first": "DLDWLL",
+ "run_newest_first": "LDLDWLLL",
  "wins": 1,
  "draws": 2,
- "losses": 3,
+ "losses": 5,
  "gaps": [
   "2026-11-08 to 2026-11-22"
  ],
