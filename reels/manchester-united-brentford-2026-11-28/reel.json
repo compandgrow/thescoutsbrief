@@ -20,7 +20,8 @@
     "text": "*25* SHOTS TO 12\nLOST *0–4*",
     "size": 120,
     "source": "ESPN team stats · BBC Sport (Opta)"
-   }
+   },
+   "pause_after": 0.12
   },
   {
    "say": "Brentford: four on target, four goals. United: eight, none.",
@@ -45,7 +46,8 @@
      }
     ],
     "source": "BBC Sport (Opta) · ESPN team stats"
-   }
+   },
+   "pause_after": 0.12
   },
   {
    "say": "Who's the problem: Pochettino, eight conceded in two league games, or his players?",
