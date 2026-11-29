@@ -11,7 +11,7 @@
  },
  "beats": [
   {
-   "say": "Bayern: zero on target. Hamburg: three, on twenty-seven percent possession.",
+   "say": "Bayern: zero on target. Hamburg: three.",
    "emotion": "shocked",
    "hit": true,
    "card": {
@@ -23,7 +23,7 @@
    }
   },
   {
-   "say": "Kimmich's red at forty-four: until then, Hamburg had zero shots.",
+   "say": "Hamburg had zero shots until Kimmich's red at forty-four.",
    "emotion": "disappointed",
    "slam": [
     1.6
@@ -33,16 +33,15 @@
     "kicker": "KIMMICH · STRAIGHT RED 44'",
     "value": "0",
     "unit": "HAMBURG SHOTS BEFORE THE RED",
-    "label": "after it: *9* shots, *3* on target",
     "source": "ESPN shot map · FC Bayern match report"
    }
   },
   {
-   "say": "With eleven men, Bayern's youngest side in over eight years: eight shots, none on target. Kimmich, or the attack?",
+   "say": "Kimmich, or the attack? With eleven men, Bayern's youngest side in over eight years: eight shots, none on target.",
    "emotion": "neutral",
    "emote": [
     [
-     5.2,
+     1.5,
      "smug"
     ]
    ],
