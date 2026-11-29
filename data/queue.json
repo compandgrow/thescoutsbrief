@@ -1,23 +1,23 @@
 {
- "generated": "2026-11-28T23:48:36Z",
+ "generated": "2026-11-29T17:48:52Z",
  "ready": [
   {
-   "espn_id": "401882789",
-   "slug": "alaves-real-madrid",
+   "espn_id": "401879226",
+   "slug": "brentford-manchester-united",
    "date": "2026-11-28",
-   "team": "RMA",
+   "team": "MUN",
    "teams_text": [
-    "Real Madrid",
-    "Alav\u00e9s"
+    "Manchester United",
+    "Brentford"
    ],
-   "competition": "Spanish LALIGA",
-   "score": "1-2",
+   "competition": "English Premier League",
+   "score": "0-4",
    "watched": [
-    "RMA"
+    "MUN"
    ],
    "favourite_involved": true,
    "winner_key": null,
-   "loser_key": "RMA",
+   "loser_key": "MUN",
    "banter": false,
    "banter_by_favourite": false,
    "favourite_lost": true,
@@ -25,21 +25,21 @@
    "why": "a favourite played"
   },
   {
-   "espn_id": "401876387",
-   "slug": "lorient-paris-saint-germain",
+   "espn_id": "401884722",
+   "slug": "bayern-munich-hamburg-sv",
    "date": "2026-11-28",
-   "team": "PSG",
+   "team": "BAY",
    "teams_text": [
-    "Paris Saint-Germain",
-    "Lorient"
+    "Hamburg SV",
+    "Bayern Munich"
    ],
-   "competition": "French Ligue 1",
-   "score": "2-0",
+   "competition": "German Bundesliga",
+   "score": "0-0",
    "watched": [
-    "PSG"
+    "BAY"
    ],
    "favourite_involved": true,
-   "winner_key": "PSG",
+   "winner_key": null,
    "loser_key": null,
    "banter": false,
    "banter_by_favourite": false,
@@ -48,6 +48,117 @@
    "why": "a favourite played"
   }
  ],
- "later_today": [],
- "not_making": []
+ "later_today": [
+  {
+   "espn_id": "401878753",
+   "slug": "manchester-city-arsenal",
+   "date": "2026-11-29",
+   "team": "MCI",
+   "teams_text": [
+    "Arsenal",
+    "Manchester City"
+   ],
+   "competition": "English Premier League",
+   "score": null,
+   "watched": [
+    "ARS",
+    "MCI"
+   ],
+   "favourite_involved": false
+  }
+ ],
+ "not_making": [
+  {
+   "espn_id": "401879229",
+   "slug": "liverpool-everton",
+   "date": "2026-11-29",
+   "team": "LIV",
+   "teams_text": [
+    "Everton",
+    "Liverpool"
+   ],
+   "competition": "English Premier League",
+   "score": "1-1",
+   "watched": [
+    "LIV"
+   ],
+   "favourite_involved": false,
+   "winner_key": null,
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
+  },
+  {
+   "espn_id": "401879224",
+   "slug": "tottenham-hotspur-sunderland",
+   "date": "2026-11-29",
+   "team": "TOT",
+   "teams_text": [
+    "Sunderland",
+    "Tottenham Hotspur"
+   ],
+   "competition": "English Premier League",
+   "score": "0-2",
+   "watched": [
+    "TOT"
+   ],
+   "favourite_involved": false,
+   "winner_key": "TOT",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
+  },
+  {
+   "espn_id": "401882794",
+   "slug": "barcelona-deportivo",
+   "date": "2026-11-29",
+   "team": "BAR",
+   "teams_text": [
+    "Deportivo",
+    "Barcelona"
+   ],
+   "competition": "Spanish LALIGA",
+   "score": "1-5",
+   "watched": [
+    "BAR"
+   ],
+   "favourite_involved": false,
+   "winner_key": "BAR",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
+  },
+  {
+   "espn_id": "401882793",
+   "slug": "atletico-madrid-elche",
+   "date": "2026-11-28",
+   "team": "ATM",
+   "teams_text": [
+    "Elche",
+    "Atl\u00e9tico de Madrid"
+   ],
+   "competition": "Spanish LALIGA",
+   "score": "2-3",
+   "watched": [
+    "ATM"
+   ],
+   "favourite_involved": false,
+   "winner_key": "ATM",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
+  }
+ ]
 }

@@ -600,7 +600,7 @@
   ]
  },
  "2026-11": {
-  "credits": 349,
+  "credits": 351,
   "calls": [
    {
     "at": "2026-11-01T17:48:22Z",
@@ -3906,6 +3906,116 @@
     "at": "2026-11-29T09:22:51Z",
     "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401882793/atletico-madrid-elche",
     "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:48:37Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/364",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:48:38Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/360",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:48:38Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/382",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:48:39Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/363",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:48:40Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/359",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:48:41Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/367",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:48:41Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/86",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:48:42Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/83",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:48:43Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/132",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:48:44Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/1068",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:48:45Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/160",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:48:46Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401879229/liverpool-everton",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:48:47Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401878753/manchester-city-arsenal",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:48:48Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401879224/tottenham-hotspur-sunderland",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:48:49Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401882794/barcelona-deportivo",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:48:50Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401879226/brentford-manchester-united",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:48:51Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401884722/bayern-munich-hamburg-sv",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:48:52Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401882793/atletico-madrid-elche",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:49:42Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401879226/match",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:49:43Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401884722/match",
+    "credits": 0
+   },
+   {
+    "at": "2026-11-29T17:49:49Z",
+    "what": "scrape https://www.espn.com/soccer/team-stats/_/gameId/401879226",
+    "credits": 1
+   },
+   {
+    "at": "2026-11-29T17:49:49Z",
+    "what": "scrape https://www.espn.com/soccer/team-stats/_/gameId/401884722",
+    "credits": 1
    }
   ]
  }
