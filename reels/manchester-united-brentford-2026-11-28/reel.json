@@ -1,0 +1,142 @@
+{
+ "id": "manchester-united-brentford-2026-11-28",
+ "format_version": 5,
+ "trend_used": "t1",
+ "experiment": "format v5 (beat 1 = one sentence, one card row, <= 6 s: the reason behind the paradox, Brentford 4 of 4 on target v United 0 of 8); hook names both clubs, same measure (shots 25 v 12), number first; two-name question (Pochettino or the players, t1 stat on the card) as beat 2 starting before 10 s, repeated as outro and caption first line; t2 (Brentford's 1937 wait + no away league win in 10) as the opponent jab",
+ "angle_source": "talking_point",
+ "fan_question": "Pochettino or the players: who's the problem?",
+ "match": {
+  "pill": "MUN 0–4 BRE · PL",
+  "league": "PL"
+ },
+ "beats": [
+  {
+   "say": "United twenty-five shots, Brentford twelve. Brentford won four-nil.",
+   "emotion": "shocked",
+   "hit": true,
+   "card": {
+    "type": "hook",
+    "kicker": "MAN UTD 0–4 BRENTFORD",
+    "text": "*25* SHOTS TO 12\nLOST *0–4*",
+    "size": 120,
+    "source": "ESPN team stats · BBC Sport (Opta)"
+   }
+  },
+  {
+   "say": "Brentford scored all four shots on target; United, none of eight.",
+   "emotion": "disappointed",
+   "slam": [
+    1.6
+   ],
+   "card": {
+    "type": "compare",
+    "kicker": "SHOTS ON TARGET THAT WENT IN",
+    "teams": [
+     "MAN UTD",
+     "BRENTFORD"
+    ],
+    "rows": [
+     {
+      "label": "ON TARGET → GOALS",
+      "a": 0,
+      "b": 4,
+      "fa": "0 of 8",
+      "fb": "4 of 4"
+     }
+    ],
+    "source": "BBC Sport (Opta) · ESPN team stats"
+   }
+  },
+  {
+   "say": "Who's the problem: Pochettino, eight conceded in two league games, or his players?",
+   "emotion": "disappointed",
+   "emote": [
+    [
+     3.4,
+     "neutral"
+    ]
+   ],
+   "card": {
+    "type": "compare",
+    "kicker": "WHO'S THE PROBLEM?",
+    "teams": [
+     "POCHETTINO",
+     "THE PLAYERS"
+    ],
+    "rows": [
+     {
+      "label": "THE CASE AGAINST",
+      "a": 8,
+      "b": 2.39,
+      "fa": "0–8 in 2 league games",
+      "fb": "2.39 xG, 0 goals"
+     }
+    ],
+    "source": "BBC Sport · ESPN · The Guardian · ESPN results"
+   }
+  },
+  {
+   "say": "Scout's pick, worst: Dalot. Lost the header for goal three, switched off for four.",
+   "emotion": "disappointed",
+   "emote": [
+    [
+     3.0,
+     "angry"
+    ]
+   ],
+   "card": {
+    "type": "player",
+    "verdict": "worst",
+    "kicker": "WORST ON THE PITCH · SCOUT'S PICK",
+    "name": "Diogo Dalot",
+    "team": "Manchester United",
+    "stats": [
+     [
+      "goal: lost the header",
+      "3RD"
+     ],
+     [
+      "goal: switched off",
+      "4TH"
+     ],
+     [
+      "minutes played",
+      "90"
+     ]
+    ],
+    "source": "ESPN commentary · BBC Sport · The Guardian"
+   }
+  },
+  {
+   "say": "Brentford: no away league win in ten. First win here since nineteen thirty-seven. Happy to help.",
+   "emotion": "smug",
+   "emote": [
+    [
+     5.2,
+     "disappointed"
+    ]
+   ],
+   "card": {
+    "type": "stat",
+    "kicker": "BRENTFORD AT OLD TRAFFORD",
+    "value": "1937",
+    "decimals": 0,
+    "unit": "",
+    "label": "their last win here, *until today*",
+    "sub": "no away league win in 10 before this",
+    "source": "BBC Sport · The Guardian · ESPN"
+   }
+  },
+  {
+   "say": "Pochettino, or the players? Tell me below.",
+   "emotion": "happy",
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "POCHETTINO\nOR THE *PLAYERS*?",
+    "size": 110,
+    "source": "BBC Sport · ESPN · The Guardian"
+   }
+  }
+ ]
+}

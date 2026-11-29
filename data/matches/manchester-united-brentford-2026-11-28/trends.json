@@ -1,0 +1,195 @@
+{
+ "match": "MUN 0-4 BRE (Premier League, 28 Nov 2026)",
+ "generated_at": "2026-11-29T18:00:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "MUN",
+   "type": "pressure",
+   "claim": "Mauricio Pochettino's first two Premier League games as Manchester United manager have both been 4-0 defeats (Liverpool away, Brentford at home): 8-0 on aggregate.",
+   "numbers": {
+    "league_games_in_charge": 2,
+    "goals_for": 0,
+    "goals_against": 8,
+    "scores": [
+     "0-4 at Liverpool",
+     "0-4 v Brentford"
+    ]
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "BBC report (Jess Anderson): 'It marks a second consecutive 4-0 defeat after last week's thrashing against Liverpool'; 'leaving Pochettino's men with an aggregate score of 8-0 in their last two games'",
+     "url": "https://www.bbc.com/sport/football/live/cmn0d5804z76t",
+     "cache": "data/research/scrape_df6bb767081a.json"
+    },
+    {
+     "what": "ESPN/AP report: 'It's now back-to-back 4-0 routs for Pochettino in his two games in charge after being routed by Liverpool last week'",
+     "url": "https://www.espn.co.uk/football/report/_/gameId/401879226",
+     "cache": "data/research/scrape_8fafc8016726.json"
+    },
+    {
+     "what": "The Guardian (Jamie Jackson): 'The Argentinian's first two league matches have been 4-0 shellackings'",
+     "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-brentford-premier-league-match-report",
+     "cache": "data/research/scrape_14d8e9f57d00.json"
+    },
+    {
+     "what": "ESPN results via data/form/360.json: 2026-11-28 L 0-4 v Brentford (PL), 2026-11-22 L 0-4 v Liverpool (PL)",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/360",
+     "cache": "data/form/360.json"
+    }
+   ],
+   "hook_angle": "Pochettino's first two league games: eight conceded, none scored.",
+   "use_for": "context|outro",
+   "fresh_until": "2026-12-03"
+  },
+  {
+   "id": "t2",
+   "team": "BRE",
+   "type": "milestone",
+   "claim": "Brentford's first win at Old Trafford since 1937 (an 89-year wait), and their first Premier League away win of the season: they arrived without a win in 10 league away games.",
+   "numbers": {
+    "last_win_at_old_trafford": 1937,
+    "years": 89,
+    "away_league_games_without_win_before": 10
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "BBC Brentford analysis: 'they arrived at Old Trafford without a win in 10 away league games. But they leave having secured a first win at the stadium since February 1937'; 'their first win at Old Trafford for 89 years'",
+     "url": "https://www.bbc.com/sport/football/live/cmn0d5804z76t",
+     "cache": "data/research/scrape_df6bb767081a.json"
+    },
+    {
+     "what": "The Guardian: 'Brentford who ended an 89-year wait to win here'; 'this was the Brentford's first away victory of the season in the competition'",
+     "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-brentford-premier-league-match-report",
+     "cache": "data/research/scrape_14d8e9f57d00.json"
+    },
+    {
+     "what": "ESPN/AP: 'Brentford romped to their first Old Trafford victory since 1937' (AP deck on the ESPN match/playerstats page); ESPN commentary 79': 'Prior to today, they'd failed to win any of their last 10 Premier League away games'",
+     "url": "https://www.espn.co.uk/football/commentary/_/gameId/401879226",
+     "cache": "data/research/scrape_6c01741694e6.json"
+    }
+   ],
+   "hook_angle": "Brentford hadn't won away all season. Then: four shots on target, four goals.",
+   "use_for": "banter",
+   "fresh_until": "2026-12-02"
+  },
+  {
+   "id": "t3",
+   "team": "MUN",
+   "type": "form",
+   "claim": "Manchester United have one Premier League win in 12 games this season (W1 D5 L6, 8 points), 19th in the table; one win in their last six in all competitions (W1 D2 L3).",
+   "numbers": {
+    "league_played": 12,
+    "league_won": 1,
+    "league_drawn": 5,
+    "league_lost": 6,
+    "points": 8,
+    "position": 19,
+    "wins_last_6_all_comps": 1
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "BBC table 28 Nov 19:21: 'Manchester United | 12 | 1 | 5 | 6 | 14 | 27 | -13 | 8', 'Position 19'; BBC report: 'Their one and only win of the season remains the victory over Ipswich in August'",
+     "url": "https://www.bbc.com/sport/football/live/cmn0d5804z76t",
+     "cache": "data/research/scrape_df6bb767081a.json"
+    },
+    {
+     "what": "ESPN/AP report: 'Six losses from 12 games with just one win have United second to last'; ESPN header '1-5-6, 8 PTS'",
+     "url": "https://www.espn.co.uk/football/report/_/gameId/401879226",
+     "cache": "data/research/scrape_8fafc8016726.json"
+    },
+    {
+     "what": "ESPN results via data/form/360.json (all competitions, newest first): L 0-4 Brentford, D 2-2 Sporting, L 0-4 Liverpool, D 4-4 Aston Villa, W 3-2 Roma, L 0-2 Chelsea. Gap 2026-11-08 to 2026-11-22 is the international break: the BBC form guide (all competitions) lists Sporting, Liverpool, Villa, Roma in sequence with nothing between them.",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/360",
+     "cache": "data/form/360.json"
+    }
+   ],
+   "hook_angle": "One league win in twelve. And today they had the better xG.",
+   "use_for": "context",
+   "fresh_until": "2026-12-03"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [
+   {
+    "theme": "Pochettino or the squad: who is the problem?",
+    "share": "not measured (Reddit unreachable); it is how the trusted outlets framed the day",
+    "confirmed_by": "BBC 'No honeymoon period for Pochettino' + ratings headline 'Whose Man Utd days look numbered?'; Guardian 'Pochettino's ugly Old Trafford debut' and 'can't attack, can't defend and the midfield is a liability too'; ESPN video titles 'Burley: Man United players are weak', 'Hislop: Man United don't have the grit for a relegation fight'; t1, t3",
+    "use_for": "question + outro"
+   },
+   {
+    "theme": "Defensive errors behind the goals (Dalot for the 3rd and 4th)",
+    "share": "not measured",
+    "confirmed_by": "ESPN commentary 82'; BBC report ('switched off'); Guardian ('hapless inability when rising to head', 'keeping the German onside'); insights.json worst_player",
+    "use_for": "player beat"
+   },
+   {
+    "theme": "Relegation fight",
+    "share": "not measured",
+    "confirmed_by": "BBC ('very real possibility of a relegation scrap', BBC video 'Man Utd are deep into a relegation fight'), ESPN commentary (could be bottom if Palace beat Hull), Guardian (bottom if Palace beat Hull)",
+    "use_for": "context"
+   }
+  ],
+  "club_subs": [],
+  "status": "Reddit unreachable: `python3 engine/reddit.py match \"Manchester United\" \"Brentford\"` -> 'Reddit RSS error 404 on /r/soccer/search'; `python3 engine/reddit.py club MUN` -> 'Reddit RSS error 404 on /r/reddevils/hot/' (keyless RSS mode, no REDDIT_* env vars). No thread size, no fan themes measured."
+ },
+ "rejected": [
+  {
+   "claim": "United winless in their past 10 league games (D5 L5), longest since Nov 1989-Feb 1990",
+   "reason": "only one outlet (The Guardian/Opta quick guide); BBC only says the one win was in August"
+  },
+  {
+   "claim": "Pochettino only the third United coach to lose his first two league games (Chapman 1921, Ten Hag 2022)",
+   "reason": "only one outlet (ESPN commentary)"
+  },
+  {
+   "claim": "Pochettino second PL manager to lose first two games by 4+ (after Dave Jones, Wolves 2003)",
+   "reason": "only one outlet (The Guardian)"
+  },
+  {
+   "claim": "United lost back-to-back league games by 4+ for first time since December 1963",
+   "reason": "only one outlet (The Guardian)"
+  },
+  {
+   "claim": "United conceded 4+ in three successive league games for the first time since 1961",
+   "reason": "two outlets (ESPN commentary, Guardian) so medium, but not used: overlaps t1 and the Villa 4-4 makes it read oddly; kept out to stay at 3 talking points"
+  },
+  {
+   "claim": "First PL team to concede at least twice in seven consecutive halves",
+   "reason": "medium (BBC + Guardian) but not used: a defending record when the reel's angle is finishing; available as context"
+  },
+  {
+   "claim": "No clean sheet in 12 league games for the first time since 1930-31, when United were relegated/finished bottom",
+   "reason": "medium (ESPN commentary 72' + Guardian/Opta) but reads as relegation doom-mongering about our own club; not used"
+  },
+  {
+   "claim": "Fans heckled Wilcox and Berrada; 'Keep Our Home Not Our Owners' banner",
+   "reason": "off-pitch / ownership politics, not a football number"
+  },
+  {
+   "claim": "Lammens at fault for Wilson's first goal",
+   "reason": "opinion, outlets differ (Guardian blames Lammens/Maguire, BBC ratings blame Yoro and ask about Lammens)"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Pochettino or the players: who's the problem?",
+  "data_answer": "Pochettino's first two league games: 0-8 on aggregate (t1). But today his side out-shot Brentford 25 to 12 and edged xG 2.39 to 2.30: the chances were made. United's eight shots on target produced nothing (woodwork twice, three cleared off the line), Brentford scored with all four, and Dalot was beaten for the third and fourth goals. On this match the numbers point at the players' finishing and defending more than the plan; the season (one league win in 12, t3) started long before him.",
+  "evidence": [
+   "insights.json team_story shots / shots on target / xG / big chances missed",
+   "insights.json worst_player",
+   "trends.json t1",
+   "trends.json t3"
+  ],
+  "fan_heat": "not measured: Reddit returned 404 in keyless RSS mode. Trusted-outlet framing: BBC 'No honeymoon period for Pochettino' and 'Whose Man Utd days look numbered?'; Guardian 'Pochettino's ugly Old Trafford debut'; ESPN pundit videos about the players ('Man United players are weak').",
+  "hook_angle": "United twenty-five shots, Brentford twelve. Brentford won four-nil.",
+  "why": "No Reddit signal, so best_angle t1 (strong, 3 outlets + form file) frames the debate the outlets are already having; the match data (25 v 12 shots, 2.39 v 2.30 xG, 0 from 8 on target) answers it and gives the hook a clean paradox."
+ },
+ "credits_used": 2,
+ "notes": "Trend-scout credits: form 360 and 337 free (local fetch); search 'Manchester United Brentford' --days 2 returned 0 results (0 credits charged); search 'Man Utd Brentford Pochettino' --days 3 (2 credits); Guardian report a free local fetch. Monthly usage ~363/800 before this step (45%), under the 85% cutoff. Reddit: both commands ran and returned 404 (see fan_buzz.status). Brentford form (data/form/337.json): WWLWLD newest first, gap 2026-11-08 to 2026-11-23 (international break) — not used. Number differences vs insights.json: Guardian says Wilson's first goal was a '20-yard shot' (ESPN shot map 16 m ≈ 17.5 yds) — don't say a distance; Guardian 'just after the hour' for Cunha (ESPN/BBC 63', BBC ratings 62'); BBC ratings say Schade on at 52' (BBC line-ups/ESPN 53'). Table: Brentford 5th Saturday night (BBC), 6th after Sunday (ESPN) — don't say Brentford's position."
+}

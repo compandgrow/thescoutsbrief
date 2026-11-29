@@ -1,0 +1,204 @@
+{
+ "match": {
+  "home": "Manchester United",
+  "away": "Brentford",
+  "home_short": "MUN",
+  "away_short": "BRE",
+  "score": "0-4",
+  "competition": "English Premier League",
+  "date": "2026-11-28",
+  "league": "PL"
+ },
+ "data_mode": "web (ESPN + BBC cached); no official player ratings, so best/worst are labelled \"Scout's pick\" (BBC journalist marks and BBC user averages exist and are cited only as supporting evidence)",
+ "headline": "United out-shot Brentford 25 to 12 and edged xG 2.39 to 2.30, yet lost 4-0: Brentford scored with all four of their shots on target, United's eight on target beat nobody.",
+ "team_story": [
+  {
+   "label": "Shots",
+   "home": 25,
+   "away": 12,
+   "why_it_matters": "United took more than twice as many shots and still lost by four",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401879226 (data/research/scrape_a36ba9e8fbcd.json) Shots section '25Shots12'; https://www.bbc.com/sport/football/live/cmn0d5804z76t (data/research/scrape_df6bb767081a.json) Match Stats 'Shots: Manchester United 25 Brentford 12'"
+  },
+  {
+   "label": "Shots on target / goals",
+   "home": "8 / 0",
+   "away": "4 / 4",
+   "why_it_matters": "Brentford scored with every shot on target; United none of eight",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401879226 (data/research/scrape_a36ba9e8fbcd.json) '8Shots on Goal4'; https://www.bbc.com/sport/football/live/cmn0d5804z76t (data/research/scrape_df6bb767081a.json) Match Stats 'Shots on target 8 / 4' and Brentford analysis 'scoring with all four of their shots on target'; https://www.espn.co.uk/football/match/_/gameId/401879226/brentford-manchester-united (data/research/scrape_4316c884d912.json) commentary summary 'all four of their shots on target resulted in goals'"
+  },
+  {
+   "label": "xG",
+   "home": 2.39,
+   "away": 2.3,
+   "why_it_matters": "Chance quality was level; the 4-0 is finishing and goalkeeping, not chance creation",
+   "source": "https://www.espn.co.uk/football/playerstats/_/gameId/401879226 (data/research/scrape_9cf5002056c1.json) Team Stats 'Expected Goals 2.39 / 2.30'; https://www.bbc.com/sport/football/live/cmn0d5804z76t (data/research/scrape_df6bb767081a.json) Match Stats 'xG Manchester United 2.3875 Brentford 2.3022'"
+  },
+  {
+   "label": "Big chances missed",
+   "home": 3,
+   "away": 1,
+   "why_it_matters": "United wasted three big chances and hit the woodwork twice (Brentford 0); Brentford cleared three off the line",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401879226 (data/research/scrape_a36ba9e8fbcd.json) Attack 'Big Chances Missed 3/1', Shots '2Hit Woodwork0'; https://www.bbc.com/sport/football/live/cmn0d5804z76t (data/research/scrape_df6bb767081a.json) Match Stats 'Hit woodwork 2 / 0', 'Clearances off the line 0 / 3'"
+  }
+ ],
+ "tactical_change": {
+  "team": "Manchester United",
+  "minute": 46,
+  "before": "4-2-3-1",
+  "after": "4-2-3-1 (no formation change in source)",
+  "trigger": "score state: 0-2 down at half-time; Pochettino's double half-time change (Mbeumo for Diallo, Shaw for Martínez)",
+  "effect": "The second-half shift did not change the pattern: United went from 12 shots and 1.39 xG (shot map) in the first half to 13 shots and 1.05 xG in the second, still no goal; Brentford went from 5 shots, 0.90 xG to 7 shots, 1.41 xG and scored twice more (82', 90'+1'). BBC match momentum has United with most threat 48'-54' and 66'-75' (bar 76'), then Brentford from 90'+1'. BBC ratings: Shaw 'definitely improved home side's defending'.",
+  "evidence": [
+   {
+    "label": "United shots",
+    "before": 12,
+    "after": 13,
+    "source": "data/matches/manchester-united-brentford-2026-11-28/shots_espn.json via analysis.py (derived.json MAN_1st / MAN_2nd)"
+   },
+   {
+    "label": "United xG (shot map)",
+    "before": 1.39,
+    "after": 1.05,
+    "source": "data/matches/manchester-united-brentford-2026-11-28/shots_espn.json via analysis.py"
+   },
+   {
+    "label": "Brentford xG (shot map)",
+    "before": 0.9,
+    "after": 1.41,
+    "source": "data/matches/manchester-united-brentford-2026-11-28/shots_espn.json via analysis.py (BRE_1st / BRE_2nd)"
+   },
+   {
+    "label": "Brentford goals",
+    "before": 2,
+    "after": 2,
+    "source": "data/matches/manchester-united-brentford-2026-11-28/shots_espn.json via analysis.py"
+   },
+   {
+    "label": "Momentum",
+    "before": null,
+    "after": "Man Utd most threat 48'-54', 57'-61', 66'-75'",
+    "source": "https://www.bbc.com/sport/football/live/cmn0d5804z76t (data/research/scrape_df6bb767081a.json) Match momentum table view"
+   }
+  ],
+  "confidence": "medium (half split is hard data; the subs are real but formation did not change, so this is a half-to-half shift)"
+ },
+ "best_player": {
+  "name": "Callum Wilson",
+  "team": "Brentford",
+  "rating": null,
+  "label": "Scout's pick",
+  "stats": [
+   [
+    "goals",
+    "2"
+   ],
+   [
+    "shots",
+    "2"
+   ],
+   [
+    "xG",
+    "0.58"
+   ]
+  ],
+  "why": "Two shots, two goals, from 0.58 xG: the 19' opener (0.11 xG, his first goal of the season per BBC) and the 32' finish (0.47 xG). Off at 53' (BBC ratings: 'second-half injury that forced him off' — context only, not for the script). Supporting: BBC user player of the match, 8.50.",
+  "source": "data/matches/manchester-united-brentford-2026-11-28/shots_espn.json n=8 (C. Wilson 19', xg 0.11, Goal) and n=13 (C. Wilson 32', xg 0.47, Goal) via analysis.py players_by_xg; https://www.bbc.com/sport/football/live/cmn0d5804z76t (data/research/scrape_df6bb767081a.json) report 'for his first goal of the season', 'Player of the match C. Wilson Average rating 8.50'"
+ },
+ "runner_up_player": {
+  "name": "Mikkel Damsgaard",
+  "team": "Brentford",
+  "rating": null,
+  "label": "Scout's pick (runner-up)",
+  "stats": [
+   [
+    "BBC mark",
+    "9"
+   ]
+  ],
+  "why": "Created both first-half goals per BBC: the pass that set up the opener via Ouattara and the 'pinpoint pass' that released Ouattara for the second. No ESPN player stats for him on the web path.",
+  "source": "https://www.bbc.com/sport/football/live/cmn0d5804z76t (data/research/scrape_df6bb767081a.json) report 'Mikkel Damsgaard's pinpoint pass carved United open'; https://www.bbc.com/sport/football/articles/c6x2wjegj9nko (data/research/scrape_5322af9417cf.json) 'Mikkel Damsgaard: Had the vision to create the opener ... Exceptional pass to release Ouattara for the second ... 9'"
+ },
+ "worst_player": {
+  "name": "Diogo Dalot",
+  "team": "Manchester United",
+  "rating": null,
+  "label": "Scout's pick",
+  "stats": [
+   [
+    "minutes",
+    "90"
+   ],
+   [
+    "goals he was beaten for",
+    "2 (82', 90'+1')"
+   ],
+   [
+    "BBC user rating",
+    "2.37 (lowest on the pitch)"
+   ]
+  ],
+  "why": "Involved in the last two goals: Ouattara beat him to the ball at the far-post corner for Ajer's 82' goal (ESPN commentary), and he 'switched off' for Schade's 90'+1' fourth (BBC report). Lowest BBC user rating of the 31 rated players (2.37). Counterpoint: BBC journalist mark 6 ('Did OK in a poor overall performance'). Runner-up worst: Leny Yoro (BBC mark 4: 'Wilson drifted off him for the opener').",
+  "anger_worthy": true,
+  "source": "https://www.espn.co.uk/football/commentary/_/gameId/401879226 (data/research/scrape_6c01741694e6.json) 82' 'Ouattara beats Dalot to the ball at the far post. It drops for Ajer' and 82' 'He was too strong for Dalot when challenging for the corner'; https://www.bbc.com/sport/football/live/cmn0d5804z76t (data/research/scrape_df6bb767081a.json) report 'Diogo Dalot switched off for Schade's sucker-punch fourth', user rating 'Diogo Dalot Average Rating: 2.37'; https://www.bbc.com/sport/football/articles/c6x2wjegj9nko (data/research/scrape_5322af9417cf.json) Dalot 6, Yoro 4"
+ },
+ "surprise_stat": {
+  "value": "4 of 4",
+  "label": "Brentford shots on target that went in",
+  "context": "United had eight on target (BBC/ESPN) and scored none; Kelleher made five saves and Brentford cleared three off the line.",
+  "source": "https://www.bbc.com/sport/football/live/cmn0d5804z76t (data/research/scrape_df6bb767081a.json) Brentford analysis 'scoring with all four of their shots on target', Match Stats 'Goalkeeper saves 0 / 5', 'Clearances off the line 0 / 3'; https://www.espn.co.uk/football/match/_/gameId/401879226/brentford-manchester-united (data/research/scrape_4316c884d912.json) commentary summary; https://www.espn.co.uk/football/playerstats/_/gameId/401879226 (data/research/scrape_9cf5002056c1.json) 'Saves 0 / 5'"
+ },
+ "records": [
+  {
+   "fact": "Brentford's first win at Old Trafford since February 1937 (lost their subsequent eight visits); ESPN: first ever Premier League win there",
+   "source": "https://www.bbc.com/sport/football/live/cmn0d5804z76t (data/research/scrape_df6bb767081a.json) Brentford analysis; https://www.espn.co.uk/football/report/_/gameId/401879226 (data/research/scrape_8fafc8016726.json) AP deck 'first Old Trafford victory since 1937'; https://www.espn.co.uk/football/commentary/_/gameId/401879226 (data/research/scrape_6c01741694e6.json) 82' 'Brentford's first ever Premier League win at Old Trafford'"
+  },
+  {
+   "fact": "Back-to-back 4-0 defeats: Liverpool away, then Brentford at home; 8-0 aggregate in Pochettino's two league games",
+   "source": "https://www.bbc.com/sport/football/live/cmn0d5804z76t (data/research/scrape_df6bb767081a.json) report 'second consecutive 4-0 defeat', 'aggregate score of 8-0 in their last two games'; https://www.espn.co.uk/football/report/_/gameId/401879226 (data/research/scrape_8fafc8016726.json) 'back-to-back 4-0 routs for Pochettino in his two games in charge'"
+  },
+  {
+   "fact": "Pochettino is only the third United coach to lose his first two league games, after John Chapman (1921) and Erik ten Hag (2022)",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401879226/brentford-manchester-united (data/research/scrape_4316c884d912.json) commentary 90'+2' (one outlet)"
+  },
+  {
+   "fact": "United conceded 4+ in three consecutive league matches for the first time since 1961",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401879226/brentford-manchester-united (data/research/scrape_4316c884d912.json) commentary 90'+2' (one outlet; note the 8 Nov game v Villa was 4-4)"
+  },
+  {
+   "fact": "United have conceded 15 goals in six home league games, most at this stage since 1930-31; first PL side to concede 2+ in seven successive halves",
+   "source": "https://www.bbc.com/sport/football/live/cmn0d5804z76t (data/research/scrape_df6bb767081a.json) Man Utd analysis (one outlet)"
+  }
+ ],
+ "table_context": {
+  "fact": "United 19th on 8 points (one win in 12: W1 D5 L6), Brentford 5th on 20 (BBC, Saturday evening); could be bottom if Crystal Palace beat Hull on Sunday",
+  "source": "https://www.bbc.com/sport/football/live/cmn0d5804z76t (data/research/scrape_df6bb767081a.json) Premier League table 28 Nov 19:21 'Manchester United, Position 19, Points 8', 'Brentford, Position 5, Points 20'; https://www.espn.co.uk/football/match/_/gameId/401879226/brentford-manchester-united (data/research/scrape_4316c884d912.json) header '1-5-6, 8 PTS'; ESPN commentary summary 'they'll prop up the rest of the division should Crystal Palace beat Hull City on Sunday'"
+ },
+ "result_context": {
+  "winner": "Brentford",
+  "loser": "Manchester United",
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": true
+ },
+ "opponent_jab_material": [
+  {
+   "fact": "Brentford had not won any of their last 10 Premier League away games before this",
+   "source": "https://www.espn.co.uk/football/commentary/_/gameId/401879226 (data/research/scrape_6c01741694e6.json) 79' 'Prior to today, they'd failed to win any of their last 10 Premier League away games'; https://www.bbc.com/sport/football/live/cmn0d5804z76t (data/research/scrape_df6bb767081a.json) Brentford analysis 'they arrived at Old Trafford without a win in 10 away league games'"
+  }
+ ],
+ "banter_material": [],
+ "caveats": [
+  "No official player ratings on the web path: best/worst are 'Scout's pick'. BBC user averages (final once voting closes) and BBC journalist marks (Simon Stone) are supporting evidence only; for Dalot they disagree (users 2.37 lowest, journalist 6).",
+  "Shots on target 8/4 is the ESPN team stat and BBC Opta; ESPN's shot map has only 5 United shots on target (all saved; Kelleher 5 saves). The other 3 are presumably the 3 clearances off the line (BBC). Don't say 'Kelleher saved eight'.",
+  "Full-match xG: use 2.39 / 2.30 (ESPN/BBC). Shot-map sums are 2.44 / 2.31 (rounding); half splits use the shot map.",
+  "Blocked shots: ESPN team stat 8/4 vs shot-map count 11/4 — not used.",
+  "Passes disagree (ESPN 504/342, BBC 532/358) — not used. Possession 59/41 agrees but is a control measure.",
+  "Woodwork 2/0: BBC ratings say Maguire hit the bar early and ESPN/BBC say Tielemans hit the bar from range.",
+  "Table: Brentford 5th on Saturday night (BBC), 6th after Sunday's games (ESPN). Say 'United 19th' only.",
+  "'First since 1937' (BBC/AP) and 'first ever PL win at Old Trafford' (ESPN) are both true; quote one with its source.",
+  "Chapman/Ten Hag record and 1961 record are single-outlet (ESPN commentary); the 1930-31 home record and 'seven successive halves' are single-outlet (BBC).",
+  "Wilson was replaced at 53' (BBC ratings mention an injury) — do not joke about it.",
+  "ESPN playerstats URL returned no per-player table ('Data is currently unavailable').",
+  "Firecrawl for data/analysis: ESPN team-stats (1), BBC search (2), BBC live page (1), ESPN playerstats (1) = 5 credits; ESPN match page, commentary, report and BBC ratings article were free local fetches."
+ ]
+}

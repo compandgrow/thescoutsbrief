@@ -1,0 +1,18 @@
+{
+ "espn_id": "401879226",
+ "slug": "manchester-united-brentford-2026-11-28",
+ "date": "2026-11-28",
+ "teams": [
+  "Manchester United",
+  "Brentford"
+ ],
+ "competition": "English Premier League",
+ "watched": [
+  "MUN"
+ ],
+ "sources": {
+  "espn_match": "https://www.espn.co.uk/football/match/_/gameId/401879226/brentford-manchester-united",
+  "espn_team_stats": "https://www.espn.com/soccer/team-stats/_/gameId/401879226"
+ },
+ "shots_parsed": 37
+}
