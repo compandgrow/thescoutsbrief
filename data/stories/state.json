@@ -2,7 +2,7 @@
  "done": [
   {
    "id": "marc-andre-ter-stegen-2026-11-11",
-   "player": "Marc-André ter Stegen",
+   "player": "Marc-Andr\u00e9 ter Stegen",
    "club_key": "BAR",
    "zernio_post": "6af4bd472fc32492846e7006",
    "scheduled_for": "2026-11-11T20:08:00Z"
@@ -63,6 +63,13 @@
    "zernio_post": "6b0b2c49c68f00162044fcef",
    "scheduled_for": "2026-11-28T19:33:00Z",
    "status": "draft (awaiting user approval; scheduled_for = draft time for cadence)"
+  },
+  {
+   "id": "manuel-neuer-2026-11-30",
+   "player": "Manuel Neuer",
+   "club_key": "BAY",
+   "zernio_post": "6b0dc26b7163915c7f064b95",
+   "scheduled_for": "2026-11-30T19:37:00Z"
   }
  ],
  "skipped": []

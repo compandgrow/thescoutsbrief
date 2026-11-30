@@ -55,3 +55,28 @@
 
 ## Advisory (not blocking)
 - Learnings ("Freshness"): this week's news (the retirement) is only on the hook card kicker, not in the spoken hook. Consider it in a future reel. It is not required for this one.
+
+---
+
+# Round 2
+
+**Verdict: PASS**
+
+I checked each fix myself in reel.json, caption.txt, timing.json, the IndexTTS jobs and fresh frames from the new out/reel.mp4 (rendered 18:35 UTC, after the reel.json/voice changes at 18:19-18:21).
+
+| # | Fix | Now | Verified |
+|---|---|---|---|
+| 1 | Beat 2 voice/caption, ESPN-only "Schalke fan" / "hardcore fans" | `say` and `caption`: "The problem? His Schalke ties. Bayern's own fans weren't having it." (Guardian "ties with Schalke" + ESPN). The regenerated TTS job text matches, and the frames show "THE PROBLEM? HIS SCHALKE" / "TIES. BAYERN'S OWN FANS". | yes |
+| 2 | Quote card source and when/where | `source`: "ESPN". `who`: "Manuel Neuer to Schalke fans, while Schalke's keeper (via ESPN, 2017)". The frame shows both on two lines, not clipped. The quote is still word for word ("…you could say I'm a Schalker too."). | yes |
+| 3 | Beat 1 sub "since he was five" (Guardian only) | `sub`: "Came through Schalke's youth teams" (Guardian youth-team goalkeepers / Matuschak + ESPN "20 years learning his trade with his hometown club"). Shown in the frame. | yes |
+| 4 | Caption "Schalke fan" | caption.txt line 2 is now "A Schalke boy in Bayern's goal." The rest is unchanged and supported. | yes |
+| 5 | Beat 4 "this weekend" / "this summer" | `say`: "Now he's forty, and he says he expects to retire at the end of the season." `caption` is the same with "40" (BBC + Reuters: "at the end of this season"). The TTS job text matches, and the frames show "HE SAYS HE EXPECTS" / "END OF THE SEASON." The kicker "29 NOV 2026" stays as the report date (BBC and Reuters). | yes |
+
+Re-check of what changed:
+- **Timing:** timing.json gives 36.067 s. Beat 2 now runs 10.25-15.18 and beat 4 runs 23.34-28.23. Voice silencedetect lines up with these beat boundaries. The ending is clean: beat 4's speech ends at 28.18 s and the outro card switches in the gap (frames 26.8-28.4 s checked).
+- **Hook:** unchanged. "No Neuer" is still spoken at 2.07-2.73 s, and the cover frame is still the KOAN NEUER card.
+- **Specs:** 1080x1920, H.264 + AAC, 30 fps, 36.10 s (target 30-40, max 45), 6 beats. Integrated loudness -15.0 LUFS (same as round 1).
+- **Frames:** in review2_b.jpg and the r2_*.jpg spot frames, the frog host is present throughout. There is no clipped or overlapping text and no empty card, and the captions are in sync.
+- **New issues:** none. Every remaining claim in the voice, cards and caption is backed by 2 trusted outlets, or for the two quotes is word for word with who/when/where. Nothing from `rejected` or `never` is used.
+
+The advisory from round 1 (put the retirement news in the spoken hook) still stands. It is not blocking.
