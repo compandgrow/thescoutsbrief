@@ -389,6 +389,15 @@
    "mode": "auto",
    "at": "2026-11-29",
    "scheduled_for": "2026-11-29T19:48:00Z"
+  },
+  {
+   "espn_id": "401878753",
+   "reel": "manchester-city-arsenal-2026-11-29",
+   "zernio_post": "6b0cc009284fd62fde804478",
+   "status": "scheduled",
+   "mode": "auto",
+   "at": "2026-11-30",
+   "scheduled_for": "2026-11-30T01:15:00Z"
   }
  ],
  "skipped": [
@@ -476,6 +485,26 @@
    "espn_id": "401915291",
    "reason": "Atlético 2-0 Viking FK: rival didn't lose to an unwatched club",
    "at": "2026-11-26"
+  },
+  {
+   "espn_id": "401879229",
+   "reason": "Everton 1-1 Liverpool: rival didn't lose to an unwatched club",
+   "at": "2026-11-30"
+  },
+  {
+   "espn_id": "401879224",
+   "reason": "Sunderland 0-2 Tottenham: rival didn't lose to an unwatched club",
+   "at": "2026-11-30"
+  },
+  {
+   "espn_id": "401882794",
+   "reason": "Deportivo 1-5 Barcelona: rival didn't lose to an unwatched club",
+   "at": "2026-11-30"
+  },
+  {
+   "espn_id": "401882793",
+   "reason": "Elche 2-3 Atlético: rival didn't lose to an unwatched club",
+   "at": "2026-11-30"
   }
  ]
 }

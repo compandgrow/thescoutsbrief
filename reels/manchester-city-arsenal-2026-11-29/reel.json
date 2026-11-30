@@ -1,0 +1,125 @@
+{
+ "id": "manchester-city-arsenal-2026-11-29",
+ "format_version": 5,
+ "trend_used": "t1, t3",
+ "experiment": "format v5 (beat 1 = one sentence, one card row, <= 6 s: the reason behind the paradox, sub Gyökeres 0.74 xG with nothing on target); hook answers the fan question 'were City robbed?' with one measure for both clubs (big chances 4 v 1); two-name question (VAR or Donnarumma) as beat 2 starting by 10 s with a minute for each, repeated as outro and caption first line; t3 + table as the jab",
+ "angle_source": "talking_point",
+ "fan_question": "VAR or Donnarumma: who cost City?",
+ "match": {
+  "pill": "ARS 2–2 MCI · PL",
+  "league": "PL"
+ },
+ "beats": [
+  {
+   "say": "Arsenal four big chances, City one. City robbed?",
+   "emotion": "smug",
+   "hit": true,
+   "card": {
+    "type": "hook",
+    "kicker": "ARSENAL 2–2 MAN CITY · BIG CHANCES",
+    "text": "ARSENAL *4*\nCITY 1\n*ROBBED*?",
+    "size": 120,
+    "source": "ESPN team stats"
+   },
+   "pause_after": 0.12
+  },
+  {
+   "say": "Point seven four expected goals, wasted by sub Gyökeres.",
+   "emotion": "shocked",
+   "emote": [
+    [
+     2.2,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "stat",
+    "kicker": "GYÖKERES · ON AT 58' · 0 ON TARGET",
+    "value": "0.74",
+    "unit": "xG WASTED",
+    "source": "ESPN shot map"
+   },
+   "pause_after": 0.12
+  },
+  {
+   "say": "Who cost City: VAR at ninety plus six, or Donnarumma's flap at eighty-three?",
+   "emotion": "neutral",
+   "emote": [
+    [
+     3.0,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "stat",
+    "kicker": "WHO COST CITY?",
+    "value": "90'+6'",
+    "unit": "NO PENALTY",
+    "label": "*VAR*, or *Donnarumma*'s flap at 83'?",
+    "source": "BBC Sport · ESPN"
+   }
+  },
+  {
+   "say": "City: five league games without a win. Still second, six behind Arsenal. Gripping title race.",
+   "emotion": "smug",
+   "emote": [
+    [
+     4.8,
+     "disappointed"
+    ]
+   ],
+   "card": {
+    "type": "stat",
+    "kicker": "MAN CITY · PREMIER LEAGUE",
+    "value": "5",
+    "unit": "GAMES WITHOUT A WIN",
+    "label": "still *2nd*, *6* points behind Arsenal",
+    "source": "BBC Sport · ESPN"
+   }
+  },
+  {
+   "say": "Scout's pick: Anderson, thirty-nine of forty-three passes. Better than his keeper.",
+   "emotion": "excited",
+   "emote": [
+    [
+     3.4,
+     "smug"
+    ]
+   ],
+   "hit": true,
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "BEST ON THE PITCH · SCOUT'S PICK",
+    "name": "Elliot Anderson",
+    "team": "Manchester City",
+    "stats": [
+     [
+      "accurate passes",
+      "39/43"
+     ],
+     [
+      "BBC users' POTM",
+      "6.48"
+     ],
+     [
+      "BBC mark",
+      "8"
+     ]
+    ],
+    "source": "ESPN match leaders · BBC Sport"
+   }
+  },
+  {
+   "say": "VAR, or Donnarumma? Tell me below.",
+   "emotion": "happy",
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "VAR OR\n*DONNARUMMA*?",
+    "size": 100,
+    "source": "ESPN · BBC Sport"
+   }
+  }
+ ]
+}
