@@ -1,0 +1,99 @@
+{
+ "id": "story-manuel-neuer-2026-11-30",
+ "series": "scout-files",
+ "story_id": "manuel-neuer-2026-11-30",
+ "format_version": "story-2",
+ "experiment": null,
+ "presenter": "frog3d",
+ "music": "noir",
+ "match": {
+  "pill": "SCOUT FILES #10 · MANUEL NEUER",
+  "league": "STORY"
+ },
+ "beats": [
+  {
+   "say": "Bayern fans held signs: No Neuer. Thirteen league titles later…",
+   "caption": "Bayern fans held signs: \"No Neuer.\" 13 league titles later…",
+   "emotion": "smug",
+   "hit": true,
+   "card": {
+    "type": "hook",
+    "kicker": "BAYERN · NEUER EXPECTS TO RETIRE",
+    "text": "BAYERN FANS' SIGNS:\n\"*KOAN NEUER*\"\n(NO NEUER)",
+    "size": 105,
+    "source": "The Guardian, ESPN"
+   }
+  },
+  {
+   "say": "He was Schalke's own academy keeper. Bayern signed him anyway.",
+   "caption": "He was Schalke's own academy keeper. Bayern signed him anyway.",
+   "emotion": "shocked",
+   "card": {
+    "type": "chapter",
+    "kicker": "CHAPTER 1",
+    "year": "2011 · SCHALKE → BAYERN",
+    "text": "SCHALKE BOY\nTO *BAYERN*.",
+    "size": 110,
+    "sub": "At Schalke since he was five",
+    "source": "The Guardian, ESPN, BBC Sport"
+   },
+   "slam": [
+    0.3
+   ]
+  },
+  {
+   "say": "The problem? He was a Schalke fan, and said so. Bayern's hardcore fans weren't having it.",
+   "caption": "The problem? He was a Schalke fan, and said so. Bayern's hardcore fans weren't having it.",
+   "emotion": "angry",
+   "card": {
+    "type": "quote",
+    "kicker": "CHAPTER 2 · EXHIBIT A",
+    "text": "\"…YOU COULD SAY I'M\nA *SCHALKER* TOO.\"",
+    "who": "Manuel Neuer to Schalke fans, via ESPN",
+    "source": "ESPN, The Guardian"
+   }
+  },
+  {
+   "say": "And the keeper they didn't want? Thirteen Bundesliga titles. Two Champions Leagues. Good job nobody listened.",
+   "caption": "And the keeper they didn't want? 13 Bundesliga titles. 2 Champions Leagues. Good job nobody listened.",
+   "emotion": "excited",
+   "hit": true,
+   "card": {
+    "type": "stat",
+    "kicker": "THE TWIST · BAYERN SINCE 2011",
+    "value": 13,
+    "unit": " TITLES",
+    "label": "*Bundesliga* with Neuer",
+    "sub": "+ 2 Champions Leagues · 2014 World Cup + Golden Glove",
+    "source": "BBC Sport, Reuters"
+   }
+  },
+  {
+   "say": "Now he's forty, and this weekend he said he expects to retire this summer.",
+   "caption": "Now he's 40, and this weekend he said he expects to retire this summer.",
+   "emotion": "disappointed",
+   "card": {
+    "type": "stat",
+    "kicker": "29 NOV 2026 · EXPECTS TO RETIRE",
+    "value": 40,
+    "unit": " YEARS OLD",
+    "label": "\"I assume that things won't continue for me *in the summer*.\"",
+    "sub": "Neuer to Sky Sports Germany · contract to June 2027",
+    "source": "BBC Sport, Reuters"
+   }
+  },
+  {
+   "say": "They said No Neuer. So, is he Bayern's greatest ever keeper? Follow for the next Scout File.",
+   "caption": "They said \"No Neuer.\" So, is he Bayern's greatest ever keeper? Follow for the next Scout File.",
+   "emotion": "happy",
+   "card": {
+    "type": "outro",
+    "kicker": "SCOUT FILES #10",
+    "text": "\"NO NEUER\"…\nBAYERN'S *GREATEST* KEEPER?",
+    "size": 100,
+    "sub": "13 Bundesliga titles · 2 Champions Leagues · since 2011",
+    "source": "The Guardian, ESPN, BBC Sport, Reuters"
+   }
+  }
+ ]
+}
