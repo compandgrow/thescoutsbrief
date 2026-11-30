@@ -1,0 +1,19 @@
+{
+ "espn_id": "401878753",
+ "slug": "manchester-city-arsenal-2026-11-29",
+ "date": "2026-11-29",
+ "teams": [
+  "Arsenal",
+  "Manchester City"
+ ],
+ "competition": "English Premier League",
+ "watched": [
+  "MCI",
+  "ARS"
+ ],
+ "sources": {
+  "espn_match": "https://www.espn.co.uk/football/match/_/gameId/401878753/manchester-city-arsenal",
+  "espn_team_stats": "https://www.espn.com/soccer/team-stats/_/gameId/401878753"
+ },
+ "shots_parsed": 28
+}
