@@ -1,0 +1,94 @@
+{
+ "id": "manuel-neuer-2026-11-30",
+ "player": "Manuel Neuer",
+ "club_key": "BAY",
+ "angle": "Bayern's own fans held up 'KOAN NEUER' ('No Neuer') signs against the Schalke boy in 2011. Bayern signed him anyway; 13 Bundesliga titles and two Champions Leagues later, the keeper they didn't want says he expects to retire this summer.",
+ "why_now": "In the news: on 29 November 2026 Neuer (40) said he expects to retire at the end of the season (quoted by Sky Sports Germany; BBC Sport and Reuters, 29 Nov 2026). Reddit digest unavailable today (Reddit RSS 404; newest data/trends file 2026-11-17, stale), so picked via the News route (BBC Sport football index + Firecrawl search, last 7 days). Last Scout File was Real Madrid (Bellingham), so Bayern is allowed; Kane (BAY) was three files ago and Neuer has not had a file.",
+ "open_loop": "A whole section of Bayern fans holding up signs saying 'No Neuer' about the man who became their keeper for 15 years. How did the player they protested end up with 13 titles at their club?",
+ "hook_suggestion": "Bayern's own fans held up signs: 'No Neuer.'",
+ "hook_alternatives": [
+  "They protested his signing. He won 13 titles.",
+  "'Koan Neuer.' No Neuer. Bayern signed him anyway."
+ ],
+ "beats": [
+  {
+   "slot": "cold_open",
+   "fact": "Before he joined, Bayern Munich fans protested against signing Manuel Neuer at the Allianz Arena, a whole section holding up signs reading 'KOAN NEUER' ('No Neuer'), because of his Schalke ties.",
+   "year": "2011",
+   "numbers": {"sign_text": "KOAN NEUER", "translation": "No Neuer"},
+   "quote": null,
+   "sources": [
+    {"outlet": "The Guardian (Marcus Christenson, 3 May 2011)", "url": "https://www.theguardian.com/football/2011/may/03/manuel-neuer-schalke-manchester-united", "cached": "data/research/scrape_81a5f1a26b75.json"},
+    {"outlet": "ESPN (Mark Lovell, 2 Feb 2017)", "url": "https://www.espn.com/soccer/story/_/id/37466745/schalke-reeling-manuel-neuer-goes-zero-hero-bayern", "cached": "data/research/scrape_a6cbbdbfe94a.json"}
+   ],
+   "note": "Guardian: 'a whole section holding up signs that said \"Koan Neuer\" – No Neuer – because of his ties with Schalke'. ESPN: '\"KOAN NEUER\" -- \"No Neuer\" posters'. Crowd size (6,000) is ESPN only: not used."
+  },
+  {
+   "slot": "setup",
+   "fact": "Voice (max 12 words): 'He was Schalke's own keeper, from their academy. Bayern signed him anyway.' Neuer joined Schalke, his hometown club, as a five-year-old and played there until 2011, when he joined Bayern.",
+   "year": "2011",
+   "numbers": {"joined_bayern": 2011, "from": "Schalke"},
+   "quote": null,
+   "sources": [
+    {"outlet": "The Guardian", "url": "https://www.theguardian.com/football/2011/may/03/manuel-neuer-schalke-manchester-united", "cached": "data/research/scrape_81a5f1a26b75.json"},
+    {"outlet": "ESPN", "url": "https://www.espn.com/soccer/story/_/id/37466745/schalke-reeling-manuel-neuer-goes-zero-hero-bayern", "cached": "data/research/scrape_a6cbbdbfe94a.json"},
+    {"outlet": "BBC Sport (joined from Schalke in 2011)", "url": "https://www.bbc.co.uk/sport/football/articles/cqrkglmzxzx2o", "cached": "data/research/scrape_76f1be61276a.json"},
+    {"outlet": "Reuters (at Bayern since 2011)", "url": "https://www.reuters.com/sports/soccer/bayern-keeper-neuer-expects-retire-end-season-2026-11-29/", "cached": "data/research/scrape_63ab8036b3c4.json"}
+   ],
+   "note": "'Joined as a five-year-old' is Guardian; ESPN says he 'spent 20 years learning his trade with his hometown club' (consistent). Safe on card: 'SCHALKE BOY → BAYERN, 2011'. No transfer fee: the Guardian's '€20m' was a pre-move estimate, not the confirmed fee."
+  },
+  {
+   "slot": "conflict",
+   "fact": "Why fans objected: Neuer was openly a Schalke fan. To the Schalke supporters he had said he was 'a Schalker too ... still one of you'; ESPN says this 'pledge of allegiance' was 'a red rag to many Bayern fans', and Bayern fans booed him in his Schalke days.",
+   "year": "2011",
+   "numbers": {},
+   "quote": "I'm a German citizen but you could say I'm a Schalker too. I'm still one of you -- even though I now stand in front of you as your goalkeeper and not alongside you on the terraces.",
+   "sources": [
+    {"outlet": "ESPN", "url": "https://www.espn.com/soccer/story/_/id/37466745/schalke-reeling-manuel-neuer-goes-zero-hero-bayern", "cached": "data/research/scrape_a6cbbdbfe94a.json"},
+    {"outlet": "The Guardian (protest 'because of his ties with Schalke')", "url": "https://www.theguardian.com/football/2011/may/03/manuel-neuer-schalke-manchester-united", "cached": "data/research/scrape_81a5f1a26b75.json"}
+   ],
+   "note": "The reason (Schalke ties) is in both. The quote is verbatim from ESPN only, and ESPN gives no date/place for it: use it only as a card attributed 'Neuer to Schalke fans, via ESPN', or leave it out and keep the voice to 'He was a Schalke fan. Bayern's ultras never forgot.' Booing is ESPN only: say 'protested', not 'booed', if the writer wants zero single-source facts."
+  },
+  {
+   "slot": "twist",
+   "fact": "The keeper they didn't want stayed 15 seasons: since 2011 Bayern have won 13 Bundesliga titles and two Champions League trophies with him. He also won the 2014 World Cup with Germany and the Golden Glove as the tournament's best goalkeeper.",
+   "year": "2011-2026",
+   "numbers": {"bundesliga_titles": 13, "champions_league_titles": 2, "world_cup": 2014, "golden_glove": 2014, "germany_caps": 128},
+   "quote": null,
+   "sources": [
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/articles/cqrkglmzxzx2o", "cached": "data/research/scrape_76f1be61276a.json"},
+    {"outlet": "Reuters", "url": "https://www.reuters.com/sports/soccer/bayern-keeper-neuer-expects-retire-end-season-2026-11-29/", "cached": "data/research/scrape_63ab8036b3c4.json"}
+   ],
+   "note": "BBC phrases it 'During his time, they have won 13 Bundesliga titles and two Champions League trophies'; Reuters 'winning 13 Bundesliga titles and two Champions League trophies'. Both give 128 Germany caps."
+  },
+  {
+   "slot": "now",
+   "fact": "Now 40, with a contract to June 2027, Neuer said on 29 November 2026 he expects to retire at the end of this season.",
+   "year": "2026",
+   "numbers": {"age": 40, "contract_until": "June 2027", "date_said": "29 November 2026"},
+   "quote": "I assume that things won't continue for me in the summer. I'm trying to enjoy the remaining time now.",
+   "sources": [
+    {"outlet": "BBC Sport (Ffion Wynne, 29 Nov 2026)", "url": "https://www.bbc.co.uk/sport/football/articles/cqrkglmzxzx2o", "cached": "data/research/scrape_76f1be61276a.json"},
+    {"outlet": "Reuters (29 Nov 2026)", "url": "https://www.reuters.com/sports/soccer/bayern-keeper-neuer-expects-retire-end-season-2026-11-29/", "cached": "data/research/scrape_63ab8036b3c4.json"}
+   ],
+   "note": "Say 'expects to retire', not 'has retired' or 'confirmed retirement'. Reuters: said at a fan forum on Sunday, per German media; both quote Sky Sports Germany identically. Do not mention his current injury in the voice (health line)."
+  }
+ ],
+ "quotes": [
+  {"text": "I assume that things won't continue for me in the summer. I'm trying to enjoy the remaining time now.", "who": "Manuel Neuer", "when": "29 November 2026", "where": "to Sky Sports Germany (Reuters: at a fan forum), reported by BBC Sport and Reuters", "source_url": "https://www.bbc.co.uk/sport/football/articles/cqrkglmzxzx2o"},
+  {"text": "I'm a German citizen but you could say I'm a Schalker too. I'm still one of you -- even though I now stand in front of you as your goalkeeper and not alongside you on the terraces.", "who": "Manuel Neuer, to Schalke supporters", "when": "during his Schalke years (date not given)", "where": "as quoted by ESPN, 2 Feb 2017", "source_url": "https://www.espn.com/soccer/story/_/id/37466745/schalke-reeling-manuel-neuer-goes-zero-hero-bayern"}
+ ],
+ "outro_question": "The fans said 'No Neuer'. Fifteen years on: is he Bayern's greatest ever keeper? Follow for the next Scout File.",
+ "rejected": [
+  {"claim": "Around 6,000 fans took part in the 'Koan Neuer' protest", "reason": "one source only (ESPN)"},
+  {"claim": "Karl-Heinz Rummenigge condemned the fans' 'shameful behaviour'", "reason": "one source only (ESPN)"},
+  {"claim": "Neuer nearly quit football at 13 after being left out for being too small", "reason": "one source only (Guardian 2011)"},
+  {"claim": "Transfer fee of around €20m", "reason": "pre-transfer estimate in the Guardian, not a confirmed fee"},
+  {"claim": "Bayern preparing Jonas Urbig as next first-choice keeper", "reason": "'German media reported' — unconfirmed report / rumour"},
+  {"claim": "Current partial foot tendon tear and scrutiny of his form", "reason": "health: keep out of the story (BBC + Reuters report it, but not needed and close to the red line)"},
+  {"claim": "2011 South American media claim about his private life (Guardian article)", "reason": "red line: private life"},
+  {"claim": "Tabloid nickname 'butterfinger Neuer'", "reason": "one source; mocking framing"},
+  {"claim": "International retirement/return and fifth World Cup", "reason": "true (BBC + Reuters) but off the story; optional extra only"}
+ ],
+ "credits_used": 8
+}
