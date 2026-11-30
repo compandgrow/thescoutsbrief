@@ -34,7 +34,7 @@
     "year": "2011 · SCHALKE → BAYERN",
     "text": "SCHALKE BOY\nTO *BAYERN*.",
     "size": 110,
-    "sub": "At Schalke since he was five",
+    "sub": "Came through Schalke's youth teams",
     "source": "The Guardian, ESPN, BBC Sport"
    },
    "slam": [
@@ -42,15 +42,15 @@
    ]
   },
   {
-   "say": "The problem? He was a Schalke fan, and said so. Bayern's hardcore fans weren't having it.",
-   "caption": "The problem? He was a Schalke fan, and said so. Bayern's hardcore fans weren't having it.",
+   "say": "The problem? His Schalke ties. Bayern's own fans weren't having it.",
+   "caption": "The problem? His Schalke ties. Bayern's own fans weren't having it.",
    "emotion": "angry",
    "card": {
     "type": "quote",
     "kicker": "CHAPTER 2 · EXHIBIT A",
     "text": "\"…YOU COULD SAY I'M\nA *SCHALKER* TOO.\"",
-    "who": "Manuel Neuer to Schalke fans, via ESPN",
-    "source": "ESPN, The Guardian"
+    "who": "Manuel Neuer to Schalke fans, while Schalke's keeper (via ESPN, 2017)",
+    "source": "ESPN"
    }
   },
   {
@@ -69,8 +69,8 @@
    }
   },
   {
-   "say": "Now he's forty, and this weekend he said he expects to retire this summer.",
-   "caption": "Now he's 40, and this weekend he said he expects to retire this summer.",
+   "say": "Now he's forty, and he says he expects to retire at the end of the season.",
+   "caption": "Now he's 40, and he says he expects to retire at the end of the season.",
    "emotion": "disappointed",
    "card": {
     "type": "stat",
