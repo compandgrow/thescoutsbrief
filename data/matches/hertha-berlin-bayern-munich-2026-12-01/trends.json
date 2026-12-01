@@ -1,0 +1,123 @@
+{
+ "match": "BAY 6-1 BSC (DFB-Pokal round of 16)",
+ "generated_at": "2026-12-01T23:58:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "BSC",
+   "type": "storyline",
+   "claim": "Hertha came to Munich as runaway 2. Bundesliga leaders, unbeaten in domestic competition, with 12 wins and 1 draw from 13 league games and 9 goals conceded; Bayern inflicted their first defeat of the season and scored 6",
+   "numbers": {
+    "league_played": 13,
+    "league_won": 12,
+    "league_drawn": 1,
+    "league_conceded": 9,
+    "conceded_tonight": 6
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "Official club source: fcbayern.com live ticker ('runaway leaders in the second tier. Stefan Leitl's men have won 12 and drawn one of their 13 league matches this season, conceding just nine goals'; FT: 'inflicting a first defeat of the season on Bundesliga 2 leaders Hertha'; 'the only two teams in German professional football who are still unbeaten in domestic competition'), cached data/research/scrape_85fcc57850bc.json",
+     "url": "https://fcbayern.com/en/matches/profis/dfb-pokal/2026-2027/fc-bayern-muenchen-hertha-bsc-01-12-2026/liveticker"
+    },
+    {
+     "what": "Computed from ESPN Hertha results 2026-27 (data/research/scrape_71435839423a.json, data/form/129.json): 13 league games 12 W 1 D (0-0 at Holstein Kiel), goals against 9; no defeat in any competition before 1 Dec (cup win at Saarbrücken was on penalties after 1-1); page header '1st in German 2. Bundesliga'",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/129"
+    }
+   ],
+   "hook_angle": "Hertha: nine conceded in thirteen league games. Bayern scored six.",
+   "use_for": "hook",
+   "fresh_until": "2026-12-04"
+  },
+  {
+   "id": "t2",
+   "team": "BAY",
+   "type": "milestone",
+   "claim": "Aleksandar Pavlović scored the first hat-trick of his career (22', 82', 90'+1'), his first three goals in the DFB-Pokal",
+   "numbers": {
+    "goals": 3,
+    "shots": 5,
+    "on_target": 5
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "Official club source: fcbayern.com live ticker ('Pavlović netting the first hat-trick of his career'; 'who's netted his first three goals in the DFB Cup tonight'), cached data/research/scrape_85fcc57850bc.json",
+     "url": "https://fcbayern.com/en/matches/profis/dfb-pokal/2026-2027/fc-bayern-muenchen-hertha-bsc-01-12-2026/liveticker"
+    },
+    {
+     "what": "BBC Sport report ('Aleksandar Pavlovic netted a hat-trick') and ESPN/PA report ('Aleksandr Pavlovic fired a hat-trick'); shots/on target from ESPN player stats (insights.json best_player)",
+     "url": "https://www.bbc.com/sport/football/live/ckpqrv52v8xyt"
+    }
+   ],
+   "hook_angle": "Five shots, five on target, first career hat-trick: Pavlović.",
+   "use_for": "context",
+   "fresh_until": "2026-12-04"
+  },
+  {
+   "id": "t3",
+   "team": "BAY",
+   "type": "form",
+   "claim": "The win ended Bayern's three-game winless run in all competitions (D 1-1 Cologne, L 1-2 Lille, D 0-0 Hamburg); 3-0 up after 22 minutes was Bayern's earliest three-goal lead in the cup this millennium (club source)",
+   "numbers": {
+    "winless_run_ended": 3,
+    "three_goal_lead_minute": 22
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "Computed from ESPN results via data/form/132.json (newest first W, D, L, D; the 2026-11-07 to 2026-11-20 gap is before the run)",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/132"
+    },
+    {
+     "what": "ESPN/PA report 'ended a three-game winless run' (data/research/scrape_be87bdf7f0fe.json); fcbayern.com 'end their run of three competitive games without a win' and 30' 'At 22 minutes, this is Bayern's earliest three-goal lead in the cup in this millennium'",
+     "url": "https://www.espn.co.uk/football/report/_/gameId/401932935"
+    }
+   ],
+   "hook_angle": "Three without a win, then three goals in twenty-two minutes.",
+   "use_for": "context",
+   "fresh_until": "2026-12-03"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": [],
+  "status": "Reddit unreachable (RSS mode, no API keys): `engine/reddit.py match \"Bayern Munich\" \"Hertha Berlin\"` and `match \"Bayern\" \"Hertha\"` -> 'Reddit RSS error 404 on /r/soccer/search'; `engine/reddit.py club BAY` -> 'Reddit RSS error 404 on /r/fcbayern/hot/'. Hertha is not a watched club, so no club step for it."
+ },
+ "rejected": [
+  {
+   "claim": "Pavlović 'scored more goals against Hertha Berlin than he had managed all season'",
+   "reason": "BBC photo caption only; no season tally in any cached source to check it"
+  },
+  {
+   "claim": "Bayern have won 21 of their last 22 DFB-Pokal games against 2. Bundesliga clubs / last 15 home ties v second-tier sides / unbeaten in 28 home meetings with Hertha since 1977",
+   "reason": "pre-match stats from one (official) source; true, but they belong to the preview, not tonight's story; kept out to keep the reel to one story"
+  },
+  {
+   "claim": "Urbig's head injury (off 60' after Nilsson caught him) and Upamecano's knock (off 85')",
+   "reason": "injury: context only, red line for jokes"
+  },
+  {
+   "claim": "Kimmich about to serve a three-match ban (hair pull at Hamburg)",
+   "reason": "one outlet in cache (ESPN/PA); off this match's football"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Were the 2. Bundesliga's unbeaten leaders exposed, or did Bayern just finish everything?",
+  "data_answer": "Hertha had conceded 9 in 13 league games and let in 6 here, yet their keeper Gersbeck made 14 saves: Bayern put 20 of 33 shots on target. Pavlović alone: 5 shots, 5 on target, 3 goals.",
+  "evidence": [
+   "trends.json t1",
+   "insights.json surprise_stat (Gersbeck 14 saves)",
+   "insights.json team_story shots on target 20 v 5",
+   "insights.json best_player"
+  ],
+  "fan_heat": "unknown: Reddit unreachable (404)",
+  "hook_angle": "Hertha: nine conceded in thirteen league games. Bayern scored six.",
+  "why": "No fan_buzz available. t1 is the official-sourced storyline (unbeaten leaders' first defeat) that the match data sharpens: 6 conceded in one night against 9 in 13 league games, and the keeper still made 14 saves, which keeps the question open after the hook."
+ },
+ "credits_used": 3,
+ "notes": "Credits: 1 search (2 credits) + 1 Firecrawl scrape of fcbayern.com (1 credit; local fetch blocked by the proxy, 403). Form files were free (ESPN). Source conflicts to avoid on screen: fcbayern.com credits the 67' goal to Bischof (deflected off Upamecano) while ESPN and BBC credit Upamecano: don't name the 67' scorer. fcbayern.com says Kimmich's 12' corner 'may go down as an own goal' (ESPN/BBC credit Kimmich): fine to say 'straight from a corner' without stressing the scorer. Sub minutes 60' (ESPN/BBC) v 61' (fcbayern): say 'on the hour'. Codjo-Evora yellow 7' (fcbayern) v 8' (BBC/ESPN): don't use. fcbayern.com: 'Bayern have fired the last 10 shots in the match. Hertha haven't had an attempt since the 51st minute' (74', single official source, usable as a second-half number). Banter fact (official, not a trend, copied to insights.json banter_material): Hertha's stadium hosts the final; they have never won the cup, runners-up three times."
+}

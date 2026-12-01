@@ -1,8 +1,18 @@
 {
  "team_id": "132",
  "source": "https://www.espn.co.uk/football/team/results/_/id/132",
- "fetched_at": "2026-11-29T17:48:43Z",
+ "fetched_at": "2026-12-01T23:49:37Z",
  "last": [
+  {
+   "date": "2026-12-01",
+   "opponent": "Hertha Berlin",
+   "venue": "H",
+   "score": "6-1",
+   "result": "W",
+   "pens": false,
+   "competition": "German Cup",
+   "game_id": "401932935"
+  },
   {
    "date": "2026-11-28",
    "opponent": "Hamburg SV",
@@ -52,21 +62,11 @@
    "pens": false,
    "competition": "UEFA Champions League",
    "game_id": "401915386"
-  },
-  {
-   "date": "2026-10-31",
-   "opponent": "Borussia Dortmund",
-   "venue": "H",
-   "score": "2-2",
-   "result": "D",
-   "pens": false,
-   "competition": "German Bundesliga",
-   "game_id": "401884754"
   }
  ],
- "run_newest_first": "DLDWWD",
- "wins": 2,
- "draws": 3,
+ "run_newest_first": "WDLDWW",
+ "wins": 3,
+ "draws": 2,
  "losses": 1,
  "gaps": [
   "2026-11-07 to 2026-11-20"

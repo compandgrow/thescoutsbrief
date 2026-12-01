@@ -1,0 +1,149 @@
+{
+ "id": "hertha-berlin-bayern-munich-2026-12-01",
+ "format_version": 6,
+ "trend_used": "t1, t2",
+ "experiment": "format v6 (revert of v5): (a) beat 1 = second surprise that keeps the hook open (keeper made 14 saves, so the defence wasn't just bad: Bayern were relentless); (b) 7-word two-name question 'Pavlović or Olise: who broke them?' as the first words of beat 2 with one number per name; (c) about 30 s; t1 (unbeaten leaders, 9 conceded in 13) in the hook with both clubs named",
+ "angle_source": "talking_point",
+ "fan_question": "Pavlović or Olise: who broke Hertha?",
+ "match": {
+  "pill": "BAY 6–1 BSC · DFB-POKAL",
+  "league": "DFB-Pokal"
+ },
+ "beats": [
+  {
+   "say": "Hertha conceded nine in thirteen league games. Bayern scored six.",
+   "emotion": "smug",
+   "hit": true,
+   "card": {
+    "type": "hook",
+    "kicker": "BAYERN 6–1 HERTHA · 2. BUNDESLIGA LEADERS",
+    "text": "HERTHA: *9* CONCEDED\nIN 13 LEAGUE GAMES\nBAYERN: *6*",
+    "size": 104,
+    "source": "fcbayern.com · ESPN results"
+   },
+   "pause_after": 0.12
+  },
+  {
+   "say": "Spare a thought for their keeper. Fourteen saves, twenty on target faced. Still six.",
+   "emotion": "shocked",
+   "emote": [
+    [
+     3.2,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "stat",
+    "kicker": "GERSBECK · HERTHA GOALKEEPER",
+    "value": "14",
+    "unit": "SAVES",
+    "label": "faced *20* on target · conceded *6*",
+    "source": "ESPN player stats · BBC Sport"
+   },
+   "pause_after": 0.15
+  },
+  {
+   "say": "Pavlović or Olise: who broke them? Pavlović, a hat-trick. Olise, a goal and an assist on his return.",
+   "emotion": "excited",
+   "emote": [
+    [
+     2.2,
+     "neutral"
+    ]
+   ],
+   "card": {
+    "type": "compare",
+    "kicker": "WHO BROKE HERTHA?",
+    "teams": [
+     "PAVLOVIĆ",
+     "OLISE"
+    ],
+    "rows": [
+     {
+      "label": "GOALS",
+      "a": 3,
+      "b": 1
+     },
+     {
+      "label": "ASSISTS",
+      "a": 0,
+      "b": 1
+     },
+     {
+      "label": "SHOTS ON TARGET",
+      "a": 5,
+      "b": 5
+     }
+    ],
+    "source": "ESPN player stats"
+   }
+  },
+  {
+   "say": "Scout's pick: Pavlović. Five shots, all five on target. First hat-trick of his career, from defensive midfield.",
+   "emotion": "excited",
+   "emote": [
+    [
+     3.0,
+     "happy"
+    ]
+   ],
+   "hit": true,
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "BEST ON THE PITCH · SCOUT'S PICK",
+    "name": "Aleksandar Pavlović",
+    "team": "Bayern Munich",
+    "stats": [
+     [
+      "goals",
+      "3"
+     ],
+     [
+      "shots on target",
+      "5/5"
+     ],
+     [
+      "passes",
+      "66/69"
+     ],
+     [
+      "career hat-tricks",
+      "1st"
+     ]
+    ],
+    "source": "ESPN player stats · fcbayern.com"
+   }
+  },
+  {
+   "say": "Ha! And the final's in Hertha's own stadium. Runners-up three times, never won it. Not this year either.",
+   "emotion": "laughing",
+   "emote": [
+    [
+     1.2,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "banter",
+    "kicker": "BANTER ALERT",
+    "text": "FINAL IN *THEIR*\nSTADIUM",
+    "stamp": "HIT FOR SIX",
+    "sub": "Hertha in the cup: runners-up 3 times, never won it",
+    "source": "fcbayern.com"
+   },
+   "pause_after": 0.2
+  },
+  {
+   "say": "Pavlović or Olise? Tell me below.",
+   "emotion": "happy",
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "PAVLOVIĆ OR\n*OLISE*?",
+    "size": 100,
+    "source": "ESPN · BBC Sport · fcbayern.com"
+   }
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "match": {
+  "home": "Bayern Munich",
+  "away": "Hertha Berlin",
+  "home_short": "BAY",
+  "away_short": "BSC",
+  "score": "6-1",
+  "competition": "German Cup (DFB-Pokal), round of 16",
+  "date": "2026-12-01",
+  "venue": "Allianz Arena"
+ },
+ "data_mode": "web (ESPN match page, ESPN team stats, ESPN player stats, ESPN key events, ESPN/PA report, BBC Sport live page with Opta stats + lineups + report); no shot map, no xG, no player ratings: best/worst are Scout's pick. NB ESPN labels Bayern 'MUN'.",
+ "headline": "Bayern put 20 of 33 shots on target and Hertha keeper Gersbeck saved 14 of them and still conceded six; Pavlovic scored a hat-trick with five shots, all on target, as Bayern ended a three-game winless run.",
+ "team_story": [
+  {
+   "label": "Shots on target",
+   "home": 20,
+   "away": 5,
+   "why_it_matters": "Bayern hit the target 20 times (61% of their shots, ESPN); Hertha 5. Four times as many on target is the scoreline in one number.",
+   "source": "https://www.bbc.com/sport/football/live/ckpqrv52v8xyt Match Stats 'Shots on target Bayern Munich 20 Hertha BSC 5' (data/research/scrape_2f92c4564203.json); https://www.espn.co.uk/football/team-stats/_/gameId/401932935 'Shots on Goal 20 (61%) / 5 (42%)' (data/research/scrape_e584b85c4f89.json)"
+  },
+  {
+   "label": "Shots",
+   "home": 33,
+   "away": 12,
+   "why_it_matters": "33 shots in 90 minutes; with 6 goals that is 18.2% conversion (derived.json BAY_conversion_pct).",
+   "source": "BBC Match Stats 'Shots Bayern Munich 33 Hertha BSC 12' (scrape_2f92c4564203.json); ESPN Team Stats 'Shots 33 / 12' (scrape_e584b85c4f89.json); data/matches/hertha-berlin-bayern-munich-2026-12-01/derived.json BAY_conversion_pct"
+  },
+  {
+   "label": "Touches in the opposition box",
+   "home": 43,
+   "away": 22,
+   "why_it_matters": "Bayern lived in Hertha's box: almost double the touches there, and 142 successful final-third passes to Hertha's 57.",
+   "source": "BBC Match Stats 'Total touches inside the opposition box Bayern Munich 43 Hertha BSC 22', 'Successful final third passes Bayern Munich 142 Hertha BSC 57' (scrape_2f92c4564203.json)"
+  },
+  {
+   "label": "Goalkeeper saves",
+   "home": 4,
+   "away": 14,
+   "why_it_matters": "Gersbeck faced 20 shots on target, saved 14 and still let in 6. It could have been far worse for Hertha.",
+   "source": "BBC Match Stats 'Goalkeeper saves Bayern Munich 4 Hertha BSC 14' (scrape_2f92c4564203.json); ESPN player stats 'M. Gersbeck GA 6 SV 14 SOGA 20' (https://www.espn.co.uk/football/player-stats/_/gameId/401932935, data/research/scrape_2e02c448a482.json)"
+  }
+ ],
+ "tactical_change": {
+  "team": "Hertha Berlin",
+  "minute": 46,
+  "before": "4-2-3-1 with Grønning up front and Thorsteinsson in the attacking three",
+  "after": "4-2-3-1 (no shape change stated): Nilsson for Grønning and Alfa-Ruprecht for Thorsteinsson at half-time",
+  "trigger": "score state: 3-1 down at half-time",
+  "effect": "The second-half shift. Hertha's half-time double change did not change the score line in their favour: 1 goal in the first half, 0 in the second; Bayern scored 3 in each half. The two forwards taken off had 0 shots between them; the two who came on had 1 shot between them. No half-split shot or possession data exists on this path, so only goals can be compared by half.",
+  "evidence": [
+   {
+    "label": "Hertha goals",
+    "before": 1,
+    "after": 0,
+    "source": "ESPN key events (Sessa 45'); data/matches/hertha-berlin-bayern-munich-2026-12-01/derived.json goals_by_half"
+   },
+   {
+    "label": "Bayern goals",
+    "before": 3,
+    "after": 3,
+    "source": "ESPN header 'Olise 2', Kimmich 12', Pavlovic 22', 82', 90'+1', Upamecano 67''; derived.json goals_by_half"
+   },
+   {
+    "label": "Shots by the replaced forward pair (Grønning + Thorsteinsson) vs the subs (Nilsson + Alfa-Ruprecht)",
+    "before": 0,
+    "after": 1,
+    "source": "ESPN player stats (scrape_2e02c448a482.json): Gronning SHOT 0, Thorsteinsson SHOT 0, Nilsson SHOT 0, Alfa-Ruprecht SHOT 1"
+   }
+  ],
+  "confidence": "low (both teams kept 4-2-3-1; only goals and per-player totals are available, no half-by-half team stats)"
+ },
+ "best_player": {
+  "name": "Aleksandar Pavlović",
+  "team": "Bayern Munich",
+  "rating": null,
+  "stats": [
+   [
+    "goals",
+    "3"
+   ],
+   [
+    "shots",
+    "5"
+   ],
+   [
+    "on target",
+    "5"
+   ],
+   [
+    "passes completed",
+    "66 of 69"
+   ]
+  ],
+  "why": "Scout's pick: hat-trick from the defensive-midfield slot (BBC lineup: 'Defensive Midfielder'), with every one of his five shots on target, and 66 of 69 passes completed (95.7%). Goals at 22', 82' and 90'+1'.",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401932935 'A. Pavlovic G 3 SOG 5 SHOT 5 AC.PASS 66 PASS 69' (data/research/scrape_2e02c448a482.json); ESPN header goal minutes (scrape_ec1529c5bea4.json); BBC lineup (scrape_2f92c4564203.json); derived.json pavlovic.pass_pct"
+ },
+ "worst_player": {
+  "name": "Mads Pedersen",
+  "team": "Hertha Berlin",
+  "rating": null,
+  "stats": [
+   [
+    "fouls",
+    "5"
+   ],
+   [
+    "passes completed",
+    "12 of 18"
+   ],
+   [
+    "minutes",
+    "72"
+   ]
+  ],
+  "why": "Scout's pick (transparent score, no ratings on this path): the most fouls on the pitch (5 of Hertha's 11) and the lowest pass completion of anyone with 10+ passes (12 of 18, 66.7%), in 72 minutes before being replaced by Eitschberger. A rough night, not a disaster: anger not justified.",
+  "anger_worthy": false,
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401932935 'M. Pedersen AC.PASS 12 PASS 18 FC 5' (scrape_2e02c448a482.json); BBC Match Stats 'Fouls committed Hertha BSC 11'; BBC lineup 'M. Pedersen J. Eitschberger 72''; derived.json most_fouls, worst_pass_pct_10plus"
+ },
+ "surprise_stat": {
+  "value": "14",
+  "label": "saves by Hertha keeper Marius Gersbeck, who still conceded six",
+  "context": "Bayern had 20 shots on target. Bayern's own keepers made 4 saves between them.",
+  "source": "ESPN Match Leaders 'M. Gersbeck 14 saves, 20 SOGA, 6 GA' (scrape_ec1529c5bea4.json); ESPN player stats (scrape_2e02c448a482.json); BBC Match Stats 'Goalkeeper saves 4 / 14'"
+ },
+ "extra_facts": [
+  {
+   "fact": "Bayern led 3-0 after 22 minutes (Olise 2', Kimmich 12', Pavlovic 22').",
+   "source": "ESPN header / key events (scrape_ec1529c5bea4.json, scrape_5fbf8eb63147.json); ESPN/PA report 'put Bayern in control after 22 minutes' (scrape_be87bdf7f0fe.json)"
+  },
+  {
+   "fact": "The win ended a three-game winless run (draws with Cologne and Hamburg either side of a Champions League defeat to Lille).",
+   "source": "https://www.espn.co.uk/football/report/_/gameId/401932935 (scrape_be87bdf7f0fe.json); ESPN team stats last-5 (scrape_f6645ee9427d.json)"
+  },
+  {
+   "fact": "Kimmich scored direct from a corner (12') and set up Pavlovic (22'); ESPN/PA: he is about to start a three-match ban.",
+   "source": "https://www.espn.co.uk/football/report/_/gameId/401932935"
+  },
+  {
+   "fact": "Hertha's goal: Upamecano lost possession near his own area, Grønning fed Sessa (45'). Upamecano then scored Bayern's fourth (67') by deflecting Bischof's shot.",
+   "source": "https://www.espn.co.uk/football/report/_/gameId/401932935; ESPN player stats Gronning A 1, Bischof A 1"
+  },
+  {
+   "fact": "Sessa scored with his only shot (1 shot, 1 on target, 1 goal) and completed 33 of 33 passes.",
+   "source": "ESPN player stats 'K. Sessa G 1 SOG 1 SHOT 1 AC.PASS 33 PASS 33' (scrape_2e02c448a482.json)"
+  },
+  {
+   "fact": "Olise scored two minutes into his return from injury and had 6 shots (5 on target), 1 goal, 1 assist (Pavlovic 82').",
+   "source": "ESPN/PA report; ESPN Match Leaders 'M. Olise 6 shots, 5 SOG, 1 G'; ESPN player stats A 1; BBC live text 'Assisted by Michael Olise following a fast break'"
+  },
+  {
+   "fact": "Possession 58.3% v 41.7%; passes 599 v 421; pass accuracy 90.2% v 83.8%; aerial duels won 10 v 2; one-on-one attempts 3 v 0; fouls 5 v 11.",
+   "source": "BBC Match Stats (scrape_2f92c4564203.json)"
+  },
+  {
+   "fact": "Bayern are the holders and won the DFB-Pokal 'for a record 21st time last season'; quarter-finals in February.",
+   "source": "https://www.bbc.com/sport/football/live/ckpqrv52v8xyt report (scrape_2f92c4564203.json)"
+  },
+  {
+   "fact": "DFB-Pokal 2026-27 so far: Bayern 16 goals scored, 3 conceded; Hertha 4 scored, 7 conceded.",
+   "source": "BBC Head to Head 'Season so far, German DFB Pokal' (scrape_2f92c4564203.json)"
+  },
+  {
+   "fact": "Hertha arrived having won their last five (four in 2. Bundesliga incl. 4-0 v Karlsruher SC, plus the previous cup round v Jeddeloh).",
+   "source": "BBC Form guide, all competitions (scrape_2f92c4564203.json)"
+  }
+ ],
+ "result_context": {
+  "winner": "Bayern Munich",
+  "loser": "Hertha Berlin",
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [
+  {
+   "fact": "Hertha, unbeaten 2. Bundesliga leaders, had conceded 9 goals in 13 league games (12 W 1 D) before conceding 6 here: their first defeat of the season.",
+   "source": "trends.json t1 (fcbayern.com live ticker; ESPN Hertha results data/research/scrape_71435839423a.json)"
+  },
+  {
+   "fact": "Hertha came in on five straight wins (BBC form guide) and left having conceded six, their goalkeeper making 14 saves.",
+   "source": "BBC Form guide + Match Stats (scrape_2f92c4564203.json); ESPN player stats Gersbeck"
+  },
+  {
+   "fact": "Hertha's starting front two of Grønning and Thorsteinsson: 0 shots between them before both were hooked at half-time.",
+   "source": "ESPN player stats (scrape_2e02c448a482.json); BBC lineup subs 46'"
+  },
+  {
+   "fact": "Bayern 3 up after 22 minutes; aerial duels won 10 v 2.",
+   "source": "ESPN header goal minutes; BBC Match Stats 'Aerial duels won 10 / 2'"
+  },
+  {
+   "fact": "Hertha's only goal came from a Bayern error (Upamecano lost possession), not from build-up.",
+   "source": "https://www.espn.co.uk/football/report/_/gameId/401932935"
+  },
+  {
+   "fact": "Hertha's stadium hosts the DFB-Pokal final; Hertha have never won the cup and have been runners-up three times.",
+   "source": "https://fcbayern.com/en/matches/profis/dfb-pokal/2026-2027/fc-bayern-muenchen-hertha-bsc-01-12-2026/liveticker pre-match commentary 'Hertha, whose stadium hosts the final, have never won the DFB Cup, although they've been runners-up three times.' (data/research/scrape_85fcc57850bc.json)"
+  }
+ ],
+ "caveats": [
+  "No shot map and no xG on this path (ESPN: 'Data is currently unavailable'); no half-split team stats. Tactical change confidence low.",
+  "No player ratings: best/worst are Scout's pick from ESPN player stats (all player totals sum exactly to the team stats: shots 33/12, on target 20/5, passes 599/421; derived.json check_vs_team_stats).",
+  "queue.json banter flags are false (Hertha is not a watched rival). Jabs at Hertha are allowed only as tone (config/teams.json banter.tone.applies_to: opponents of favourites), number-backed.",
+  "Urbig went off at 60' after a blow to the head (BBC) and Upamecano was replaced 85' 'because of an injury' (BBC live text): context only, never mocked.",
+  "BBC photo caption says Pavlovic 'scored more goals against Hertha Berlin than he had managed all season'; single source and a caption, so not used as a number.",
+  "ESPN/PA report calls the day 'Wednesday'; the match was Tuesday 1 December (BBC fixtures). Don't use the weekday.",
+  "ESPN header lists Hertha's sub minutes as 45', BBC lineup 46': say 'at half-time'."
+ ]
+}

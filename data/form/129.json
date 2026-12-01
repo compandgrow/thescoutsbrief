@@ -1,0 +1,75 @@
+{
+ "team_id": "129",
+ "source": "https://www.espn.co.uk/football/team/results/_/id/129",
+ "fetched_at": "2026-12-01T23:53:34Z",
+ "last": [
+  {
+   "date": "2026-12-01",
+   "opponent": "Bayern Munich",
+   "venue": "A",
+   "score": "1-6",
+   "result": "L",
+   "pens": false,
+   "competition": "German Cup",
+   "game_id": "401932935"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": "Karlsruher SC",
+   "venue": "H",
+   "score": "4-0",
+   "result": "W",
+   "pens": false,
+   "competition": "German 2. Bundesliga",
+   "game_id": "401885046"
+  },
+  {
+   "date": "2026-11-22",
+   "opponent": "Energie Cottbus",
+   "venue": "A",
+   "score": "4-0",
+   "result": "W",
+   "pens": false,
+   "competition": "German 2. Bundesliga",
+   "game_id": "401885048"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": "VfL Wolfsburg",
+   "venue": "H",
+   "score": "2-1",
+   "result": "W",
+   "pens": false,
+   "competition": "German 2. Bundesliga",
+   "game_id": "401885064"
+  },
+  {
+   "date": "2026-10-31",
+   "opponent": "Kaiserslautern",
+   "venue": "A",
+   "score": "3-0",
+   "result": "W",
+   "pens": false,
+   "competition": "German 2. Bundesliga",
+   "game_id": "401885070"
+  },
+  {
+   "date": "2026-10-28",
+   "opponent": "SSV Jeddeloh II",
+   "venue": "A",
+   "score": "2-0",
+   "result": "W",
+   "pens": false,
+   "competition": "German Cup",
+   "game_id": "401916919"
+  }
+ ],
+ "run_newest_first": "LWWWWW",
+ "wins": 5,
+ "draws": 0,
+ "losses": 1,
+ "gaps": [
+  "2026-11-07 to 2026-11-22"
+ ],
+ "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
+}
