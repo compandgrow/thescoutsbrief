@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 17,
+  "credits": 20,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -4751,6 +4751,16 @@
     "at": "2026-12-02T17:51:34Z",
     "what": "local scrape https://www.theguardian.com/football/2022/aug/15/neymar-kylian-mbappe-split-psg",
     "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:51:44Z",
+    "what": "search PSG 5-2 Montpellier Neymar penalty Mbappe missed",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-02T17:51:57Z",
+    "what": "scrape https://www.espn.com/soccer/story/_/id/37631068/two-superstars-coexist-amid-simmering-tensions",
+    "credits": 1
    }
   ]
  }
