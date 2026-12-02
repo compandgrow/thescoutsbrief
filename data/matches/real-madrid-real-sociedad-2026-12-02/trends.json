@@ -1,0 +1,63 @@
+{
+ "match": "RSO 0-4 RMA",
+ "generated_at": "2026-12-02T23:58:00Z",
+ "talking_points": [
+  {"id": "t1", "team": "RMA", "type": "storyline",
+   "claim": "Real Madrid were without Jude Bellingham, suspended after his second yellow card for diving against Alavés; Madrid's appeal was rejected. They won 4-0 without him.",
+   "numbers": {"goals": 4, "xg": 1.74},
+   "strength": "medium",
+   "sources": [
+    {"what": "BBC match report: 'The Englishman failed to overturn a suspension after he was sent off for two yellow cards - the latter of which was for diving' (data/research/scrape_72405d3ca0b9.json)", "url": "https://www.bbc.com/sport/football/live/c62klnj3x7v1t"},
+    {"what": "ESPN recap: 'Mourinho, who had to navigate the game without Jude Bellingham after his red card for diving over the weekend' (data/research/scrape_dbae92f40194.json)", "url": "https://www.espn.co.uk/football/report/_/gameId/401882698"},
+    {"what": "BBC, 1 Dec: Mourinho 'Jude Bellingham would never lie to me, his coach'; Madrid had appealed (data/research/scrape_e0595741e820.json)", "url": "https://www.bbc.com/sport/football/articles/cw7v2men5pnyo"}
+   ],
+   "hook_angle": "Bellingham banned for diving. Madrid score four without him anyway.",
+   "use_for": "hook|context",
+   "fresh_until": "2026-12-06"},
+  {"id": "t2", "team": "RSO", "type": "form",
+   "claim": "Real Sociedad have lost four in a row in all competitions (Racing, Crystal Palace, Sevilla, Real Madrid), and conceded 8 in their last two home games.",
+   "numbers": {"losses_in_a_row": 4, "goals_conceded_last_two_home": 8},
+   "strength": "strong",
+   "sources": [
+    {"what": "ESPN results via data/form/89.json (2026-12-02 H L 0-4 Real Madrid; 2026-11-29 H L 2-4 Sevilla; 2026-11-26 A L 1-2 Crystal Palace; 2026-11-22 A L 2-3 Racing Santander; then W 1-0 Rayo 2026-11-08). Gap 2026-11-08 to 2026-11-22 lies before the run, so 'four in a row' is a floor, not spanning the gap.", "url": "https://www.espn.co.uk/football/team/results/_/id/89"},
+    {"what": "BBC form guide (all competitions): Real Sociedad lose v Sevilla, v Crystal Palace, v Racing de Santander (data/research/scrape_72405d3ca0b9.json)", "url": "https://www.bbc.com/sport/football/live/c62klnj3x7v1t"}
+   ],
+   "hook_angle": "Four defeats in a row, and their best chance tonight was 0.06 xG.",
+   "use_for": "banter",
+   "fresh_until": "2026-12-07"},
+  {"id": "t3", "team": "RMA", "type": "form",
+   "claim": "Real Madrid bounced back from Saturday's 2-1 home defeat to Alavés with a win.",
+   "numbers": {"previous_result": "L 1-2 v Alavés (H)"},
+   "strength": "strong",
+   "sources": [
+    {"what": "ESPN results via data/form/86.json (2026-12-02 A W 4-0 Real Sociedad; 2026-11-28 H L 1-2 Alavés)", "url": "https://www.espn.co.uk/football/team/results/_/id/86"},
+    {"what": "ESPN recap: 'Real Madrid bounced back from Saturday's shock LaLiga defeat to Alaves' (data/research/scrape_dbae92f40194.json)", "url": "https://www.espn.co.uk/football/report/_/gameId/401882698"}
+   ],
+   "hook_angle": "Saturday: lost to Alavés. Wednesday: four goals in 25 minutes.",
+   "use_for": "context",
+   "fresh_until": "2026-12-06"}
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": [],
+  "status": "Reddit unreachable: engine/reddit.py match -> 'Reddit RSS error 404 on /r/soccer/search'; club RMA -> 'Reddit RSS error 404 on /r/realmadrid/hot/'. No fan themes used."
+ },
+ "rejected": [
+  {"claim": "Mourinho compared Bellingham's suspension to being 'in prison without being guilty'", "reason": "single outlet (ESPN video headline on the cached match page, no article text cached); not used as a quote"},
+  {"claim": "Real Madrid three points behind Barcelona with Barcelona holding a game in hand", "reason": "BBC report written before Barcelona beat Atlético the same night; ESPN table now shows both on 15 games, Madrid 6 behind (42 v 36). Sources disagree in time, so no title-gap talking point"},
+  {"claim": "Real Madrid won five of their last six", "reason": "form/86.json has a gap 2026-11-07 to 2026-11-21 inside that run"}
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Can Madrid cope without Bellingham?",
+  "data_answer": "Goalless at half-time, then four goals in 25 minutes: 1.74 xG to 0.25, and Arda Güler scored one and set up two (ESPN player stats: G 1, A 2, xA 0.48).",
+  "evidence": ["insights.json team_story xG", "insights.json tactical_change (0.38 -> 1.37 xG by half)", "insights.json best_player", "BBC report + ESPN recap on Bellingham's suspension"],
+  "fan_heat": "unknown: Reddit unreachable (404); storyline reported by BBC and ESPN",
+  "hook_angle": "Bellingham banned for diving. Madrid score four without him anyway.",
+  "why": "the biggest Madrid storyline of the week (diving ban, appeal rejected) and the data answers it directly with Güler's game"
+ },
+ "credits_used": 4,
+ "notes": "Credits: form 86 and 89 were free local fetches (0); 2 searches x 2 credits = 4; BBC Bellingham article was a free local scrape. Firecrawl budget 47/800 for December at time of check (shared with parallel agents). Minute differences: ESPN recap says Rüdiger 66' and Vinícius 77'; ESPN header/shot map say 65' and 76' — the reel should avoid quoting those two minutes, or use the header minutes. BBC calls Madrid '3 points behind Barcelona with a game in hand' — outdated by Barcelona's win the same night; avoid the title-gap number. Bellingham's diving is an on-pitch decision, fine for context; no jabs at him (favourite)."
+}

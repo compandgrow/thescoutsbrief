@@ -1,0 +1,109 @@
+{
+ "id": "atletico-madrid-barcelona-2026-12-02",
+ "format_version": 6,
+ "trend_used": "t1",
+ "experiment": "format v6 (proof = reason note, no cap): beat 1 is a second surprise that keeps the hook's 'only 2-1?' open (Atlético's best chance 0.13 xG hit the bar); 7-word two-name question 'Yamal or Oblak' as the first words of beat 2 with one number per name, repeated as outro and caption first line; t1 banter (twice in 24 days) at beat 3; about 31 s",
+ "angle_source": "talking_point",
+ "fan_question": "Yamal or Oblak: who was best tonight?",
+ "match": {
+  "pill": "BAR 2–1 ATM · LALIGA",
+  "league": "LALIGA"
+ },
+ "beats": [
+  {
+   "say": "Barça four big chances, Atlético one. Only won two-one?",
+   "emotion": "smug",
+   "hit": true,
+   "card": {
+    "type": "hook",
+    "kicker": "BARCELONA 2–1 ATLÉTICO · BIG CHANCES",
+    "text": "BARÇA *4*\nATLÉTICO 1\nONLY *2–1*?",
+    "size": 110,
+    "source": "ESPN team stats"
+   },
+   "pause_after": 0.12
+  },
+  {
+   "say": "Atlético's best chance all night: point one three expected goals. And it hit the bar.",
+   "emotion": "shocked",
+   "emote": [[3.2, "smug"]],
+   "card": {
+    "type": "stat",
+    "kicker": "LE NORMAND HEADER · 43' · OFF A CORNER",
+    "value": "0.13",
+    "unit": "xG · HIT THE BAR",
+    "label": "Atlético's *best chance* all night",
+    "source": "ESPN shot map · BBC Sport"
+   },
+   "pause_after": 0.12
+  },
+  {
+   "say": "Yamal or Oblak: who was best tonight? Yamal, a goal and a penalty won. Oblak, five saves.",
+   "emotion": "neutral",
+   "emote": [[2.4, "smug"]],
+   "card": {
+    "type": "stat",
+    "kicker": "YAMAL OR OBLAK?",
+    "value": "5",
+    "unit": "OBLAK SAVES",
+    "label": "*Yamal*: 1 goal, 1 penalty won",
+    "source": "ESPN match leaders · BBC Sport"
+   }
+  },
+  {
+   "say": "Ha! Atlético lost to Barça twice in twenty-four days. Point four two expected goals tonight.",
+   "emotion": "laughing",
+   "emote": [[3.0, "smug"]],
+   "card": {
+    "type": "banter",
+    "kicker": "BANTER ALERT",
+    "text": "TWICE IN\n*24 DAYS*",
+    "stamp": "FULL TIME L",
+    "sub": "Atlético xG tonight: 0.42",
+    "source": "ESPN results · ESPN team stats"
+   }
+  },
+  {
+   "say": "Scout's pick: Lamine Yamal. Won the penalty, curled in the second. Three shots, two on target.",
+   "emotion": "excited",
+   "hit": true,
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "BEST ON THE PITCH · SCOUT'S PICK",
+    "name": "Lamine Yamal",
+    "team": "Barcelona",
+    "stats": [
+     ["goals", "1"],
+     ["penalty won", "1"],
+     ["shots", "3"],
+     ["shots on target", "2"]
+    ],
+    "source": "ESPN shot map · BBC Sport"
+   }
+  },
+  {
+   "say": "And who gave that penalty away? Captain Koke. Leading from the front.",
+   "emotion": "smug",
+   "card": {
+    "type": "stat",
+    "kicker": "ATLÉTICO CAPTAIN",
+    "value": "1",
+    "unit": "PENALTY CONCEDED",
+    "label": "*Koke*'s foul on Yamal: the opener",
+    "source": "BBC Sport report"
+   }
+  },
+  {
+   "say": "Yamal or Oblak? Tell me below.",
+   "emotion": "happy",
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "YAMAL OR\n*OBLAK*?",
+    "size": 100,
+    "source": "ESPN · BBC Sport"
+   }
+  }
+ ]
+}

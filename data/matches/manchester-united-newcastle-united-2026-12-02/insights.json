@@ -1,0 +1,220 @@
+{
+ "match": {
+  "home": "Newcastle United",
+  "away": "Manchester United",
+  "home_short": "NEW",
+  "away_short": "MUN",
+  "score": "2-1",
+  "competition": "English Premier League",
+  "date": "2026-12-02",
+  "league": "PL"
+ },
+ "data_mode": "web (ESPN + BBC + Guardian cached); no official player ratings (BBC rater still open at scrape), so best/worst are labelled \"Scout's pick\"",
+ "headline": "United had 60% of the ball and 511 passes to Newcastle's 334, but until Shaw's 88th-minute header their 12 shots were worth 0.81 xG; Harvey Barnes alone had 1.17 xG and scored twice.",
+ "team_story": [
+  {
+   "label": "Possession / passes",
+   "home": "40% / 334",
+   "away": "60% / 511",
+   "why_it_matters": "United had the ball; Newcastle had the game. Ball share did not turn into chances.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401879217/manchester-united-newcastle-united (data/research/scrape_812178c19e4e.json) Team Stats 'Possession 40% / 60%'; https://www.espn.com/soccer/team-stats/_/gameId/401879217 (data/research/scrape_6ee93b1e8ec0.json) Passes '334Passes511'; https://www.bbc.com/sport/football/live/cm0l3k8ezed6t (data/research/scrape_f6ee54567b35.json) Match Stats 'Overall possession NEW 40.1% MUN 59.9%', 'Total passes Newcastle United 334 Manchester United 511'"
+  },
+  {
+   "label": "Touches in opposition box",
+   "home": 25,
+   "away": 22,
+   "why_it_matters": "With 177 fewer passes, Newcastle still got into United's box more often than United got into theirs.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401879217 (data/research/scrape_6ee93b1e8ec0.json) Attack '25Touches In Opposition Box22'; https://www.bbc.com/sport/football/live/cm0l3k8ezed6t (data/research/scrape_f6ee54567b35.json) Match Stats 'Total touches inside the opposition box Newcastle United 25 Manchester United 22'"
+  },
+  {
+   "label": "xG",
+   "home": 1.77,
+   "away": 1.32,
+   "why_it_matters": "Newcastle made the better chances; 0.53 of United's 1.32 came from one shot, Shaw's 88' header.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401879217/manchester-united-newcastle-united (data/research/scrape_812178c19e4e.json) Team Stats 'Expected Goals 1.77 / 1.32'; https://www.bbc.com/sport/football/live/cm0l3k8ezed6t (data/research/scrape_f6ee54567b35.json) Match Stats 'xG Newcastle United 1.767 Manchester United 1.3157'; Shaw header xg 0.53 in data/matches/manchester-united-newcastle-united-2026-12-02/shots_espn.json via analysis.py (derived.json goals)"
+  },
+  {
+   "label": "Big chances created",
+   "home": 4,
+   "away": 2,
+   "why_it_matters": "Newcastle carved out twice as many clear openings, mostly by running in behind a high United line.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401879217 (data/research/scrape_6ee93b1e8ec0.json) Attack '4Big Chances Created2'; https://www.espn.co.uk/football/match/_/gameId/401879217/manchester-united-newcastle-united (data/research/scrape_812178c19e4e.json) Team Stats 'Big Chances Created 4 / 2'"
+  }
+ ],
+ "tactical_change": {
+  "team": "Manchester United",
+  "minute": 46,
+  "before": "4-2-3-1",
+  "after": "4-2-3-1 (no formation change in source)",
+  "trigger": "score state 0-1 at half-time; Mbeumo on for Dorgu (ESPN 45', BBC 46'), Dorgu having lost the ball for the opener",
+  "effect": "The second-half shift: United went from 6 shots and 0.29 xG in the first half to 7 shots and 1.05 xG in the second (shot map). Mbeumo had 2 shots worth 0.41 xG (his 64' effort, 0.36, saved by Hornícek) and assisted Shaw's goal. BBC momentum has United with most threat every minute from 54' to 66'. Newcastle also went up: 0.61 xG first half, 1.15 second, after Jaissle's triple change (65'-66') and scored the decisive second at 85'.",
+  "evidence": [
+   {
+    "label": "United shots",
+    "before": 6,
+    "after": 7,
+    "source": "data/matches/manchester-united-newcastle-united-2026-12-02/shots_espn.json via analysis.py (derived.json MAN_1st / MAN_2nd)"
+   },
+   {
+    "label": "United xG (shot map)",
+    "before": 0.29,
+    "after": 1.05,
+    "source": "data/matches/manchester-united-newcastle-united-2026-12-02/shots_espn.json via analysis.py (derived.json MAN_1st / MAN_2nd)"
+   },
+   {
+    "label": "Newcastle xG (shot map)",
+    "before": 0.61,
+    "after": 1.15,
+    "source": "data/matches/manchester-united-newcastle-united-2026-12-02/shots_espn.json via analysis.py (derived.json NEW_1st / NEW_2nd)"
+   },
+   {
+    "label": "Mbeumo",
+    "before": null,
+    "after": "2 shots, 0.41 xG, assist for Shaw 88'",
+    "source": "data/matches/manchester-united-newcastle-united-2026-12-02/shots_espn.json via analysis.py (derived.json mbeumo_shots); https://www.espn.co.uk/football/commentary/_/gameId/401879217 (data/research/scrape_4820c18bffbc.json) 88' 'Shaw Goal / Bryan Mbeumo Assist', 88' 'Mbeumo has been United's best player since coming on'; https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report (data/research/scrape_115d44ecf07d.json) 'Mbeumo started to make a difference'"
+   },
+   {
+    "label": "Momentum",
+    "before": null,
+    "after": "Man Utd most threat 54'-66'",
+    "source": "https://www.bbc.com/sport/football/live/cm0l3k8ezed6t (data/research/scrape_f6ee54567b35.json) Match momentum table view"
+   }
+  ],
+  "confidence": "medium (sub and half split are hard data; formation unchanged, so this is a half-to-half shift; part of United's 2nd-half xG is Shaw's 0.53 header at 88')"
+ },
+ "best_player": {
+  "name": "Harvey Barnes",
+  "team": "Newcastle United",
+  "rating": null,
+  "label": "Scout's pick",
+  "stats": [
+   [
+    "goals",
+    "2"
+   ],
+   [
+    "shots",
+    "5"
+   ],
+   [
+    "on target",
+    "3"
+   ],
+   [
+    "xG",
+    "1.17"
+   ]
+  ],
+  "why": "Two goals from five shots: the 30' fast break (0.45 xG) and the 85' finish (0.41 xG). His 1.17 xG on his own is just under United's whole-team 1.32. Guardian: 'the man of the match'. ESPN: 250th Premier League appearance, four goals in three league games.",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401879217/manchester-united-newcastle-united (data/research/scrape_812178c19e4e.json) Match Leaders 'H. Barnes 5 / 3 SOG, 1.17 xG'; data/matches/manchester-united-newcastle-united-2026-12-02/shots_espn.json via analysis.py (derived.json players_by_xg, goals n=8 and n=24); https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report (data/research/scrape_115d44ecf07d.json) 'the man of the match finally capitalised'; https://www.espn.co.uk/football/commentary/_/gameId/401879217 (data/research/scrape_4820c18bffbc.json) summary 'four goals in three league games', '250th Premier League appearance'"
+ },
+ "worst_player": {
+  "name": "Patrick Dorgu",
+  "team": "Manchester United",
+  "rating": null,
+  "label": "Scout's pick",
+  "stats": [
+   [
+    "minutes",
+    "45"
+   ],
+   [
+    "error leading to goal",
+    "1 (30')"
+   ],
+   [
+    "shots",
+    "0"
+   ]
+  ],
+  "why": "Lost the ball in the move that led to Barnes' 30' opener (two outlets) and was replaced by Mbeumo at half-time; no shots on the ESPN shot map. Runner-up worst: Bruno Fernandes (90 min, captain): 3 shots worth 0.05 xG combined, none on target, booked 63'; Guardian: 'a shadow of the talismanic player'.",
+  "anger_worthy": true,
+  "source": "https://www.espn.co.uk/football/report/_/gameId/401879217 (data/research/scrape_1b4af3958ce2.json) 'Patrick Dorgu, who gave away the ball for Newcastle goal, was replaced at halftime by Bryan Mbeumo'; https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report (data/research/scrape_115d44ecf07d.json) 'When Patrick Dorgu lost the ball, Malick Thiaw was permitted to play a superb through pass for Barnes'; https://www.bbc.com/sport/football/live/cm0l3k8ezed6t (data/research/scrape_f6ee54567b35.json) line-ups 'P. Dorgu B. Mbeumo 46''; data/matches/manchester-united-newcastle-united-2026-12-02/shots_espn.json via analysis.py (derived.json fernandes_shots); https://www.espn.co.uk/football/match/_/gameId/401879217/manchester-united-newcastle-united (data/research/scrape_812178c19e4e.json) Match Leaders 'B. Fernandes 3, 0 SOG, 0.05 xG'"
+ },
+ "runner_up_worst": {
+  "name": "Bruno Fernandes",
+  "team": "Manchester United",
+  "rating": null,
+  "label": "Scout's pick (runner-up)",
+  "stats": [
+   [
+    "shots",
+    "3"
+   ],
+   [
+    "on target",
+    "0"
+   ],
+   [
+    "xG",
+    "0.05"
+   ]
+  ],
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401879217/manchester-united-newcastle-united (data/research/scrape_812178c19e4e.json) Match Leaders; https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report (data/research/scrape_115d44ecf07d.json) 'This duopoly left Bruno Fernandes looking a shadow of the talismanic player'; https://www.bbc.com/sport/football/live/cm0l3k8ezed6t (data/research/scrape_f6ee54567b35.json) line-ups 'Bruno Fernandes(c), Captain 63', Yellow Card'"
+ },
+ "surprise_stat": {
+  "value": "0.81",
+  "label": "United's xG from 12 shots before the 88th minute",
+  "context": "10 of United's 13 shots were under 0.1 xG each. Barnes alone finished on 1.17.",
+  "source": "data/matches/manchester-united-newcastle-united-2026-12-02/shots_espn.json via analysis.py (derived.json MAN_before_88, MAN_low_quality_shots_xg_lt_0.1, players_by_xg)"
+ },
+ "records": [
+  {
+   "fact": "Pochettino: three Premier League games, three defeats, one goal scored, ten conceded (0-4 Liverpool, 0-4 Brentford, 1-2 Newcastle)",
+   "source": "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report (data/research/scrape_115d44ecf07d.json) 'After three Premier League games and three defeats, 10 goals conceded and just one scored'; data/form/360.json; https://www.bbc.com/sport/football/live/cm0l3k8ezed6t (data/research/scrape_f6ee54567b35.json) report 'a third loss in a row for Pochettino'"
+  },
+  {
+   "fact": "Shaw's header was United's first Premier League goal under Pochettino",
+   "source": "https://www.bbc.com/sport/football/live/cm0l3k8ezed6t (data/research/scrape_f6ee54567b35.json) live entry 'That is the first goal Manchester United have scored in the Premier League under Mauricio Pochettino'; https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report (data/research/scrape_115d44ecf07d.json) 'Manchester United's first league goal on their latest manager's watch'"
+  },
+  {
+   "fact": "First United manager to lose his first three league games since John Chapman in 1921 (only the second ever)",
+   "source": "https://www.espn.co.uk/football/report/_/gameId/401879217 (data/research/scrape_1b4af3958ce2.json); https://www.espn.co.uk/football/commentary/_/gameId/401879217 (data/research/scrape_4820c18bffbc.json) summary (one outlet: ESPN)"
+  },
+  {
+   "fact": "No Premier League win since August",
+   "source": "https://www.bbc.com/sport/football/live/cm0l3k8ezed6t (data/research/scrape_f6ee54567b35.json) report 'without a Premier League win since August'; https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report (data/research/scrape_115d44ecf07d.json) 'winless in the Premier League since August'"
+  },
+  {
+   "fact": "11 league games without a win",
+   "source": "https://www.espn.co.uk/football/commentary/_/gameId/401879217 (data/research/scrape_4820c18bffbc.json) summary 'club-record-breaking winless run extended to 11'; https://www.espn.co.uk/football/report/_/gameId/401879217 (data/research/scrape_1b4af3958ce2.json) 'matching their worst run in the league recorded in 1989-90' (one outlet, and record vs matching disagree: say '11 without a win' only)"
+  },
+  {
+   "fact": "No clean sheet in the first 13 league games of a season, a first in club history",
+   "source": "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report (data/research/scrape_115d44ecf07d.json) (one outlet)"
+  }
+ ],
+ "table_context": {
+  "fact": "United 19th on 8 points (W1 D5 L7), three points from safety; Newcastle up to 9th on 19",
+  "source": "https://www.bbc.com/sport/football/live/cm0l3k8ezed6t (data/research/scrape_f6ee54567b35.json) table 2 Dec 22:10 'Manchester United, Position 19, Points 8', report 'three points adrift of a position of safety'; https://www.espn.co.uk/football/report/_/gameId/401879217 (data/research/scrape_1b4af3958ce2.json) 'three points off safety'; https://www.espn.co.uk/football/match/_/gameId/401879217/manchester-united-newcastle-united (data/research/scrape_812178c19e4e.json) ESPN table"
+ },
+ "result_context": {
+  "winner": "Newcastle United",
+  "loser": "Manchester United",
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": true
+ },
+ "opponent_jab_material": [
+  {
+   "fact": "Newcastle are still waiting for a home clean sheet: 16 matches after Shaw's goal",
+   "source": "https://www.espn.co.uk/football/report/_/gameId/401879217 (data/research/scrape_1b4af3958ce2.json) (one outlet)"
+  },
+  {
+   "fact": "Newcastle had conceded six goals in the last 15 minutes of league games this season; only Palace (8) and United (8) more",
+   "source": "https://www.bbc.com/sport/football/live/cm0l3k8ezed6t (data/research/scrape_f6ee54567b35.json) live entry (one outlet)"
+  }
+ ],
+ "banter_material": [],
+ "caveats": [
+  "No official player ratings on the web path: best/worst are 'Scout's pick'. BBC user ratings were not captured (rater still open at scrape time).",
+  "Dorgu played 45 minutes (exactly at the eligibility line). His error is confirmed by ESPN/PA report and the Guardian. Blame for the 85' goal differs (ESPN: Cunha's loose pass; Guardian: Yoro's error) - name neither.",
+  "Shots on target: team stat 5/3 (ESPN + BBC); shot map has 4 Newcastle shots Saved/Goal - use the team stat.",
+  "Full-match xG: use 1.77 / 1.32 (ESPN/BBC). Shot-map sums 1.76 / 1.34; half splits and the 0.81 pre-88' figure use the shot map.",
+  "Blocked shots: ESPN team stat 2/4 vs shot map 3/4 - not used.",
+  "Winless run length: ESPN says 11 (commentary 'club-record-breaking', report 'matching' 1989-90). Say 'no league win since August' (BBC + Guardian) or '11 without a win' without 'record'.",
+  "'Fifth successive defeat at St James' Park', Chapman 1921, '13 games without a clean sheet' are single-outlet.",
+  "Mbeumo sub minute: ESPN 45', BBC 46'.",
+  "Firecrawl for data/analysis: BBC search (2), wrong BBC live page cmz9823qpznet (1), BBC match live page (1) = 4 credits; ESPN report, commentary and Guardian report were free local fetches."
+ ]
+}

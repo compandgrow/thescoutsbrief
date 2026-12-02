@@ -1,0 +1,193 @@
+{
+ "match": "NEW 2-1 MUN (Premier League, 2 Dec 2026)",
+ "generated_at": "2026-12-02T23:58:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "MUN",
+   "type": "pressure",
+   "claim": "Pochettino's first three Premier League games as United manager: three defeats, one goal scored, ten conceded (0-4 at Liverpool, 0-4 v Brentford, 1-2 at Newcastle).",
+   "numbers": {
+    "league_games": 3,
+    "lost": 3,
+    "goals_for": 1,
+    "goals_against": 10
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "Guardian (Louise Taylor): 'After three Premier League games and three defeats, 10 goals conceded and just one scored'",
+     "url": "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report",
+     "cache": "data/research/scrape_115d44ecf07d.json"
+    },
+    {
+     "what": "BBC report (Gary Rose): 'a third loss in a row for Pochettino since replacing Michael Carrick'",
+     "url": "https://www.bbc.com/sport/football/live/cm0l3k8ezed6t",
+     "cache": "data/research/scrape_f6ee54567b35.json"
+    },
+    {
+     "what": "ESPN/PA report: 'a third successive Premier League defeat under new head coach Mauricio Pochettino'; 'back-to-back 4-0 losses by Liverpool and Brentford'",
+     "url": "https://www.espn.co.uk/football/report/_/gameId/401879217",
+     "cache": "data/research/scrape_1b4af3958ce2.json"
+    },
+    {
+     "what": "ESPN results via data/form/360.json: 2026-12-02 L 1-2 Newcastle (PL), 2026-11-28 L 0-4 Brentford (PL), 2026-11-22 L 0-4 Liverpool (PL); gap 11-08 to 11-22 is before these games",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/360",
+     "cache": "data/form/360.json"
+    }
+   ],
+   "hook_angle": "Three league games under Pochettino. Ten conceded. One scored, in the 88th minute.",
+   "use_for": "hook|context",
+   "fresh_until": "2026-12-06"
+  },
+  {
+   "id": "t2",
+   "team": "MUN",
+   "type": "form",
+   "claim": "United are 19th on 8 points, three points from safety, without a Premier League win since August.",
+   "numbers": {
+    "position": 19,
+    "points": 8,
+    "points_from_safety": 3,
+    "league_won": 1,
+    "league_played": 13
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "BBC report: 'three points adrift of a position of safety', 'without a Premier League win since August'; BBC table 2 Dec 22:10 'Manchester United | 13 | 1 | 5 | 7 | 15 | 29 | -14 | 8', 'Position 19'",
+     "url": "https://www.bbc.com/sport/football/live/cm0l3k8ezed6t",
+     "cache": "data/research/scrape_f6ee54567b35.json"
+    },
+    {
+     "what": "Guardian: 'winless in the Premier League since August'; 'full-on relegation battle'",
+     "url": "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report",
+     "cache": "data/research/scrape_115d44ecf07d.json"
+    },
+    {
+     "what": "ESPN/PA report: 'remain 19th after 13 matches -- three points off safety'",
+     "url": "https://www.espn.co.uk/football/report/_/gameId/401879217",
+     "cache": "data/research/scrape_1b4af3958ce2.json"
+    }
+   ],
+   "hook_angle": "Sixty percent of the ball. Nineteenth in the table. No league win since August.",
+   "use_for": "context|outro",
+   "fresh_until": "2026-12-06"
+  },
+  {
+   "id": "t3",
+   "team": "NEW",
+   "type": "form",
+   "claim": "Harvey Barnes scored both Newcastle goals; Newcastle have won two league games in a row (Brighton away 1-0, United 2-1) and move up to 9th.",
+   "numbers": {
+    "barnes_goals": 2,
+    "newcastle_wins_in_a_row": 2,
+    "newcastle_position": 9
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN results via data/form/361.json: W 2-1 Man United, W 1-0 at Brighton (newest first)",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/361",
+     "cache": "data/form/361.json"
+    },
+    {
+     "what": "BBC report: 'Harvey Barnes scored in either half'; 'lifted them up to ninth'",
+     "url": "https://www.bbc.com/sport/football/live/cm0l3k8ezed6t",
+     "cache": "data/research/scrape_f6ee54567b35.json"
+    },
+    {
+     "what": "Guardian: 'The winger's two goals, one in each half'; 'moved their hosts up to ninth'",
+     "url": "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report",
+     "cache": "data/research/scrape_115d44ecf07d.json"
+    }
+   ],
+   "hook_angle": "Barnes had 1.17 xG on his own. United's whole team: 1.32.",
+   "use_for": "context",
+   "fresh_until": "2026-12-05"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [
+   {
+    "theme": "Is it Pochettino or the squad?",
+    "share": "not measured (Reddit unreachable); it is how the trusted outlets framed the night",
+    "confirmed_by": "Guardian ('the sheer scale of the challenge'; Pochettino: 'It's going to take time ... little by little'); ESPN headline 'Pochettino makes worst Man United start in 105 years'; BBC 'leave new boss Mauricio Pochettino winless'; t1",
+    "use_for": "question + outro"
+   },
+   {
+    "theme": "Defensive errors again: high line beaten by one pass, Dorgu's lost ball for the opener",
+    "share": "not measured",
+    "confirmed_by": "ESPN/PA report + Guardian (Dorgu lost the ball; high line 'ruthlessly dissected'); insights.json worst_player",
+    "use_for": "player beat"
+   },
+   {
+    "theme": "Mbeumo should start",
+    "share": "not measured",
+    "confirmed_by": "ESPN commentary 88' 'Mbeumo has been United's best player since coming on'; Guardian 'Mbeumo started to make a difference'; insights.json tactical_change",
+    "use_for": "tactical beat / outro"
+   },
+   {
+    "theme": "Relegation fight (Coventry 'six-pointer' Saturday)",
+    "share": "not measured",
+    "confirmed_by": "Guardian 'relegation six-pointer', BBC three points adrift, ESPN three points off safety",
+    "use_for": "outro"
+   }
+  ],
+  "club_subs": [],
+  "status": "Reddit unreachable: `python3 engine/reddit.py match \"Newcastle United\" \"Manchester United\"` -> 'Reddit RSS error 404 on /r/soccer/search'; `python3 engine/reddit.py club MUN` -> 'Reddit RSS error 404 on /r/reddevils/hot/' (keyless RSS mode). No thread size, no fan themes measured."
+ },
+ "rejected": [
+  {
+   "claim": "Pochettino the first United manager to lose his first three league games since John Chapman in 1921 ('worst start in 105 years')",
+   "reason": "one outlet (ESPN report + ESPN commentary are the same outlet)"
+  },
+  {
+   "claim": "United 11 league games without a win, club record",
+   "reason": "one outlet, and it contradicts itself (commentary 'club-record-breaking' vs report 'matching their worst run ... 1989-90')"
+  },
+  {
+   "claim": "No clean sheet in the opening 13 league games for the first time in club history",
+   "reason": "one outlet (Guardian)"
+  },
+  {
+   "claim": "Fifth successive defeat at St James' Park",
+   "reason": "one outlet (ESPN); BBC previous scores show only the last two visits"
+  },
+  {
+   "claim": "Cunha / Yoro at fault for the second goal",
+   "reason": "outlets disagree (ESPN blames Cunha's loose pass, Guardian 'Yoro's error')"
+  },
+  {
+   "claim": "Barnes emulating his father Paul's double v United",
+   "reason": "family reference + one outlet; off-limits for jokes"
+  },
+  {
+   "claim": "Jason Wilcox leaving as director of football",
+   "reason": "off-pitch/boardroom, one outlet in this cache"
+  },
+  {
+   "claim": "Home fans chanting 'you're going down with the Mackems'",
+   "reason": "crowd chant, not a number; not used"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Is it Pochettino or the players?",
+  "data_answer": "Three league games, three defeats, 10 conceded (t1). Tonight United had 60% of the ball and 511 passes, but 12 shots worth 0.81 xG before the 88th minute, and the opener came from Dorgu losing the ball. His one change that worked was his own: Mbeumo at half-time took United from 0.29 xG to 1.05 and set up the goal. The numbers point at the players' end product and defending more than the plan.",
+  "evidence": [
+   "insights.json team_story possession/passes, box touches, xG",
+   "insights.json surprise_stat",
+   "insights.json worst_player",
+   "insights.json tactical_change",
+   "trends.json t1"
+  ],
+  "fan_heat": "not measured: Reddit returned 404 in keyless RSS mode. Trusted-outlet framing: ESPN 'worst Man United start in 105 years', Guardian 'Barnes double piles on Manchester United misery for Pochettino', BBC 'Man Utd woes continue'.",
+  "hook_angle": "Sixty percent of the ball. Zero-point-eight-one xG until the eighty-eighth minute.",
+  "why": "No Reddit signal, so best_angle t1 (strong: three outlets + form file) frames the debate the outlets are having; the possession paradox gives the hook its number."
+ },
+ "credits_used": 4,
+ "notes": "Trend-scout credits: form 360 and 361 free (cached/local); search 'Newcastle United Manchester United' --days 2 (2 credits, 1 result: BBC video); search 'Pochettino Man Utd Newcastle' --days 3 (2 credits: manutd.com team news/pre-match, Sky Neville pre-match); Guardian match report fetched free locally (URL pattern). Monthly usage 43/800 after this step (5%), under the 85% cutoff. Reddit: both commands ran, both 404 (see fan_buzz.status). Differences vs insights.json: Guardian calls Barnes' 30' goal his 'fifth league goal of the season'; ESPN 'four goals in three league games' (consistent, but don't use season total). Guardian blames Yoro for the 85' goal, ESPN blames Cunha: name neither. Mbeumo on at 45' (ESPN) / 46' (BBC). Newcastle form gap 2026-11-07 to 2026-11-21 (international break) - only the last two wins are claimed. United position: 19th (BBC/ESPN/Guardian 'second bottom')."
+}
