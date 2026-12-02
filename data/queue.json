@@ -1,23 +1,6 @@
 {
- "generated": "2026-12-02T18:18:08Z",
- "ready": [],
- "later_today": [
-  {
-   "espn_id": "401879219",
-   "slug": "sunderland-liverpool",
-   "date": "2026-12-02",
-   "team": "LIV",
-   "teams_text": [
-    "Liverpool",
-    "Sunderland"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "LIV"
-   ],
-   "favourite_involved": false
-  },
+ "generated": "2026-12-02T23:48:48Z",
+ "ready": [
   {
    "espn_id": "401879217",
    "slug": "manchester-united-newcastle-united",
@@ -28,59 +11,18 @@
     "Manchester United"
    ],
    "competition": "English Premier League",
-   "score": null,
+   "score": "2-1",
    "watched": [
     "MUN"
    ],
-   "favourite_involved": true
-  },
-  {
-   "espn_id": "401879218",
-   "slug": "leeds-united-manchester-city",
-   "date": "2026-12-02",
-   "team": "MCI",
-   "teams_text": [
-    "Manchester City",
-    "Leeds United"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "MCI"
-   ],
-   "favourite_involved": false
-  },
-  {
-   "espn_id": "401879222",
-   "slug": "crystal-palace-chelsea",
-   "date": "2026-12-02",
-   "team": "CHE",
-   "teams_text": [
-    "Chelsea",
-    "Crystal Palace"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "CHE"
-   ],
-   "favourite_involved": false
-  },
-  {
-   "espn_id": "401878750",
-   "slug": "arsenal-brentford",
-   "date": "2026-12-02",
-   "team": "ARS",
-   "teams_text": [
-    "Brentford",
-    "Arsenal"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "ARS"
-   ],
-   "favourite_involved": false
+   "favourite_involved": true,
+   "winner_key": null,
+   "loser_key": "MUN",
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": true,
+   "make_reel": true,
+   "why": "a favourite played"
   },
   {
    "espn_id": "401882698",
@@ -92,11 +34,18 @@
     "Real Madrid"
    ],
    "competition": "Spanish LALIGA",
-   "score": null,
+   "score": "0-4",
    "watched": [
     "RMA"
    ],
-   "favourite_involved": true
+   "favourite_involved": true,
+   "winner_key": "RMA",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": true,
+   "why": "a favourite played"
   },
   {
    "espn_id": "401882700",
@@ -108,13 +57,114 @@
     "Atl\u00e9tico de Madrid"
    ],
    "competition": "Spanish LALIGA",
-   "score": null,
+   "score": "2-1",
    "watched": [
     "ATM",
     "BAR"
    ],
-   "favourite_involved": false
+   "favourite_involved": false,
+   "winner_key": "BAR",
+   "loser_key": "ATM",
+   "banter": true,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": true,
+   "why": "two watched clubs met"
   }
  ],
- "not_making": []
+ "later_today": [],
+ "not_making": [
+  {
+   "espn_id": "401879219",
+   "slug": "sunderland-liverpool",
+   "date": "2026-12-02",
+   "team": "LIV",
+   "teams_text": [
+    "Liverpool",
+    "Sunderland"
+   ],
+   "competition": "English Premier League",
+   "score": "2-1",
+   "watched": [
+    "LIV"
+   ],
+   "favourite_involved": false,
+   "winner_key": "LIV",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
+  },
+  {
+   "espn_id": "401879218",
+   "slug": "leeds-united-manchester-city",
+   "date": "2026-12-02",
+   "team": "MCI",
+   "teams_text": [
+    "Manchester City",
+    "Leeds United"
+   ],
+   "competition": "English Premier League",
+   "score": "2-0",
+   "watched": [
+    "MCI"
+   ],
+   "favourite_involved": false,
+   "winner_key": "MCI",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
+  },
+  {
+   "espn_id": "401879222",
+   "slug": "crystal-palace-chelsea",
+   "date": "2026-12-02",
+   "team": "CHE",
+   "teams_text": [
+    "Chelsea",
+    "Crystal Palace"
+   ],
+   "competition": "English Premier League",
+   "score": "2-1",
+   "watched": [
+    "CHE"
+   ],
+   "favourite_involved": false,
+   "winner_key": "CHE",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
+  },
+  {
+   "espn_id": "401878750",
+   "slug": "arsenal-brentford",
+   "date": "2026-12-02",
+   "team": "ARS",
+   "teams_text": [
+    "Brentford",
+    "Arsenal"
+   ],
+   "competition": "English Premier League",
+   "score": "1-1",
+   "watched": [
+    "ARS"
+   ],
+   "favourite_involved": false,
+   "winner_key": null,
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
+  }
+ ]
 }
