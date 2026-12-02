@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 10,
+  "credits": 17,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -4596,6 +4596,161 @@
     "at": "2026-12-01T23:54:11Z",
     "what": "scrape https://fcbayern.com/en/matches/profis/dfb-pokal/2026-2027/fc-bayern-muenchen-hertha-bsc-01-12-2026/liveticker",
     "credits": 1
+   },
+   {
+    "at": "2026-12-02T17:48:54Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/364",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:48:55Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/360",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:48:55Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/382",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:48:56Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/363",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:48:57Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/359",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:48:57Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/367",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:48:58Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/86",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:48:59Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/83",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:49:00Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/132",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:49:00Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/1068",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:49:01Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/160",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:49:02Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401879219/sunderland-liverpool",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:49:03Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401879217/manchester-united-newcastle-united",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:49:03Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401879218/leeds-united-manchester-city",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:49:04Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401879222/crystal-palace-chelsea",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:49:05Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401878750/arsenal-brentford",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:49:05Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401882698/real-madrid-real-sociedad",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:49:06Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401882700/atletico-madrid-barcelona",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:49:46Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:49:52Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/articles/c8g46nvdd15go",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:49:53Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:50:15Z",
+    "what": "search Neymar never wanted to leave PSG Mbappe penalty",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-02T17:50:25Z",
+    "what": "local scrape https://www.theguardian.com/football/neymar",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:50:56Z",
+    "what": "search Neymar Al-Hilal \"PSG didn't want me\" Mbappe",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-02T17:50:57Z",
+    "what": "search Neymar Mbappe penalty row Montpellier",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:51:04Z",
+    "what": "scrape https://www.reuters.com/sports/soccer/neymar-says-psg-wanted-him-out-fallout-with-mbappe-strained-relationship-2026-12-01/",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-02T17:51:14Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/66515890",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:51:15Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/65733301",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:51:28Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/40762417",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-02T17:51:29Z",
+    "what": "search Mbappe Neymar penalty Montpellier 2022",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-02T17:51:34Z",
+    "what": "local scrape https://www.theguardian.com/football/2022/aug/15/neymar-kylian-mbappe-split-psg",
+    "credits": 0
    }
   ]
  }
