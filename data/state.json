@@ -416,6 +416,15 @@
    "mode": "auto",
    "at": "2026-12-02",
    "scheduled_for": "2026-12-02T01:21:00Z"
+  },
+  {
+   "reel": "story-neymar-2026-12-02",
+   "series": "scout-files",
+   "zernio_post": "6b1060c647be5cb722ea5f5d",
+   "status": "scheduled",
+   "mode": "auto",
+   "at": "2026-12-02",
+   "scheduled_for": "2026-12-02T19:17:00Z"
   }
  ],
  "skipped": [

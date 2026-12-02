@@ -70,6 +70,13 @@
    "club_key": "BAY",
    "zernio_post": "6b0dc26b7163915c7f064b95",
    "scheduled_for": "2026-11-30T19:37:00Z"
+  },
+  {
+   "id": "neymar-2026-12-02",
+   "player": "Neymar",
+   "club_key": "PSG",
+   "zernio_post": "6b1060c647be5cb722ea5f5d",
+   "scheduled_for": "2026-12-02T19:17:00Z"
   }
  ],
  "skipped": []
