@@ -11,24 +11,24 @@
  },
  "beats": [
   {
-   "say": "Hertha conceded nine in thirteen league games. Bayern scored six.",
+   "say": "Bayern six. Hertha had conceded nine in thirteen league games.",
    "emotion": "smug",
    "hit": true,
    "card": {
     "type": "hook",
     "kicker": "BAYERN 6–1 HERTHA · 2. BUNDESLIGA LEADERS",
-    "text": "HERTHA: *9* CONCEDED\nIN 13 LEAGUE GAMES\nBAYERN: *6*",
+    "text": "BAYERN: *6*\nHERTHA: *9* CONCEDED\nIN 13 LEAGUE GAMES",
     "size": 104,
     "source": "fcbayern.com · ESPN results"
    },
    "pause_after": 0.12
   },
   {
-   "say": "Spare a thought for their keeper. Fourteen saves, twenty on target faced. Still six.",
+   "say": "Spare a thought for their keeper. Fourteen saves. Still six.",
    "emotion": "shocked",
    "emote": [
     [
-     3.2,
+     2.2,
      "smug"
     ]
    ],
@@ -79,11 +79,11 @@
    }
   },
   {
-   "say": "Scout's pick: Pavlović. Five shots, all five on target. First hat-trick of his career, from defensive midfield.",
+   "say": "Scout's pick: Pavlović. Five shots, all five on target. First career hat-trick.",
    "emotion": "excited",
    "emote": [
     [
-     3.0,
+     2.4,
      "happy"
     ]
    ],
@@ -104,11 +104,7 @@
       "5/5"
      ],
      [
-      "passes",
-      "66/69"
-     ],
-     [
-      "career hat-tricks",
+      "career hat-trick",
       "1st"
      ]
     ],
@@ -116,7 +112,7 @@
    }
   },
   {
-   "say": "Ha! And the final's in Hertha's own stadium. Runners-up three times, never won it. Not this year either.",
+   "say": "Ha! The final's in Hertha's own stadium. Never won it. Not this year either.",
    "emotion": "laughing",
    "emote": [
     [
@@ -129,7 +125,7 @@
     "kicker": "BANTER ALERT",
     "text": "FINAL IN *THEIR*\nSTADIUM",
     "stamp": "HIT FOR SIX",
-    "sub": "Hertha in the cup: runners-up 3 times, never won it",
+    "sub": "Runners-up 3 times. Never won it.",
     "source": "fcbayern.com"
    },
    "pause_after": 0.2

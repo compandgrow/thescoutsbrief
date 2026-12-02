@@ -407,6 +407,15 @@
    "mode": "auto",
    "at": "2026-11-30",
    "scheduled_for": "2026-11-30T19:37:00Z"
+  },
+  {
+   "espn_id": "401932935",
+   "reel": "hertha-berlin-bayern-munich-2026-12-01",
+   "zernio_post": "6b0f647d3b01f8d65f93e0eb",
+   "status": "scheduled",
+   "mode": "auto",
+   "at": "2026-12-02",
+   "scheduled_for": "2026-12-02T01:21:00Z"
   }
  ],
  "skipped": [
