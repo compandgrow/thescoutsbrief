@@ -1,0 +1,99 @@
+{
+ "id": "story-neymar-2026-12-02",
+ "series": "scout-files",
+ "story_id": "neymar-2026-12-02",
+ "format_version": "story-2",
+ "experiment": "cold-open-contradiction",
+ "presenter": "frog3d",
+ "music": "noir",
+ "match": {
+  "pill": "SCOUT FILES #11 · NEYMAR",
+  "league": "STORY"
+ },
+ "beats": [
+  {
+   "say": "\"PSG didn't want me.\" Says their world-record signing.",
+   "caption": "\"PSG didn't want me.\" Says their world-record signing.",
+   "emotion": "shocked",
+   "hit": true,
+   "card": {
+    "type": "hook",
+    "kicker": "NEYMAR · 1 DEC 2026",
+    "text": "€222M SIGNING:\n\"PSG *DIDN'T*\nWANT ME.\"",
+    "size": 100,
+    "source": "BBC Sport, Reuters"
+   }
+  },
+  {
+   "say": "He and Mbappé arrived together, and were close. Then Messi came.",
+   "caption": "He and Mbappé arrived together, and were close. Then Messi came.",
+   "emotion": "smug",
+   "card": {
+    "type": "chapter",
+    "kicker": "CHAPTER 1",
+    "year": "2017 → 2021 · PARIS",
+    "text": "NEYMAR + MBAPPÉ.\nTHEN *MESSI*.",
+    "size": 105,
+    "sub": "\"At first, I connected well with Mbappe. But after Messi went to Paris, things changed.\" Neymar, 2026",
+    "source": "BBC Sport, Reuters, The Guardian"
+   },
+   "slam": [
+    0.3
+   ]
+  },
+  {
+   "say": "Then, a penalty row. Mbappé missed one. Neymar took the next, and scored.",
+   "caption": "Then, a penalty row. Mbappé missed one. Neymar took the next, and scored.",
+   "emotion": "angry",
+   "card": {
+    "type": "chapter",
+    "kicker": "CHAPTER 2",
+    "year": "AUG 2022 · PSG 5-2 MONTPELLIER",
+    "text": "TWO PENALTIES.\n*TWO* TAKERS.",
+    "size": 105,
+    "sub": "\"…grew apart and even argued over a penalty.\" Neymar, 2026",
+    "source": "ESPN, The Guardian, BBC Sport, Reuters"
+   }
+  },
+  {
+   "say": "And the wild part? Luis Enrique told him, to his face, he wasn't in the plans. Neymar's verdict? \"The best coach I've ever had.\"",
+   "caption": "And the wild part? Luis Enrique told him, to his face, he wasn't in the plans. Neymar's verdict? \"The best coach I've ever had.\"",
+   "emotion": "excited",
+   "hit": true,
+   "card": {
+    "type": "quote",
+    "kicker": "THE TWIST · 2023",
+    "text": "\"…HE TOLD ME EVERYTHING TO MY FACE.\nHE WAS THE *BEST COACH*\nI'VE EVER HAD.\"",
+    "who": "Neymar on Luis Enrique, Band TV via BBC Sport & Reuters, 2026",
+    "source": "BBC Sport, Reuters"
+   }
+  },
+  {
+   "say": "PSG sold him to Al-Hilal for about ninety million. Less than half what they paid. Great business.",
+   "caption": "PSG sold him to Al-Hilal for about 90 million. Less than half what they paid. Great business.",
+   "emotion": "smug",
+   "card": {
+    "type": "stat",
+    "kicker": "AUG 2023 · SOLD TO AL-HILAL",
+    "value": 90,
+    "unit": "M EUROS",
+    "label": "about €90m back for a *€222m* signing",
+    "sub": "Less than half the 2017 world-record fee · now 34, back at Santos",
+    "source": "BBC Sport, Reuters"
+   }
+  },
+  {
+   "say": "Who got it wrong: Neymar or PSG? Follow for the next Scout File.",
+   "caption": "Who got it wrong: Neymar or PSG? Follow for the next Scout File.",
+   "emotion": "happy",
+   "card": {
+    "type": "outro",
+    "kicker": "SCOUT FILES #11",
+    "text": "WHO GOT IT WRONG:\n*NEYMAR* OR *PSG*?",
+    "size": 100,
+    "sub": "€222m in 2017 · about €90m out in 2023",
+    "source": "BBC Sport, Reuters"
+   }
+  }
+ ]
+}

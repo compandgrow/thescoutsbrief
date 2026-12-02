@@ -1,0 +1,241 @@
+{
+ "id": "neymar-2026-12-02",
+ "player": "Neymar",
+ "club_key": "PSG",
+ "angle": "PSG paid a world-record 222m euros for Neymar in 2017. Six years later, he says, 'PSG didn't want me': a friendship with Mbappe that broke after Messi arrived, a stolen penalty, and a coach who told him to his face he was out.",
+ "why_now": "In the news: on 1 December 2026 Neymar (34, now at Santos) told Brazilian broadcaster Band TV he never wanted to leave PSG and that his fallout with Mbappe contributed to his 2023 exit (BBC Sport, 2 Dec 2026; Reuters, 1 Dec 2026). Reddit unreachable today (RSS 404, JSON 403) and no data/trends/2026-12-02.json, so picked via the News route (BBC Sport football index, free fetch). Last Scout File was Bayern (Neuer), so PSG is allowed; PSG has not had a Scout File and Neymar is not in done. Alternative considered: Leny Yoro red card (MUN, KMI panel backs red after FA overturned ban) - weaker open loop.",
+ "open_loop": "The most expensive footballer in history, and the club that paid for him didn't want him. How does a 222m-euro signing end up shown the door?",
+ "hook_suggestion": "World record 222 million. Then: 'PSG didn't want me.'",
+ "hook_alternatives": [
+  "They paid 222 million for him. Then showed him the door.",
+  "'PSG didn't want me.' The most expensive player ever."
+ ],
+ "beats": [
+  {
+   "slot": "cold_open",
+   "fact": "PSG signed Neymar from Barcelona for a world-record fee of 222m euros in August 2017. On 1 December 2026 he said of his 2023 exit: 'I wanted to stay at PSG. But PSG didn't want me.'",
+   "year": "2017 / 2026",
+   "numbers": {
+    "fee_eur": "222m",
+    "fee_gbp": "200m (BBC)",
+    "record": "world record",
+    "signed": "August 2017"
+   },
+   "quote": "Did I want to go to Al-Hilal? No. I wanted to stay at PSG. But PSG didn't want me.",
+   "sources": [
+    {
+     "outlet": "BBC Sport (3 Aug 2017)",
+     "url": "https://www.bbc.co.uk/sport/football/40762417",
+     "cached": "data/research/scrape_09f851f68686.json"
+    },
+    {
+     "outlet": "Reuters (1 Dec 2026)",
+     "url": "https://www.reuters.com/sports/soccer/neymar-says-psg-wanted-him-out-fallout-with-mbappe-strained-relationship-2026-12-01/",
+     "cached": "data/research/scrape_07edeb75c866.json"
+    },
+    {
+     "outlet": "BBC Sport (Ben Collins, 2 Dec 2026)",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c8g46nvdd15go",
+     "cached": "data/research/scrape_bd14fffd39f1.json"
+    }
+   ],
+   "note": "Fee: BBC 2017 'world record fee of 222m euros (£200m)'; Reuters 'world-record fee of €222 million ... in August 2017'. Quote identical in BBC and Reuters. Never state the full outcome in the hook (Al-Hilal) per structure note."
+  },
+  {
+   "slot": "setup",
+   "fact": "Voice (max 12 words): 'He and Mbappe arrived together, and were close. Then Messi came.' Neymar and Mbappe both joined PSG in summer 2017 and got on well at first; Neymar says things changed after Lionel Messi joined in 2021.",
+   "year": "2017-2021",
+   "numbers": {
+    "arrived": 2017,
+    "messi_joined": 2021
+   },
+   "quote": "At first, I connected well with Mbappe. But after Messi went to Paris, things changed.",
+   "sources": [
+    {
+     "outlet": "BBC Sport (2 Dec 2026)",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c8g46nvdd15go",
+     "cached": "data/research/scrape_bd14fffd39f1.json"
+    },
+    {
+     "outlet": "Reuters (1 Dec 2026)",
+     "url": "https://www.reuters.com/sports/soccer/neymar-says-psg-wanted-him-out-fallout-with-mbappe-strained-relationship-2026-12-01/",
+     "cached": "data/research/scrape_07edeb75c866.json"
+    },
+    {
+     "outlet": "ESPN (2022: 'close when they both arrived at PSG in the summer of 2017')",
+     "url": "https://www.espn.com/soccer/story/_/id/37631068/two-superstars-coexist-amid-simmering-tensions",
+     "cached": "data/research/scrape_0e21d50a6655.json"
+    },
+    {
+     "outlet": "The Guardian (15 Aug 2022: 'became fast friends when they joined PSG in 2017')",
+     "url": "https://www.theguardian.com/football/2022/aug/15/neymar-kylian-mbappe-split-psg",
+     "cached": "data/research/scrape_7a01fe4818e5.json"
+    }
+   ],
+   "note": "BBC: 'Neymar and Mbappe made record-breaking moves to PSG in August 2017'; BBC caption: Messi, Neymar and Mbappe 'played together at PSG from 2021 to 2023'. Quote verbatim in both BBC and Reuters (Reuters joins it in one sentence: 'At first, I connected well with Mbappe, but after Messi went to Paris, things changed.')."
+  },
+  {
+   "slot": "conflict",
+   "fact": "PSG 5-2 Montpellier, August 2022: Mbappe missed a penalty. When PSG got a second one, Neymar took the ball, kept it after the two spoke, and scored. Mbappe was not happy (ESPN: 'his face showed it'; BBC: he did not celebrate with him). Neymar now: 'We started to have some friction ... grew apart and even argued over a penalty.'",
+   "year": "2022",
+   "numbers": {
+    "score": "PSG 5-2 Montpellier",
+    "date": "13 August 2022",
+    "penalties": 2
+   },
+   "quote": "We started to have some friction, began noticing certain things, grew apart and even argued over a penalty.",
+   "sources": [
+    {
+     "outlet": "ESPN (Julien Laurens, Aug 2022, 'Penaltygate II')",
+     "url": "https://www.espn.com/soccer/story/_/id/37631068/two-superstars-coexist-amid-simmering-tensions",
+     "cached": "data/research/scrape_0e21d50a6655.json"
+    },
+    {
+     "outlet": "BBC Sport (2 Dec 2026)",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c8g46nvdd15go",
+     "cached": "data/research/scrape_bd14fffd39f1.json"
+    },
+    {
+     "outlet": "Reuters (1 Dec 2026, the quote)",
+     "url": "https://www.reuters.com/sports/soccer/neymar-says-psg-wanted-him-out-fallout-with-mbappe-strained-relationship-2026-12-01/",
+     "cached": "data/research/scrape_07edeb75c866.json"
+    },
+    {
+     "outlet": "The Guardian (15 Aug 2022: PSG 5-2 Montpellier, Mbappe missed a penalty)",
+     "url": "https://www.theguardian.com/football/2022/aug/15/neymar-kylian-mbappe-split-psg",
+     "cached": "data/research/scrape_7a01fe4818e5.json"
+    }
+   ],
+   "note": "Date 13 Aug 2022 from the ESPN match report title in search cache data/research/search_100dbe9d4211.json ('PSG 5-2 Montpellier (Aug 13, 2022)'); BBC says 'August 2022'. Safe on card: 'PSG 5-2 MONTPELLIER, AUG 2022'. Say 'Neymar took the second penalty', not 'stole' or 'snatched' as fact. Penalty pecking order (Galtier: Mbappe No.1) is ESPN only: not used."
+  },
+  {
+   "slot": "twist",
+   "fact": "In summer 2023 new coach Luis Enrique told Neymar he was not in his plans. Neymar says talks with Barcelona and Manchester City came to nothing, and in August 2023 PSG sold him to Saudi club Al-Hilal for about 90m euros. Neymar does not blame the coach: 'He was the best coach I've ever had.'",
+   "year": "2023",
+   "numbers": {
+    "al_hilal_fee_eur": "about 90m (reported)",
+    "left": "August 2023"
+   },
+   "quote": "I wasn't upset with Luis Enrique because he told me everything to my face. He was the best coach I've ever had.",
+   "sources": [
+    {
+     "outlet": "BBC Sport (15 Aug 2023)",
+     "url": "https://www.bbc.co.uk/sport/football/66515890",
+     "cached": "data/research/scrape_69c79db4f0e6.json"
+    },
+    {
+     "outlet": "Reuters (1 Dec 2026)",
+     "url": "https://www.reuters.com/sports/soccer/neymar-says-psg-wanted-him-out-fallout-with-mbappe-strained-relationship-2026-12-01/",
+     "cached": "data/research/scrape_07edeb75c866.json"
+    },
+    {
+     "outlet": "BBC Sport (2 Dec 2026)",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c8g46nvdd15go",
+     "cached": "data/research/scrape_bd14fffd39f1.json"
+    }
+   ],
+   "note": "BBC 2023: 'Neymar was not part of PSG coach Luis Enrique's plans', deal 'understood to be worth about 90m euros (£77.6m) plus add-ons'; Reuters: 'reported to be worth around €90 million in August 2023'. Say 'about 90 million'. Barcelona / City talks are Neymar's own claim (BBC: 'he says he held talks over a return to Barcelona and \"almost\" joined Manchester City'; Reuters: 'He said he held talks with Manchester City and Barcelona'): attribute to him ('he says'). Quote verbatim in both BBC and Reuters."
+  },
+  {
+   "slot": "now",
+   "fact": "Now 34 and back at his first club Santos, Neymar says the only sadness was how long PSG took to tell him. The 222m-euro signing left for about 90m: around 132m euros less than PSG paid.",
+   "year": "2026",
+   "numbers": {
+    "age": 34,
+    "club_now": "Santos",
+    "paid_eur": "222m",
+    "sold_eur": "about 90m",
+    "difference_eur": "about 132m (computed from the two sourced fees)"
+   },
+   "quote": "The only sadness I had at that moment was that it took so long for them to tell me.",
+   "sources": [
+    {
+     "outlet": "BBC Sport (2 Dec 2026)",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c8g46nvdd15go",
+     "cached": "data/research/scrape_bd14fffd39f1.json"
+    },
+    {
+     "outlet": "Reuters (1 Dec 2026)",
+     "url": "https://www.reuters.com/sports/soccer/neymar-says-psg-wanted-him-out-fallout-with-mbappe-strained-relationship-2026-12-01/",
+     "cached": "data/research/scrape_07edeb75c866.json"
+    }
+   ],
+   "note": "Age 34 and Santos in both (BBC 'Now back at his first club Santos ... the 34-year-old'; Reuters 'The Santos forward ... the 34-year-old'). The 132m difference is arithmetic on two approximate fees: if the writer uses it, say 'less than half what they paid' (90 < 111) rather than an exact figure. Do not mention his knee injury or Al-Hilal salary."
+  }
+ ],
+ "quotes": [
+  {
+   "text": "Did I want to go to Al-Hilal? No. I wanted to stay at PSG. But PSG didn't want me.",
+   "who": "Neymar",
+   "when": "1 December 2026",
+   "where": "interview with Brazilian broadcaster Band TV, reported by Reuters (1 Dec 2026) and BBC Sport (2 Dec 2026)",
+   "source_url": "https://www.reuters.com/sports/soccer/neymar-says-psg-wanted-him-out-fallout-with-mbappe-strained-relationship-2026-12-01/"
+  },
+  {
+   "text": "At first, I connected well with Mbappe. But after Messi went to Paris, things changed.",
+   "who": "Neymar",
+   "when": "1 December 2026",
+   "where": "Band TV interview, reported by BBC Sport (Reuters has the same words joined with a comma)",
+   "source_url": "https://www.bbc.co.uk/sport/football/articles/c8g46nvdd15go"
+  },
+  {
+   "text": "We started to have some friction, began noticing certain things, grew apart and even argued over a penalty.",
+   "who": "Neymar",
+   "when": "1 December 2026",
+   "where": "Band TV interview, reported by BBC Sport and Reuters",
+   "source_url": "https://www.bbc.co.uk/sport/football/articles/c8g46nvdd15go"
+  },
+  {
+   "text": "I wasn't upset with Luis Enrique because he told me everything to my face. He was the best coach I've ever had. The only sadness I had at that moment was that it took so long for them to tell me.",
+   "who": "Neymar",
+   "when": "1 December 2026",
+   "where": "Band TV interview, reported by BBC Sport and Reuters",
+   "source_url": "https://www.reuters.com/sports/soccer/neymar-says-psg-wanted-him-out-fallout-with-mbappe-strained-relationship-2026-12-01/"
+  }
+ ],
+ "outro_question": "The world-record signing PSG didn't want: was selling Neymar their best decision, or did Mbappe win the dressing room? Follow for the next Scout File.",
+ "rejected": [
+  {
+   "claim": "PSG ultras turned up at Neymar's house in 2023 to chant for him to leave (BBC 27 May 2023)",
+   "reason": "red line: private life / home"
+  },
+  {
+   "claim": "'Al-Hilal came along, and I also solved my financial situation'; Al-Hilal salary (150m euros a year) and PSG wages",
+   "reason": "red line: money outside football / salary; not needed"
+  },
+  {
+   "claim": "Mbappe and his 'coterie' actively pursued Neymar's sale; Mbappe 'owns' PSG / had a penalty clause (Guardian/GFFN 2022, Neymar's liked tweets)",
+   "reason": "rumour: 'reported', 'sources contacted by GFFN'; never use"
+  },
+  {
+   "claim": "Mbappe annoyed by Neymar's timekeeping/training habits; Mbappe unhappy at how Neymar took the ball (ESPN 2022 'sources told ESPN')",
+   "reason": "rumour: 'sources say'"
+  },
+  {
+   "claim": "Galtier made Mbappe penalty taker No.1 and Neymar No.2 before the season",
+   "reason": "one source only (ESPN)"
+  },
+  {
+   "claim": "Sergio Ramos and Luis Campos spoke to both players after the Montpellier game; Campos quote 'You are two great players...'",
+   "reason": "one source only (ESPN), unattributed context"
+  },
+  {
+   "claim": "City couldn't make the finances work; Barcelona lacked the funds; PSG told him he could not return to Barcelona",
+   "reason": "one source only (Reuters) and Neymar's own claim"
+  },
+  {
+   "claim": "173 PSG appearances, 13 trophies, five Ligue 1 titles (BBC 2023)",
+   "reason": "one source only in this run"
+  },
+  {
+   "claim": "Neymar's serious knee injury at Al-Hilal / left Al-Hilal early 2025",
+   "reason": "health line + not needed"
+  },
+  {
+   "claim": "Neymar is Brazil's all-time top scorer",
+   "reason": "one source only in this run (Reuters); not needed"
+  }
+ ],
+ "credits_used": 10,
+ "credits_note": "Firecrawl 2026-12 went 10 -> 20: 5 searches (2+2+0+2+2 = 8) and 2 Firecrawl scrapes (Reuters, ESPN: 1 each, local fetch blocked by proxy). BBC and Guardian pages fetched free locally. Under the 12-credit cap."
+}
