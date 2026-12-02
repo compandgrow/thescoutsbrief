@@ -1,0 +1,75 @@
+{
+ "team_id": "89",
+ "source": "https://www.espn.co.uk/football/team/results/_/id/89",
+ "fetched_at": "2026-12-02T23:52:50Z",
+ "last": [
+  {
+   "date": "2026-12-02",
+   "opponent": "Real Madrid",
+   "venue": "H",
+   "score": "0-4",
+   "result": "L",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882698"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": "Sevilla",
+   "venue": "H",
+   "score": "2-4",
+   "result": "L",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882788"
+  },
+  {
+   "date": "2026-11-26",
+   "opponent": "Crystal Palace",
+   "venue": "A",
+   "score": "1-2",
+   "result": "L",
+   "pens": false,
+   "competition": "UEFA Europa League",
+   "game_id": "401915504"
+  },
+  {
+   "date": "2026-11-22",
+   "opponent": "Racing Santander",
+   "venue": "A",
+   "score": "2-3",
+   "result": "L",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882800"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": "Rayo Vallecano",
+   "venue": "H",
+   "score": "1-0",
+   "result": "W",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882810"
+  },
+  {
+   "date": "2026-11-05",
+   "opponent": "Lyon",
+   "venue": "H",
+   "score": "1-1",
+   "result": "D",
+   "pens": false,
+   "competition": "UEFA Europa League",
+   "game_id": "401915537"
+  }
+ ],
+ "run_newest_first": "LLLLWD",
+ "wins": 1,
+ "draws": 1,
+ "losses": 4,
+ "gaps": [
+  "2026-11-08 to 2026-11-22"
+ ],
+ "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
+}

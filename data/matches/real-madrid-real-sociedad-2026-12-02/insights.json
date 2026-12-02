@@ -1,0 +1,204 @@
+{
+ "match": {
+  "home": "Real Sociedad",
+  "away": "Real Madrid",
+  "home_short": "RSO",
+  "away_short": "RMA",
+  "score": "0-4",
+  "competition": "Spanish LALIGA",
+  "date": "2026-12-02",
+  "espn_id": "401882698",
+  "venue": "Reale Arena, San Sebastián"
+ },
+ "data_mode": "web (ESPN + BBC cached); no official player ratings, best/worst are Scout's pick",
+ "headline": "Real Madrid won 4-0 away with 1.74 xG to Real Sociedad's 0.25; goalless at half-time, Madrid scored four in 25 minutes after the break, and Arda Güler scored one and set up two.",
+ "team_story": [
+  {
+   "label": "xG",
+   "home": 0.25,
+   "away": 1.74,
+   "why_it_matters": "Sociedad's best chance all night was worth 0.06 xG; they never looked like scoring at home",
+   "source": "data/research/scrape_6a2876f000a4.json (ESPN match page https://www.espn.co.uk/football/match/_/gameId/401882698/real-madrid-real-sociedad, Team Stats: Expected Goals 0.25 / 1.74); best RSO chance 0.06 from shots_espn.json via analysis.py (derived.json RSO_best_chance_xg)"
+  },
+  {
+   "label": "Shots (on target)",
+   "home": "8 (3)",
+   "away": "16 (9)",
+   "home_shots": 8,
+   "away_shots": 16,
+   "home_on_target": 3,
+   "away_on_target": 9,
+   "why_it_matters": "Madrid had double the shots and three times the shots on target",
+   "source": "data/research/scrape_72405d3ca0b9.json (BBC Match Stats https://www.bbc.com/sport/football/live/c62klnj3x7v1t: Shots 8 / 16, Shots on target 3 / 9); ESPN Team Stats 'Shots on Goal 3 (38%) / 9 (56%)' (scrape_6a2876f000a4.json)"
+  },
+  {
+   "label": "Touches in the opposition box",
+   "home": 17,
+   "away": 33,
+   "why_it_matters": "Madrid lived in the Sociedad box; Sociedad visited Madrid's about half as often",
+   "source": "data/research/scrape_72405d3ca0b9.json (BBC Match Stats: Total touches inside the opposition box 17 / 33); ESPN Attack 'Touches In Opposition Box 17 / 33' (scrape_35f4a1ca535c.json)"
+  },
+  {
+   "label": "Big chances created",
+   "home": 0,
+   "away": 2,
+   "why_it_matters": "Sociedad created zero big chances in 90 minutes at home",
+   "source": "data/research/scrape_35f4a1ca535c.json (ESPN team stats https://www.espn.com/soccer/team-stats/_/gameId/401882698, Attack: Big Chances Created 0 / 2); ESPN match page Team Stats (scrape_6a2876f000a4.json)"
+  }
+ ],
+ "tactical_change": {
+  "team": "Real Madrid",
+  "minute": 46,
+  "before": "4-2-3-1",
+  "after": "4-2-3-1 (no formation change in source); the second-half shift",
+  "trigger": "score state 0-0 at half-time; Real Sociedad then made a triple substitution at 59' at 0-1 (Guedes for Marín, S. Gómez for Muñoz, Zubeldia for Fort)",
+  "effect": "Madrid went from 8 shots / 0.38 xG / 0 goals in the first half to 8 shots / 1.37 xG / 4 goals in the second. After Sociedad's triple change at 59', Madrid scored 3 goals from 6 shots (65', 71', 76').",
+  "evidence": [
+   {
+    "label": "Madrid xG",
+    "before": 0.38,
+    "after": 1.37,
+    "source": "shots_espn.json via analysis.py (derived.json RMA_1st / RMA_2nd)"
+   },
+   {
+    "label": "Madrid goals",
+    "before": 0,
+    "after": 4,
+    "source": "shots_espn.json via analysis.py (derived.json RMA_1st / RMA_2nd); ESPN header goals 51', 65', 71', 76' (scrape_6a2876f000a4.json)"
+   },
+   {
+    "label": "Madrid shots on target (shot map)",
+    "before": 3,
+    "after": 5,
+    "source": "shots_espn.json via analysis.py (derived.json RMA_1st / RMA_2nd)"
+   },
+   {
+    "label": "Madrid after RSO's triple sub at 59'",
+    "before": null,
+    "after": "6 shots, 3 goals, 0.65 xG",
+    "source": "shots_espn.json via analysis.py (derived.json RMA_post59); subs at 59' from BBC line-ups (scrape_72405d3ca0b9.json: 'substituted for Gonçalo Guedes at 59 minutes', 'Sergio Gómez at 59 minutes', 'Igor Zubeldia at 59 minutes') and ESPN subs list"
+   }
+  ],
+  "confidence": "medium (half splits are hard shot-map data; no formation change; the 59' subs are timing, not proven cause)"
+ },
+ "best_player": {
+  "name": "Arda Güler",
+  "team": "Real Madrid",
+  "rating": null,
+  "stats": [
+   [
+    "goals",
+    "1 (free kick)"
+   ],
+   [
+    "assists",
+    "2"
+   ],
+   [
+    "xA",
+    "0.48"
+   ],
+   [
+    "big chances created",
+    "1"
+   ]
+  ],
+  "why": "Scout's pick. Scored a 0.07 xG free kick and assisted two more (Rüdiger's header from his corner, Vinícius on the break). Highest xA on the pitch (0.48). ESPN's recap headline: 'Güler orchestrates four-goal second half'.",
+  "source": "data/research/scrape_b764df11b9a4.json (ESPN player stats https://www.espn.co.uk/football/player-stats/_/gameId/401882698, Güler row: TCH 72, G 1, A 2, xG 0.07, xA 0.48, SOG 1, SHOT 1, BCC 1); shots_espn.json n=20 A. Güler 71' xg 0.07 Free Kick Goal; BBC report 'Rudiger ... nodded in an Arda Guler corner' and live text 'Vinícius Júnior ... Assisted by Arda Güler following a fast break' (scrape_72405d3ca0b9.json); ESPN recap headline (scrape_dbae92f40194.json)"
+ },
+ "runner_up_player": {
+  "name": "Aurélien Tchouaméni",
+  "team": "Real Madrid",
+  "stats": [
+   [
+    "defensive interventions",
+    "10"
+   ],
+   [
+    "tackles",
+    "4"
+   ],
+   [
+    "duels won",
+    "6"
+   ]
+  ],
+  "source": "data/research/scrape_6a2876f000a4.json (ESPN Match Leaders 'Defensive Interventions 10 A. Tchouaméni 4 TKL, 6 DUELW'); ESPN player stats Tchouaméni row DINT 10, DUELW 6 (scrape_b764df11b9a4.json)"
+ },
+ "worst_player": {
+  "name": "Mikel Oyarzabal",
+  "team": "Real Sociedad",
+  "rating": null,
+  "stats": [
+   [
+    "minutes",
+    "80"
+   ],
+   [
+    "shots",
+    "2"
+   ],
+   [
+    "xG",
+    "0.06"
+   ],
+   [
+    "touches",
+    "33"
+   ]
+  ],
+  "why": "Scout's pick. Sociedad's captain and striker played 80 minutes: 33 touches, 2 shots worth 0.06 xG combined, 1 on target. It was Sociedad's whole attack that failed, not one error, so this is a mild pick.",
+  "anger_worthy": false,
+  "source": "data/research/scrape_b764df11b9a4.json (ESPN player stats, Oyarzabal row: TCH 33, G 0, xG 0.06, SOG 1, SHOT 2, DINT 1, DUELW 1); BBC line-ups 'Mikel Oyarzabal(c) ... substituted for A. Zakharyan at 80 minutes' (scrape_72405d3ca0b9.json)"
+ },
+ "goalkeeper_note": {
+  "fact": "Remiro made 4 saves but conceded 4 from 3.34 xGOT: goals prevented -0.66 (ESPN). ESPN recap still called him 'impressive'.",
+  "source": "data/research/scrape_b764df11b9a4.json (ESPN player stats, Remiro row: GA 4, SV 4, SOGA 8, xGC 1.74, xGOTC 3.34, GP -0.66); recap 'impressive home keeper Álex Remiro' (scrape_dbae92f40194.json)"
+ },
+ "surprise_stat": {
+  "value": "0.06",
+  "label": "Real Sociedad's best chance of the night (xG)",
+  "context": "Eight shots, none worth more than 0.06 xG; 0.25 xG in total at home. Madrid's lowest-xG goal (Güler's free kick, 0.07) was a better chance than anything Sociedad made.",
+  "source": "shots_espn.json via analysis.py (derived.json RSO_best_chance_xg 0.06, RSO_all xg 0.25; RMA_goals Güler 0.07); ESPN Team Stats xG 0.25 (scrape_6a2876f000a4.json)"
+ },
+ "table_context": {
+  "fact": "Real Madrid 2nd on 36 points from 15 games, 6 behind Barcelona (42 from 15) after Barcelona beat Atlético on the same night. Real Sociedad 6th on 22.",
+  "source": "data/research/scrape_6a2876f000a4.json and scrape_dbae92f40194.json (ESPN LaLiga table: Barcelona 15 GP 42 pts; Real Madrid 15 GP 36; Atlético 15 GP 34; Real Sociedad 15 GP 22); ESPN headline 'Barcelona downs Atlético Madrid 2-1 at home'. NOTE: BBC report (written mid-evening) says 'three points behind Barcelona, who have a game in hand' and its fixtures show Barcelona 2-0 Atlético at 61' — out of date; see caveats"
+ },
+ "bellingham_context": {
+  "fact": "Played without Jude Bellingham, suspended after his second yellow for diving v Alavés; appeal rejected.",
+  "source": "data/research/scrape_72405d3ca0b9.json (BBC report: 'The Englishman failed to overturn a suspension after he was sent off for two yellow cards - the latter of which was for diving'); ESPN recap 'without Jude Bellingham after his red card for diving' (scrape_dbae92f40194.json)"
+ },
+ "result_context": {
+  "winner": "Real Madrid",
+  "loser": "Real Sociedad",
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [
+  {
+   "fact": "Real Sociedad: 0.25 xG at home, best chance 0.06 xG, 0 big chances created",
+   "source": "ESPN Team Stats xG 0.25 / Big Chances Created 0 (scrape_6a2876f000a4.json, scrape_35f4a1ca535c.json); derived.json RSO_best_chance_xg"
+  },
+  {
+   "fact": "Triple substitution at 59' (0-1); Madrid then scored 3 in the next 17 minutes from 6 shots",
+   "source": "BBC line-ups 59' subs (scrape_72405d3ca0b9.json); derived.json RMA_post59; goals 65', 71', 76' (ESPN header)"
+  },
+  {
+   "fact": "Remiro faced 8 shots on target worth 3.34 xGOT: 4 saves, 4 conceded",
+   "source": "ESPN player stats Remiro row (scrape_b764df11b9a4.json)"
+  }
+ ],
+ "banter_note": "queue banter=false (Real Sociedad is not a watched rival). Per config tone, opponents of favourites still get light wind-ups about football numbers only.",
+ "caveats": [
+  "No official player ratings; best/worst are Scout's pick from ESPN player stats.",
+  "Worst-player: nobody was clearly poor. Oyarzabal (striker, 80 min, 0.06 xG) is the pick; not anger-worthy. Alternative: Turrientes (3 shots, 0 on target, 0.09 xG) but he had 79 touches and 61/65 accurate passes.",
+  "Shots on target: ESPN/BBC team stats say RMA 9; shot map has 8 Saved/Goal and Remiro SOGA 8. Use 9 only as the team stat; half splits from shot map (3 + 5 = 8).",
+  "xG: ESPN team stats 1.74 / 0.25; shot-map sum 1.75 / 0.25 (rounding). Use 1.74 for full match; halves from shot map.",
+  "Goal minutes: ESPN header/shot map 65' and 76'; ESPN recap says 66 and 77 minutes. Use the header minutes (51', 65', 71', 76').",
+  "Possession: ESPN 44/56, BBC 43.7/56.3. Use 56%.",
+  "Table: BBC report says 'three points behind Barcelona, who have a game in hand' — written before Barcelona's win over Atlético finished. ESPN table now has both on 15 GP, Madrid 6 behind. Use the ESPN table or avoid the gap.",
+  "Firecrawl for analysis: 0 credits (ESPN player stats and recap were free local fetches)."
+ ]
+}

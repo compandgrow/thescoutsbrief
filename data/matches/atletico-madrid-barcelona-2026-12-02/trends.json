@@ -1,0 +1,119 @@
+{
+ "match": "BAR 2-1 ATM",
+ "generated_at": "2026-12-02T23:55:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "ATM",
+   "type": "form",
+   "claim": "Atlético have lost to Barcelona twice in 24 days: 1-2 at home on 8 November and 1-2 at Camp Nou on 2 December",
+   "numbers": {
+    "losses_to_barcelona": 2,
+    "days_apart": 24
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN results via data/form/1068.json (game ids 401882816, 401882700)",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/1068"
+    },
+    {
+     "what": "fcbarcelona.com preview: 'less than a month since Barça faced Atlético Madrid at the Metropolitano (2-1)' (research/search_2f886a5419fc.json)",
+     "url": "https://www.fcbarcelona.com/en/football/first-team/news/4616765/same-game-with-atletico-madrid-one-year-later"
+    }
+   ],
+   "hook_angle": "Twice in 24 days. And tonight's xG? 2.20 to 0.42.",
+   "use_for": "hook|banter",
+   "fresh_until": "2026-12-06"
+  },
+  {
+   "id": "t2",
+   "team": "BAR",
+   "type": "storyline",
+   "claim": "Barcelona restored their six-point lead at the top of LaLiga (42 points to Real Madrid's 36) after Real Madrid had won 4-0 at Real Sociedad earlier on Wednesday; Atlético are third on 34",
+   "numbers": {
+    "barcelona_pts": 42,
+    "real_madrid_pts": 36,
+    "atletico_pts": 34,
+    "lead": 6
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "BBC match report (research/scrape_2c2d400c7124.json)",
+     "url": "https://www.bbc.com/sport/football/live/crp3ev58j54lt"
+    },
+    {
+     "what": "ESPN LaLiga table on the match page (research/scrape_c4ae38f33b6b.json)",
+     "url": "https://www.espn.co.uk/football/match/_/gameId/401882700/atletico-madrid-barcelona"
+    }
+   ],
+   "hook_angle": "Real Madrid closed to three. Barcelona answered: six again.",
+   "use_for": "context",
+   "fresh_until": "2026-12-06"
+  },
+  {
+   "id": "t3",
+   "team": "BAR",
+   "type": "form",
+   "claim": "Barcelona have won seven in a row in all competitions",
+   "numbers": {
+    "wins_in_a_row": 7
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "BBC report: 'a seventh successive victory in all competitions'",
+     "url": "https://www.bbc.com/sport/football/live/crp3ev58j54lt"
+    },
+    {
+     "what": "ESPN/PA recap: 'Barcelona extended their winning streak to seven matches' (research/scrape_c4ae38f33b6b.json)",
+     "url": "https://www.espn.co.uk/football/report/_/gameId/401882700"
+    },
+    {
+     "what": "data/form/83.json shows the last six (WWWWWW) with a gap 8-22 Nov, so the seven comes from the two outlets",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/83"
+    }
+   ],
+   "hook_angle": "Seven straight wins. Atlético became number seven.",
+   "use_for": "context|outro",
+   "fresh_until": "2026-12-06"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": [],
+  "status": "Reddit unreachable: engine/reddit.py match and club BAR/ATM all returned RSS 404 (known issue today). No fan themes used."
+ },
+ "rejected": [
+  {
+   "claim": "Atlético's only league defeat in their previous 10 was to Barcelona (9 wins)",
+   "reason": "Reuters states it for league games; BBC says 'nine of their past 10 games' without 'league' while its own all-competitions form guide shows a 0-2 loss to Bayern. Source contradiction, so not used."
+  },
+  {
+   "claim": "'Barcelona's potent attack faces Atletico's iron defence' framing",
+   "reason": "one outlet (Reuters headline), opinion; BBC table shows Real Madrid with fewer goals conceded (13 v 14), so 'best defence' is not safe."
+  },
+  {
+   "claim": "Yamal / Koundé injuries",
+   "reason": "red line: no injuries in banter; no outlet gives a diagnosis."
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Was this closer than 2-1, or have Barcelona simply got Atlético's number?",
+  "data_answer": "Not close: Barcelona 2.20 xG to 0.42, big chances 4 to 1, and Atlético's best chance (0.13 xG) was a corner header that hit the bar. Second defeat to Barcelona in 24 days.",
+  "evidence": [
+   "insights.json team_story xG and big chances",
+   "insights.json surprise_stat",
+   "data/form/1068.json"
+  ],
+  "fan_heat": "unknown: Reddit unreachable today",
+  "hook_angle": "Atlético lost to Barcelona twice in 24 days. Tonight's xG: 2.20 to 0.42.",
+  "why": "No fan theme available; the strongest sourced trend (repeat defeat in under a month) ties straight to the match's biggest number gap."
+ },
+ "credits_used": 4,
+ "notes": "Form files were cached (0 credits). Two searches (2 credits each): search_2ab651f58605.json and search_2f886a5419fc.json. Do not say which game started Barcelona's seven-win run (not in the form file). BBC/Reuters run of 'nine wins in ten' not used. Reddit 404 on every call."
+}

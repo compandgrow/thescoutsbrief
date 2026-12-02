@@ -1,8 +1,18 @@
 {
  "team_id": "360",
  "source": "https://www.espn.co.uk/football/team/results/_/id/360",
- "fetched_at": "2026-11-29T17:48:38Z",
+ "fetched_at": "2026-12-02T23:48:37Z",
  "last": [
+  {
+   "date": "2026-12-02",
+   "opponent": "Newcastle United",
+   "venue": "A",
+   "score": "1-2",
+   "result": "L",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879217"
+  },
   {
    "date": "2026-11-28",
    "opponent": "Brentford",
@@ -52,19 +62,9 @@
    "pens": false,
    "competition": "UEFA Champions League",
    "game_id": "401915308"
-  },
-  {
-   "date": "2026-10-31",
-   "opponent": "Chelsea",
-   "venue": "A",
-   "score": "0-2",
-   "result": "L",
-   "pens": false,
-   "competition": "English Premier League",
-   "game_id": "401879248"
   }
  ],
- "run_newest_first": "LDLDWL",
+ "run_newest_first": "LLDLDW",
  "wins": 1,
  "draws": 2,
  "losses": 3,

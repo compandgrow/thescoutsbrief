@@ -1,0 +1,66 @@
+{
+ "match": {"home": "Barcelona", "away": "Atlético Madrid", "home_short": "BAR", "away_short": "ATM", "score": "2-1", "competition": "LaLiga", "date": "2026-12-02"},
+ "data_mode": "web path (ESPN + BBC cached pages); no player ratings, so best/worst are Scout's pick",
+ "headline": "Barcelona out-created Atlético 2.20 xG to 0.42 and won 2-1; Atlético's only shot worth more than 0.10 xG was a header off a corner.",
+ "team_story": [
+  {"label": "xG", "home": 2.20, "away": 0.42, "why_it_matters": "Barcelona made about five times Atlético's chance quality; the 2-1 flatters the visitors.", "source": "https://www.espn.co.uk/football/match/_/gameId/401882700/atletico-madrid-barcelona Team Stats > Expected Goals (research/scrape_c4ae38f33b6b.json); equals the sum of per-shot xG in shots_espn.json"},
+  {"label": "Big chances created", "home": 4, "away": 1, "why_it_matters": "Atlético created one big chance all night.", "source": "https://www.espn.com/soccer/team-stats/_/gameId/401882700 Attack > Big Chances Created (research/scrape_982fbb0f5724.json)"},
+  {"label": "Shots on target", "home": 7, "away": 5, "why_it_matters": "Atlético's five on target were worth little: four came after the 53rd minute and all of Atlético's shots added up to 0.42 xG.", "source": "ESPN team stats Shots > Shots on Goal (research/scrape_982fbb0f5724.json); BBC Basic Stats agrees https://www.bbc.com/sport/football/live/crp3ev58j54lt (research/scrape_2c2d400c7124.json)"},
+  {"label": "Possession %", "home": 56.9, "away": 43.1, "why_it_matters": "Barcelona controlled the ball as well as the chances.", "source": "https://www.bbc.com/sport/football/live/crp3ev58j54lt Basic Stats > Overall possession (research/scrape_2c2d400c7124.json); ESPN 57%/43%"}
+ ],
+ "half_split": {
+  "BAR": {"first_half": {"shots": 5, "xg": 1.08, "on_target": 2, "goals": 1}, "second_half": {"shots": 8, "xg": 1.12, "on_target": 5, "goals": 1}},
+  "ATM": {"first_half": {"shots": 4, "xg": 0.24, "on_target": 1, "goals": 0}, "second_half": {"shots": 6, "xg": 0.18, "on_target": 4, "goals": 1}},
+  "source": "derived.json (analysis.py) from shots_espn.json (ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401882700/atletico-madrid-barcelona)"
+ },
+ "tactical_change": {
+  "team": "Atlético Madrid",
+  "minute": 53,
+  "before": "4-4-2 (starting formation)",
+  "after": "4-4-2 shape not stated after the changes; Johnny Cardoso on for Pablo Barrios and Jonathan David on for Lee Kang-In",
+  "trigger": "Double substitution at 53', three minutes after Yamal made it 2-0 (score state)",
+  "effect": "Before 53': 6 shots, 1 on target, 0.28 xG. From 53': 4 shots, all 4 on target, 0.14 xG, and the sub David scored at 88' (assisted by Álvarez, BBC live text). More accurate, not more dangerous. Barcelona still had 7 shots and 0.96 xG from 53' on.",
+  "evidence": [
+   {"label": "Atlético shots on target", "before": 1, "after": 4, "source": "derived.json split_53 from shots_espn.json"},
+   {"label": "Atlético xG", "before": 0.28, "after": 0.14, "source": "derived.json split_53 from shots_espn.json"},
+   {"label": "Barcelona xG", "before": 1.24, "after": 0.96, "source": "derived.json split_53 from shots_espn.json"}
+  ],
+  "confidence": "medium (subs and minutes confirmed by ESPN Substitutions and BBC line-ups; no source states a shape change)"
+ },
+ "best_player": {
+  "name": "Lamine Yamal", "team": "Barcelona", "rating": null,
+  "stats": [["goals", "1"], ["penalty won", "1"], ["shots", "3"], ["shots on target", "2"]],
+  "why": "Scout's pick: won the penalty for the opener (Koke foul) and scored the second at 50' with a curled low finish, in 62 minutes before going off with a knock.",
+  "source": "Penalty won and goal: BBC report https://www.bbc.com/sport/football/live/crp3ev58j54lt (research/scrape_2c2d400c7124.json); shots from shots_espn.json (n 2, 12, 13); off at 62' per ESPN Substitutions and BBC line-ups"
+ },
+ "worst_player": {
+  "name": "Koke", "team": "Atlético Madrid", "rating": null,
+  "stats": [["penalties conceded", "1"], ["minutes", "73"]],
+  "why": "Scout's pick: the captain's foul on Yamal gave away the penalty for the opening goal; taken off at 73'. Few individual stats exist on this path, so this rests on the decisive error.",
+  "anger_worthy": false,
+  "source": "BBC report 'forced a foul inside the box from Atletico captain Koke' https://www.bbc.com/sport/football/live/crp3ev58j54lt; sub at 73' per ESPN Substitutions (research/scrape_c4ae38f33b6b.json) and BBC line-ups"
+ },
+ "surprise_stat": {
+  "value": "0.13",
+  "label": "Atlético's best chance all night (xG)",
+  "context": "Le Normand's header from a corner at 43', which hit the crossbar (BBC). It was Atlético's only shot above 0.10 xG; Barcelona had six.",
+  "source": "shots_espn.json shot 8 (ESPN shot map); derived.json ATM_shots_xg_ge_0.10 / BAR_shots_xg_ge_0.10; crossbar from BBC report"
+ },
+ "result_context": {"winner": "BAR", "loser": "ATM", "banter": true, "banter_by_favourite": false, "favourite_lost": false},
+ "banter_material": [
+  {"fact": "Atlético's 10 shots added up to 0.42 xG; Barcelona's 13 made 2.20.", "source": "ESPN Team Stats https://www.espn.co.uk/football/match/_/gameId/401882700/atletico-madrid-barcelona; shots_espn.json"},
+  {"fact": "Atlético created one big chance all game (Barcelona 4).", "source": "ESPN team stats https://www.espn.com/soccer/team-stats/_/gameId/401882700"},
+  {"fact": "Atlético's best chance, 0.13 xG, was a defender's header from a corner, and it hit the bar.", "source": "shots_espn.json shot 8; BBC report"},
+  {"fact": "Atlético's captain Koke gave away the penalty for the opener.", "source": "BBC report https://www.bbc.com/sport/football/live/crp3ev58j54lt"},
+  {"fact": "LaLiga table after the match: Barcelona 42 pts, Atlético 34 pts (3rd), an eight-point gap.", "source": "ESPN LaLiga table on the match page (research/scrape_c4ae38f33b6b.json); BBC table agrees"}
+ ],
+ "caveats": [
+  "No player ratings on the web path: best/worst are Scout's pick; Koke's pick rests on the penalty foul reported by BBC, not on a stat line.",
+  "Team xG 2.20/0.42 is ESPN's figure and equals the sum of the 23 shots in shots_espn.json.",
+  "ESPN lists 5 big chances missed for Barcelona but 4 created: big chances missed is not used.",
+  "Pass totals differ by source (ESPN 622/463, BBC 620/459; ATM accurate passes 382 or 384 on two ESPN pages): no pass counts used.",
+  "Yamal (62', 'a knock' per BBC) and Koundé (86', 'because of an injury' per BBC live text) went off injured: no banter or speculation about either (red line).",
+  "BBC report says Atlético had won 9 of their past 10 with the only defeat to Barcelona, but BBC's own form guide also shows a 0-2 loss to Bayern: not used here; trend-scout checks form files.",
+  "No extra Firecrawl research was run by the analyst (all facts from the cached ESPN/BBC pages)."
+ ]
+}
