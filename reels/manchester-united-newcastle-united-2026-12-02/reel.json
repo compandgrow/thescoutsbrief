@@ -1,0 +1,100 @@
+{
+ "id": "manchester-united-newcastle-united-2026-12-02",
+ "format_version": 6,
+ "trend_used": "t1",
+ "experiment": "format v6 reel 1 of 3: hook = same measure for both clubs with the possession paradox spoken (United 60%, big chances 4 v 2); beat 1 = second surprise that keeps the question open (Barnes alone 1.17 xG v United's whole team 1.32), not the obvious cause (Dorgu's error); two-name question 'Pochettino or the players?' as the first words of beat 2 with one number per name (t1: 10 conceded in 3 league games v 0.81 xG before 88'); counter-argument for Pochettino (Mbeumo half-time sub, xG 0.29 -> 1.05) before the worst-player beat; <= 35 s; post same night",
+ "angle_source": "talking_point",
+ "fan_question": "Is it Pochettino or the players?",
+ "match": {
+  "pill": "NEW 2–1 MUN · PL",
+  "league": "PL"
+ },
+ "beats": [
+  {
+   "say": "United sixty percent possession. Big chances: Newcastle four, United two.",
+   "emotion": "shocked",
+   "hit": true,
+   "card": {
+    "type": "hook",
+    "kicker": "NEWCASTLE 2–1 MAN UTD",
+    "text": "UTD *60%* OF THE BALL\nBIG CHANCES *4–2* NEW",
+    "size": 104,
+    "source": "ESPN team stats · BBC Sport (Opta)"
+   },
+   "pause_after": 0.12
+  },
+  {
+   "say": "Harvey Barnes alone: one point one seven expected goals. United's whole team: one point three two.",
+   "emotion": "disappointed",
+   "slam": [2.2],
+   "card": {
+    "type": "compare",
+    "kicker": "EXPECTED GOALS",
+    "teams": ["H. BARNES", "MAN UTD (ALL)"],
+    "rows": [
+     {"label": "xG", "a": 1.17, "b": 1.32, "fa": "1.17", "fb": "1.32"}
+    ],
+    "source": "ESPN match data · BBC Sport (Opta)"
+   },
+   "pause_after": 0.12
+  },
+  {
+   "say": "Pochettino or the players? Him: three league games, ten conceded. Them: point eight one expected goals before minute eighty-eight.",
+   "emotion": "disappointed",
+   "emote": [[3.6, "neutral"]],
+   "card": {
+    "type": "compare",
+    "kicker": "POCHETTINO OR THE PLAYERS?",
+    "teams": ["POCHETTINO", "THE PLAYERS"],
+    "rows": [
+     {"label": "CONCEDED, 3 PL GAMES · xG BEFORE 88'", "a": 10, "b": 0.81, "fa": "10", "fb": "0.81"}
+    ],
+    "source": "The Guardian · BBC Sport · ESPN results · ESPN shot map"
+   }
+  },
+  {
+   "say": "His fix worked, mind. Mbeumo at half-time: expected goals from point two nine to one point oh five. Then the assist.",
+   "emotion": "happy",
+   "card": {
+    "type": "compare",
+    "kicker": "MBEUMO ON AT HALF-TIME",
+    "teams": ["1ST HALF", "2ND HALF"],
+    "rows": [
+     {"label": "UNITED xG", "a": 0.29, "b": 1.05, "fa": "0.29", "fb": "1.05"}
+    ],
+    "source": "ESPN shot map · ESPN commentary"
+   },
+   "pause_after": 0.2
+  },
+  {
+   "say": "Scout's pick, worst: Dorgu. Lost the ball for the opener, hooked at half-time. Even I can't defend that.",
+   "emotion": "disappointed",
+   "emote": [[2.4, "angry"], [5.0, "smug"]],
+   "card": {
+    "type": "player",
+    "verdict": "worst",
+    "kicker": "WORST ON THE PITCH · SCOUT'S PICK",
+    "name": "Patrick Dorgu",
+    "team": "Manchester United",
+    "stats": [
+     ["lost ball → goal", "30'"],
+     ["minutes played", "45"],
+     ["shots", "0"],
+     ["replaced at", "HT"]
+    ],
+    "source": "ESPN report · The Guardian · BBC Sport · ESPN shot map"
+   }
+  },
+  {
+   "say": "Pochettino, or the players? Tell me below.",
+   "emotion": "happy",
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "POCHETTINO\nOR THE *PLAYERS*?",
+    "size": 110,
+    "source": "The Guardian · BBC Sport · ESPN"
+   }
+  }
+ ]
+}
