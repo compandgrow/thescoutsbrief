@@ -11,7 +11,7 @@
  },
  "beats": [
   {
-   "say": "United sixty percent possession. Big chances: Newcastle four, United two.",
+   "say": "Newcastle: double the big chances. United: sixty percent possession.",
    "emotion": "shocked",
    "hit": true,
    "card": {
@@ -24,52 +24,95 @@
    "pause_after": 0.12
   },
   {
-   "say": "Harvey Barnes alone: one point one seven expected goals. United's whole team: one point three two.",
+   "say": "Barnes alone: one point one seven expected goals. All of United: one point three two.",
    "emotion": "disappointed",
-   "slam": [2.2],
+   "slam": [
+    2.2
+   ],
    "card": {
     "type": "compare",
     "kicker": "EXPECTED GOALS",
-    "teams": ["H. BARNES", "MAN UTD (ALL)"],
+    "teams": [
+     "H. BARNES",
+     "MAN UTD (ALL)"
+    ],
     "rows": [
-     {"label": "xG", "a": 1.17, "b": 1.32, "fa": "1.17", "fb": "1.32"}
+     {
+      "label": "xG",
+      "a": 1.17,
+      "b": 1.32,
+      "fa": "1.17",
+      "fb": "1.32"
+     }
     ],
     "source": "ESPN match data · BBC Sport (Opta)"
    },
    "pause_after": 0.12
   },
   {
-   "say": "Pochettino or the players? Him: three league games, ten conceded. Them: point eight one expected goals before minute eighty-eight.",
+   "say": "Pochettino or the players? Him: three league games, ten conceded. Them: point eight one expected goals before the eighty-eighth.",
    "emotion": "disappointed",
-   "emote": [[3.6, "neutral"]],
+   "emote": [
+    [
+     3.6,
+     "neutral"
+    ]
+   ],
    "card": {
     "type": "compare",
     "kicker": "POCHETTINO OR THE PLAYERS?",
-    "teams": ["POCHETTINO", "THE PLAYERS"],
+    "teams": [
+     "POCHETTINO",
+     "THE PLAYERS"
+    ],
     "rows": [
-     {"label": "CONCEDED, 3 PL GAMES · xG BEFORE 88'", "a": 10, "b": 0.81, "fa": "10", "fb": "0.81"}
+     {
+      "label": "CONCEDED, 3 PL GAMES · xG BEFORE 88'",
+      "a": 10,
+      "b": 0.81,
+      "fa": "10",
+      "fb": "0.81"
+     }
     ],
     "source": "The Guardian · BBC Sport · ESPN results · ESPN shot map"
    }
   },
   {
-   "say": "His fix worked, mind. Mbeumo at half-time: expected goals from point two nine to one point oh five. Then the assist.",
+   "say": "His fix worked, mind. Mbeumo on: expected goals point two nine, then one point oh five.",
    "emotion": "happy",
    "card": {
     "type": "compare",
     "kicker": "MBEUMO ON AT HALF-TIME",
-    "teams": ["1ST HALF", "2ND HALF"],
+    "teams": [
+     "1ST HALF",
+     "2ND HALF"
+    ],
     "rows": [
-     {"label": "UNITED xG", "a": 0.29, "b": 1.05, "fa": "0.29", "fb": "1.05"}
+     {
+      "label": "UNITED xG",
+      "a": 0.29,
+      "b": 1.05,
+      "fa": "0.29",
+      "fb": "1.05"
+     }
     ],
     "source": "ESPN shot map · ESPN commentary"
    },
    "pause_after": 0.2
   },
   {
-   "say": "Scout's pick, worst: Dorgu. Lost the ball for the opener, hooked at half-time. Even I can't defend that.",
+   "say": "Worst: Dorgu. Lost the ball for the opener, off at half-time. Can't defend that.",
    "emotion": "disappointed",
-   "emote": [[2.4, "angry"], [5.0, "smug"]],
+   "emote": [
+    [
+     1.0,
+     "angry"
+    ],
+    [
+     3.6,
+     "smug"
+    ]
+   ],
    "card": {
     "type": "player",
     "verdict": "worst",
@@ -77,10 +120,18 @@
     "name": "Patrick Dorgu",
     "team": "Manchester United",
     "stats": [
-     ["lost ball → goal", "30'"],
-     ["minutes played", "45"],
-     ["shots", "0"],
-     ["replaced at", "HT"]
+     [
+      "lost ball → goal",
+      "30'"
+     ],
+     [
+      "shots",
+      "0"
+     ],
+     [
+      "replaced at",
+      "HT"
+     ]
     ],
     "source": "ESPN report · The Guardian · BBC Sport · ESPN shot map"
    }

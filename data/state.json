@@ -443,6 +443,15 @@
    "mode": "auto",
    "at": "2026-12-03",
    "scheduled_for": "2026-12-03T01:20:00Z"
+  },
+  {
+   "espn_id": "401879217",
+   "reel": "manchester-united-newcastle-united-2026-12-02",
+   "zernio_post": "6b10ba4ff4308ec663228cda",
+   "status": "scheduled",
+   "mode": "auto",
+   "at": "2026-12-03",
+   "scheduled_for": "2026-12-03T01:39:00Z"
   }
  ],
  "skipped": [
