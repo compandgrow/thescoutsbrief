@@ -421,6 +421,13 @@ if (HOSTS_3D[reel.presenter]) {
   const prop = reel.prop && reel.prop.file ? { url: `/${dir}/${reel.prop.file}`, from: reel.prop.beat != null && beats[reel.prop.beat] ? beats[reel.prop.beat].start : 0, size: reel.prop.size } : null;
   pres = createDetective(document.getElementById("stage"), { theme: TH, before: document.getElementById("cards"), mouthTrack: mouth, fps: FPS, pixelRatio: Number(q.get("pr")) || reel.pixel_ratio || 1, prop });
   if (pres.loaded) await pres.loaded;
+} else if (reel.presenter === "frog2d") {
+  // Scout Files host in 2D: Inspector Croak drawn as SVG like Scout, with blind shadows on the wall behind him
+  const { createFrog2D } = await import("/presenter/frog2d.js");
+  document.getElementById("grid").style.display = "none";
+  document.getElementById("slab").style.background = "repeating-linear-gradient(180deg, rgba(255,214,160,.10) 0 26px, transparent 26px 52px)";
+  Object.assign(document.getElementById("slab").style, { left: "-120px", top: "180px", width: "1400px", height: "700px", transform: "rotate(-14deg)" });
+  pres = createFrog2D(document.getElementById("presenter"), { theme: TH });
 } else {
   pres = createPresenter(document.getElementById("presenter"), { theme: { accent: TH.accent, suit: TH.suit, desk: TH.desk, lapel: TH.lapel } });
 }

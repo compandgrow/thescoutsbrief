@@ -124,9 +124,9 @@
  "topic_rules": "Prefer a player who is trending this week (the story answers 'why is everyone talking about him?'). Rotate clubs; no club twice in a row; mix favourites and rivals. Never repeat a story in data/stories/state.json.",
  "host": {
   "name": "Inspector Croak",
-  "what": "3D frog detective: glossy green skin, golden eyes with eyelids, hinged jaw, throat sac that puffs when angry/laughing, brown fedora, trench coat, noir office (presenter/frog3d.js)",
-  "reel_field": "\"presenter\": \"frog3d\"",
-  "approved": "user-approved 2026-11-02; only the user changes the host"
+  "what": "2D frog detective drawn as SVG in Scout's style: green frog, golden eyes with lids, wide mouth, throat sac that puffs when angry/laughing, brown fedora, trench coat, three-fingered hands (presenter/frog2d.js). The 3D version (presenter/frog3d.js) is kept but not used.",
+  "reel_field": "\"presenter\": \"frog2d\"",
+  "approved": "user switched to 2D on 2026-12-03; only the user changes the host"
  },
  "music_style": "noir",
  "music_note": "Noir jazz chosen by the user (2026-11-02). engine/music.py styles: noir, thriller, match. reel.json \"music\" overrides.",
