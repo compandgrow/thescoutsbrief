@@ -2,7 +2,7 @@
  "id": "atletico-madrid-barcelona-2026-12-02",
  "format_version": 6,
  "trend_used": "t1",
- "experiment": "format v6 (proof = reason note, no cap): beat 1 is a second surprise that keeps the hook's 'only 2-1?' open (Atlético's best chance 0.13 xG hit the bar); 7-word two-name question 'Yamal or Oblak' as the first words of beat 2 with one number per name, repeated as outro and caption first line; t1 banter (twice in 24 days) at beat 3; about 31 s",
+ "experiment": "format v6 (proof = reason note, no cap): beat 1 is a second surprise that keeps the hook's 'only 2-1?' open (Atlético's best chance 0.13 xG hit the bar); 7-word two-name question 'Yamal or Oblak' as the first words of beat 2 with one number per name, repeated as outro and caption first line; t1 banter (twice in 24 days) at beat 3; about 35 s",
  "angle_source": "talking_point",
  "fan_question": "Yamal or Oblak: who was best tonight?",
  "match": {
@@ -24,9 +24,14 @@
    "pause_after": 0.12
   },
   {
-   "say": "Atlético's best chance all night: point one three expected goals. And it hit the bar.",
+   "say": "Atlético's best chance: point one three expected goals. And it hit the bar.",
    "emotion": "shocked",
-   "emote": [[3.2, "smug"]],
+   "emote": [
+    [
+     2.6,
+     "smug"
+    ]
+   ],
    "card": {
     "type": "stat",
     "kicker": "LE NORMAND HEADER · 43' · OFF A CORNER",
@@ -40,7 +45,12 @@
   {
    "say": "Yamal or Oblak: who was best tonight? Yamal, a goal and a penalty won. Oblak, five saves.",
    "emotion": "neutral",
-   "emote": [[2.4, "smug"]],
+   "emote": [
+    [
+     2.4,
+     "smug"
+    ]
+   ],
    "card": {
     "type": "stat",
     "kicker": "YAMAL OR OBLAK?",
@@ -51,9 +61,14 @@
    }
   },
   {
-   "say": "Ha! Atlético lost to Barça twice in twenty-four days. Point four two expected goals tonight.",
+   "say": "Ha! Beaten by Barça twice in twenty-four days. Point four two expected goals tonight.",
    "emotion": "laughing",
-   "emote": [[3.0, "smug"]],
+   "emote": [
+    [
+     3.0,
+     "smug"
+    ]
+   ],
    "card": {
     "type": "banter",
     "kicker": "BANTER ALERT",
@@ -64,7 +79,7 @@
    }
   },
   {
-   "say": "Scout's pick: Lamine Yamal. Won the penalty, curled in the second. Three shots, two on target.",
+   "say": "Scout's pick: Lamine Yamal. Won the penalty, curled in the second.",
    "emotion": "excited",
    "hit": true,
    "card": {
@@ -74,10 +89,18 @@
     "name": "Lamine Yamal",
     "team": "Barcelona",
     "stats": [
-     ["goals", "1"],
-     ["penalty won", "1"],
-     ["shots", "3"],
-     ["shots on target", "2"]
+     [
+      "goals",
+      "1"
+     ],
+     [
+      "penalty won",
+      "1"
+     ],
+     [
+      "shots on target",
+      "2"
+     ]
     ],
     "source": "ESPN shot map · BBC Sport"
    }

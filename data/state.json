@@ -425,6 +425,15 @@
    "mode": "auto",
    "at": "2026-12-02",
    "scheduled_for": "2026-12-02T19:17:00Z"
+  },
+  {
+   "espn_id": "401882700",
+   "reel": "atletico-madrid-barcelona-2026-12-02",
+   "zernio_post": "6b10b2e71cf7c74b81938b9e",
+   "status": "scheduled",
+   "mode": "auto",
+   "at": "2026-12-03",
+   "scheduled_for": "2026-12-03T01:08:00Z"
   }
  ],
  "skipped": [
