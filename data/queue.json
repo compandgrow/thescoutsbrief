@@ -1,7 +1,8 @@
 {
- "generated": "2026-12-03T17:49:38Z",
+ "generated": "2026-12-03T23:48:25Z",
  "ready": [],
- "later_today": [
+ "later_today": [],
+ "not_making": [
   {
    "espn_id": "401878749",
    "slug": "fulham-tottenham-hotspur",
@@ -12,96 +13,9 @@
     "Fulham"
    ],
    "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "TOT"
-   ],
-   "favourite_involved": false
-  }
- ],
- "not_making": [
-  {
-   "espn_id": "401879219",
-   "slug": "sunderland-liverpool",
-   "date": "2026-12-02",
-   "team": "LIV",
-   "teams_text": [
-    "Liverpool",
-    "Sunderland"
-   ],
-   "competition": "English Premier League",
-   "score": "2-1",
-   "watched": [
-    "LIV"
-   ],
-   "favourite_involved": false,
-   "winner_key": "LIV",
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": false,
-   "why": "rival didn't lose to an unwatched club"
-  },
-  {
-   "espn_id": "401879218",
-   "slug": "leeds-united-manchester-city",
-   "date": "2026-12-02",
-   "team": "MCI",
-   "teams_text": [
-    "Manchester City",
-    "Leeds United"
-   ],
-   "competition": "English Premier League",
-   "score": "2-0",
-   "watched": [
-    "MCI"
-   ],
-   "favourite_involved": false,
-   "winner_key": "MCI",
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": false,
-   "why": "rival didn't lose to an unwatched club"
-  },
-  {
-   "espn_id": "401879222",
-   "slug": "crystal-palace-chelsea",
-   "date": "2026-12-02",
-   "team": "CHE",
-   "teams_text": [
-    "Chelsea",
-    "Crystal Palace"
-   ],
-   "competition": "English Premier League",
-   "score": "2-1",
-   "watched": [
-    "CHE"
-   ],
-   "favourite_involved": false,
-   "winner_key": "CHE",
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": false,
-   "why": "rival didn't lose to an unwatched club"
-  },
-  {
-   "espn_id": "401878750",
-   "slug": "arsenal-brentford",
-   "date": "2026-12-02",
-   "team": "ARS",
-   "teams_text": [
-    "Brentford",
-    "Arsenal"
-   ],
-   "competition": "English Premier League",
    "score": "1-1",
    "watched": [
-    "ARS"
+    "TOT"
    ],
    "favourite_involved": false,
    "winner_key": null,
