@@ -11,6 +11,10 @@ Learnings: read `data/performance/learnings.md` first (if it exists). Follow its
 
 Format: **`config/format.json` → `tunable` is the reel format. Follow it exactly** (length, word limit, hook rule, beat slots in order, caption rules). It changes over time as the performance analyst learns; the version you used goes in reel.json as `"format_version"`. Don't follow older examples in this file or in old reels where they disagree with format.json.
 
+Cards that move (motion v2): the hook uses card `kinetic` (`kicker`, `text` with `\n` lines and `*accent*` on the key number, optional `stamp` of 1-3 words, usually a wind-up like "LOVELY PASSING" or "BOTTLED IT"). Keep each hook line under about 18 characters so the words stay big. Example: `reels/scout-files-v2-demo/reel.json` beat 0.
+
+Share line (format.json `share_cta`): one line per reel that tells viewers to send it to, or tag, a rival fan, in Scout's wind-up voice ("Send this to the Arsenal fan who won't shut up.", "Tag the Chelsea mate who said they'd win this."). Put it in the banter/emotion beat or the outro, and repeat it as the caption's last line before the hashtags. Never aimed at a favourite's fans after a favourite loses.
+
 How to fill the slots:
 - **hook**: the most surprising number or verdict, spoken first, within the hook's word limit. Shapes: "Sixty-three percent of the ball. Zero big chances.", "One sub. Minute sixty-one. Game over.", "Worst player on the pitch, and it's not close." Never start with context ("In the match between…").
 - **proof**: the 2–3 numbers that back the hook, on a `compare` card (numeric `a`/`b`).

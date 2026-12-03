@@ -57,33 +57,28 @@
  "structure": [
   {
    "slot": "cold_open",
-   "card": "hook",
-   "note": "a contradiction or open loop said in the first line: what happened + why it's strange (a quoted verdict or protest, then 'Then…' / '… later'), never the full outcome; payoff within 3 s, max 10 words"
+   "card": "kinetic",
+   "note": "player name + contrast in the first 3 s ('Ter Stegen. One of the world's best keepers. Forty-four caps.'); stamp 'CASE OPEN' or a 1-3 word jab"
   },
   {
-   "slot": "setup",
-   "card": "chapter",
-   "note": "CHAPTER 1: the conflict or most surprising fact NOT in the hook, said in one plain sentence of at most 12 words (no CV, no flashback, no 'Case file N' preamble); quotes longer than 8 words go on the card, not in the voice; year on the card"
+   "slot": "open_loop",
+   "card": "board",
+   "note": "one line that makes them stay ('How? For years, one man stood in his way.'); the evidence board starts here and stays for the middle beats"
   },
   {
-   "slot": "conflict",
-   "card": "chapter or stat",
-   "note": "CHAPTER 2: what went wrong / the clash"
+   "slot": "evidence",
+   "card": "(board continues)",
+   "note": "quote or fact, pinned on the board as it's said (quote with *highlight*, clippings, notes, red strings)"
   },
   {
    "slot": "twist",
-   "card": "quote or chapter",
-   "note": "the turn: an on-record quote or the unexpected outcome"
-  },
-  {
-   "slot": "now",
-   "card": "stat or player",
-   "note": "where it ended up, with a real number"
+   "card": "(board continues)",
+   "note": "the turn; a stamp item slams onto the board"
   },
   {
    "slot": "outro",
    "card": "outro",
-   "note": "open loop or debate question + 'follow for the next Scout File'"
+   "note": "the verdict question + share/tag line + 'follow for the next Scout File'; at about 30 s"
   }
  ],
  "structure_history": [
@@ -135,5 +130,7 @@
  },
  "music_style": "noir",
  "music_note": "Noir jazz chosen by the user (2026-11-02). engine/music.py styles: noir, thriller, match. reel.json \"music\" overrides.",
- "runs_in": "the match-day scheduled task (it has the repo and the Zernio connector); the separate Scout Files task is paused"
+ "runs_in": "the match-day scheduled task (it has the repo and the Zernio connector); the separate Scout Files task is paused",
+ "format_version": "story-2",
+ "two_part": "For a big saga, end Part 1 on the cliffhanger ('Part 2 on Friday. Follow so you don't miss it.') and make Part 2 the next Scout File."
 }
