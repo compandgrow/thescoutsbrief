@@ -434,6 +434,15 @@
    "mode": "auto",
    "at": "2026-12-03",
    "scheduled_for": "2026-12-03T01:08:00Z"
+  },
+  {
+   "espn_id": "401882698",
+   "reel": "real-madrid-real-sociedad-2026-12-02",
+   "zernio_post": "6b10b5e3b11d5bac3c300797",
+   "status": "scheduled",
+   "mode": "auto",
+   "at": "2026-12-03",
+   "scheduled_for": "2026-12-03T01:20:00Z"
   }
  ],
  "skipped": [
