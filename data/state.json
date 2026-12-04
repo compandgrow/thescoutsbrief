@@ -452,6 +452,15 @@
    "mode": "auto",
    "at": "2026-12-03",
    "scheduled_for": "2026-12-03T01:39:00Z"
+  },
+  {
+   "reel": "story-enzo-fernandez-2026-12-04",
+   "series": "scout-files",
+   "zernio_post": "6b1303f502383aaffc057875",
+   "status": "scheduled",
+   "mode": "auto",
+   "at": "2026-12-04",
+   "scheduled_for": "2026-12-04T19:18:00Z"
   }
  ],
  "skipped": [

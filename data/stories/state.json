@@ -77,6 +77,13 @@
    "club_key": "PSG",
    "zernio_post": "6b1060c647be5cb722ea5f5d",
    "scheduled_for": "2026-12-02T19:17:00Z"
+  },
+  {
+   "id": "enzo-fernandez-2026-12-04",
+   "player": "Enzo Fernández",
+   "club_key": "MCI",
+   "zernio_post": "6b1303f502383aaffc057875",
+   "scheduled_for": "2026-12-04T19:18:00Z"
   }
  ],
  "skipped": []
