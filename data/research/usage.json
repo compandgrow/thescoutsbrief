@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 47,
+  "credits": 52,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -5220,6 +5220,81 @@
    {
     "at": "2026-12-04T17:48:44Z",
     "what": "local scrape https://www.bbc.co.uk/sport/football",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:48:50Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:48:51Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:49:07Z",
+    "what": "scrape https://www.theguardian.com/football/enzo-fernandez",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-04T17:49:12Z",
+    "what": "search Enzo Fernandez Manchester City \u00a3125m Chelsea",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-04T17:49:16Z",
+    "what": "local scrape https://www.theguardian.com/football/2026/sep/02/fernandez-completes-record-equalling-125m-move-from-chelsea-to-manchester-city",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:49:18Z",
+    "what": "local scrape https://www.skysports.com/football/news/13579972/enzo-fernandez-transfer-news-man-city-sign-midfielder-from-chelsea-in-british-record-equalling-lb125m-deal",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:49:19Z",
+    "what": "local scrape https://www.bbc.com/sport/football/articles/cr7deg1ze03o",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:49:27Z",
+    "what": "local scrape https://www.bbc.com/sport/football/articles/cz0z377mxero",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:49:38Z",
+    "what": "local scrape https://www.bbc.com/sport/football/articles/c1kgkmenzn0o",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:49:47Z",
+    "what": "search Enzo Fernandez Chelsea dropped two games comments PSG exit",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-04T17:49:52Z",
+    "what": "local scrape https://www.theguardian.com/football/2026/apr/03/chelsea-axe-enzo-fernandez-for-two-games-after-crossing-a-line-with-madrid-comments",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:49:54Z",
+    "what": "local scrape https://www.skysports.com/football/news/13527515/enzo-fernandez-chelsea-drop-midfielder-for-port-vale-and-man-city-games-over-real-madrid-comments",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:50:02Z",
+    "what": "local scrape https://www.theguardian.com/football/manchestercity",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:50:06Z",
+    "what": "local scrape https://www.theguardian.com/football/2026/dec/02/manchester-city-leeds-premier-league-match-report",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:50:07Z",
+    "what": "local scrape https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-premier-league-match-report",
     "credits": 0
    }
   ]
