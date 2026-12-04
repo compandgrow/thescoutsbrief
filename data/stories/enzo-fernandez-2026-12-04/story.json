@@ -1,0 +1,242 @@
+{
+ "id": "enzo-fernandez-2026-12-04",
+ "player": "Enzo Fernández",
+ "club_key": "MCI",
+ "angle": "Chelsea's £107m British-record signing and vice-captain says 'I don't know' about his future, talks about living in Madrid, gets dropped by his own manager for 'crossing a line', is booed by his own fans, and is sold to Manchester City for £125m to rejoin the coach Chelsea lost to City; this week he finally scored back-to-back goals for City.",
+ "why_now": "In the news: scored in Man City's 2-2 draw at Arsenal (29 Nov 2026) and the 2-0 win over Leeds (2 Dec 2026), and BBC Sport (2 Dec) says Maresca has found 'a solution' by playing him at No 10 after he struggled following his £125m move. Reddit digest failed today (RSS 404) and newest trends file is 2026-11-17 (stale), so picked via the News route (BBC Sport football index, free fetch). Last Scout File was PSG (Neymar), so MCI is allowed (last MCI file was Trafford, 16 Nov). Alternatives considered: Rayan Cherki dropped by Maresca for how he trained (MCI, thinner backstory, only manager's side on record); Bruno Fernandes vs officials (already a Scout File).",
+ "open_loop": "His own fans booed him, his own club dropped him, and then he became one of the most expensive players in British history - again. How does a club captain become a £125m sale to a rival?",
+ "hook_suggestion": "Booed by his own fans. Then sold for £125 million.",
+ "hook_alternatives": [
+  "Chelsea's vice-captain. Dropped for saying he liked Madrid.",
+  "£107 million in. £125 million out. Then…"
+ ],
+ "beats": [
+  {
+   "slot": "cold_open",
+   "fact": "Enzo Fernández was booed by Chelsea's own fans at Stamford Bridge in the pre-season friendly against Real Sociedad; on transfer deadline day (1 Sep 2026) Manchester City signed him for £125m, equalling the British transfer record (Isak, £125m).",
+   "year": "2026",
+   "numbers": {
+    "fee_to_city_gbp": "£125m",
+    "record_equalled": "Alexander Isak, £125m (Liverpool from Newcastle)"
+   },
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.com/sport/football/articles/cr7deg1ze03o",
+     "cached": "data/research/scrape_f522609284a8.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/sep/02/fernandez-completes-record-equalling-125m-move-from-chelsea-to-manchester-city",
+     "cached": "data/research/scrape_6275d8ce9690.json"
+    },
+    {
+     "outlet": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13579972/enzo-fernandez-transfer-news-man-city-sign-midfielder-from-chelsea-in-british-record-equalling-lb125m-deal",
+     "cached": "data/research/scrape_59ffd13876c3.json"
+    }
+   ]
+  },
+  {
+   "slot": "setup",
+   "fact": "He had joined Chelsea from Benfica in January 2023 for a then-British record £107m and was Chelsea's vice-captain. In March 2026, after Chelsea's Champions League last-16 exit to PSG, he said 'I don't know' when asked if he would be at the club next season.",
+   "year": "2026",
+   "numbers": {
+    "fee_to_chelsea_gbp": "£107m",
+    "joined": "January 2023"
+   },
+   "quote": {
+    "text": "I don't know",
+    "who": "Enzo Fernández",
+    "when": "March 2026 (after Champions League exit to PSG)",
+    "where": "to ESPN (Argentina), reported by BBC Sport 18 Mar 2026 and Sky Sports 3 Apr 2026"
+   },
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.com/sport/football/articles/c1kgkmenzn0o",
+     "cached": "data/research/scrape_389df80acb8e.json"
+    },
+    {
+     "outlet": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13527515/enzo-fernandez-chelsea-drop-midfielder-for-port-vale-and-man-city-games-over-real-madrid-comments",
+     "cached": "data/research/scrape_109da864b1cf.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/apr/03/chelsea-axe-enzo-fernandez-for-two-games-after-crossing-a-line-with-madrid-comments",
+     "cached": "data/research/scrape_86628872e0e8.json"
+    }
+   ]
+  },
+  {
+   "slot": "conflict",
+   "fact": "During the international break he said he would like to live in Madrid ('similar to Buenos Aires'); Chelsea head coach Liam Rosenior dropped him for the next two games (FA Cup quarter-final v Port Vale and Premier League v Man City), saying a line was crossed. His agent called the punishment 'completely unfair'.",
+   "year": "2026",
+   "numbers": {
+    "games_dropped": 2
+   },
+   "quote": {
+    "text": "a line was crossed in terms of our culture",
+    "who": "Liam Rosenior, Chelsea head coach",
+    "when": "3 April 2026",
+    "where": "pre-match press conference, reported by Sky Sports and The Guardian"
+   },
+   "sources": [
+    {
+     "outlet": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13527515/enzo-fernandez-chelsea-drop-midfielder-for-port-vale-and-man-city-games-over-real-madrid-comments",
+     "cached": "data/research/scrape_109da864b1cf.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/apr/03/chelsea-axe-enzo-fernandez-for-two-games-after-crossing-a-line-with-madrid-comments",
+     "cached": "data/research/scrape_86628872e0e8.json"
+    }
+   ]
+  },
+  {
+   "slot": "twist",
+   "fact": "His first choice had been Real Madrid, but no move came. His former Chelsea coach Enzo Maresca had left Chelsea acrimoniously in January 2026 and became Man City manager; Fernández had been pushing to leave since March, and Maresca's City paid £125m on deadline day to reunite with him on a five-year deal. Chelsea's 14 August deadline for £120m bids had passed with no offers.",
+   "year": "2026",
+   "numbers": {
+    "chelsea_bid_deadline": "14 August, £120m",
+    "contract": "five years"
+   },
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.com/sport/football/articles/cz0z377mxero",
+     "cached": "data/research/scrape_358953dc091e.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/sep/02/fernandez-completes-record-equalling-125m-move-from-chelsea-to-manchester-city",
+     "cached": "data/research/scrape_6275d8ce9690.json"
+    },
+    {
+     "outlet": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13579972/enzo-fernandez-transfer-news-man-city-sign-midfielder-from-chelsea-in-british-record-equalling-lb125m-deal",
+     "cached": "data/research/scrape_59ffd13876c3.json"
+    }
+   ]
+  },
+  {
+   "slot": "now",
+   "fact": "After a slow start at City, Maresca moved him to the No 10 role; he scored in the 2-2 draw at champions Arsenal (29 Nov) and the opener in the 2-0 win over Leeds (2 Dec) that ended City's winless league run.",
+   "year": "2026",
+   "numbers": {
+    "goals_last_two_league_games": 2
+   },
+   "quote": {
+    "text": "His position was exactly the same when we were at Chelsea",
+    "who": "Enzo Maresca",
+    "when": "2 December 2026",
+    "where": "after Man City 2-0 Leeds, reported by BBC Sport"
+   },
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o",
+     "cached": "data/research/scrape_caa73c50cee2.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-premier-league-match-report",
+     "cached": "data/research/scrape_316c19a98563.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/dec/02/manchester-city-leeds-premier-league-match-report",
+     "cached": "data/research/scrape_adfc0ae02a4d.json"
+    }
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "text": "I don't know, there are eight games left and the FA Cup. There's the World Cup and then we'll see.",
+   "who": "Enzo Fernández",
+   "when": "17 March 2026 (after Chelsea's 3-0 home defeat by PSG)",
+   "where": "to ESPN, reported by BBC Sport",
+   "source_url": "https://www.bbc.com/sport/football/articles/c1kgkmenzn0o"
+  },
+  {
+   "text": "But a line was crossed in terms of our culture. We had to make a sanction.",
+   "who": "Liam Rosenior, Chelsea head coach",
+   "when": "3 April 2026",
+   "where": "press conference, reported by Sky Sports (Guardian wording: 'But I think a line was crossed in terms of our culture and what we want to build.')",
+   "source_url": "https://www.skysports.com/football/news/13527515/enzo-fernandez-chelsea-drop-midfielder-for-port-vale-and-man-city-games-over-real-madrid-comments"
+  },
+  {
+   "text": "The punishment is completely unfair",
+   "who": "Javier Pastore, Fernández's agent",
+   "when": "3 April 2026",
+   "where": "to the Athletic, reported by The Guardian",
+   "source_url": "https://www.theguardian.com/football/2026/apr/03/chelsea-axe-enzo-fernandez-for-two-games-after-crossing-a-line-with-madrid-comments"
+  },
+  {
+   "text": "I want you to know that these have not been easy days for me.",
+   "who": "Enzo Fernández",
+   "when": "1 September 2026",
+   "where": "open letter to Chelsea on Instagram, reported by BBC Sport",
+   "source_url": "https://www.bbc.com/sport/football/articles/cr7deg1ze03o"
+  },
+  {
+   "text": "I could not be happier to be here, and I am ready for the challenge of helping City continue winning trophies. This is a club built for success.",
+   "who": "Enzo Fernández",
+   "when": "1 September 2026",
+   "where": "Manchester City club website, reported by BBC Sport, The Guardian and Sky Sports",
+   "source_url": "https://www.theguardian.com/football/2026/sep/02/fernandez-completes-record-equalling-125m-move-from-chelsea-to-manchester-city"
+  },
+  {
+   "text": "His position was exactly the same when we were at Chelsea",
+   "who": "Enzo Maresca, Man City manager",
+   "when": "2 December 2026",
+   "where": "after Man City 2-0 Leeds, reported by BBC Sport",
+   "source_url": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o"
+  }
+ ],
+ "outro_question": "Chelsea banked £125m, City got Maresca's man back. Who won this divorce?",
+ "rejected": [
+  {
+   "claim": "First player in football history to move for more than £100m twice",
+   "reason": "one source only (BBC Sport); the two fees themselves are double-sourced and can be shown side by side"
+  },
+  {
+   "claim": "Fernández asked to be left out of the Luton and Brighton squads",
+   "reason": "rumour: 'reports in Argentina suggested' (BBC); only the fact he was left out is confirmed"
+  },
+  {
+   "claim": "Feeling within Chelsea that he was not vice-captain material",
+   "reason": "unnamed club sources (Guardian) - 'sources say'"
+  },
+  {
+   "claim": "Chelsea held out for £135m on deadline day",
+   "reason": "'understood' (BBC only), not confirmed"
+  },
+  {
+   "claim": "Fee to Chelsea £106.7m",
+   "reason": "Guardian (Sep) gives £106.7m; BBC, Sky and Guardian (Apr) give £107m - use £107m only"
+  },
+  {
+   "claim": "City's five-game winless league run / first consecutive league goals since May",
+   "reason": "one source only (BBC); use 'ended City's winless run' (BBC + Guardian)"
+  },
+  {
+   "claim": "Paul Merson: 'I think Enzo has sat down with him and told him I want to leave'",
+   "reason": "pundit speculation"
+  },
+  {
+   "claim": "Chelsea's 8-2 aggregate defeat to PSG",
+   "reason": "one source only (Guardian); BBC gives the 3-0 second leg only"
+  },
+  {
+   "claim": "Real Madrid issued a statement ruling out an offer / never bid because he was overpriced",
+   "reason": "one outlet only (BBC Sport, two articles); Guardian only says his sights were initially set on Madrid"
+  }
+ ],
+ "credits_used": 5
+}
