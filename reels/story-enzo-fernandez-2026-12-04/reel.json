@@ -1,0 +1,164 @@
+{
+ "id": "story-enzo-fernandez-2026-12-04",
+ "series": "scout-files",
+ "story_id": "enzo-fernandez-2026-12-04",
+ "format_version": "story-2",
+ "experiment": "user 3-Dec structure #1 of 3: name + contradiction cold open, 7-word plain beat 1, two-sided question as the first evidence line (~9 s) with one number per side, repeated in the outro",
+ "presenter": "frog2d",
+ "music": "noir",
+ "match": {
+  "pill": "SCOUT FILES #12 · ENZO FERNÁNDEZ",
+  "league": "STORY"
+ },
+ "beats": [
+  {
+   "say": "Enzo Fernández. Booed by his own fans. Then City paid a fortune.",
+   "caption": "Enzo Fernández. Booed by his own fans. Then City paid £125m.",
+   "emotion": "shocked",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "SCOUT FILES #12 · ENZO FERNÁNDEZ",
+    "text": "BOOED BY\nHIS OWN FANS.\nTHEN *£125M*.",
+    "stamp": "CASE OPEN",
+    "source": "BBC Sport, Guardian, Sky Sports"
+   }
+  },
+  {
+   "say": "Chelsea's vice-captain. Dropped by his own manager.",
+   "emotion": "smug",
+   "card": {
+    "type": "board",
+    "kicker": "THE EVIDENCE",
+    "source": "BBC Sport, Sky Sports, Guardian",
+    "items": [
+     {
+      "kind": "note",
+      "x": 20,
+      "y": 20,
+      "w": 410,
+      "rot": -3,
+      "beat": 1,
+      "at": 0.0,
+      "big": "£107M",
+      "text": "Vice-captain · signed Jan 2023"
+     },
+     {
+      "kind": "clip",
+      "x": 470,
+      "y": 30,
+      "w": 300,
+      "rot": 3,
+      "beat": 1,
+      "at": 1.4,
+      "head": "DROPPED",
+      "text": "Left out for two games by his own manager",
+      "sub": "Sky Sports, Guardian · Apr 2026"
+     },
+     {
+      "kind": "note",
+      "x": 20,
+      "y": 300,
+      "w": 410,
+      "rot": 2,
+      "beat": 2,
+      "at": 1.3,
+      "big": "£125M",
+      "text": "Banked by Chelsea"
+     },
+     {
+      "kind": "note",
+      "x": 810,
+      "y": 25,
+      "w": 210,
+      "rot": 5,
+      "beat": 2,
+      "at": 3.4,
+      "big": "2",
+      "text": "City goals this week"
+     },
+     {
+      "kind": "quote",
+      "x": 470,
+      "y": 290,
+      "w": 310,
+      "rot": -2,
+      "beat": 3,
+      "at": 0.3,
+      "text": "…a line was *crossed*…",
+      "who": "Liam Rosenior, Chelsea coach"
+     },
+     {
+      "kind": "clip",
+      "x": 810,
+      "y": 350,
+      "w": 210,
+      "rot": 4,
+      "beat": 3,
+      "at": 2.6,
+      "head": "MISSED",
+      "text": "Port Vale. Then Man City.",
+      "sub": "Sky Sports"
+     },
+     {
+      "kind": "stamp",
+      "x": 220,
+      "y": 200,
+      "w": 580,
+      "rot": -12,
+      "beat": 4,
+      "at": 2.2,
+      "text": "REUNITED"
+     }
+    ],
+    "strings": [
+     [
+      0,
+      1,
+      0.4
+     ],
+     [
+      2,
+      3,
+      0.4
+     ],
+     [
+      1,
+      4,
+      0.5
+     ],
+     [
+      4,
+      5,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "say": "So who won this divorce? Chelsea banked a hundred and twenty-five million. City? Two goals from him this week.",
+   "caption": "So who won this divorce? Chelsea banked £125m. City? 2 goals from him this week.",
+   "emotion": "excited"
+  },
+  {
+   "say": "Exhibit A: he said he'd like to live in Madrid. One game he missed? Against City. Foreshadowing.",
+   "emotion": "disappointed"
+  },
+  {
+   "say": "And the wild part? His old Chelsea boss, Enzo Maresca, now ran City. Deadline day, they paid up.",
+   "emotion": "excited",
+   "hit": true
+  },
+  {
+   "say": "Chelsea's cash or City's goals? Send this to a Chelsea fan, and follow for the next Scout File.",
+   "emotion": "happy",
+   "card": {
+    "type": "outro",
+    "kicker": "YOUR VERDICT · WHO WON?",
+    "text": "CHELSEA'S *CASH*\nOR CITY'S\n*GOALS*?",
+    "size": 130,
+    "source": "BBC Sport, Guardian, Sky Sports"
+   }
+  }
+ ]
+}
