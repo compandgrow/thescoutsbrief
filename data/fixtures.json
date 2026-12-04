@@ -1,218 +1,6 @@
 {
- "generated": "2026-11-28T17:49:25Z",
+ "generated": "2026-12-04T23:48:36Z",
  "fixtures": [
-  {
-   "espn_id": "401882789",
-   "slug": "alaves-real-madrid",
-   "date": "2026-11-28",
-   "team": "RMA",
-   "teams_text": [
-    "Real Madrid",
-    "Alav\u00e9s"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": null,
-   "watched": [
-    "RMA"
-   ]
-  },
-  {
-   "espn_id": "401876387",
-   "slug": "lorient-paris-saint-germain",
-   "date": "2026-11-28",
-   "team": "PSG",
-   "teams_text": [
-    "Paris Saint-Germain",
-    "Lorient"
-   ],
-   "competition": "French Ligue 1",
-   "score": null,
-   "watched": [
-    "PSG"
-   ]
-  },
-  {
-   "espn_id": "401879229",
-   "slug": "liverpool-everton",
-   "date": "2026-11-29",
-   "team": "LIV",
-   "teams_text": [
-    "Everton",
-    "Liverpool"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "LIV"
-   ]
-  },
-  {
-   "espn_id": "401878753",
-   "slug": "manchester-city-arsenal",
-   "date": "2026-11-29",
-   "team": "MCI",
-   "teams_text": [
-    "Arsenal",
-    "Manchester City"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "MCI",
-    "ARS"
-   ]
-  },
-  {
-   "espn_id": "401879224",
-   "slug": "tottenham-hotspur-sunderland",
-   "date": "2026-11-29",
-   "team": "TOT",
-   "teams_text": [
-    "Sunderland",
-    "Tottenham Hotspur"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "TOT"
-   ]
-  },
-  {
-   "espn_id": "401882794",
-   "slug": "barcelona-deportivo",
-   "date": "2026-11-29",
-   "team": "BAR",
-   "teams_text": [
-    "Deportivo",
-    "Barcelona"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": null,
-   "watched": [
-    "BAR"
-   ]
-  },
-  {
-   "espn_id": "401932935",
-   "slug": "hertha-berlin-bayern-munich",
-   "date": "2026-12-01",
-   "team": "BAY",
-   "teams_text": [
-    "Bayern Munich",
-    "Hertha Berlin"
-   ],
-   "competition": "German Cup",
-   "score": null,
-   "watched": [
-    "BAY"
-   ]
-  },
-  {
-   "espn_id": "401879219",
-   "slug": "sunderland-liverpool",
-   "date": "2026-12-02",
-   "team": "LIV",
-   "teams_text": [
-    "Liverpool",
-    "Sunderland"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "LIV"
-   ]
-  },
-  {
-   "espn_id": "401879217",
-   "slug": "manchester-united-newcastle-united",
-   "date": "2026-12-02",
-   "team": "MUN",
-   "teams_text": [
-    "Newcastle United",
-    "Manchester United"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "MUN"
-   ]
-  },
-  {
-   "espn_id": "401879218",
-   "slug": "leeds-united-manchester-city",
-   "date": "2026-12-02",
-   "team": "MCI",
-   "teams_text": [
-    "Manchester City",
-    "Leeds United"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "MCI"
-   ]
-  },
-  {
-   "espn_id": "401879222",
-   "slug": "crystal-palace-chelsea",
-   "date": "2026-12-02",
-   "team": "CHE",
-   "teams_text": [
-    "Chelsea",
-    "Crystal Palace"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "CHE"
-   ]
-  },
-  {
-   "espn_id": "401878750",
-   "slug": "arsenal-brentford",
-   "date": "2026-12-02",
-   "team": "ARS",
-   "teams_text": [
-    "Brentford",
-    "Arsenal"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "ARS"
-   ]
-  },
-  {
-   "espn_id": "401882698",
-   "slug": "real-madrid-real-sociedad",
-   "date": "2026-12-02",
-   "team": "RMA",
-   "teams_text": [
-    "Real Sociedad",
-    "Real Madrid"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": null,
-   "watched": [
-    "RMA"
-   ]
-  },
-  {
-   "espn_id": "401882700",
-   "slug": "atletico-madrid-barcelona",
-   "date": "2026-12-02",
-   "team": "BAR",
-   "teams_text": [
-    "Barcelona",
-    "Atl\u00e9tico de Madrid"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": null,
-   "watched": [
-    "BAR",
-    "ATM"
-   ]
-  },
   {
    "espn_id": "401878749",
    "slug": "fulham-tottenham-hotspur",
@@ -654,6 +442,51 @@
    ]
   },
   {
+   "espn_id": "401938083",
+   "slug": "real-madrid-real-avila",
+   "date": "2026-12-16",
+   "team": "RMA",
+   "teams_text": [
+    "Real \u00c1vila",
+    "Real Madrid"
+   ],
+   "competition": "Spanish Copa del Rey",
+   "score": null,
+   "watched": [
+    "RMA"
+   ]
+  },
+  {
+   "espn_id": "401938080",
+   "slug": "barcelona-real-zaragoza",
+   "date": "2026-12-16",
+   "team": "BAR",
+   "teams_text": [
+    "Real Zaragoza",
+    "Barcelona"
+   ],
+   "competition": "Spanish Copa del Rey",
+   "score": null,
+   "watched": [
+    "BAR"
+   ]
+  },
+  {
+   "espn_id": "401938081",
+   "slug": "atletico-madrid-arosa",
+   "date": "2026-12-16",
+   "team": "ATM",
+   "teams_text": [
+    "Arosa",
+    "Atl\u00e9tico de Madrid"
+   ],
+   "competition": "Spanish Copa del Rey",
+   "score": null,
+   "watched": [
+    "ATM"
+   ]
+  },
+  {
    "espn_id": "401931554",
    "slug": "tbd-away-paris-saint-germain",
    "date": "2026-12-16",
@@ -715,6 +548,36 @@
    ]
   },
   {
+   "espn_id": "401882762",
+   "slug": "real-sociedad-barcelona",
+   "date": "2026-12-19",
+   "team": "BAR",
+   "teams_text": [
+    "Barcelona",
+    "Real Sociedad"
+   ],
+   "competition": "Spanish LALIGA",
+   "score": null,
+   "watched": [
+    "BAR"
+   ]
+  },
+  {
+   "espn_id": "401937577",
+   "slug": "paris-saint-germain-saint-pierre-milizac",
+   "date": "2026-12-19",
+   "team": "PSG",
+   "teams_text": [
+    "Saint-Pierre Milizac",
+    "Paris Saint-Germain"
+   ],
+   "competition": "Coupe de France",
+   "score": null,
+   "watched": [
+    "PSG"
+   ]
+  },
+  {
    "espn_id": "401879204",
    "slug": "manchester-united-arsenal",
    "date": "2026-12-20",
@@ -743,21 +606,6 @@
    "score": null,
    "watched": [
     "RMA"
-   ]
-  },
-  {
-   "espn_id": "401882762",
-   "slug": "real-sociedad-barcelona",
-   "date": "2026-12-20",
-   "team": "BAR",
-   "teams_text": [
-    "Barcelona",
-    "Real Sociedad"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": null,
-   "watched": [
-    "BAR"
    ]
   },
   {

@@ -1,7 +1,6 @@
 {
- "generated": "2026-12-04T17:48:01Z",
- "ready": [],
- "later_today": [
+ "generated": "2026-12-04T23:48:45Z",
+ "ready": [
   {
    "espn_id": "401884718",
    "slug": "sc-paderborn-07-bayern-munich",
@@ -12,11 +11,18 @@
     "SC Paderborn 07"
    ],
    "competition": "German Bundesliga",
-   "score": null,
+   "score": "1-0",
    "watched": [
     "BAY"
    ],
-   "favourite_involved": true
+   "favourite_involved": true,
+   "winner_key": "BAY",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": true,
+   "why": "a favourite played"
   },
   {
    "espn_id": "401876378",
@@ -28,12 +34,20 @@
     "Paris Saint-Germain"
    ],
    "competition": "French Ligue 1",
-   "score": null,
+   "score": "0-2",
    "watched": [
     "PSG"
    ],
-   "favourite_involved": true
+   "favourite_involved": true,
+   "winner_key": "PSG",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": true,
+   "why": "a favourite played"
   }
  ],
+ "later_today": [],
  "not_making": []
 }
