@@ -47,6 +47,11 @@ def main(path):
             fx = {**fx, "pitch": 0}          # real performance: no pitch processing on top
     if beat_audio is None:
         beat_audio = kokoro_beats(reel["beats"])
+    # optional per-beat "max_pause" (s): shorten pauses inside a line, e.g. so a hook's payoff lands by 3 s
+    beat_audio = [squeeze_pauses(a, b["max_pause"]) if b.get("max_pause") is not None else a
+                  for a, b in zip(beat_audio, reel["beats"])]
+    # optional per-beat "tempo" (e.g. 1.1): pitch-preserving speed-up with ffmpeg atempo
+    beat_audio = [change_tempo(a, b["tempo"]) if b.get("tempo") else a for a, b in zip(beat_audio, reel["beats"])]
 
     lead = float(reel.get("lead_in", LEAD_IN))
     pieces, timing, t = [], [], lead
@@ -171,6 +176,35 @@ def apply_fx(src, dst, fx, n):
         a = a * (0.98 / peak)
     sf.write(dst, a, SR)
     return a.astype(np.float32)
+
+
+def change_tempo(a, tempo):
+    with tempfile.TemporaryDirectory() as d:
+        src, dst = os.path.join(d, "in.wav"), os.path.join(d, "out.wav")
+        sf.write(src, a, SR)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af", f"atempo={tempo}", "-ar", str(SR), dst], check=True)
+        b, _ = sf.read(dst)
+    return b.astype(np.float32)
+
+
+def squeeze_pauses(a, max_pause, thr=0.01, win=0.02):
+    """Cap every silent run inside a line at max_pause seconds (silence = 20 ms windows below thr)."""
+    w = int(win * SR)
+    n = len(a) // w
+    quiet = np.abs(a[: n * w]).reshape(n, w).max(1) < thr
+    keep = int(max_pause / win)
+    out, i = [], 0
+    while i < n:
+        j = i
+        while j < n and quiet[j] == quiet[i]:
+            j += 1
+        seg = a[i * w: j * w]
+        if quiet[i] and 0 < i and j < n and (j - i) > keep:
+            seg = np.concatenate([seg[: keep * w // 2], seg[-(keep * w - keep * w // 2):]])
+        out.append(seg)
+        i = j
+    out.append(a[n * w:])
+    return np.concatenate(out).astype(np.float32)
 
 
 def trim(a, thr=0.01):

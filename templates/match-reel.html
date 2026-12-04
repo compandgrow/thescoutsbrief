@@ -207,7 +207,7 @@ function build(c) {
       const pin = it.kind === "stamp" ? "" : '<div class="pin"></div>';
       let inner = "";
       if (it.kind === "clip") inner = `<div class="h">${esc(it.head || "")}</div><div class="t">${esc(it.text || "")}</div>${it.sub ? `<div class="s">${esc(it.sub)}</div>` : ""}`;
-      else if (it.kind === "note") inner = `<div class="big">${esc(it.big || "")}</div><div class="t">${esc(it.text || "")}</div>`;
+      else if (it.kind === "note") inner = `<div class="big"${it.size ? ` style="font-size:${it.size}px"` : ""}>${esc(it.big || "")}</div><div class="t">${esc(it.text || "")}</div>`;
       else if (it.kind === "quote") inner = `“${esc(it.text || "").replace(/\*(.+?)\*/g, '<span class="mark">$1</span>')}”${it.who ? `<span class="w">— ${esc(it.who)}</span>` : ""}`;
       else if (it.kind === "stamp") inner = esc(it.text || "");
       return `<div class="bi ${it.kind}" data-i="${i}" style="left:${it.x}px;top:${it.y}px;${it.w ? `width:${it.w}px;` : ""}">${pin}${inner}</div>`;
@@ -225,8 +225,10 @@ shots.forEach((s) => (s.el = build(s.card)));
 function drawKinetic(s, t, cover) {
   const ws = [...s.el.querySelectorAll(".kw")];
   const b = beats[s.beat], speak = Math.max(0.6, (b.end - b.start) * 0.85);
+  const wa = s.card.word_at;
+  const wordAt = (i) => (wa && wa[i] != null ? b.start + wa[i] : b.start + 0.05 + (i / ws.length) * speak);
   ws.forEach((w, i) => {
-    const at = b.start + 0.05 + (i / ws.length) * speak;     // words land roughly as they are spoken
+    const at = wordAt(i);     // words land roughly as they are spoken (card "word_at" = exact seconds into the beat)
     const k = cover ? 1 : p(t, at, at + 0.22);
     const sc = cover ? 1 : (k <= 0 ? 0 : 1 + (1 - back(k)) * 0.0 + (1 - k) * 0.9);
     w.style.opacity = k > 0 ? 1 : 0;
@@ -235,12 +237,12 @@ function drawKinetic(s, t, cover) {
   });
   const st = s.el.querySelector(".kstamp");
   if (st) {
-    const at = b.start + speak + 0.1, k = cover ? 1 : p(t, at, at + 0.16);
+    const at = s.card.stamp_at != null ? b.start + s.card.stamp_at : b.start + speak + 0.1, k = cover ? 1 : p(t, at, at + 0.16);
     st.style.opacity = k > 0 ? 1 : 0;
     st.style.transform = `rotate(-10deg) scale(${1 + (1 - k) * 1.8})`;
   }
   // tiny shake on each word landing
-  const last = ws.reduce((m, w, i) => { const at = b.start + 0.05 + (i / ws.length) * speak; return t >= at ? at : m; }, -9);
+  const last = ws.reduce((m, w, i) => { const at = wordAt(i); return t >= at ? at : m; }, -9);
   const j = cover ? 0 : Math.exp(-(t - last) * 18) * 6;
   s.el.querySelector(".kin").style.translate = `${Math.sin(t * 90) * j}px ${Math.cos(t * 70) * j * 0.6}px`;
 }
@@ -291,7 +293,18 @@ function drawBoard(s, t, cover) {
   }
   const span = Math.max(1, (beats[beats.length - 1].end - s.start));
   const z = 0.9 + 0.08 * p(t, s.start, s.start + span);          // slow push-in over the whole board
-  const tx = 520 + (fx - 520) * 0.7 - fx * z, ty = 300 + (fy - 300) * 0.7 - fy * z;   // keep the newest item near centre
+  let tx = 520 + (fx - 520) * 0.7 - fx * z, ty = 300 + (fy - 300) * 0.7 - fy * z;   // keep the newest item near centre
+  // never push an item past the board edge (16 px margin): clamp the pan to the items' extent
+  if (!s.ext) {
+    const bx = els.map((el) => [el.offsetLeft, el.offsetTop, el.offsetLeft + el.offsetWidth, el.offsetTop + el.offsetHeight]).filter((_, i) => c.items[i].kind !== "stamp");
+    s.ext = bx.length ? [Math.min(...bx.map((b) => b[0])), Math.min(...bx.map((b) => b[1])), Math.max(...bx.map((b) => b[2])), Math.max(...bx.map((b) => b[3]))] : null;
+  }
+  if (s.ext) {
+    const [x0, y0, x1, y1] = s.ext, m = 16;
+    const lo = (a, b) => (a <= b ? [a, b] : [(a + b) / 2, (a + b) / 2]);
+    const [txa, txb] = lo(1040 - m - x1 * z, m - x0 * z), [tya, tyb] = lo(600 - m - y1 * z, m - y0 * z);
+    tx = Math.min(txb, Math.max(txa, tx)); ty = Math.min(tyb, Math.max(tya, ty));
+  }
   const cam = s.el.querySelector(".cam");
   cam.style.transform = `translate(${tx}px, ${ty}px) scale(${z})`;
 }
