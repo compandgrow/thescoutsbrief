@@ -1,0 +1,93 @@
+{
+ "match": "TOU 0-2 PSG (PSG 10 men from 64')",
+ "generated_at": "2026-12-04T23:58:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "PSG",
+   "type": "form",
+   "claim": "PSG have won ten Ligue 1 games in a row; the tenth came with ten men after Mayulu's 64' red card.",
+   "numbers": {
+    "ligue1_wins_in_a_row": 10,
+    "red_card_minute": 64
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "Official PSG match report: title 'Dix à la suite pour Paris', intro 'dixième succès de rang ... dans l'élite', 'dixième victoire consécutive ... en championnat'; 'l'expulsion de Senny Mayulu (64e)' (data/research/scrape_1b1a37a15a42.json)",
+     "url": "https://www.psg.fr/content/dix-a-la-suite-pour-paris-victorieux-a-toulouse-compte-rendu-toulouse-fc-paris-saint-germain-ligue-1-2026-2027/"
+    },
+    {
+     "what": "Consistent with ESPN results via data/form/160.json (last 4 Ligue 1 games before this one all W; this match not yet on the page) and ESPN record 10-2-1",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/160"
+    }
+   ],
+   "hook_angle": "Ten straight league wins. The tenth with ten men.",
+   "use_for": "hook",
+   "fresh_until": "2026-12-07"
+  },
+  {
+   "id": "t2",
+   "team": "PSG",
+   "type": "storyline",
+   "claim": "PSG are nine points clear at the top of Ligue 1 (32 from 13 games; Paris FC 23 from 12, a game in hand).",
+   "numbers": {
+    "psg_points": 32,
+    "psg_played": 13,
+    "second_points": 23,
+    "second_played": 12,
+    "gap": 9
+   },
+   "strength": "medium",
+   "sources": [
+    {
+     "what": "ESPN French Ligue 1 table on the match page (data/research/scrape_072b6c397fbe.json)",
+     "url": "https://www.espn.co.uk/football/match/_/gameId/401876378/paris-saint-germain-toulouse"
+    },
+    {
+     "what": "BBC table last updated 30 Nov 2026: PSG 29 from 12, Paris FC 23 from 12 (pre-match; +3 = 32) (data/research/scrape_5dc1187d534d.json)",
+     "url": "https://www.bbc.com/sport/football/live/cmkg51n1xze6t"
+    }
+   ],
+   "hook_angle": "Nine points clear, and they did it a man down.",
+   "use_for": "context|outro",
+   "fresh_until": "2026-12-07"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": []
+ },
+ "rejected": [
+  {
+   "claim": "Ferran Torres named man of the match",
+   "reason": "official (psg.fr 'élu homme du match') so allowed, but it is a club award not a trend; passed to insights.json best_player instead"
+  },
+  {
+   "claim": "Jørgensen/Tengstedt chance 59' (psg.fr)",
+   "reason": "no matching ESPN shot at 59'; numbers not confirmable"
+  },
+  {
+   "claim": "Seven unbeaten in all competitions",
+   "reason": "run would span the ESPN gap 2026-11-07 to 2026-11-21 in data/form/160.json and combine two sources; not claimed"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "How did PSG keep the run going with ten men?",
+  "data_answer": "They had it won early: 2-0 by 30', Toulouse 0.09 xG in 63 minutes v eleven. With ten men Toulouse found 0.62 xG from 5 shots, and Safonov saved the biggest chance (Tengstedt 69', 0.40 xG).",
+  "evidence": [
+   "insights.json red_card",
+   "insights.json tactical_change",
+   "insights.json keeper_moment",
+   "trends.json t1"
+  ],
+  "fan_heat": "unknown: Reddit unreachable (RSS 404)",
+  "hook_angle": "Ten straight league wins. The tenth with ten men.",
+  "why": "official streak milestone that lands on this exact match's biggest event (the red card), and the data explains how they survived"
+ },
+ "credits_used": 5,
+ "notes": "Form: data/form/160.json (PSG, WDWWWW, gap 2026-11-07 to 2026-11-21, this match not yet on ESPN's PSG results page even after a fresh free fetch) and data/form/179.json (Toulouse, LWDWLD incl. this match). Search 1 'Toulouse Paris Saint-Germain' (2 credits): only the BBC pre-match page. Search 2 'PSG Ferran Torres Toulouse' (2 credits): psg.fr report + interviews. Scrape psg.fr report (1 credit; local fetch blocked by proxy 403, Firecrawl used). Reddit step run: `reddit.py match` and `reddit.py club PSG` both failed with 'Reddit RSS error 404' (no Reddit API keys; keyless feeds return 404), so no fan_buzz. psg.fr resolved ESPN's 'Senny Mayulu - 64'' header line as a red card, not a goal: insights.json and _overview.md updated. Banter: PSG won, no rival lost; Diallo (TOU) went off injured 78' - never mock."
+}

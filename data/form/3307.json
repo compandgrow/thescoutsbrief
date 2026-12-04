@@ -1,0 +1,73 @@
+{
+ "team_id": "3307",
+ "source": "https://www.espn.co.uk/football/team/results/_/id/3307",
+ "fetched_at": "2026-12-04T23:52:20Z",
+ "last": [
+  {
+   "date": "2026-12-04",
+   "opponent": "Bayern Munich",
+   "venue": "A",
+   "score": "0-1",
+   "result": "L",
+   "pens": false,
+   "competition": "German Bundesliga",
+   "game_id": "401884718"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": "Schalke 04",
+   "venue": "H",
+   "score": "8-1",
+   "result": "W",
+   "pens": false,
+   "competition": "German Bundesliga",
+   "game_id": "401884719"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": "Bayer Leverkusen",
+   "venue": "A",
+   "score": "0-4",
+   "result": "L",
+   "pens": false,
+   "competition": "German Bundesliga",
+   "game_id": "401884735"
+  },
+  {
+   "date": "2026-11-10",
+   "opponent": "TSV Eintracht Braunschweig",
+   "venue": "H",
+   "score": "4-1",
+   "result": "W",
+   "pens": false,
+   "competition": "Club Friendly",
+   "game_id": "401933765"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": "Eintracht Frankfurt",
+   "venue": "H",
+   "score": "2-2",
+   "result": "D",
+   "pens": false,
+   "competition": "German Bundesliga",
+   "game_id": "401884737"
+  },
+  {
+   "date": "2026-10-31",
+   "opponent": "Borussia M\u00f6nchengladbach",
+   "venue": "A",
+   "score": "0-0",
+   "result": "D",
+   "pens": false,
+   "competition": "German Bundesliga",
+   "game_id": "401884749"
+  }
+ ],
+ "run_newest_first": "LWLWDD",
+ "wins": 2,
+ "draws": 2,
+ "losses": 2,
+ "gaps": [],
+ "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
+}

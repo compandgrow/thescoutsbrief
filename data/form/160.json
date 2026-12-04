@@ -1,8 +1,18 @@
 {
  "team_id": "160",
  "source": "https://www.espn.co.uk/football/team/results/_/id/160",
- "fetched_at": "2026-11-28T23:52:43Z",
+ "fetched_at": "2026-12-04T23:52:23Z",
  "last": [
+  {
+   "date": "2026-11-28",
+   "opponent": "Lorient",
+   "venue": "H",
+   "score": "2-0",
+   "result": "W",
+   "pens": false,
+   "competition": "French Ligue 1",
+   "game_id": "401876387"
+  },
   {
    "date": "2026-11-25",
    "opponent": "AS Roma",
@@ -52,19 +62,9 @@
    "pens": false,
    "competition": "French Ligue 1",
    "game_id": "401876421"
-  },
-  {
-   "date": "2026-10-26",
-   "opponent": "Lyon",
-   "venue": "H",
-   "score": "2-0",
-   "result": "W",
-   "pens": false,
-   "competition": "French Ligue 1",
-   "game_id": "401876422"
   }
  ],
- "run_newest_first": "DWWWWW",
+ "run_newest_first": "WDWWWW",
  "wins": 5,
  "draws": 1,
  "losses": 0,

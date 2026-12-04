@@ -1,0 +1,252 @@
+{
+ "match": {
+  "home": "Toulouse",
+  "away": "Paris Saint-Germain",
+  "home_short": "TOU",
+  "away_short": "PSG",
+  "score": "0-2",
+  "competition": "French Ligue 1",
+  "date": "2026-12-04",
+  "venue": "Stadium Municipal de Toulouse"
+ },
+ "data_mode": "web (ESPN match page, ESPN team stats, ESPN player stats, ESPN commentary 70'+; BBC page only pre-match); no player ratings, best/worst are Scout's pick. Red card and man of the match from the official PSG match report (psg.fr, researched by trend-scout).",
+ "headline": "PSG were 2-0 up by 30 minutes at Toulouse, held Toulouse to 0.09 xG while it was 11 v 11, then survived 26 minutes plus stoppage time with 10 men after Senny Mayulu's 64' red card for a tenth straight Ligue 1 win.",
+ "goals": [
+  {
+   "minute": "15'",
+   "player": "Mark McKenzie (own goal)",
+   "team": "Toulouse",
+   "xg": null,
+   "xgot": 0.95,
+   "situation": "Own Goal",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401876378/paris-saint-germain-toulouse (data/research/scrape_072b6c397fbe.json) shot map shot 7 of 27 (Goal, Own Goal, xG '-', xGOT 0.95)"
+  },
+  {
+   "minute": "30'",
+   "player": "Ferran Torres",
+   "team": "Paris Saint-Germain",
+   "xg": 0.21,
+   "xgot": 0.88,
+   "situation": "Regular Play",
+   "assist": "Nuno Mendes",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401876378/paris-saint-germain-toulouse (data/research/scrape_072b6c397fbe.json) shot map shot 10 of 27 (Goal, 0.21 xG, 0.88 xGOT, 9 m); assist: https://www.espn.co.uk/football/player-stats/_/gameId/401876378 (data/research/scrape_f92e2107ddb5.json) N. Mendes A 1 (only PSG assist)"
+  }
+ ],
+ "team_story": [
+  {
+   "label": "xG",
+   "home": 0.72,
+   "away": 1.41,
+   "why_it_matters": "PSG created about twice as much.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401876378/paris-saint-germain-toulouse (data/research/scrape_072b6c397fbe.json) Team Stats Expected Goals 0.72 v 1.41"
+  },
+  {
+   "label": "Shots",
+   "home": 8,
+   "away": 18,
+   "why_it_matters": "PSG took more than twice as many shots.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401876378 (data/research/scrape_9c2a311beeb4.json) Shots 8 v 18"
+  },
+  {
+   "label": "Toulouse xG while 11 v 11 (to 63')",
+   "home": 0.09,
+   "away": 1.06,
+   "why_it_matters": "Toulouse had 3 shots worth 0.09 xG in 63 minutes against eleven men.",
+   "source": "data/matches/paris-saint-germain-toulouse-2026-12-04/derived.json TOU_11v11_to_63 / PSG_11v11_to_63 (ESPN shot map)"
+  },
+  {
+   "label": "Possession",
+   "home": 43,
+   "away": 57,
+   "why_it_matters": "PSG controlled the ball away from home (accurate passes 569 at 89% v 384 at 83%).",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401876378/paris-saint-germain-toulouse (data/research/scrape_072b6c397fbe.json) Team Stats Possession 43% v 57%, Accurate Passes 384 (83%) v 569 (89%)"
+  }
+ ],
+ "tactical_change": {
+  "team": "Paris Saint-Germain",
+  "minute": 64,
+  "before": "4-2-3-1, 11 men",
+  "after": "10 men (Mayulu sent off); no new shape stated in any source. Subs: Beraldo for Vitinha and L. Hernández for N. Mendes 73', Dro Fernández for F. Torres and Pacho for Marquinhos 81'.",
+  "trigger": "red card (Mayulu 64')",
+  "effect": "Toulouse's xG went from 0.09 (3 shots, 0'-63') to 0.62 (5 shots, 64'-FT), including the biggest chance of the match: Tengstedt 69', 0.40 xG, saved by Safonov. PSG still had 3 shots (0.37 xG) with 10 men, incl. Akliouche's 0.31 chance 79'.",
+  "evidence": [
+   {
+    "label": "Toulouse xG",
+    "before": 0.09,
+    "after": 0.62,
+    "source": "data/matches/paris-saint-germain-toulouse-2026-12-04/derived.json TOU_11v11_to_63 / TOU_10v11_64_on"
+   },
+   {
+    "label": "Toulouse shots",
+    "before": 3,
+    "after": 5,
+    "source": "data/matches/paris-saint-germain-toulouse-2026-12-04/derived.json TOU_11v11_to_63 / TOU_10v11_64_on"
+   },
+   {
+    "label": "PSG shots",
+    "before": 15,
+    "after": 3,
+    "source": "data/matches/paris-saint-germain-toulouse-2026-12-04/derived.json PSG_11v11_to_63 / PSG_10v11_64_on"
+   }
+  ],
+  "confidence": "high for the numbers (shot-map minutes, red card minute from psg.fr and ESPN header); the split is by minute, not by exact second of the red card"
+ },
+ "best_player": {
+  "name": "Ferran Torres",
+  "team": "Paris Saint-Germain",
+  "rating": null,
+  "stats": [
+   [
+    "goals",
+    "1"
+   ],
+   [
+    "shots",
+    "1"
+   ],
+   [
+    "touches",
+    "28"
+   ],
+   [
+    "xGOT",
+    "0.88"
+   ]
+  ],
+  "why": "Scout's pick, and PSG's official man of the match: forced the 15' own goal under pressure (psg.fr), scored the 30' second from his only shot, then set up Akliouche's 79' chance.",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401876378 (data/research/scrape_f92e2107ddb5.json) F. Torres TCH 28, G 1, SHOT 1, SOG 1; https://www.espn.co.uk/football/match/_/gameId/401876378/paris-saint-germain-toulouse (data/research/scrape_072b6c397fbe.json) shot map shot 10 (0.21 xG, 0.88 xGOT); https://www.psg.fr/content/dix-a-la-suite-pour-paris-victorieux-a-toulouse-compte-rendu-toulouse-fc-paris-saint-germain-ligue-1-2026-2027/ (data/research/scrape_1b1a37a15a42.json) 'pression de Ferran Torres, qui provoquait l'ouverture du score (0-1, 15e)', 'élu homme du match'; Akliouche 79' 'Assisted by Ferran Torres' https://www.espn.co.uk/football/commentary/_/gameId/401876378 (data/research/scrape_5f8e13fb75bc.json)"
+ },
+ "opponent_star": {
+  "name": "Guillaume Restes",
+  "team": "Toulouse",
+  "stats": [
+   [
+    "saves",
+    "4"
+   ],
+   [
+    "shots on target faced",
+    "6"
+   ]
+  ],
+  "why": "Toulouse keeper made 4 saves; but goals prevented -0.54 per ESPN, so not a heroic night.",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401876378 (data/research/scrape_f92e2107ddb5.json) Goalkeepers (G. Restes: GA 2, SV 4, SOGA 6, xGOTC 1.46, GP -0.54); https://www.espn.co.uk/football/match/_/gameId/401876378/paris-saint-germain-toulouse (data/research/scrape_072b6c397fbe.json) Match Leaders"
+ },
+ "keeper_moment": {
+  "fact": "Safonov saved Tengstedt's 69' shot, the biggest chance of the match (0.40 xG), five minutes into PSG's 10 men spell. ESPN: 1 big chance save, goals prevented +0.43, clean sheet.",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401876378/paris-saint-germain-toulouse (data/research/scrape_072b6c397fbe.json) shot map shot 21 of 27 (Saved, 0.40 xG, 0.29 xGOT); https://www.espn.co.uk/football/player-stats/_/gameId/401876378 (data/research/scrape_f92e2107ddb5.json) M. Safonov SV 2, GP 0.43, BCS 1; https://www.psg.fr/content/dix-a-la-suite-pour-paris-victorieux-a-toulouse-compte-rendu-toulouse-fc-paris-saint-germain-ligue-1-2026-2027/ (data/research/scrape_1b1a37a15a42.json) 'Matvey Safonov, qui remportait son duel devant Casper Tengstedt ... (69e)'"
+ },
+ "worst_player": {
+  "name": "Senny Mayulu",
+  "team": "Paris Saint-Germain",
+  "rating": null,
+  "stats": [
+   [
+    "red card",
+    "64'"
+   ],
+   [
+    "shots",
+    "4"
+   ],
+   [
+    "xG",
+    "0.41"
+   ],
+   [
+    "goals",
+    "0"
+   ]
+  ],
+  "why": "Scout's pick: sent off 64', leaving PSG with 10 men at 2-0; before that 4 shots worth 0.41 xG (the most xG on PSG's side) and no goal, incl. a 0.26 xG miss at 27'. A self-aware dig at our own side is earned; reason for the red is unknown, so the anger is about the card and the misses, not the incident.",
+  "anger_worthy": true,
+  "source": "https://www.psg.fr/content/dix-a-la-suite-pour-paris-victorieux-a-toulouse-compte-rendu-toulouse-fc-paris-saint-germain-ligue-1-2026-2027/ (data/research/scrape_1b1a37a15a42.json) 'l'expulsion de Senny Mayulu ... (64e)'; data/matches/paris-saint-germain-toulouse-2026-12-04/derived.json players_by_xg (S. Mayulu 4 shots, 1 on target, 0.41 xG, 0 goals); https://www.espn.co.uk/football/match/_/gameId/401876378/paris-saint-germain-toulouse (data/research/scrape_072b6c397fbe.json) shot map shot 9 (27', 0.26 xG, Off Target)"
+ },
+ "surprise_stat": {
+  "value": "0.09",
+  "label": "Toulouse xG in 63 minutes against eleven men",
+  "context": "After Mayulu's 64' red: 0.62 xG from 5 shots, and Safonov saved the 0.40 one.",
+  "source": "data/matches/paris-saint-germain-toulouse-2026-12-04/derived.json TOU_11v11_to_63 / TOU_10v11_64_on"
+ },
+ "table_context": {
+  "fact": "PSG 1st on 32 points after 13 games (10-2-1, GD +17); Paris FC 2nd on 23 after 12: nine points clear, Paris FC with a game in hand. psg.fr: tenth Ligue 1 win in a row ('dixième succès de rang').",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401876378/paris-saint-germain-toulouse (data/research/scrape_072b6c397fbe.json) French Ligue 1 Table; https://www.psg.fr/content/dix-a-la-suite-pour-paris-victorieux-a-toulouse-compte-rendu-toulouse-fc-paris-saint-germain-ligue-1-2026-2027/ (data/research/scrape_1b1a37a15a42.json) title + intro"
+ },
+ "head_to_head": {
+  "fact": "ESPN last 5 meetings and BBC previous scores: PSG 3-1 Toulouse (3 Apr 2026), Toulouse 3-6 PSG (30 Aug 2025), Toulouse 0-1 PSG (15 Feb 2025).",
+  "source": "https://www.bbc.com/sport/football/live/cmkg51n1xze6t (data/research/scrape_5dc1187d534d.json) Previous scores; https://www.espn.co.uk/football/match/_/gameId/401876378/paris-saint-germain-toulouse (data/research/scrape_072b6c397fbe.json) Head-To-Head"
+ },
+ "result_context": {
+  "winner": "Paris Saint-Germain",
+  "loser": "Toulouse",
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [],
+ "wind_up_material_on_opponent": [
+  {
+   "fact": "Toulouse had 3 shots worth 0.09 xG in 63 minutes against eleven men.",
+   "source": "data/matches/paris-saint-germain-toulouse-2026-12-04/derived.json TOU_11v11_to_63"
+  },
+  {
+   "fact": "PSG's opener was a Toulouse own goal (McKenzie 15').",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401876378/paris-saint-germain-toulouse (data/research/scrape_072b6c397fbe.json) shot map shot 7"
+  },
+  {
+   "fact": "Against ten men for 26 minutes plus 4 added, Toulouse put 1 shot on target.",
+   "source": "data/matches/paris-saint-germain-toulouse-2026-12-04/derived.json TOU_10v11_64_on on_target 1; added time 4 min https://www.espn.co.uk/football/commentary/_/gameId/401876378 (data/research/scrape_5f8e13fb75bc.json) 90'"
+  }
+ ],
+ "caveats": [
+  "No player ratings on the web path: best/worst are Scout's pick from ESPN player stats and the shot map.",
+  "ESPN header 'Senny Mayulu - 64'' sits among goal events but is his RED CARD (psg.fr report: 'l'expulsion de Senny Mayulu (64e)'; psg.fr scorers list: Ferran 30', McKenzie 15' CSC). Never say Mayulu scored. Red-card reason is not in any source.",
+  "xG: ESPN team stats 1.41 v 0.72; shot-map sums 1.43 v 0.71 (rounding, own goal has no xG). Use 1.41 / 0.72 for totals; half splits from the shot map.",
+  "Duels won favoured Toulouse 43 v 40 and big chances created were level 2 v 2 (ESPN). Don't claim PSG 'dominated' every metric.",
+  "Commentary covers 70'+ only; no ESPN match report ('No Story Available'); BBC page cached pre-match only (no Opta match stats, no managers/officials).",
+  "Ismaïl Diallo (Toulouse) went off injured 78' (commentary): red line, never mock.",
+  "Dembélé subbed 59': reason not in any source.",
+  "Firecrawl used by data-collection: team stats scrape 1, BBC search 2, BBC scrape 1 + re-scrape 1 = 5 credits; analyst 0 (player stats, commentary, report were free local fetches).",
+  "Dembélé off 59' (before the red card): reason not stated.",
+  "psg.fr 69' Safonov v Tengstedt matches ESPN shot 21 (69', Saved). psg.fr mentions a Jørgensen/Tengstedt chance at 59' that has no matching ESPN shot: not used.",
+  "'Tenth straight Ligue 1 win' and 'man of the match' are single official source (psg.fr), allowed by the official-source rule."
+ ],
+ "red_card": {
+  "player": "Senny Mayulu",
+  "team": "Paris Saint-Germain",
+  "minute": 64,
+  "fact": "Sent off 64' ('l'expulsion de Senny Mayulu ... (64e)'). ESPN's header lists 'Senny Mayulu - 64'' among the goal events: that line is the red card, not a goal.",
+  "reason": "not stated in any cached source: never describe the foul or call it a second yellow",
+  "source": "https://www.psg.fr/content/dix-a-la-suite-pour-paris-victorieux-a-toulouse-compte-rendu-toulouse-fc-paris-saint-germain-ligue-1-2026-2027/ (data/research/scrape_1b1a37a15a42.json) 'Le scénario du match'; https://www.espn.co.uk/football/match/_/gameId/401876378/paris-saint-germain-toulouse (data/research/scrape_072b6c397fbe.json) header 'Senny Mayulu - 64''"
+ },
+ "engine_room": {
+  "name": "João Neves",
+  "team": "Paris Saint-Germain",
+  "stats": [
+   [
+    "touches",
+    "106"
+   ],
+   [
+    "defensive interventions",
+    "12"
+   ],
+   [
+    "duels won",
+    "9"
+   ]
+  ],
+  "why": "Most touches on the pitch.",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401876378 (data/research/scrape_f92e2107ddb5.json) J. Neves TCH 106, DINT 12, DUELW 9"
+ },
+ "second_goal_build_up": {
+  "fact": "Godts sent Nuno Mendes down the left, Mendes crossed, Torres finished first time with his right foot.",
+  "source": "https://www.psg.fr/content/dix-a-la-suite-pour-paris-victorieux-a-toulouse-compte-rendu-toulouse-fc-paris-saint-germain-ligue-1-2026-2027/ (data/research/scrape_1b1a37a15a42.json) '(0-2, 30e)'; ESPN N. Mendes A 1 https://www.espn.co.uk/football/player-stats/_/gameId/401876378 (data/research/scrape_f92e2107ddb5.json)"
+ },
+ "opponent_error": {
+  "name": "Mark McKenzie",
+  "team": "Toulouse",
+  "fact": "Own goal 15' under pressure from Ferran Torres.",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401876378/paris-saint-germain-toulouse (data/research/scrape_072b6c397fbe.json) shot map shot 7 (Own Goal); https://www.psg.fr/content/dix-a-la-suite-pour-paris-victorieux-a-toulouse-compte-rendu-toulouse-fc-paris-saint-germain-ligue-1-2026-2027/ (data/research/scrape_1b1a37a15a42.json) '(0-1, 15e)'"
+ }
+}

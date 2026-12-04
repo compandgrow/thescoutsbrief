@@ -1,0 +1,77 @@
+{
+ "match": "BAY 1-0 SCP (German Bundesliga, 2026-12-04)",
+ "generated_at": "2026-12-04T23:58:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "BAY",
+   "type": "storyline",
+   "claim": "Third-choice goalkeeper Sven Ulreich, 38, starting with Neuer and Urbig both out, was named man of the match after six saves and a clean sheet",
+   "numbers": {"saves": 6, "age": 38},
+   "strength": "strong",
+   "sources": [
+    {"what": "ESPN (PA/AP) story: 'Third-choice goalkeeper Sven Ulreich delivered a man-of-the-match performance'; 'named man of the match after making six saves'; 'The 38-year-old'; Neuer and Urbig 'sidelined by injury'", "url": "https://www.espn.co.uk/football/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga", "cache": "data/research/scrape_03e54b99a3ec.json"},
+    {"what": "Official FC Bayern reaction page: Paderborn coach Kettemann 'I saw that Sven Ulreich was named Man of the Match'; Ulreich 'We kept a clean sheet at home. I made some good saves'", "url": "https://fcbayern.com/en/news/2026/12/reaction-to-bundesliga-match-at-home-to-paderborn", "cache": "data/research/scrape_b0dff233c8b9.json"},
+    {"what": "ESPN Match Leaders: Ulreich 6 saves, 6 SOGA", "url": "https://www.espn.co.uk/football/match/_/gameId/401884718/sc-paderborn-07-bayern-munich", "cache": "data/research/scrape_e50baa9e5bec.json"}
+   ],
+   "hook_angle": "Expected goals dead level. Bayern's third-choice keeper won it.",
+   "use_for": "hook",
+   "fresh_until": "2026-12-06"
+  },
+  {
+   "id": "t2",
+   "team": "BAY",
+   "type": "form",
+   "claim": "Bayern are top of the Bundesliga and still unbeaten in the league: 7 wins, 5 draws, 0 defeats after 12 games, two points clear of Dortmund (who have a game in hand this round)",
+   "numbers": {"played": 12, "won": 7, "drawn": 5, "lost": 0, "points": 26, "lead_over_dortmund": 2},
+   "strength": "strong",
+   "sources": [
+    {"what": "ESPN Bundesliga table after the match: Bayern 12 7 5 0 +21 26; Dortmund 11 7 3 1 +9 24", "url": "https://www.espn.co.uk/football/match/_/gameId/401884718/sc-paderborn-07-bayern-munich", "cache": "data/research/scrape_e50baa9e5bec.json"},
+    {"what": "Official FC Bayern: 'The result takes the defending champions back to the top of the table overnight at least'", "url": "https://fcbayern.com/en/news/2026/12/reaction-to-bundesliga-match-at-home-to-paderborn", "cache": "data/research/scrape_b0dff233c8b9.json"},
+    {"what": "BBC table before the match (last updated 2 Dec): Bayern 11 6 5 0, 23 pts", "url": "https://www.bbc.com/sport/football/live/cm4gnpwp8280t", "cache": "data/research/scrape_e328dd2b5520.json"}
+   ],
+   "hook_angle": "Top and unbeaten. Paderborn still made them sweat.",
+   "use_for": "context",
+   "fresh_until": "2026-12-06"
+  },
+  {
+   "id": "t3",
+   "team": "BAY",
+   "type": "quote",
+   "claim": "Kompany admitted it 'wasn't our best performance', calling it 'our fourth match in nine days', while Tah said Paderborn 'played with brutal intensity'",
+   "numbers": {},
+   "strength": "strong",
+   "sources": [
+    {"what": "Official FC Bayern reaction page (Kompany and Tah quotes)", "url": "https://fcbayern.com/en/news/2026/12/reaction-to-bundesliga-match-at-home-to-paderborn", "cache": "data/research/scrape_b0dff233c8b9.json"}
+   ],
+   "hook_angle": "Kompany: 'not our best performance'. The xG agrees: 2.58 v 2.57.",
+   "use_for": "context|outro",
+   "fresh_until": "2026-12-06"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": [],
+  "status": "Reddit unreachable: engine/reddit.py match \"Bayern Munich\" \"Paderborn\", match \"Bayern\" \"Paderborn\", club BAY and trending r/soccer all returned 'Reddit RSS error 404' (RSS mode, no API keys; www.reddit.com returns 404 through the proxy). No fan_buzz used."
+ },
+ "rejected": [
+  {"claim": "Bayern 'had scored at least five goals in each of their previous six home games'", "reason": "only one outlet (ESPN/PA story); not used as a talking point (it stays as analyst context in insights.json)"},
+  {"claim": "Kompany's 'fourth match in nine days'", "reason": "quote only; data/form/132.json gives Lille 25 Nov to Paderborn 4 Dec = 4 games over 10 calendar days, so never restate it as our own number"},
+  {"claim": "Baack's misplaced pass led to Olise's goal", "reason": "Baack's own quote on fcbayern.com ('If I hadn't made that misplaced pass') - player self-criticism; fine as context but not mocked (one source, about an individual error)"},
+  {"claim": "Paderborn 'unlucky not to take their first-ever point off Bayern'", "reason": "opinion in one outlet; H2H on ESPN only shows the last 5 meetings (all Bayern wins), so 'first-ever' can't be checked from our data"},
+  {"claim": "Do Bayern need to enter the transfer market (ESPN FC video)", "reason": "transfer speculation, not a trend"}
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Ulreich or Olise: who won it for Bayern?",
+  "data_answer": "xG was dead level (2.58 v 2.57). Olise's 11th-minute goal (0.53 xG) was Bayern's only goal; after the hour Paderborn had 10 shots worth 2.07 xG and scored none, with Ulreich making 6 saves against 1.33 xGOT.",
+  "evidence": ["insights.json team_story xG", "insights.json tactical_change (derived.json SCP_after_59)", "insights.json best_player", "trends.json t1"],
+  "fan_heat": "no Reddit data (unreachable); ESPN and the official club site both lead on Ulreich",
+  "hook_angle": "Expected goals dead level. Bayern's third-choice keeper won it.",
+  "why": "the scoreline says routine home win; the data says Paderborn matched Bayern for chances and a 38-year-old third-choice keeper decided it - every outlet leads on it"
+ },
+ "credits_used": 5,
+ "notes": "Form: data/form/132.json (Bayern) and data/form/3307.json (Paderborn), both free local fetches (0 credits). Bayern all comps newest first WWDLDW; there is a gap 2026-11-07 to 2026-11-20 in 132.json, so no run is claimed across it. Paderborn LWLWDD (includes a club friendly on 10 Nov, so don't call it a league run). Searches: 'Bayern Munich Paderborn' (2 credits, only the BBC live page), 'Ulreich Bayern' (0 credits, no results), 'Bayern Paderborn Ulreich' --site fcbayern.com (2 credits). One scrape of the official FC Bayern reaction page (local fetch blocked by proxy 403, fell back to Firecrawl: 1 credit; the first attempt was cut off by a local pipe before caching, no credit logged for it). Total trend-scout credits: 5. Data-collector credits for this match (separate): ESPN team stats 1 + BBC search 2 + BBC scrape 1 = 4. Number disagreements to avoid on screen: xG header 2.58 v 2.57 v shot-map sums 2.57 v 2.63 (use the header); Baack crossbar 25 yards (ESPN story) v 35 yds (shot map) - no distance. The ESPN story says 'three crucial saves in the final 10 minutes': matches the commentary (Tigges 80', Philippe 82', 84')."
+}

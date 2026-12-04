@@ -1,0 +1,107 @@
+{
+ "id": "sc-paderborn-07-bayern-munich-2026-12-04",
+ "format_version": 7,
+ "trend_used": "t1, t2",
+ "experiment": "format v7 (kinetic hook + share CTA) with learnings.md v7 asks: (a) beat 1 = second surprise in 8 spoken words, no spoken decimal (Paderborn after the hour: 10 shots, 0 goals); (b) two-name question 'Ulreich or Olise: who won it?' as the first words of beat 2 (~7 s) with one number per name; (c) about 31 s; (d) best_angle t1 (third-choice keeper) in the hook next to the level xG",
+ "angle_source": "talking_point",
+ "fan_question": "Ulreich or Olise: who won it for Bayern?",
+ "match": {
+  "pill": "BAY 1–0 SCP · BUNDESLIGA",
+  "league": "BUNDESLIGA"
+ },
+ "beats": [
+  {
+   "say": "Expected goals: dead level. Bayern's third-choice keeper won it.",
+   "emotion": "shocked",
+   "emote": [[2.0, "smug"]],
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "BAYERN 1–0 PADERBORN · EXPECTED GOALS",
+    "text": "xG *2.58*\nv *2.57*\nWON 1–0",
+    "stamp": "DEAD LEVEL",
+    "source": "ESPN team stats"
+   },
+   "pause_after": 0.12
+  },
+  {
+   "say": "Paderborn after the hour: ten shots. Zero goals.",
+   "emotion": "shocked",
+   "emote": [[1.8, "smug"]],
+   "card": {
+    "type": "compare",
+    "kicker": "AFTER THE HOUR (60'+)",
+    "teams": ["PADERBORN", "BAYERN"],
+    "rows": [
+     {"label": "SHOTS", "a": 10, "b": 5},
+     {"label": "ON TARGET", "a": 4, "b": 2},
+     {"label": "GOALS", "a": 0, "b": 0}
+    ],
+    "source": "ESPN shot map"
+   },
+   "pause_after": 0.15
+  },
+  {
+   "say": "Ulreich or Olise: who won it? Olise, the only goal. Ulreich, six saves.",
+   "emotion": "excited",
+   "emote": [[2.0, "neutral"]],
+   "card": {
+    "type": "compare",
+    "kicker": "WHO WON IT?",
+    "teams": ["OLISE", "ULREICH"],
+    "rows": [
+     {"label": "GOALS", "a": 1, "b": 0},
+     {"label": "SHOTS ON TARGET", "a": 3, "b": 0},
+     {"label": "SAVES", "a": 0, "b": 6}
+    ],
+    "source": "ESPN match page · shot map"
+   }
+  },
+  {
+   "say": "Scout's pick: Ulreich. Third choice, thirty-eight, man of the match. Three of his saves came in the last ten minutes.",
+   "emotion": "excited",
+   "emote": [[2.6, "happy"]],
+   "hit": true,
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "BEST ON THE PITCH · SCOUT'S PICK",
+    "name": "Sven Ulreich",
+    "team": "Bayern Munich",
+    "stats": [
+     ["saves", "6"],
+     ["on target faced", "6"],
+     ["xGOT faced", "1.33"],
+     ["goals conceded", "0"]
+    ],
+    "source": "ESPN match page · ESPN/PA · fcbayern.com"
+   }
+  },
+  {
+   "say": "Ha! Paderborn had more touches in Bayern's box. Thirty-two to thirty-one. Lovely football. No goals.",
+   "emotion": "laughing",
+   "emote": [[1.4, "smug"]],
+   "card": {
+    "type": "stat",
+    "kicker": "TOUCHES IN THE OPPOSITION BOX",
+    "value": "32",
+    "unit": "PADERBORN",
+    "label": "Bayern *31* · Paderborn goals *0*",
+    "source": "ESPN team stats"
+   },
+   "pause_after": 0.2
+  },
+  {
+   "say": "Ulreich or Olise? Tell me below. And send this to a Dortmund fan. Two points behind. For now.",
+   "emotion": "happy",
+   "emote": [[2.4, "smug"]],
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "ULREICH OR\n*OLISE*?",
+    "size": 100,
+    "source": "ESPN · fcbayern.com"
+   }
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "id": "paris-saint-germain-toulouse-2026-12-04",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": ["t1", "t2"],
+ "experiment": "format v7 (kinetic hook + share CTA) with learnings: (a) best_angle streak t1 named in the hook; (b) beat 1 = a second surprise in 7 words, no spoken decimal (xG on the card); (c) two-name question as the first words of beat 2, one number per name, by about 8 s; (d) about 30 s",
+ "angle_source": "talking_point",
+ "fan_question": "Torres or Safonov: who won it?",
+ "match": {
+  "pill": "TOU 0–2 PSG · LIGUE 1",
+  "league": "Ligue 1"
+ },
+ "beats": [
+  {
+   "say": "PSG's tenth straight league win. With ten men.",
+   "emotion": "excited",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "TOULOUSE 0–2 PSG · LIGUE 1",
+    "text": "*10* IN A ROW\nWITH *10* MEN",
+    "stamp": "STILL WON",
+    "source": "PSG official match report · ESPN match page"
+   }
+  },
+  {
+   "say": "Eleven against eleven? Toulouse managed three shots.",
+   "emotion": "smug",
+   "emote": [[2.2, "laughing"]],
+   "card": {
+    "type": "stat",
+    "kicker": "TOULOUSE, 11 v 11 (0'–63')",
+    "value": "3",
+    "unit": "shots",
+    "label": "worth *0.09* xG",
+    "sub": "1 on target",
+    "source": "ESPN shot map"
+   }
+  },
+  {
+   "say": "Torres or Safonov: who won it? Torres: one shot, one goal. Safonov: saved the biggest chance.",
+   "emotion": "neutral",
+   "emote": [[2.4, "smug"]],
+   "card": {
+    "type": "compare",
+    "kicker": "WHO WON IT?",
+    "teams": ["TORRES", "SAFONOV"],
+    "rows": [
+     {"label": "GOALS", "a": 1, "b": 0, "fa": "1", "fb": "0"},
+     {"label": "SHOTS", "a": 1, "b": 0, "fa": "1 shot", "fb": "—"},
+     {"label": "BIG CHANCE SAVES", "a": 0, "b": 1, "fa": "—", "fb": "1"}
+    ],
+    "sub": "Safonov's save: Tengstedt 69', 0.40 xG, the match's best chance",
+    "source": "ESPN player stats · ESPN shot map"
+   }
+  },
+  {
+   "say": "Minute sixty-four: Mayulu sent off. After that, Toulouse had five shots, and the big one.",
+   "emotion": "shocked",
+   "hit": true,
+   "card": {
+    "type": "compare",
+    "kicker": "TOULOUSE: BEFORE / AFTER THE RED",
+    "teams": ["0'–63'", "64'–FT"],
+    "rows": [
+     {"label": "SHOTS", "a": 3, "b": 5, "fa": "3", "fb": "5"},
+     {"label": "xG", "a": 0.09, "b": 0.62, "fa": "0.09", "fb": "0.62"},
+     {"label": "ON TARGET", "a": 1, "b": 1, "fa": "1", "fb": "1"}
+    ],
+    "source": "PSG official match report (red 64') · ESPN shot map"
+   }
+  },
+  {
+   "say": "Mayulu. Four shots, no goal, then a red card. Even I can't spin that.",
+   "emotion": "disappointed",
+   "emote": [[3.0, "angry"]],
+   "slam": [3.2],
+   "card": {
+    "type": "player",
+    "verdict": "worst",
+    "kicker": "SCOUT'S PICK: WORST",
+    "name": "Senny Mayulu",
+    "team": "Paris Saint-Germain",
+    "stats": [["red card", "64'"], ["shots", "4"], ["xG", "0.41"], ["goals", "0"]],
+    "source": "ESPN player stats · PSG official match report"
+   }
+  },
+  {
+   "say": "Nine points clear. Send this to the Paris FC fan still calling it a title race. Torres or Safonov?",
+   "emotion": "happy",
+   "emote": [[1.4, "smug"]],
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "TORRES\nOR *SAFONOV*?",
+    "size": 120,
+    "source": "ESPN · psg.fr"
+   }
+  }
+ ]
+}

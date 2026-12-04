@@ -1,0 +1,192 @@
+{
+ "match": {
+  "home": "Bayern Munich",
+  "away": "SC Paderborn 07",
+  "home_short": "BAY",
+  "away_short": "SCP",
+  "score": "1-0",
+  "competition": "German Bundesliga",
+  "date": "2026-12-04",
+  "espn_id": "401884718"
+ },
+ "data_mode": "web path (no PitchAPI) - ESPN match page, ESPN team stats, ESPN shot map, ESPN commentary (78'+), ESPN/PA story; no player ratings, best/worst are Scout's pick",
+ "headline": "Bayern won 1-0 and went top, but the xG was 2.58 v 2.57: promoted Paderborn created 2.07 xG after the hour and only 38-year-old third-choice keeper Sven Ulreich (6 saves) kept them out.",
+ "team_story": [
+  {
+   "label": "xG",
+   "home": 2.58,
+   "away": 2.57,
+   "why_it_matters": "A 1-0 home win over a promoted side with chance quality dead level: the scoreline flatters Bayern.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401884718 Team Stats 'Expected Goals' (data/research/scrape_e50baa9e5bec.json)"
+  },
+  {
+   "label": "Touches in opposition box",
+   "home": 31,
+   "away": 32,
+   "why_it_matters": "Bayern had 59% of the ball but Paderborn got into Bayern's box more often.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401884718 Attack (data/research/scrape_6f04ef609f75.json)"
+  },
+  {
+   "label": "Goalkeeper saves",
+   "home": 6,
+   "away": 7,
+   "why_it_matters": "Both keepers busy; Ulreich's 6 saves protected the only goal.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401884718 Team Stats 'Saves' + Match Leaders (Ulreich 6, Noll 7)"
+  },
+  {
+   "label": "Possession %",
+   "home": 59,
+   "away": 41,
+   "why_it_matters": "Bayern controlled the ball, not the chances.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401884718 Team Stats 'Possession'"
+  }
+ ],
+ "tactical_change": {
+  "team": "SC Paderborn 07",
+  "minute": 59,
+  "before": "3-4-2-1",
+  "after": "3-4-2-1 (shape unchanged in source)",
+  "trigger": "double substitution: Tigges for Marino, L. Ulrich for R. Müller (59'); Bayern took off Karl for L. Díaz the same minute; Paderborn added Philippe and Mohr at 78'",
+  "effect": "the second-half shift: Paderborn went from 8 shots / 0.56 xG in the first half to 10 shots / 2.07 xG after the hour, while Bayern dropped from 18 shots / 2.28 xG before the 60th minute to 5 shots / 0.29 xG after it.",
+  "evidence": [
+   {
+    "label": "Paderborn xG",
+    "before": 0.56,
+    "after": 2.07,
+    "source": "derived.json (SCP_1st v SCP_after_59) from ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401884718"
+   },
+   {
+    "label": "Paderborn shots",
+    "before": 8,
+    "after": 10,
+    "source": "derived.json (SCP_1st v SCP_after_59)"
+   },
+   {
+    "label": "Bayern xG (before 60' / after)",
+    "before": 2.28,
+    "after": 0.29,
+    "source": "derived.json (MUN_all 2.57 minus MUN_after_59 0.29; shot-map sum)"
+   },
+   {
+    "label": "Bayern shots (before 60' / after)",
+    "before": 18,
+    "after": 5,
+    "source": "derived.json (MUN_all 23 minus MUN_after_59 5)"
+   },
+   {
+    "label": "Shots on target after the hour (Paderborn v Bayern, xGOT > 0)",
+    "before": null,
+    "after": "4 v 2",
+    "source": "derived.json SCP_after_59.on_target / MUN_after_59.on_target (ESPN shot map); goals after the hour 0 v 0"
+   }
+  ],
+  "confidence": "medium (formations unchanged per source; the swing is clear in the shot map but cause is inferred from timing)"
+ },
+ "best_player": {
+  "name": "Sven Ulreich",
+  "team": "Bayern Munich",
+  "rating": null,
+  "stats": [
+   [
+    "saves",
+    "6"
+   ],
+   [
+    "shots on target faced",
+    "6"
+   ],
+   [
+    "xGOT faced",
+    "1.33"
+   ],
+   [
+    "goals conceded",
+    "0"
+   ]
+  ],
+  "why": "Third-choice keeper (38) on a rare start: six saves, a clean sheet against 1.33 xGOT, three crucial saves in the last 10 minutes. ESPN/PA named him man of the match.",
+  "source": "ESPN Match Leaders 'Saves 6, 6 SOGA' (scrape_e50baa9e5bec.json); xGOT faced = derived.json ulreich_xgot_faced (shot map); MOTM, age 38, 'third-choice' and 'three crucial saves in the final 10 minutes' from https://www.espn.co.uk/football/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga"
+ },
+ "worst_player": {
+  "name": "Lennart Karl",
+  "team": "Bayern Munich",
+  "rating": null,
+  "stats": [
+   [
+    "shots",
+    "5"
+   ],
+   [
+    "xG",
+    "0.80"
+   ],
+   [
+    "on target",
+    "1"
+   ],
+   [
+    "goals",
+    "0"
+   ],
+   [
+    "minutes",
+    "59"
+   ]
+  ],
+  "why": "Most shots on the pitch and 0.80 xG in under an hour, but one on target and no goal before he was replaced by Díaz at 59'. Wasteful, not awful.",
+  "anger_worthy": false,
+  "source": "ESPN Match Leaders 'Total Shots 5 L. Karl, 1 SOG, 0.80 xG' (scrape_e50baa9e5bec.json); sub 59' from ESPN match page Substitutions"
+ },
+ "surprise_stat": {
+  "value": "2.07",
+  "label": "Paderborn xG after the 59th minute",
+  "context": "from 10 shots, and zero goals: Philippe's 0.77 xG chance at 82' and Tigges' 0.63 xG header at 63' the biggest",
+  "source": "derived.json SCP_after_59 + SCP_top_chances (ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401884718)"
+ },
+ "result_context": {
+  "winner": "BAY",
+  "loser": "SCP",
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [],
+ "context": [
+  {
+   "fact": "Bayern top of the Bundesliga: 26 pts from 12, Dortmund 2nd on 24 from 11 (Dortmund still to play this round)",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401884718 German Bundesliga Table"
+  },
+  {
+   "fact": "Bayern 'without 10 senior players -- including Manuel Neuer and Harry Kane'; Urbig also out",
+   "source": "https://www.espn.co.uk/football/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga"
+  },
+  {
+   "fact": "Bayern 'had scored at least five goals in each of their previous six home games'",
+   "source": "https://www.espn.co.uk/football/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga"
+  },
+  {
+   "fact": "Paderborn hit the woodwork once (Baack crossbar)",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401884718 Shots 'Hit Woodwork 0 v 1' + ESPN story"
+  },
+  {
+   "fact": "Tah: 'I don't know how many goals he prevented today... Without him, it would have been different.'",
+   "source": "https://www.espn.co.uk/football/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga"
+  },
+  {
+   "fact": "Bayern have won all five of the last five meetings (ESPN H2H)",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401884718 Head-To-Head"
+  },
+  {
+   "fact": "Olise: 4 shots, 3 on target (xGOT > 0), the only goal (11', 0.53 xG)",
+   "source": "derived.json players_by_xg (ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401884718); goal from ESPN header"
+  }
+ ],
+ "caveats": [
+  "No player ratings on the web path: best/worst are Scout's pick from ESPN Match Leaders, shot map and the ESPN/PA story.",
+  "xG: header 2.58 v 2.57 (used on screen); shot-map sums 2.57 v 2.63 used only for half/minute splits, labelled as shot-map sums.",
+  "shots_espn.json outcome labels are misaligned; on-target derived from xGOT > 0 (8 v 6, matches ESPN team stats).",
+  "Baack crossbar distance disagrees (story 25 yards, shot map 35 yds): no distance on screen.",
+  "Commentary only from 78'; earlier cards unknown.",
+  "Karl is a young player (no age cited in this match's sources): keep criticism on the numbers only, no anger."
+ ]
+}

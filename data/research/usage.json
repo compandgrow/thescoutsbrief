@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 61,
+  "credits": 71,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -5481,6 +5481,56 @@
     "at": "2026-12-04T23:50:19Z",
     "what": "local scrape https://www.espn.co.uk/football/player-stats/_/gameId/401876378",
     "credits": 0
+   },
+   {
+    "at": "2026-12-04T23:52:15Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/179",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T23:52:20Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/3307",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T23:52:23Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/160",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T23:52:35Z",
+    "what": "search Bayern Munich Paderborn",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-04T23:52:40Z",
+    "what": "search Toulouse Paris Saint-Germain",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-04T23:52:45Z",
+    "what": "search Ulreich Bayern",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T23:53:05Z",
+    "what": "search Bayern Paderborn Ulreich",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-04T23:53:08Z",
+    "what": "search PSG Ferran Torres Toulouse",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-04T23:53:33Z",
+    "what": "scrape https://fcbayern.com/en/news/2026/12/reaction-to-bundesliga-match-at-home-to-paderborn",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-04T23:53:47Z",
+    "what": "scrape https://www.psg.fr/content/dix-a-la-suite-pour-paris-victorieux-a-toulouse-compte-rendu-toulouse-fc-paris-saint-germain-ligue-1-2026-2027/",
+    "credits": 1
    }
   ]
  }

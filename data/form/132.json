@@ -1,8 +1,18 @@
 {
  "team_id": "132",
  "source": "https://www.espn.co.uk/football/team/results/_/id/132",
- "fetched_at": "2026-12-01T23:49:37Z",
+ "fetched_at": "2026-12-04T23:48:42Z",
  "last": [
+  {
+   "date": "2026-12-04",
+   "opponent": "SC Paderborn 07",
+   "venue": "H",
+   "score": "1-0",
+   "result": "W",
+   "pens": false,
+   "competition": "German Bundesliga",
+   "game_id": "401884718"
+  },
   {
    "date": "2026-12-01",
    "opponent": "Hertha Berlin",
@@ -52,19 +62,9 @@
    "pens": false,
    "competition": "German Bundesliga",
    "game_id": "401884740"
-  },
-  {
-   "date": "2026-11-03",
-   "opponent": "Atl\u00e9tico de Madrid",
-   "venue": "A",
-   "score": "2-0",
-   "result": "W",
-   "pens": false,
-   "competition": "UEFA Champions League",
-   "game_id": "401915386"
   }
  ],
- "run_newest_first": "WDLDWW",
+ "run_newest_first": "WWDLDW",
  "wins": 3,
  "draws": 2,
  "losses": 1,
