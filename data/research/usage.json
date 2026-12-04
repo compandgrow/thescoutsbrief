@@ -5151,6 +5151,76 @@
     "at": "2026-12-03T23:48:25Z",
     "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401878749/fulham-tottenham-hotspur",
     "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:47:54Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/364",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:47:54Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/360",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:47:55Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/382",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:47:55Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/363",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:47:56Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/359",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:47:57Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/367",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:47:57Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/86",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:47:58Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/83",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:47:59Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/132",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:47:59Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/1068",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:48:00Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/160",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:48:01Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401884718/sc-paderborn-07-bayern-munich",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:48:01Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401876378/paris-saint-germain-toulouse",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-04T17:48:44Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football",
+    "credits": 0
    }
   ]
  }
