@@ -172,7 +172,9 @@
    },
    "evidence": "v5 judged 2026-11-30 (see version 5 'judged'); bayern-munich-hamburg-sv-2026-11-28 and manchester-united-brentford-2026-11-28 reviews",
    "compare_on": "avg watch s, watch ratio, skip rate, comments and shares+saves per 1k reach against the 4 v4 and 4 v5 reels",
-   "judge_after_reels": 3
+   "judge_after_reels": 3,
+   "judged": "2026-12-04, after 4 v6 reels (hertha-bayern, atletico-barcelona, real-sociedad-real-madrid, newcastle-united): kept (skip 46.2% v 48.4%, avg watch 8.58 v 7.77 s, ratio 0.232 v 0.228; 0 comments, comment target missed)",
+   "until": "2026-12-03"
   },
   {
    "version": 7,
