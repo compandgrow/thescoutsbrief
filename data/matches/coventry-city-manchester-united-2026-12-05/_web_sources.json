@@ -1,0 +1,19 @@
+{
+ "espn_id": "401879210",
+ "slug": "coventry-city-manchester-united-2026-12-05",
+ "date": "2026-12-05",
+ "teams": [
+  "Manchester United",
+  "Coventry City"
+ ],
+ "competition": "English Premier League",
+ "watched": [
+  "MUN"
+ ],
+ "sources": {
+  "espn_match": "https://www.espn.co.uk/football/match/_/gameId/401879210/coventry-city-manchester-united",
+  "espn_team_stats": "https://www.espn.com/soccer/team-stats/_/gameId/401879210",
+  "bbc_match": "https://www.bbc.com/sport/football/live/cmgqxgndg93gt"
+ },
+ "shots_parsed": 34
+}
