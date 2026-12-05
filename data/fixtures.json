@@ -1,21 +1,6 @@
 {
- "generated": "2026-12-04T23:48:36Z",
+ "generated": "2026-12-05T17:48:26Z",
  "fixtures": [
-  {
-   "espn_id": "401878749",
-   "slug": "fulham-tottenham-hotspur",
-   "date": "2026-12-03",
-   "team": "TOT",
-   "teams_text": [
-    "Tottenham Hotspur",
-    "Fulham"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "TOT"
-   ]
-  },
   {
    "espn_id": "401884718",
    "slug": "sc-paderborn-07-bayern-munich",
@@ -47,6 +32,36 @@
    ]
   },
   {
+   "espn_id": "401879214",
+   "slug": "manchester-city-brentford",
+   "date": "2026-12-05",
+   "team": "MCI",
+   "teams_text": [
+    "Brentford",
+    "Manchester City"
+   ],
+   "competition": "English Premier League",
+   "score": null,
+   "watched": [
+    "MCI"
+   ]
+  },
+  {
+   "espn_id": "401882783",
+   "slug": "celta-vigo-barcelona",
+   "date": "2026-12-05",
+   "team": "BAR",
+   "teams_text": [
+    "Barcelona",
+    "Celta Vigo"
+   ],
+   "competition": "Spanish LALIGA",
+   "score": null,
+   "watched": [
+    "BAR"
+   ]
+  },
+  {
    "espn_id": "401879213",
    "slug": "liverpool-chelsea",
    "date": "2026-12-05",
@@ -75,36 +90,6 @@
    "score": null,
    "watched": [
     "MUN"
-   ]
-  },
-  {
-   "espn_id": "401879214",
-   "slug": "manchester-city-brentford",
-   "date": "2026-12-05",
-   "team": "MCI",
-   "teams_text": [
-    "Brentford",
-    "Manchester City"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "MCI"
-   ]
-  },
-  {
-   "espn_id": "401882783",
-   "slug": "celta-vigo-barcelona",
-   "date": "2026-12-05",
-   "team": "BAR",
-   "teams_text": [
-    "Barcelona",
-    "Celta Vigo"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": null,
-   "watched": [
-    "BAR"
    ]
   },
   {
@@ -427,6 +412,21 @@
    ]
   },
   {
+   "espn_id": "401938080",
+   "slug": "barcelona-real-zaragoza",
+   "date": "2026-12-15",
+   "team": "BAR",
+   "teams_text": [
+    "Real Zaragoza",
+    "Barcelona"
+   ],
+   "competition": "Spanish Copa del Rey",
+   "score": null,
+   "watched": [
+    "BAR"
+   ]
+  },
+  {
    "espn_id": "401932187",
    "slug": "afc-bournemouth-liverpool",
    "date": "2026-12-16",
@@ -439,36 +439,6 @@
    "score": null,
    "watched": [
     "LIV"
-   ]
-  },
-  {
-   "espn_id": "401938083",
-   "slug": "real-madrid-real-avila",
-   "date": "2026-12-16",
-   "team": "RMA",
-   "teams_text": [
-    "Real \u00c1vila",
-    "Real Madrid"
-   ],
-   "competition": "Spanish Copa del Rey",
-   "score": null,
-   "watched": [
-    "RMA"
-   ]
-  },
-  {
-   "espn_id": "401938080",
-   "slug": "barcelona-real-zaragoza",
-   "date": "2026-12-16",
-   "team": "BAR",
-   "teams_text": [
-    "Real Zaragoza",
-    "Barcelona"
-   ],
-   "competition": "Spanish Copa del Rey",
-   "score": null,
-   "watched": [
-    "BAR"
    ]
   },
   {
@@ -499,6 +469,21 @@
    "score": null,
    "watched": [
     "PSG"
+   ]
+  },
+  {
+   "espn_id": "401938083",
+   "slug": "real-madrid-real-avila",
+   "date": "2026-12-17",
+   "team": "RMA",
+   "teams_text": [
+    "Real \u00c1vila",
+    "Real Madrid"
+   ],
+   "competition": "Spanish Copa del Rey",
+   "score": null,
+   "watched": [
+    "RMA"
    ]
   },
   {
@@ -864,6 +849,36 @@
    ]
   },
   {
+   "espn_id": "401882754",
+   "slug": "barcelona-espanyol",
+   "date": "2027-01-02",
+   "team": "BAR",
+   "teams_text": [
+    "Espanyol",
+    "Barcelona"
+   ],
+   "competition": "Spanish LALIGA",
+   "score": null,
+   "watched": [
+    "BAR"
+   ]
+  },
+  {
+   "espn_id": "401882750",
+   "slug": "atletico-madrid-rayo-vallecano",
+   "date": "2027-01-02",
+   "team": "ATM",
+   "teams_text": [
+    "Rayo Vallecano",
+    "Atl\u00e9tico de Madrid"
+   ],
+   "competition": "Spanish LALIGA",
+   "score": null,
+   "watched": [
+    "ATM"
+   ]
+  },
+  {
    "espn_id": "401879180",
    "slug": "tottenham-hotspur-manchester-city",
    "date": "2027-01-03",
@@ -907,36 +922,6 @@
    "score": null,
    "watched": [
     "RMA"
-   ]
-  },
-  {
-   "espn_id": "401882754",
-   "slug": "barcelona-espanyol",
-   "date": "2027-01-03",
-   "team": "BAR",
-   "teams_text": [
-    "Espanyol",
-    "Barcelona"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": null,
-   "watched": [
-    "BAR"
-   ]
-  },
-  {
-   "espn_id": "401882750",
-   "slug": "atletico-madrid-rayo-vallecano",
-   "date": "2027-01-03",
-   "team": "ATM",
-   "teams_text": [
-    "Rayo Vallecano",
-    "Atl\u00e9tico de Madrid"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": null,
-   "watched": [
-    "ATM"
    ]
   },
   {

@@ -1,53 +1,80 @@
 {
- "generated": "2026-12-04T23:48:45Z",
+ "generated": "2026-12-05T17:48:26Z",
  "ready": [
   {
-   "espn_id": "401884718",
-   "slug": "sc-paderborn-07-bayern-munich",
-   "date": "2026-12-04",
-   "team": "BAY",
+   "espn_id": "401879213",
+   "slug": "liverpool-chelsea",
+   "date": "2026-12-05",
+   "team": "LIV",
    "teams_text": [
-    "Bayern Munich",
-    "SC Paderborn 07"
+    "Chelsea",
+    "Liverpool"
    ],
-   "competition": "German Bundesliga",
-   "score": "1-0",
+   "competition": "English Premier League",
+   "score": "3-0",
    "watched": [
-    "BAY"
+    "CHE",
+    "LIV"
    ],
-   "favourite_involved": true,
-   "winner_key": "BAY",
-   "loser_key": null,
-   "banter": false,
+   "favourite_involved": false,
+   "winner_key": "CHE",
+   "loser_key": "LIV",
+   "banter": true,
    "banter_by_favourite": false,
    "favourite_lost": false,
    "make_reel": true,
-   "why": "a favourite played"
-  },
-  {
-   "espn_id": "401876378",
-   "slug": "paris-saint-germain-toulouse",
-   "date": "2026-12-04",
-   "team": "PSG",
-   "teams_text": [
-    "Toulouse",
-    "Paris Saint-Germain"
-   ],
-   "competition": "French Ligue 1",
-   "score": "0-2",
-   "watched": [
-    "PSG"
-   ],
-   "favourite_involved": true,
-   "winner_key": "PSG",
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": true,
-   "why": "a favourite played"
+   "why": "two watched clubs met"
   }
  ],
- "later_today": [],
+ "later_today": [
+  {
+   "espn_id": "401879214",
+   "slug": "manchester-city-brentford",
+   "date": "2026-12-05",
+   "team": "MCI",
+   "teams_text": [
+    "Brentford",
+    "Manchester City"
+   ],
+   "competition": "English Premier League",
+   "score": null,
+   "watched": [
+    "MCI"
+   ],
+   "favourite_involved": false
+  },
+  {
+   "espn_id": "401882783",
+   "slug": "celta-vigo-barcelona",
+   "date": "2026-12-05",
+   "team": "BAR",
+   "teams_text": [
+    "Barcelona",
+    "Celta Vigo"
+   ],
+   "competition": "Spanish LALIGA",
+   "score": null,
+   "watched": [
+    "BAR"
+   ],
+   "favourite_involved": false
+  },
+  {
+   "espn_id": "401879210",
+   "slug": "coventry-city-manchester-united",
+   "date": "2026-12-05",
+   "team": "MUN",
+   "teams_text": [
+    "Manchester United",
+    "Coventry City"
+   ],
+   "competition": "English Premier League",
+   "score": null,
+   "watched": [
+    "MUN"
+   ],
+   "favourite_involved": true
+  }
+ ],
  "not_making": []
 }
