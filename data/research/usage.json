@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 75,
+  "credits": 79,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -5676,6 +5676,41 @@
     "at": "2026-12-05T17:49:40Z",
     "what": "scrape https://www.bbc.com/sport/football/live/cm20q6y5w9nnt",
     "credits": 1
+   },
+   {
+    "at": "2026-12-05T17:50:25Z",
+    "what": "scrape https://www.bbc.com/sport/football/live/c51k90y9wp8et",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-05T17:50:44Z",
+    "what": "local scrape https://www.espn.co.uk/football/player-stats/_/gameId/401879213",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-05T17:50:44Z",
+    "what": "local scrape https://www.espn.co.uk/football/commentary/_/gameId/401879213",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-05T17:53:03Z",
+    "what": "search Chelsea Liverpool",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-05T17:53:13Z",
+    "what": "search Chelsea 3-0 Liverpool Barcola Alonso",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-05T17:53:21Z",
+    "what": "scrape https://www.espn.com/soccer/report/_/gameId/401879213",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-05T17:53:22Z",
+    "what": "local scrape https://www.theguardian.com/football/live/2026/dec/05/chelsea-v-liverpool-premier-league-live-score-updates",
+    "credits": 0
    }
   ]
  }

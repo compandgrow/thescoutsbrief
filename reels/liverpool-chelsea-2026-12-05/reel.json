@@ -1,0 +1,183 @@
+{
+ "id": "liverpool-chelsea-2026-12-05",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": [
+  "t1",
+  "t2"
+ ],
+ "experiment": "format v7 (kinetic hook + share CTA) with learnings.md asks: (a) beat 1 = the counter-argument to the obvious excuse (the red card) in 8 spoken words, whole numbers only; (b) two-name question 'Barcola or Isak' as the first words of beat 2 (~7 s) with one number per name; (c) about 30 s; (d) winner also had more chances, so the hook carries a second surprise (Liverpool's 2nd shot on target at 75')",
+ "angle_source": "talking_point",
+ "fan_question": "Barcola or Isak: who let Liverpool down?",
+ "match": {
+  "pill": "CHE 3–0 LIV · PL",
+  "league": "PL"
+ },
+ "beats": [
+  {
+   "say": "Ten shots on target to two. Liverpool's second? Minute seventy-five.",
+   "emotion": "smug",
+   "emote": [
+    [
+     2.2,
+     "shocked"
+    ]
+   ],
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "CHELSEA 3–0 LIVERPOOL · SHOTS ON TARGET",
+    "text": "*10* v *2*\nON TARGET\nLIV'S 2ND: *75'*",
+    "stamp": "STILL WAITING",
+    "source": "ESPN team stats · ESPN shot map"
+   },
+   "pause_after": 0.15
+  },
+  {
+   "say": "Before the red: one-nil, thirteen shots to six.",
+   "emotion": "neutral",
+   "emote": [
+    [
+     1.6,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "compare",
+    "kicker": "11 v 11 · 0'–59' (BEFORE THE RED)",
+    "teams": [
+     "CHELSEA",
+     "LIVERPOOL"
+    ],
+    "rows": [
+     {
+      "label": "SHOTS",
+      "a": 13,
+      "b": 6
+     },
+     {
+      "label": "GOALS",
+      "a": 1,
+      "b": 0
+     }
+    ],
+    "sub": "Barcola sent off 60'",
+    "source": "ESPN shot map · BBC Sport line-ups"
+   },
+   "pause_after": 0.15
+  },
+  {
+   "say": "Barcola or Isak: who let Liverpool down? Barcola: sent off. Isak: fifteen touches in sixty-four minutes.",
+   "emotion": "excited",
+   "emote": [
+    [
+     2.4,
+     "neutral"
+    ]
+   ],
+   "card": {
+    "type": "compare",
+    "kicker": "WHO LET LIVERPOOL DOWN?",
+    "teams": [
+     "BARCOLA",
+     "ISAK"
+    ],
+    "rows": [
+     {
+      "label": "MINUTES",
+      "a": 60,
+      "b": 64,
+      "fa": "60 (red)",
+      "fb": "64 (subbed)"
+     },
+     {
+      "label": "TOUCHES",
+      "a": 30,
+      "b": 15
+     },
+     {
+      "label": "xG",
+      "a": 0.03,
+      "b": 0.02,
+      "fa": "0.03",
+      "fb": "0.02"
+     }
+    ],
+    "source": "ESPN player stats · BBC Sport line-ups"
+   }
+  },
+  {
+   "say": "Ha! His first yellow? Kicking a spare ball away. The second, eight minutes later.",
+   "emotion": "laughing",
+   "emote": [
+    [
+     2.6,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "banter",
+    "kicker": "BANTER ALERT",
+    "text": "BOOKED FOR\nKICKING A\n*SPARE BALL*",
+    "stamp": "OFF AT 60'",
+    "sub": "Yellows at 52' and 60' · 10 men from the hour",
+    "source": "BBC Sport · The Guardian"
+   },
+   "pause_after": 0.2
+  },
+  {
+   "say": "Scout's pick: Caicedo. A goal, an assist, nine interventions. Captain's afternoon.",
+   "emotion": "excited",
+   "emote": [
+    [
+     2.4,
+     "happy"
+    ]
+   ],
+   "hit": true,
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "BEST ON THE PITCH · SCOUT'S PICK",
+    "name": "Caicedo",
+    "team": "Chelsea",
+    "stats": [
+     [
+      "goals",
+      "1"
+     ],
+     [
+      "assists",
+      "1"
+     ],
+     [
+      "def. interventions",
+      "9"
+     ],
+     [
+      "accurate passes",
+      "61/70"
+     ]
+    ],
+    "source": "ESPN player stats · ESPN match leaders"
+   }
+  },
+  {
+   "say": "Send this to the Liverpool fan blaming the red card. Barcola or Isak?",
+   "emotion": "happy",
+   "emote": [
+    [
+     2.0,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "BARCOLA\nOR *ISAK*?",
+    "size": 110,
+    "source": "ESPN · BBC Sport"
+   }
+  }
+ ]
+}

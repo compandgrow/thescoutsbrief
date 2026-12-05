@@ -1,0 +1,148 @@
+{
+ "match": "CHE 3-0 LIV (English Premier League, 2026-12-05)",
+ "generated_at": "2026-12-05T17:56:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "LIV",
+   "type": "storyline",
+   "claim": "Bradley Barcola was sent off on the hour for two yellow cards in eight second-half minutes: the first for kicking a replacement ball away (52'), the second for a foul on Chavarría (60'); Chelsea scored twice against 10 men",
+   "numbers": {
+    "red_card_minute": 60,
+    "first_yellow_minute": 52,
+    "minutes_between_yellows": 8
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "BBC report: 'sent off after an hour for two bookable offences'; 'two yellow cards in eight second-half minutes. His first booking was for kicking a spare ball away and a second followed soon afterwards for a foul on Pep Chavarria'; line-ups 'Two Yellow Cards at 60 minutes'",
+     "url": "https://www.bbc.com/sport/football/live/c51k90y9wp8et",
+     "cache": "data/research/scrape_1989ade5076d.json"
+    },
+    {
+     "what": "Guardian live: '52 min Barcola ... kicks a replacement ball away in frustration and is booked'; '60 min: Bradley Barcola is sent off! ... second yellow card for a foul on the raiding Chavarria'",
+     "url": "https://www.theguardian.com/football/live/2026/dec/05/chelsea-v-liverpool-premier-league-live-score-updates",
+     "cache": "data/research/scrape_65fd2fe361d1.json"
+    },
+    {
+     "what": "ESPN (PA) report: 'Barcola was dismissed for a clumsy tackle on the hour that earned him a second booking'",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401879213",
+     "cache": "data/research/scrape_abaad07882ac.json"
+    }
+   ],
+   "hook_angle": "Booked for kicking a ball away. Off eight minutes later.",
+   "use_for": "banter|outro",
+   "fresh_until": "2026-12-07"
+  },
+  {
+   "id": "t2",
+   "team": "CHE",
+   "type": "storyline",
+   "claim": "Xabi Alonso's Chelsea beat his old club with their best performance since he took over; Alonso called it 'our most complete performance of the year'",
+   "numbers": {},
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN (PA): 'Chelsea produced their best performance under Xabi Alonso to thrash 10-man Liverpool 3-0'",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401879213",
+     "cache": "data/research/scrape_abaad07882ac.json"
+    },
+    {
+     "what": "Guardian: 'Xabi Alonso's Chelsea flattened his old club'; 'his best coaching performance of the season against his old club'",
+     "url": "https://www.theguardian.com/football/live/2026/dec/05/chelsea-v-liverpool-premier-league-live-score-updates",
+     "cache": "data/research/scrape_65fd2fe361d1.json"
+    },
+    {
+     "what": "BBC: 'Ex-Liverpool midfielder Xabi Alonso beat his former club'; video caption 'Our most complete performance of the year' - Xabi Alonso",
+     "url": "https://www.bbc.com/sport/football/live/c51k90y9wp8et",
+     "cache": "data/research/scrape_1989ade5076d.json"
+    }
+   ],
+   "hook_angle": "Alonso's old club, Alonso's best day: ten shots on target to two.",
+   "use_for": "context|caption",
+   "fresh_until": "2026-12-07"
+  },
+  {
+   "id": "t3",
+   "team": "CHE",
+   "type": "form",
+   "claim": "Chelsea have won back-to-back Premier League games (Crystal Palace 2-1, Liverpool 3-0) after three straight Premier League defeats",
+   "numbers": {
+    "wins_in_a_row": 2,
+    "defeats_before": 3
+   },
+   "strength": "medium",
+   "sources": [
+    {
+     "what": "ESPN results via data/form/363.json: W 3-0 Liverpool 5 Dec, W 2-1 Crystal Palace 2 Dec, L 2-3 Forest 27 Nov, L 1-4 Leeds 21 Nov, L 0-1 Sunderland 8 Nov (gap 8-21 Nov in the file)",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/363"
+    },
+    {
+     "what": "BBC: 'Chelsea registered successive Premier League wins for the first time since mid-October'; 'growing pressure on Alonso following three straight Premier League losses' (covers the 8-21 Nov gap)",
+     "url": "https://www.bbc.com/sport/football/live/c51k90y9wp8et",
+     "cache": "data/research/scrape_1989ade5076d.json"
+    }
+   ],
+   "hook_angle": "Three straight defeats. Now two wins, and Liverpool flattened.",
+   "use_for": "context",
+   "fresh_until": "2026-12-07"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": [],
+  "status": "Reddit unreachable: engine/reddit.py match \"Chelsea\" \"Liverpool\" -> 'Reddit RSS error 404 on /r/soccer/search'; club LIV -> 404 on /r/LiverpoolFC/hot/; club CHE -> 404 on /r/chelseafc/hot/ (RSS mode, no API keys). Tried once each. No fan_buzz used."
+ },
+ "rejected": [
+  {
+   "claim": "Alonso beat his former club for the first time as a manager, after three previous attempts (Leverkusen, Real Madrid, Chelsea)",
+   "reason": "only one outlet (BBC); the storyline itself is t2, but not the 'first time in four' count"
+  },
+  {
+   "claim": "Liverpool's unbeaten away Premier League record this season came to an end",
+   "reason": "only one outlet (BBC); can't be computed from data/form/364.json (6 results only, gap 8-22 Nov). Kept as analyst context in insights.json, not for screen"
+  },
+  {
+   "claim": "Liverpool have not won at Stamford Bridge since September 2020",
+   "reason": "only one outlet (BBC)"
+  },
+  {
+   "claim": "Liverpool: first defeat in five in all competitions",
+   "reason": "computed correctly from data/form/364.json (W 22 Nov, W 25 Nov, D 29 Nov, W 2 Dec, L 5 Dec; no gap), but weak as a story next to t1/t2 - usable as context only if needed"
+  },
+  {
+   "claim": "Emegha 'fourth goal in four games' (ESPN/PA) v 'fourth in this season's Premier League' (Guardian)",
+   "reason": "two outlets, two different claims; use neither"
+  },
+  {
+   "claim": "Chelsea 'have now kept as many clean sheets in their last eight matches as they did in their previous 30'",
+   "reason": "one outlet (ESPN/PA), no counts given"
+  },
+  {
+   "claim": "Mac Allister and Barcola will miss Liverpool's next PL game (Leeds) after being booked",
+   "reason": "one outlet (Guardian live blog, written at 53'); suspension details not confirmed elsewhere"
+  },
+  {
+   "claim": "Two first-half Chelsea penalty claims turned down / VAR did not intervene",
+   "reason": "facts are in BBC + ESPN recap, but whether they were penalties is opinion; not a talking point (fine as a fact in context, never as a verdict)"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Barcola or Isak: who let Liverpool down?",
+  "data_answer": "The red card (t1) is the easy excuse, but at 11 v 11 (0'-59') Chelsea already led 1-0 with 13 shots to Liverpool's 6. Liverpool's only shots on target came at 1' (Wirtz) and 75' (Szoboszlai): 10 v 2 overall. Isak had 15 touches and 0.02 xG in 64 minutes; Barcola was off at 60' with 30 touches.",
+  "evidence": [
+   "insights.json team_story shots on target",
+   "derived.json CHE_11v11_0_59 / LIV_11v11_0_59",
+   "insights.json banter_material (Isak, Barcola)",
+   "trends.json t1"
+  ],
+  "fan_heat": "no Reddit data (unreachable); BBC, Guardian and ESPN all lead on Barcola's red and Chelsea's dominance",
+  "hook_angle": "Ten on target to two. Liverpool's second? Minute seventy-five.",
+  "why": "the red card is what Liverpool fans will reach for; the shot map shows Chelsea were already well on top 11 v 11, and the two-name question (Barcola v Isak) gives both sides a number"
+ },
+ "credits_used": 3,
+ "notes": "Form: data/form/363.json (Chelsea, WWLLLW newest first, gap 8-21 Nov) and data/form/364.json (Liverpool, LWDWWW, gap 8-22 Nov) were already cached by web_data.py fixtures today (0 credits). Searches: 'Chelsea Liverpool' --days 2 (0 credits, no results), 'Chelsea 3-0 Liverpool Barcola Alonso' --days 2 (2 credits). Scrapes: ESPN report (Firecrawl fallback, 1 credit), Guardian live (free local). Trend-scout total 3 credits. Data-collector credits for this match (separate): ESPN team stats 1 + BBC search 2 + wrong BBC page 1 + correct BBC match page 1 = 5. Numbers to avoid on screen: Chelsea xG header 2.73 v shot-map sum 2.92 (use 2.73); ESPN commentary's substitute-goal counts were written at 84' (before Estêvão's goal); Estêvão's run side differs (ESPN left, BBC right). Guardian says Emegha's 68' goal was disallowed for offside (BBC: 'had already had a goal ruled out for offside') - consistent, but the minute is Guardian-only."
+}

@@ -1,0 +1,207 @@
+{
+ "match": {
+  "home": "Chelsea",
+  "away": "Liverpool",
+  "home_short": "CHE",
+  "away_short": "LIV",
+  "score": "3-0",
+  "competition": "English Premier League",
+  "date": "2026-12-05",
+  "espn_id": "401879213",
+  "venue": "Stamford Bridge"
+ },
+ "data_mode": "web path (no PitchAPI) - ESPN match page, ESPN team stats, ESPN shot map, ESPN player stats, ESPN commentary (75'+), BBC Sport match page (report, line-ups, cards, BBC user ratings). No analyst player ratings: best/worst are Scout's pick; BBC user (fan) ratings quoted only with credit.",
+ "headline": "Chelsea beat 10-man Liverpool 3-0 with xG 2.73 v 0.65 and 10 shots on target v 2; after Wirtz's first-minute effort Liverpool's only other shot on target came at 75' (0.04 xG), and two Chelsea substitutes scored after Barcola's 60th-minute red.",
+ "team_story": [
+  {
+   "label": "xG",
+   "home": 2.73,
+   "away": 0.65,
+   "why_it_matters": "Chelsea created four times the chance value; the 3-0 was earned, not lucky.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401879213/liverpool-chelsea Team Stats 'Expected Goals' (data/research/scrape_271b4c434b03.json)"
+  },
+  {
+   "label": "Shots on target",
+   "home": 10,
+   "away": 2,
+   "why_it_matters": "Liverpool tested Martínez twice all game: 1' (Wirtz) and 75' (Szoboszlai).",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401879213 Shots 'Shots on Goal' (data/research/scrape_0265db29a5c4.json); minutes from shots_espn.json"
+  },
+  {
+   "label": "Touches in opposition box",
+   "home": 49,
+   "away": 18,
+   "why_it_matters": "Liverpool barely got into Chelsea's box: 18 touches in it all match.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401879213 Attack 'Touches In Opposition Box' (data/research/scrape_0265db29a5c4.json)"
+  },
+  {
+   "label": "Goalkeeper saves",
+   "home": 2,
+   "away": 7,
+   "why_it_matters": "Alisson made 7 saves and still conceded 3.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401879213/liverpool-chelsea Team Stats 'Saves' + Match Leaders (Alisson 7 saves, 10 SOGA) (data/research/scrape_271b4c434b03.json)"
+  }
+ ],
+ "tactical_change": {
+  "team": "Liverpool",
+  "minute": 60,
+  "before": "4-2-3-1 (11 men)",
+  "after": "10 men (shape after the red not given in any source)",
+  "trigger": "red card: Bradley Barcola, second yellow at 60' (first for kicking a spare ball away, second for a foul on Chavarría - BBC). Chelsea brought on Emegha for Welbeck 61'; Liverpool took off Isak and Mac Allister 64' (Koumas, Nyoni).",
+  "effect": "At 11 v 11 (0'-59') Chelsea led 1-0 with 13 shots and 3 on target; after the red (60'+) they had 10 shots, 7 on target and scored twice, both by substitutes (Emegha 82', Estêvão 87'). Liverpool went from 6 shots to 3.",
+  "evidence": [
+   {
+    "label": "Chelsea shots on target",
+    "before": 3,
+    "after": 7,
+    "source": "derived.json CHE_11v11_0_59 / CHE_after_red_60_on (ESPN shot map, analysis.py)"
+   },
+   {
+    "label": "Chelsea goals",
+    "before": 1,
+    "after": 2,
+    "source": "derived.json (ESPN shot map); goals 17', 82', 87'"
+   },
+   {
+    "label": "Chelsea xG (shot-map sum)",
+    "before": 0.89,
+    "after": 2.03,
+    "source": "derived.json; NOTE shot-map sum 2.92 v ESPN header 2.73 - split is indicative, do not show next to the 2.73 total"
+   },
+   {
+    "label": "Liverpool shots",
+    "before": 6,
+    "after": 3,
+    "source": "derived.json LIV_11v11_0_59 / LIV_after_red_60_on"
+   }
+  ],
+  "confidence": "high for the red card (BBC line-ups + report, ESPN recap); medium for cause-effect (timing-based)"
+ },
+ "best_player": {
+  "name": "Moisés Caicedo",
+  "team": "Chelsea",
+  "rating": null,
+  "rating_note": "Scout's pick (no analyst rating on the web path). BBC Sport user rating 8.07, BBC player of the match by user vote.",
+  "stats": [
+   [
+    "goals",
+    "1"
+   ],
+   [
+    "assists",
+    "1"
+   ],
+   [
+    "defensive interventions",
+    "9"
+   ],
+   [
+    "accurate passes",
+    "61/70"
+   ]
+  ],
+  "why": "Captain, back in midfield after two games at centre-back (BBC): headed the opener from Neto's corner (17'), assisted Estêvão (87', ESPN commentary), 9 defensive interventions, 61 of 70 passes, 90 touches - most in the match.",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401879213 Caicedo row (TCH 90, G 1, A 1, DINT 9, DUELW 6) (data/research/scrape_6b08069d8d63.json); https://www.espn.co.uk/football/match/_/gameId/401879213/liverpool-chelsea Match Leaders 'Accurate Passes 61, 70 PASS' (data/research/scrape_271b4c434b03.json); https://www.bbc.com/sport/football/live/c51k90y9wp8et user ratings + report (data/research/scrape_1989ade5076d.json)"
+ },
+ "worst_player": {
+  "name": "Bradley Barcola",
+  "team": "Liverpool",
+  "rating": null,
+  "rating_note": "Scout's pick. BBC Sport user rating 3.09, the lowest of all 30 players rated.",
+  "stats": [
+   [
+    "red card",
+    "60'"
+   ],
+   [
+    "yellows in",
+    "8 min"
+   ],
+   [
+    "touches",
+    "30"
+   ],
+   [
+    "xG",
+    "0.03"
+   ]
+  ],
+  "why": "Sent off after an hour for two yellows in eight second-half minutes (first for kicking a spare ball away, second for a foul on Chavarría). 30 touches, 1 shot (0.03 xG, off target). Chelsea scored twice against 10 men.",
+  "anger_worthy": true,
+  "source": "https://www.bbc.com/sport/football/live/c51k90y9wp8et line-ups 'Two Yellow Cards at 60 minutes', report, user ratings (data/research/scrape_1989ade5076d.json); https://www.espn.co.uk/football/player-stats/_/gameId/401879213 Barcola row (TCH 30, xG 0.03, SHOT 1, SOG 0) (data/research/scrape_6b08069d8d63.json)"
+ },
+ "surprise_stat": {
+  "value": "8 touches, 1 goal",
+  "label": "Emegha off the bench: 8 touches, 3 shots, 1.53 xG, 1 goal",
+  "context": "Chelsea's substitute striker (on 61') touched the ball 8 times and had two of the match's three highest-xG chances (0.96 at 82', 0.36 at 78', which Alisson saved). He also had a goal ruled out for offside (BBC).",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401879213 Emegha row (TCH 8, G 1, xG 1.53, SOG 2, SHOT 3) (data/research/scrape_6b08069d8d63.json); shots_espn.json #21, #26, #30"
+ },
+ "result_context": {
+  "winner": "Chelsea",
+  "loser": "Liverpool",
+  "banter": true,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [
+  {
+   "fact": "After Wirtz's shot in the first minute, Liverpool's only other shot on target came at 75': Szoboszlai, 0.04 xG, straight at Martínez.",
+   "source": "shots_espn.json #1 and #25; derived.json LIV_on_target_list; https://www.espn.co.uk/football/commentary/_/gameId/401879213 75' 'straight at Martinez, who makes a comfortable save' (data/research/scrape_649313caf2b1.json)"
+  },
+  {
+   "fact": "Isak played 64 minutes: 15 touches, 1 shot, 0.02 xG, 0 on target. BBC user rating 3.42 (second lowest).",
+   "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401879213 Isak row (data/research/scrape_6b08069d8d63.json); https://www.bbc.com/sport/football/live/c51k90y9wp8et user ratings (data/research/scrape_1989ade5076d.json)"
+  },
+  {
+   "fact": "Barcola: two yellow cards in eight second-half minutes, the first for kicking a spare ball away.",
+   "source": "https://www.bbc.com/sport/football/live/c51k90y9wp8et report (data/research/scrape_1989ade5076d.json)"
+  },
+  {
+   "fact": "Liverpool's unbeaten away record in the Premier League this season came to an end.",
+   "source": "https://www.bbc.com/sport/football/live/c51k90y9wp8et report (data/research/scrape_1989ade5076d.json)"
+  },
+  {
+   "fact": "18 touches in Chelsea's box all match, v Chelsea's 49 in theirs.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401879213 Attack (data/research/scrape_0265db29a5c4.json)"
+  }
+ ],
+ "context_facts": [
+  {
+   "fact": "Chelsea registered successive PL wins for the first time since mid-October.",
+   "source": "https://www.bbc.com/sport/football/live/c51k90y9wp8et report (data/research/scrape_1989ade5076d.json)"
+  },
+  {
+   "fact": "Xabi Alonso beat his former club for the first time as a manager, after three previous attempts (Leverkusen, Real Madrid, Chelsea).",
+   "source": "https://www.bbc.com/sport/football/live/c51k90y9wp8et report (data/research/scrape_1989ade5076d.json)"
+  },
+  {
+   "fact": "Liverpool have not won at Stamford Bridge since September 2020.",
+   "source": "https://www.bbc.com/sport/football/live/c51k90y9wp8et report (data/research/scrape_1989ade5076d.json)"
+  },
+  {
+   "fact": "Referee Simon Hooper turned down two Chelsea first-half penalty claims (van Dijk clipping Welbeck; Kerkez handball appeal); VAR did not intervene. ESPN: 'two controversial VAR decisions'.",
+   "source": "https://www.bbc.com/sport/football/live/c51k90y9wp8et report (data/research/scrape_1989ade5076d.json); https://www.espn.co.uk/football/match/_/gameId/401879213/liverpool-chelsea recap (data/research/scrape_271b4c434b03.json)"
+  },
+  {
+   "fact": "Palmer hit the post twice (BBC 'struck the post for the second time'); ESPN team stats: Chelsea hit woodwork 2.",
+   "source": "https://www.bbc.com/sport/football/live/c51k90y9wp8et report; https://www.espn.com/soccer/team-stats/_/gameId/401879213 Shots 'Hit Woodwork 2' (data/research/scrape_0265db29a5c4.json)"
+  },
+  {
+   "fact": "Table after the match: Liverpool 3rd (14 GP, 25 pts), Chelsea 6th (14 GP, 22 pts); Arsenal top with 30 from 13.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401879213/liverpool-chelsea PL table (data/research/scrape_271b4c434b03.json)"
+  },
+  {
+   "fact": "Iraola: 'Today we were not up to it'. Alonso: 'Our most complete performance of the year'.",
+   "source": "https://www.bbc.com/sport/football/live/c51k90y9wp8et video captions (data/research/scrape_1989ade5076d.json)"
+  }
+ ],
+ "caveats": [
+  "No analyst player ratings on the web path: best/worst are Scout's pick. BBC user ratings are fan votes; credit them as 'BBC Sport user ratings' if shown.",
+  "Chelsea xG: ESPN header 2.73, shot-map sum 2.92 (Liverpool 0.65 v 0.66). Use 2.73/0.65 for totals; half/red-card splits are shot-map sums and should not be shown beside the header total.",
+  "Barcola 60' in the ESPN header is a red card (second yellow), not a goal.",
+  "Estêvão's run: ESPN 'cuts in from the left', BBC 'from the right' - do not state a side.",
+  "ESPN commentary note 'Chelsea have scored four goals via substitutes this season... Liverpool conceded the most from substitutes (four)' was written at 84', before Estêvão's goal: do not use these counts.",
+  "Penalty claims: describe as 'turned down', never as 'should have been penalties'.",
+  "Liverpool's shape after the red card is not given in any source."
+ ]
+}

@@ -1,8 +1,58 @@
 {
  "team_id": "364",
  "source": "https://www.espn.co.uk/football/team/results/_/id/364",
- "fetched_at": "2026-11-22T18:35:15Z",
+ "fetched_at": "2026-12-05T17:48:07Z",
  "last": [
+  {
+   "date": "2026-12-05",
+   "opponent": "Chelsea",
+   "venue": "A",
+   "score": "0-3",
+   "result": "L",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879213"
+  },
+  {
+   "date": "2026-12-02",
+   "opponent": "Sunderland",
+   "venue": "H",
+   "score": "2-1",
+   "result": "W",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879219"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": "Everton",
+   "venue": "A",
+   "score": "1-1",
+   "result": "D",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879229"
+  },
+  {
+   "date": "2026-11-25",
+   "opponent": "Club Brugge",
+   "venue": "A",
+   "score": "3-0",
+   "result": "W",
+   "pens": false,
+   "competition": "UEFA Champions League",
+   "game_id": "401915292"
+  },
+  {
+   "date": "2026-11-22",
+   "opponent": "Manchester United",
+   "venue": "H",
+   "score": "4-0",
+   "result": "W",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401878755"
+  },
   {
    "date": "2026-11-08",
    "opponent": "Crystal Palace",
@@ -12,62 +62,14 @@
    "pens": false,
    "competition": "English Premier League",
    "game_id": "401879243"
-  },
-  {
-   "date": "2026-11-04",
-   "opponent": "Fenerbahce",
-   "venue": "A",
-   "score": "2-3",
-   "result": "L",
-   "pens": false,
-   "competition": "UEFA Champions League",
-   "game_id": "401915382"
-  },
-  {
-   "date": "2026-11-01",
-   "opponent": "Arsenal",
-   "venue": "H",
-   "score": "0-1",
-   "result": "L",
-   "pens": false,
-   "competition": "English Premier League",
-   "game_id": "401879246"
-  },
-  {
-   "date": "2026-10-28",
-   "opponent": "Chelsea",
-   "venue": "H",
-   "score": "1-1",
-   "result": "W",
-   "pens": true,
-   "competition": "English Carabao Cup",
-   "game_id": "401921842"
-  },
-  {
-   "date": "2026-10-25",
-   "opponent": "Brighton & Hove Albion",
-   "venue": "H",
-   "score": "2-0",
-   "result": "W",
-   "pens": false,
-   "competition": "English Premier League",
-   "game_id": "401878765"
-  },
-  {
-   "date": "2026-10-20",
-   "opponent": "Villarreal",
-   "venue": "H",
-   "score": "4-3",
-   "result": "W",
-   "pens": false,
-   "competition": "UEFA Champions League",
-   "game_id": "401915397"
   }
  ],
- "run_newest_first": "WLLWWW",
+ "run_newest_first": "LWDWWW",
  "wins": 4,
- "draws": 0,
- "losses": 2,
- "gaps": [],
+ "draws": 1,
+ "losses": 1,
+ "gaps": [
+  "2026-11-08 to 2026-11-22"
+ ],
  "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
 }

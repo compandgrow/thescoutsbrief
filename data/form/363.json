@@ -1,8 +1,38 @@
 {
  "team_id": "363",
  "source": "https://www.espn.co.uk/football/team/results/_/id/363",
- "fetched_at": "2026-11-21T17:52:26Z",
+ "fetched_at": "2026-12-05T17:48:09Z",
  "last": [
+  {
+   "date": "2026-12-05",
+   "opponent": "Liverpool",
+   "venue": "H",
+   "score": "3-0",
+   "result": "W",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879213"
+  },
+  {
+   "date": "2026-12-02",
+   "opponent": "Crystal Palace",
+   "venue": "H",
+   "score": "2-1",
+   "result": "W",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879222"
+  },
+  {
+   "date": "2026-11-27",
+   "opponent": "Nottingham Forest",
+   "venue": "A",
+   "score": "2-3",
+   "result": "L",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879225"
+  },
   {
    "date": "2026-11-21",
    "opponent": "Leeds United",
@@ -32,39 +62,9 @@
    "pens": false,
    "competition": "English Premier League",
    "game_id": "401879248"
-  },
-  {
-   "date": "2026-10-28",
-   "opponent": "Liverpool",
-   "venue": "A",
-   "score": "1-1",
-   "result": "W",
-   "pens": true,
-   "competition": "English Carabao Cup",
-   "game_id": "401921842"
-  },
-  {
-   "date": "2026-10-24",
-   "opponent": "Tottenham Hotspur",
-   "venue": "H",
-   "score": "0-2",
-   "result": "L",
-   "pens": false,
-   "competition": "English Premier League",
-   "game_id": "401878767"
-  },
-  {
-   "date": "2026-10-17",
-   "opponent": "Everton",
-   "venue": "A",
-   "score": "2-0",
-   "result": "W",
-   "pens": false,
-   "competition": "English Premier League",
-   "game_id": "401878771"
   }
  ],
- "run_newest_first": "LLWWLW",
+ "run_newest_first": "WWLLLW",
  "wins": 3,
  "draws": 0,
  "losses": 3,
