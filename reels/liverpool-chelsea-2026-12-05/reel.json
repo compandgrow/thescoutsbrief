@@ -87,8 +87,8 @@
       "label": "MINUTES",
       "a": 60,
       "b": 64,
-      "fa": "60 (red)",
-      "fb": "64 (subbed)"
+      "fa": "60'",
+      "fb": "64'"
      },
      {
       "label": "TOUCHES",
