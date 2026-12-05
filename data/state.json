@@ -470,6 +470,15 @@
    "mode": "auto",
    "at": "2026-12-05",
    "scheduled_for": "2026-12-05T02:06:00Z"
+  },
+  {
+   "espn_id": "401884718",
+   "reel": "sc-paderborn-07-bayern-munich-2026-12-04",
+   "zernio_post": "6b1364583230bcacb6f3ea50",
+   "status": "scheduled",
+   "mode": "auto",
+   "at": "2026-12-05",
+   "scheduled_for": "2026-12-05T02:09:00Z"
   }
  ],
  "skipped": [

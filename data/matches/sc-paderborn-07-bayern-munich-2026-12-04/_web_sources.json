@@ -1,0 +1,19 @@
+{
+ "espn_id": "401884718",
+ "slug": "sc-paderborn-07-bayern-munich-2026-12-04",
+ "date": "2026-12-04",
+ "teams": [
+  "Bayern Munich",
+  "SC Paderborn 07"
+ ],
+ "competition": "German Bundesliga",
+ "watched": [
+  "BAY"
+ ],
+ "sources": {
+  "espn_match": "https://www.espn.co.uk/football/match/_/gameId/401884718/sc-paderborn-07-bayern-munich",
+  "espn_team_stats": "https://www.espn.com/soccer/team-stats/_/gameId/401884718",
+  "bbc_match": "https://www.bbc.com/sport/football/live/cm4gnpwp8280t"
+ },
+ "shots_parsed": 41
+}
