@@ -479,6 +479,15 @@
    "mode": "auto",
    "at": "2026-12-05",
    "scheduled_for": "2026-12-05T02:09:00Z"
+  },
+  {
+   "espn_id": "401879213",
+   "reel": "liverpool-chelsea-2026-12-05",
+   "zernio_post": "6b1453a89f827bad6fcd274d",
+   "status": "scheduled",
+   "mode": "auto",
+   "at": "2026-12-05",
+   "scheduled_for": "2026-12-05T19:10:00Z"
   }
  ],
  "skipped": [

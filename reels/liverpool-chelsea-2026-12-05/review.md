@@ -1,10 +1,24 @@
-FIX
+PASS
 
-Reviewer verdict for liverpool-chelsea-2026-12-05 (CHE 3-0 LIV), round 1.
+Reviewer verdict for liverpool-chelsea-2026-12-05 (CHE 3-0 LIV), round 2.
 
-## Fixes
+## Round 2
 
-1. **Beat 2 (Barcola or Isak compare card), layout:** the right-hand value `"fb": "64 (subbed)"` overflows its column. `.bars .v` is 150px wide in Anton 52px, so "(subbed)" spills past the card's inner padding and its ")" sits on the card's right border (frames around 9.5-16.5 s, x about 830-1015 px against a border at about 1018 px). Remove the `fa`/`fb` overrides on the MINUTES row so it shows plain `60` / `64`. The spoken line already says "Barcola: sent off" and the "64 minutes", so nothing is lost. Alternatively shorten them to something that fits 150px (for example `"fa": "60'"`, `"fb": "64'"`). Re-render beat 2 and check the frame at about 13 s.
+The round 1 fix has been applied and checked.
+
+- **Change made:** on the Beat 2 card, the MINUTES row now reads `"fa": "60'"` / `"fb": "64'"`. Nothing else in reel.json changed: the `say` text is identical and timing.json is unchanged (36.757 s).
+- **Layout:** I checked the frame at 13 s at full resolution. "60'" and "64'" now sit inside the card padding, lined up with the BARCOLA/ISAK headers and the 30/15 touches. Nothing overflows or is clipped.
+- **Facts:** both values are correct. Barcola's red came at 60' (BBC line-ups: two yellow cards at 60 minutes). Isak was replaced by Koumas at 64' (ESPN substitutions, BBC line-ups).
+- **Full pass:** I rebuilt review_a.jpg and review_b.jpg and re-read them.
+  - Frame 0 is still the full hook card (10 V 2 / ON TARGET / LIV'S 2ND: 75' / WAITING...).
+  - Every card is readable, with no clipped or overlapping text.
+  - Subtitles stay in sync with the cards.
+  - Emotions are right on every beat (laughing on the banter beat).
+- **Specs:** 1080x1920, H.264 at 30 fps, AAC audio, 36.77 s long, -14.7 LUFS integrated.
+
+## Round 1 fix list (resolved)
+
+1. ~~Beat 2 compare card: "64 (subbed)" overflowed the value column onto the card border.~~ Fixed in round 2.
 
 ## Notes (not blocking)
 
@@ -12,7 +26,7 @@ Reviewer verdict for liverpool-chelsea-2026-12-05 (CHE 3-0 LIV), round 1.
 - Duration is 36.77 s. That is inside `duration_s.max` 40 but above the 28-35 s target and the experiment's "about 30 s" aim.
 - Beat 1 (proof) uses total shots (13 v 6) after a shots-on-target hook. That is close to "another count of the hook's own measure", but it answers the red-card excuse, which is a listed reason type. Accepted.
 
-## What I verified
+## What I verified (round 1, still valid: no facts changed)
 
 **Facts.** I opened the cached source pages myself.
 
