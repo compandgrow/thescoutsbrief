@@ -1,0 +1,292 @@
+{
+ "source": "https://www.espn.co.uk/football/match/_/gameId/401876378/paris-saint-germain-toulouse",
+ "fetched_at": "2026-12-04T23:48:45Z",
+ "shots": [
+  {
+   "n": 1,
+   "outcome": "Blocked",
+   "player": "O. Demb\u00e9l\u00e9",
+   "team": "PSG",
+   "pos": "Attacking Midfielder Right",
+   "minute": "5'",
+   "xg": 0.04,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 2,
+   "outcome": "Off Target",
+   "player": "S. Mayulu",
+   "team": "PSG",
+   "pos": "Attacking Midfielder",
+   "minute": "5'",
+   "xg": 0.05,
+   "xgot": 0.0,
+   "situation": "From Corner"
+  },
+  {
+   "n": 3,
+   "outcome": "Saved",
+   "player": "Vitinha",
+   "team": "PSG",
+   "pos": "Left Midfielder",
+   "minute": "7'",
+   "xg": 0.04,
+   "xgot": 0.14,
+   "situation": "From Corner"
+  },
+  {
+   "n": 4,
+   "outcome": "Saved",
+   "player": "C. Tap\u00e9",
+   "team": "TOU",
+   "pos": "Left Back",
+   "minute": "8'",
+   "xg": 0.04,
+   "xgot": 0.14,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 5,
+   "outcome": "Blocked",
+   "player": "S. Mayulu",
+   "team": "PSG",
+   "pos": "Attacking Midfielder",
+   "minute": "9'",
+   "xg": 0.04,
+   "xgot": 0.0,
+   "situation": "Fast Break"
+  },
+  {
+   "n": 6,
+   "outcome": "Off Target",
+   "player": "C. Tengstedt",
+   "team": "TOU",
+   "pos": "Center Left Forward",
+   "minute": "11'",
+   "xg": 0.01,
+   "xgot": 0.0,
+   "situation": "Fast Break"
+  },
+  {
+   "n": 8,
+   "outcome": "Off Target",
+   "player": "M. Godts",
+   "team": "PSG",
+   "pos": "Attacking Midfielder Left",
+   "minute": "26'",
+   "xg": 0.05,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 9,
+   "outcome": "Off Target",
+   "player": "S. Mayulu",
+   "team": "PSG",
+   "pos": "Attacking Midfielder",
+   "minute": "27'",
+   "xg": 0.26,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 10,
+   "outcome": "Goal",
+   "player": "F. Torres",
+   "team": "PSG",
+   "pos": "Forward",
+   "minute": "30'",
+   "xg": 0.21,
+   "xgot": 0.88,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 11,
+   "outcome": "Off Target",
+   "player": "O. Demb\u00e9l\u00e9",
+   "team": "PSG",
+   "pos": "Attacking Midfielder Right",
+   "minute": "32'",
+   "xg": 0.05,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 12,
+   "outcome": "Blocked",
+   "player": "J. Neves",
+   "team": "PSG",
+   "pos": "Right Midfielder",
+   "minute": "35'",
+   "xg": 0.02,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 13,
+   "outcome": "Off Target",
+   "player": "O. Demb\u00e9l\u00e9",
+   "team": "PSG",
+   "pos": "Attacking Midfielder Right",
+   "minute": "44'",
+   "xg": 0.04,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 14,
+   "outcome": "Saved",
+   "player": "S. Mayulu",
+   "team": "PSG",
+   "pos": "Attacking Midfielder",
+   "minute": "45'+1'",
+   "xg": 0.06,
+   "xgot": 0.35,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 15,
+   "outcome": "Off Target",
+   "player": "O. Demb\u00e9l\u00e9",
+   "team": "PSG",
+   "pos": "Attacking Midfielder Right",
+   "minute": "46'",
+   "xg": 0.06,
+   "xgot": 0.0,
+   "situation": "Fast Break"
+  },
+  {
+   "n": 16,
+   "outcome": "Blocked",
+   "player": "J. Neves",
+   "team": "PSG",
+   "pos": "Right Midfielder",
+   "minute": "49'",
+   "xg": 0.06,
+   "xgot": 0.0,
+   "situation": "Set Piece"
+  },
+  {
+   "n": 17,
+   "outcome": "Saved",
+   "player": "Vitinha",
+   "team": "PSG",
+   "pos": "Left Midfielder",
+   "minute": "49'",
+   "xg": 0.02,
+   "xgot": 0.05,
+   "situation": "From Corner"
+  },
+  {
+   "n": 18,
+   "outcome": "Off Target",
+   "player": "C. Tap\u00e9",
+   "team": "TOU",
+   "pos": "Left Back",
+   "minute": "52'",
+   "xg": 0.04,
+   "xgot": 0.0,
+   "situation": "From Corner"
+  },
+  {
+   "n": 19,
+   "outcome": "Blocked",
+   "player": "Vitinha",
+   "team": "PSG",
+   "pos": "Left Midfielder",
+   "minute": "59'",
+   "xg": 0.06,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 20,
+   "outcome": "Off Target",
+   "player": "J. Neves",
+   "team": "PSG",
+   "pos": "Right Midfielder",
+   "minute": "66'",
+   "xg": 0.03,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 21,
+   "outcome": "Saved",
+   "player": "C. Tengstedt",
+   "team": "TOU",
+   "pos": "Center Left Forward",
+   "minute": "69'",
+   "xg": 0.4,
+   "xgot": 0.29,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 22,
+   "outcome": "Off Target",
+   "player": "S. Oppong",
+   "team": "TOU",
+   "pos": "Left Midfielder",
+   "minute": "72'",
+   "xg": 0.13,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 23,
+   "outcome": "Blocked",
+   "player": "I. Diallo",
+   "team": "TOU",
+   "pos": "Right Back",
+   "minute": "77'",
+   "xg": 0.03,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 24,
+   "outcome": "Off Target",
+   "player": "M. Akliouche",
+   "team": "PSG",
+   "pos": "Substitute",
+   "minute": "79'",
+   "xg": 0.31,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 25,
+   "outcome": "Blocked",
+   "player": "I. Azizi",
+   "team": "TOU",
+   "pos": "Substitute",
+   "minute": "84'",
+   "xg": 0.05,
+   "xgot": 0.0,
+   "situation": "From Corner"
+  },
+  {
+   "n": 26,
+   "outcome": "Saved",
+   "player": "M. Godts",
+   "team": "PSG",
+   "pos": "Attacking Midfielder Left",
+   "minute": "90'+4'",
+   "xg": 0.03,
+   "xgot": 0.04,
+   "situation": "Regular Play"
+  },
+  {
+   "n": 27,
+   "outcome": "Blocked",
+   "player": "C. C\u00e1sseres Jr.",
+   "team": "TOU",
+   "pos": "Center Left Midfielder",
+   "minute": "90'+4'",
+   "xg": 0.01,
+   "xgot": 0.0,
+   "situation": "Regular Play"
+  }
+ ]
+}

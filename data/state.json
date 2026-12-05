@@ -461,6 +461,15 @@
    "mode": "auto",
    "at": "2026-12-04",
    "scheduled_for": "2026-12-04T19:18:00Z"
+  },
+  {
+   "espn_id": "401876378",
+   "reel": "paris-saint-germain-toulouse-2026-12-04",
+   "zernio_post": "6b13639d200d73eff7f92efa",
+   "status": "scheduled",
+   "mode": "auto",
+   "at": "2026-12-05",
+   "scheduled_for": "2026-12-05T02:06:00Z"
   }
  ],
  "skipped": [

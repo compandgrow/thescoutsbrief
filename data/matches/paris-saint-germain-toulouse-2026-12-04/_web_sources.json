@@ -1,0 +1,19 @@
+{
+ "espn_id": "401876378",
+ "slug": "paris-saint-germain-toulouse-2026-12-04",
+ "date": "2026-12-04",
+ "teams": [
+  "Toulouse",
+  "Paris Saint-Germain"
+ ],
+ "competition": "French Ligue 1",
+ "watched": [
+  "PSG"
+ ],
+ "sources": {
+  "espn_match": "https://www.espn.co.uk/football/match/_/gameId/401876378/paris-saint-germain-toulouse",
+  "espn_team_stats": "https://www.espn.com/soccer/team-stats/_/gameId/401876378",
+  "bbc_match": "https://www.bbc.com/sport/football/live/cmkg51n1xze6t"
+ },
+ "shots_parsed": 26
+}
