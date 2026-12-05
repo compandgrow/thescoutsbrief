@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 72,
+  "credits": 75,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -5665,6 +5665,16 @@
    {
     "at": "2026-12-05T17:49:27Z",
     "what": "scrape https://www.espn.com/soccer/team-stats/_/gameId/401879213",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-05T17:49:38Z",
+    "what": "search Chelsea v Liverpool BBC Sport",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-05T17:49:40Z",
+    "what": "scrape https://www.bbc.com/sport/football/live/cm20q6y5w9nnt",
     "credits": 1
    }
   ]
