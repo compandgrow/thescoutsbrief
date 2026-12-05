@@ -28,7 +28,7 @@
     "type": "kinetic",
     "kicker": "CHELSEA 3–0 LIVERPOOL · SHOTS ON TARGET",
     "text": "*10* v *2*\nON TARGET\nLIV'S 2ND: *75'*",
-    "stamp": "STILL WAITING",
+    "stamp": "WAITING...",
     "source": "ESPN team stats · ESPN shot map"
    },
    "pause_after": 0.15
@@ -94,13 +94,6 @@
       "label": "TOUCHES",
       "a": 30,
       "b": 15
-     },
-     {
-      "label": "xG",
-      "a": 0.03,
-      "b": 0.02,
-      "fa": "0.03",
-      "fb": "0.02"
      }
     ],
     "source": "ESPN player stats · BBC Sport line-ups"
@@ -120,8 +113,9 @@
     "kicker": "BANTER ALERT",
     "text": "BOOKED FOR\nKICKING A\n*SPARE BALL*",
     "stamp": "OFF AT 60'",
-    "sub": "Yellows at 52' and 60' · 10 men from the hour",
-    "source": "BBC Sport · The Guardian"
+    "sub": "Yellows: 52' & 60'",
+    "source": "BBC Sport · The Guardian",
+    "size": 120
    },
    "pause_after": 0.2
   },
