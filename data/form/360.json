@@ -1,8 +1,18 @@
 {
  "team_id": "360",
  "source": "https://www.espn.co.uk/football/team/results/_/id/360",
- "fetched_at": "2026-12-02T23:48:37Z",
+ "fetched_at": "2026-12-05T23:48:16Z",
  "last": [
+  {
+   "date": "2026-12-05",
+   "opponent": "Coventry City",
+   "venue": "H",
+   "score": "3-1",
+   "result": "W",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879210"
+  },
   {
    "date": "2026-12-02",
    "opponent": "Newcastle United",
@@ -52,19 +62,9 @@
    "pens": false,
    "competition": "English Premier League",
    "game_id": "401879240"
-  },
-  {
-   "date": "2026-11-03",
-   "opponent": "AS Roma",
-   "venue": "H",
-   "score": "3-2",
-   "result": "W",
-   "pens": false,
-   "competition": "UEFA Champions League",
-   "game_id": "401915308"
   }
  ],
- "run_newest_first": "LLDLDW",
+ "run_newest_first": "WLLDLD",
  "wins": 1,
  "draws": 2,
  "losses": 3,

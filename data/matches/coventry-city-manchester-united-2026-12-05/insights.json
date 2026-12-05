@@ -1,0 +1,201 @@
+{
+ "match": {
+  "home": "Manchester United",
+  "away": "Coventry City",
+  "home_short": "MUN",
+  "away_short": "COV",
+  "score": "3-1",
+  "competition": "English Premier League",
+  "date": "2026-12-05",
+  "league": "PL",
+  "espn_id": "401879210"
+ },
+ "data_mode": "web (ESPN match page/commentary/report + BBC live page with Opta stats, cached); no player ratings (BBC rater still open at scrape), so best/worst are labelled \"Scout's pick\"",
+ "headline": "United were 3-0 up after 30 minutes with 15 first-half shots to Coventry's 3; they finished with 24 shots and 2.21 xG to 10 and 1.18, and 0.79 of Coventry's xG was one penalty.",
+ "team_story": [
+  {
+   "label": "Shots / on target",
+   "home": "24 / 10",
+   "away": "10 / 6",
+   "why_it_matters": "United took more than twice as many shots and hit the target 10 times; Coventry needed a penalty to score.",
+   "source": "https://www.bbc.co.uk/sport/football/live/cwvg2mj2n88yt (data/research/scrape_66aead5b235f.json) Match Stats 'Shots Manchester United 24 Coventry City 10', 'Shots on target Manchester United 10 Coventry City 6'; https://www.espn.co.uk/football/match/_/gameId/401879210/coventry-city-manchester-united (data/research/scrape_522e6906341f.json) Team Stats 'Shots on Goal 10 (42%) / 6 (60%)'; shot map 34 shots (data/matches/coventry-city-manchester-united-2026-12-05/shots_espn.json via analysis.py -> derived.json MAN_all/COV_all)"
+  },
+  {
+   "label": "xG",
+   "home": 2.21,
+   "away": 1.18,
+   "why_it_matters": "United created the better chances; without Rudoni's penalty (0.79 xG) Coventry's 9 shots were worth 0.39 xG.",
+   "source": "https://www.bbc.co.uk/sport/football/live/cwvg2mj2n88yt (data/research/scrape_66aead5b235f.json) Match Stats 'xG Manchester United 2.2139 Coventry City 1.1829'; https://www.espn.co.uk/football/commentary/_/gameId/401879210 (data/research/scrape_29db2677add2.json) 'superior xG of 2.21 to 1.18'; penalty xg 0.79 and COV_non_penalty xg 0.39 in data/matches/coventry-city-manchester-united-2026-12-05/shots_espn.json via analysis.py -> derived.json"
+  },
+  {
+   "label": "First-half shots / xG",
+   "home": "15 / 1.41",
+   "away": "3 / 0.10",
+   "why_it_matters": "The game was won before half-time: 3-0, with Coventry barely in the United box.",
+   "source": "data/matches/coventry-city-manchester-united-2026-12-05/shots_espn.json via analysis.py -> derived.json MAN_1st/COV_1st; https://www.espn.com/soccer/team-stats/_/gameId/401879210 (data/research/scrape_e776e9c4e398.json, half-time snapshot) HT commentary '15 shots and seven on target to the visitors' three and two'"
+  },
+  {
+   "label": "Big chances created",
+   "home": 4,
+   "away": 0,
+   "why_it_matters": "ESPN credits Coventry with zero big chances; their goal came from the penalty spot.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401879210/coventry-city-manchester-united (data/research/scrape_522e6906341f.json) Team Stats 'Big Chances Created 4 / 0'"
+  }
+ ],
+ "tactical_change": {
+  "team": "Both",
+  "minute": 46,
+  "before": "4-2-3-1 v 4-2-3-1",
+  "after": "4-2-3-1 v 4-2-3-1 (no listed formation change)",
+  "trigger": "score state (3-0 at half-time) plus forced United changes: Yoro injured 4', Shaw off at half-time, Cunha off 69', Maguire off 76' in discomfort",
+  "effect": "The second-half shift: United's shot volume and xG fell and Coventry's rose. First half United 15 shots / 1.41 xG v Coventry 3 / 0.10; second half United 9 / 0.80 v Coventry 7 / 1.08 (0.29 without the penalty). BBC momentum minutes went from 39-11 to 31-19 in United's favour.",
+  "evidence": [
+   {
+    "label": "United shots (1st -> 2nd half)",
+    "before": 15,
+    "after": 9,
+    "source": "data/matches/coventry-city-manchester-united-2026-12-05/shots_espn.json via analysis.py -> derived.json MAN_1st/MAN_2nd"
+   },
+   {
+    "label": "United xG (1st -> 2nd half)",
+    "before": 1.41,
+    "after": 0.8,
+    "source": "data/matches/coventry-city-manchester-united-2026-12-05/shots_espn.json via analysis.py -> derived.json MAN_1st/MAN_2nd"
+   },
+   {
+    "label": "Coventry shots (1st -> 2nd half)",
+    "before": 3,
+    "after": 7,
+    "source": "data/matches/coventry-city-manchester-united-2026-12-05/shots_espn.json via analysis.py -> derived.json COV_1st/COV_2nd"
+   },
+   {
+    "label": "Coventry xG (1st -> 2nd half)",
+    "before": 0.1,
+    "after": 1.08,
+    "source": "data/matches/coventry-city-manchester-united-2026-12-05/shots_espn.json via analysis.py -> derived.json COV_1st/COV_2nd (incl. 0.79 penalty)"
+   },
+   {
+    "label": "BBC momentum minutes won by Coventry (1st -> 2nd half)",
+    "before": 11,
+    "after": 19,
+    "source": "https://www.bbc.co.uk/sport/football/live/cwvg2mj2n88yt (data/research/scrape_66aead5b235f.json) Match momentum table view, counted in analysis.py BBC_momentum_minutes"
+   }
+  ],
+  "confidence": "medium"
+ },
+ "best_player": {
+  "name": "Bruno Fernandes",
+  "team": "MUN",
+  "rating": null,
+  "label": "Scout's pick",
+  "stats": [
+   [
+    "Goals",
+    "1"
+   ],
+   [
+    "Assists",
+    "2 (both Cunha goals)"
+   ],
+   [
+    "Shots",
+    "5"
+   ],
+   [
+    "Shots on target",
+    "3"
+   ],
+   [
+    "xG",
+    "0.32"
+   ]
+  ],
+  "why": "Made the first two goals for Cunha inside 10 minutes and scored the third from an acute angle: involved in all three United goals.",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401879210/coventry-city-manchester-united (data/research/scrape_522e6906341f.json) Match Leaders 'B. Fernandes 3 SOG, 0.32 xG', Total Shots 5; https://www.espn.co.uk/football/commentary/_/gameId/401879210 (data/research/scrape_29db2677add2.json) 'Fernandes assisting both'; https://www.bbc.co.uk/sport/football/live/cwvg2mj2n88yt (data/research/scrape_66aead5b235f.json) report 'Fernandes' precise curling through ball ... for Cunha', 'cut a precise pass back ... for Cunha to add his second before driving a third high past ... Rushworth'"
+ },
+ "worst_player": {
+  "name": "Bryan Mbeumo",
+  "team": "MUN",
+  "rating": null,
+  "label": "Scout's pick",
+  "minutes": 76,
+  "stats": [
+   [
+    "Shots",
+    "3"
+   ],
+   [
+    "Goals",
+    "0"
+   ],
+   [
+    "xG",
+    "0.31"
+   ],
+   [
+    "Biggest miss",
+    "0.24 xG, 50'"
+   ],
+   [
+    "Goal ruled out",
+    "offside, 44'"
+   ]
+  ],
+  "why": "Most wasteful of United's attackers: a goal ruled out for offside and the 50th-minute chance from eight yards (0.24 xG) scooped over, the miss ESPN said he 'really ought to' have scored; 3 shots, 0.31 xG, 0 goals before going off at 76'. Transparent pick from attacking output only; no rating exists. (Mount was also blank: 4 shots, 0 on target, 0.37 xG.)",
+  "anger_worthy": false,
+  "source": "data/matches/coventry-city-manchester-united-2026-12-05/shots_espn.json via analysis.py -> derived.json players_by_xg 'B. Mbeumo MAN 3 shots 0.31 xG 0 goals', shot 20 (50', Off Target, xg 0.24); https://www.espn.co.uk/football/commentary/_/gameId/401879210 (data/research/scrape_29db2677add2.json) 'Mbeumo saw a fourth ruled out for offside', 'he really ought to have made it four 10 minutes into the second half when scooping over the top from eight yards'; subbed 76' (https://www.espn.co.uk/football/match/_/gameId/401879210/coventry-city-manchester-united (data/research/scrape_522e6906341f.json) Substitutions); Mount: players_by_xg 'M. Mount MAN 4 shots 0 on target 0.37 xG'"
+ },
+ "surprise_stat": {
+  "value": "0",
+  "label": "Coventry shots off target",
+  "context": "All 10 Coventry shots were either on target (6) or blocked (4), and Lammens made 6 saves in a 3-1 win.",
+  "source": "https://www.bbc.co.uk/sport/football/live/cwvg2mj2n88yt (data/research/scrape_66aead5b235f.json) Match Stats 'Shots off target Manchester United 10 Coventry City 0', 'Goalkeeper saves Manchester United 6'; data/matches/coventry-city-manchester-united-2026-12-05/shots_espn.json via analysis.py -> derived.json COV_all off_target 0; https://www.espn.co.uk/football/match/_/gameId/401879210/coventry-city-manchester-united (data/research/scrape_522e6906341f.json) Match Leaders 'S. Lammens 6 saves'"
+ },
+ "keeper_story": {
+  "name": "Senne Lammens",
+  "team": "MUN",
+  "stats": [
+   [
+    "Saves",
+    "6"
+   ],
+   [
+    "xGOT saved",
+    "0.88"
+   ]
+  ],
+  "why": "Point-blank save from Thomas-Asante's scissor-kick at 3-1 (75') stopped Coventry getting within one with 15 minutes left.",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401879210/coventry-city-manchester-united (data/research/scrape_522e6906341f.json) Match Leaders 'S. Lammens 6 saves, 7 SOGA, 1.18 xGC'; data/matches/coventry-city-manchester-united-2026-12-05/shots_espn.json via analysis.py -> derived.json COV_xgot_saved_by_lammens; https://www.espn.co.uk/football/commentary/_/gameId/401879210 (data/research/scrape_29db2677add2.json) 75' 'BRILLIANT FROM LAMMENS ... superb point-blank stop'"
+ },
+ "milestones": [
+  {
+   "fact": "Ended United's 11-match Premier League run without a win; Pochettino's first win in charge",
+   "source": "https://www.espn.co.uk/football/report/_/gameId/401879210 (data/research/scrape_bcf315150ac3.json) 'Pochettino's first win in charge ended the club's 11-match run without one in the Premier League'; https://www.espn.co.uk/football/commentary/_/gameId/401879210 (data/research/scrape_29db2677add2.json) '11 top-flight matches without a win'; https://www.bbc.co.uk/sport/football/live/cm20q6y5w9nnt (data/research/scrape_4442985c58a3.json) 'Man Utd beat Coventry 3-1 for Pochettino's first win as boss'"
+  },
+  {
+   "fact": "First Premier League win since August; only the second league win of the season",
+   "source": "https://www.bbc.co.uk/sport/football/live/cwvg2mj2n88yt (data/research/scrape_66aead5b235f.json) report 'first Premier League win since August'; https://www.espn.co.uk/football/report/_/gameId/401879210 (data/research/scrape_bcf315150ac3.json) 'just their second Premier League victory'"
+  },
+  {
+   "fact": "Still 18th (11 pts), one point behind 17th-placed Ipswich (12)",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401879210/coventry-city-manchester-united (data/research/scrape_522e6906341f.json) PL table 'Ipswich Town 14 3 3 8 -10 12', 'Manchester United 14 2 5 7 -12 11'; https://www.bbc.co.uk/sport/football/live/cwvg2mj2n88yt (data/research/scrape_66aead5b235f.json) 'one point behind Ipswich in 17th'"
+  }
+ ],
+ "result_context": {
+  "winner": "MUN",
+  "loser": "COV",
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [],
+ "caveats": [
+  "No player ratings on the web path (BBC rater open at scrape): best/worst are Scout's picks from goals, assists and shot data.",
+  "ESPN team-stats page cache is a half-time snapshot; full-time team stats are from the ESPN match page and BBC Opta.",
+  "Woodwork count disagrees (BBC Opta 1, BBC report 'post twice', ESPN report once): do not state how many times Mbeumo hit the post.",
+  "ESPN HT commentary xG 1.10-0.10 differs from shot-map first half 1.41-0.10; use shot-map numbers only.",
+  "Kick-off delay: BBC '95 minutes', ESPN 'over 90 minutes'; say 'over 90 minutes'.",
+  "Formations unchanged on both sources (4-2-3-1 v 4-2-3-1); the tactical slot is the second-half shift, not a formation change.",
+  "No banter: favourite won, no rival lost. No extra Firecrawl research used by the analyst."
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "match": "MUN 3-1 COV",
+ "generated_at": "2026-12-05T23:53:51Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "MUN",
+   "type": "milestone",
+   "claim": "Pochettino's first win as United boss ends an 11-match Premier League run without a win; first league win since August, first win in five in all competitions",
+   "numbers": {
+    "pl_winless_run_ended": 11,
+    "pochettino_games_before_first_win_all_comps": 4,
+    "first_win_in_all_comps": 5
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN/PA report (data/research/scrape_bcf315150ac3.json): 'Pochettino's first win in charge ended the club's 11-match run without one in the Premier League'",
+     "url": "https://www.espn.co.uk/football/report/_/gameId/401879210"
+    },
+    {
+     "what": "ESPN commentary FT summary (data/research/scrape_29db2677add2.json): '11 top-flight matches without a win'; Pochettino 'failed to win any of his first four matches in all competitions'",
+     "url": "https://www.espn.co.uk/football/commentary/_/gameId/401879210"
+    },
+    {
+     "what": "BBC Sport report, Simon Stone (data/research/scrape_66aead5b235f.json): 'first Premier League win since August'",
+     "url": "https://www.bbc.co.uk/sport/football/live/cwvg2mj2n88yt"
+    },
+    {
+     "what": "BBC Sport PL live summary (data/research/scrape_4442985c58a3.json): 'Man Utd beat Coventry 3-1 for Pochettino's first win as boss'",
+     "url": "https://www.bbc.co.uk/sport/football/live/cm20q6y5w9nnt"
+    },
+    {
+     "what": "ESPN results via data/form/360.json (W L L D L D newest first; gap 8-22 Nov is the international break, so only the last 5 are counted)",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/360"
+    }
+   ],
+   "hook_angle": "Eleven league games without a win. Then 15 shots in one half.",
+   "use_for": "hook",
+   "fresh_until": "2026-12-09"
+  },
+  {
+   "id": "t2",
+   "team": "MUN",
+   "type": "storyline",
+   "claim": "Kick-off was delayed by over 90 minutes after fans protesting against the club's ownership blocked the team bus at Carrington; United were 3-0 up by the 30th minute",
+   "numbers": {
+    "delay_minutes_min": 90,
+    "goals_by_30_min": 3
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "BBC Sport report (data/research/scrape_66aead5b235f.json): 'a fan protest delayed the kick-off against Coventry by 95 minutes'; BBC protest live page timeline (data/research/scrape_2ef88315fe08.json)",
+     "url": "https://www.bbc.co.uk/sport/football/live/cwvg2mj2n88yt"
+    },
+    {
+     "what": "ESPN commentary (data/research/scrape_29db2677add2.json): 'Kick-off for this game was delayed by over 90 minutes as a fan protest against United's ownership at the club's Carrington training ground'",
+     "url": "https://www.espn.co.uk/football/commentary/_/gameId/401879210"
+    },
+    {
+     "what": "Reuters (data/research/scrape_010ce2517104.json): 'Around 80 protesters blocked the bus from leaving the club's Carrington training ground as fan anger over United's ownership continued'",
+     "url": "https://www.reuters.com/sports/soccer/man-utd-v-coventry-delayed-after-protesters-stop-united-team-bus-training-ground-2026-12-05/"
+    }
+   ],
+   "hook_angle": "Bus blocked, kick-off 90 minutes late, 3-0 up by the 30th minute.",
+   "use_for": "context",
+   "fresh_until": "2026-12-08"
+  },
+  {
+   "id": "t3",
+   "team": "MUN",
+   "type": "form",
+   "claim": "Still in the relegation zone: 18th on 11 points, one point behind Ipswich and Fulham",
+   "numbers": {
+    "position": 18,
+    "points": 11,
+    "gap_to_17th": 1
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN PL table on match page (data/research/scrape_522e6906341f.json): Fulham 12, Ipswich 12, Manchester United 11 (18th)",
+     "url": "https://www.espn.co.uk/football/match/_/gameId/401879210/coventry-city-manchester-united"
+    },
+    {
+     "what": "BBC Sport live (data/research/scrape_66aead5b235f.json): 'still not enough to get them out of the relegation zone and they sit one point behind Ipswich in 17th'; BBC table MUN 18th 11 pts",
+     "url": "https://www.bbc.co.uk/sport/football/live/cwvg2mj2n88yt"
+    }
+   ],
+   "hook_angle": "Three points, 2.21 xG, and still one point from safety.",
+   "use_for": "outro",
+   "fresh_until": "2026-12-12"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": [],
+  "status": "unavailable: engine/reddit.py match \"Manchester United\" \"Coventry City\" -> 'Reddit RSS error 404 on /r/soccer/search'; engine/reddit.py club MUN -> 'Reddit RSS error 404 on /r/reddevils/hot/' (Reddit unreachable from this container; no API keys)"
+ },
+ "rejected": [
+  {
+   "claim": "Coventry have lost six of their seven Premier League away games this season",
+   "reason": "only one outlet (BBC photo caption); form file covers 3 away games only"
+  },
+  {
+   "claim": "Leon Osman: 'probably the best 45 minutes of football United have had'",
+   "reason": "single pundit quote on one outlet (BBC); fine as attributed colour but not a talking point"
+  },
+  {
+   "claim": "Mbeumo hit the post twice",
+   "reason": "sources disagree (BBC report twice, ESPN report once, BBC Opta woodwork 1)"
+  },
+  {
+   "claim": "Will United face Premier League punishment for the delay?",
+   "reason": "only an ESPN video headline posed as a question; no confirmed facts"
+  },
+  {
+   "claim": "Coventry form: alternating W/L for six games (data/form/388.json)",
+   "reason": "run spans the 6-21 Nov gap in the form file; not a strong story anyway"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Is this the turning point for Pochettino, or just one good half?",
+  "data_answer": "The first half says turning point: 3-0, 15 shots to 3, 1.41 xG to 0.10. The second half says not yet: Coventry had 7 shots and 1.08 xG (0.79 from Rudoni's penalty), and Lammens needed 6 saves.",
+  "evidence": [
+   "insights.json tactical_change (shot-map halves)",
+   "insights.json team_story xG",
+   "insights.json keeper_story / surprise_stat (Lammens 6 saves)",
+   "trends t1 (11-match PL winless run ended)"
+  ],
+  "fan_heat": "Reddit unreachable; no thread size available",
+  "hook_angle": "Eleven league games without a win. Then 15 shots in one half.",
+  "why": "No Reddit data, so the strongest sourced storyline (first win, ending the winless run) tested against the half-by-half numbers"
+ },
+ "credits_used": 3,
+ "notes": "Credits: form files 0 (360 cached <6h, 388 free local fetch), 1 search (2 credits), 1 Reuters scrape (1 credit, Firecrawl). Budget check before: 89/800 (11%), after: 92/800. Context also available (2 outlets, medium, not in top 3): ESPN report and BBC report both recall Coventry's comeback from 3-0 down v United in the 2024 FA Cup semi-final (3-3, United won on penalties) - usable as a one-line context. Avoid exact delay minutes: BBC says 95, ESPN 'over 90' - say 'over 90 minutes'. Avoid post/woodwork counts. ESPN commentary calls Coventry 15th; tables say 14th. Reuters pre-match line '19th with eight points' is pre-match and stale - do not use. Banter: none (favourite won, no rival lost). Protest content: describe as fans protesting the ownership; do not mock fans or individuals."
+}

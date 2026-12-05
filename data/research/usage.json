@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 89,
+  "credits": 92,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -5870,6 +5870,21 @@
    {
     "at": "2026-12-05T23:50:26Z",
     "what": "scrape https://www.bbc.co.uk/sport/football/live/cwvg2mj2n88yt",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-05T23:52:48Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/388",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-05T23:53:00Z",
+    "what": "search Manchester United Coventry",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-05T23:53:14Z",
+    "what": "scrape https://www.reuters.com/sports/soccer/man-utd-v-coventry-delayed-after-protesters-stop-united-team-bus-training-ground-2026-12-05/",
     "credits": 1
    }
   ]
