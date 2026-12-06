@@ -497,6 +497,15 @@
    "mode": "auto",
    "at": "2026-12-06",
    "scheduled_for": "2026-12-06T01:04:00Z"
+  },
+  {
+   "espn_id": "401882785",
+   "reel": "real-madrid-athletic-club-2026-12-06",
+   "zernio_post": "6b15a49a6a9129ac30b4f71c",
+   "status": "scheduled",
+   "mode": "auto",
+   "at": "2026-12-06",
+   "scheduled_for": "2026-12-06T19:08:00Z"
   }
  ],
  "skipped": [

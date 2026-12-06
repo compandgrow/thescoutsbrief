@@ -1,0 +1,99 @@
+{
+ "id": "real-madrid-athletic-club-2026-12-06",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": ["t1"],
+ "experiment": "format v7 with 2026-12-06 learnings: (a) hook a whole-number count for both clubs (duels 65 v 36), no xG or decimal spoken or on the cover; (b) beat 1 = counter-argument in 8 words, no spoken decimal (xG on the card); (c) two-name question as the first words of beat 2 with one spoken number per name inside 2 s; (d) at most 35 s",
+ "angle_source": "talking_point",
+ "fan_question": "Huijsen or Courtois: who saved the point?",
+ "match": {
+  "pill": "ATH 1–1 RMA · LALIGA",
+  "league": "LALIGA"
+ },
+ "beats": [
+  {
+   "say": "Ten-man Madrid won sixty-five duels. Athletic: thirty-six.",
+   "emotion": "excited",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "ATHLETIC 1–1 REAL MADRID · LALIGA",
+    "text": "10 MEN WON\n*65* DUELS\nATHLETIC: *36*",
+    "stamp": "BULLIED THEM",
+    "source": "ESPN match page team stats"
+   }
+  },
+  {
+   "say": "After the red card: fourteen Athletic shots.",
+   "emotion": "shocked",
+   "card": {
+    "type": "compare",
+    "kicker": "ATHLETIC: BEFORE / AFTER THE RED (33')",
+    "teams": ["0'–33'", "34'–FT"],
+    "rows": [
+     {"label": "SHOTS", "a": 4, "b": 14, "fa": "4", "fb": "14"},
+     {"label": "xG", "a": 0.16, "b": 0.94, "fa": "0.16", "fb": "0.94"},
+     {"label": "CORNER SHOTS", "a": 1, "b": 6, "fa": "1", "fb": "6"}
+    ],
+    "source": "ESPN shot map · BBC Sport line-ups (red 33')"
+   }
+  },
+  {
+   "say": "Huijsen or Courtois: who saved it? Huijsen: one goal. Courtois: four saves.",
+   "emotion": "neutral",
+   "emote": [[2.2, "smug"]],
+   "card": {
+    "type": "compare",
+    "kicker": "WHO SAVED THE POINT?",
+    "teams": ["HUIJSEN", "COURTOIS"],
+    "rows": [
+     {"label": "GOALS", "a": 1, "b": 0, "fa": "1", "fb": "0"},
+     {"label": "SAVES", "a": 0, "b": 4, "fa": "—", "fb": "4"}
+    ],
+    "sub": "Huijsen 56', from a corner · Courtois faced 5 on target",
+    "source": "ESPN player stats · ESPN shot map"
+   }
+  },
+  {
+   "say": "Ha! Athletic fouled twenty-seven times. Against ten men.",
+   "emotion": "laughing",
+   "emote": [[2.4, "smug"]],
+   "hit": true,
+   "card": {
+    "type": "stat",
+    "kicker": "FOULS COMMITTED",
+    "value": "27",
+    "unit": "fouls",
+    "label": "Madrid: *8*",
+    "sub": "Athletic: 6 yellow cards",
+    "source": "BBC Sport Opta stats · ESPN team stats"
+   }
+  },
+  {
+   "say": "Iñaki Williams. Captain, striker, ninety minutes. Eighteen touches.",
+   "emotion": "disappointed",
+   "emote": [[2.6, "smug"]],
+   "card": {
+    "type": "player",
+    "verdict": "worst",
+    "kicker": "SCOUT'S PICK: WORST",
+    "name": "Iñaki Williams",
+    "team": "Athletic Club",
+    "stats": [["touches", "18"], ["shots", "1"], ["minutes", "90+"]],
+    "source": "ESPN player stats · BBC Sport line-ups"
+   }
+  },
+  {
+   "say": "Point earned. Barça now eight clear. Send this to the Barça fan already celebrating. Huijsen or Courtois?",
+   "emotion": "happy",
+   "emote": [[1.6, "smug"]],
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "HUIJSEN\nOR *COURTOIS*?",
+    "size": 120,
+    "source": "ESPN · BBC Sport LaLiga table"
+   }
+  }
+ ]
+}
