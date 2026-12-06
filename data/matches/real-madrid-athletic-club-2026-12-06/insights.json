@@ -23,7 +23,7 @@
    "label": "Shots",
    "home": 18,
    "away": 9,
-   "why_it_matters": "Double the shots, but 13 of Athletic's 18 came after the red card and only 5 were on target.",
+   "why_it_matters": "Double the shots, but 14 of Athletic's 18 came after the red card and only 5 were on target.",
    "source": "https://www.bbc.com/sport/football/live/c60rk9vvqnert Match Stats Basic Stats (data/research/scrape_d46fd4bde014.json); https://www.espn.com/soccer/team-stats/_/gameId/401882785 Shots"
   },
   {
@@ -151,7 +151,7 @@
     "20'"
    ]
   ],
-  "why": "Played the whole match on a 20th-minute booking, and after the red card he was the only defensive midfielder left; 12 defensive interventions, the most in Madrid's team.",
+  "why": "Played the whole match on a 20th-minute booking, and after the red card he was the only one of Madrid's two listed defensive midfielders left; 12 defensive interventions, the most in Madrid's team.",
   "source": "https://www.espn.co.uk/football/match/_/gameId/401882785/real-madrid-athletic-club Match Leaders 'E. Camavinga 12 defensive interventions, 2 TKL, 8 DUELW' (data/research/scrape_0d3eda613959.json); https://www.espn.co.uk/football/player-stats/_/gameId/401882785 Camavinga row DINT 12 DUELW 8; https://www.bbc.com/sport/football/live/c60rk9vvqnert line-ups 'E. Camavinga Yellow Card at 20 minutes'"
  },
  "worst_player": {
@@ -176,7 +176,7 @@
     "90+ (not substituted)"
    ]
   ],
-  "why": "Scout's pick. Athletic's captain and striker played the full match, about an hour of it against ten men, and touched the ball 18 times, the fewest of any Athletic starter. One blocked shot worth 0.07 xG.",
+  "why": "Scout's pick. Athletic's captain and striker played the full match, about an hour of it against ten men, and touched the ball 18 times, the fewest of any Athletic outfield starter. One blocked shot worth 0.07 xG.",
   "anger_worthy": false,
   "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401882785 I. Williams row: TCH 18, G 0, xG 0.07, SOG 0, SHOT 1 (data/research/scrape_dbb3e0c33aa9.json); shots_espn.json n=9 I. Williams 50' Blocked xg 0.07; https://www.bbc.com/sport/football/live/c60rk9vvqnert line-ups 'I. Williams(c), Captain' with no substitution"
  },
@@ -204,7 +204,7 @@
    "source": "https://www.espn.co.uk/football/match/_/gameId/401882785/real-madrid-athletic-club LaLiga table (data/research/scrape_0d3eda613959.json); https://www.espn.co.uk/football/report/_/gameId/401882785 'The result leaves second-placed Real eight points behind leaders Barcelona' (data/research/scrape_2f8f9b674d2a.json)"
   },
   {
-   "fact": "Madrid had won the previous three meetings listed by BBC (1-0 Apr 2025, 3-0 at San Mamés Dec 2025, 4-2 May 2026).",
+   "fact": "Madrid had won the previous three meetings listed by BBC (1-0 Apr 2025, Athletic 0-3 Madrid Dec 2025, 4-2 May 2026).",
    "source": "https://www.bbc.com/sport/football/live/c60rk9vvqnert Head to Head, Previous scores (data/research/scrape_d46fd4bde014.json)"
   },
   {

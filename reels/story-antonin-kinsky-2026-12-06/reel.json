@@ -1,0 +1,181 @@
+{
+ "id": "story-antonin-kinsky-2026-12-06",
+ "series": "scout-files",
+ "story_id": "antonin-kinsky-2026-12-06",
+ "format_version": "story-2",
+ "experiment": "user 3-Dec structure #2 of 3: name + open-loop cold open with this week's news, 10-word plain beat 1, two-sided question as the first evidence line (~9 s) with one new number per side said within 2 s (no hook number re-read), repeated in the outro",
+ "presenter": "frog2d",
+ "music": "noir",
+ "match": {
+  "pill": "SCOUT FILES #13 · KINSKÝ",
+  "league": "STORY"
+ },
+ "beats": [
+  {
+   "say": "Kinský. Hooked after seventeen minutes. Nine months later…",
+   "caption": "Kinský. Hooked after 17 minutes. Nine months later…",
+   "emotion": "shocked",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "SCOUT FILES #13 · ANTONÍN KINSKÝ",
+    "text": "HOOKED AFTER\n*17 MINUTES*.\n9 MONTHS LATER…",
+    "stamp": "CASE OPEN",
+    "source": "BBC Sport, Guardian"
+   },
+   "max_pause": 0.1,
+   "tempo": 1.1
+  },
+  {
+   "say": "Two slips. Three-nil down. His own manager took him off.",
+   "emotion": "disappointed",
+   "card": {
+    "type": "board",
+    "kicker": "THE EVIDENCE",
+    "source": "BBC Sport, Guardian, Tottenham Hotspur, ESPN",
+    "items": [
+     {
+      "kind": "note",
+      "x": 40,
+      "y": 30,
+      "w": 280,
+      "size": 110,
+      "rot": -3,
+      "beat": 1,
+      "at": 0.0,
+      "big": "0-3",
+      "text": "Spurs, 15 minutes in"
+     },
+     {
+      "kind": "clip",
+      "x": 370,
+      "y": 40,
+      "w": 300,
+      "rot": 2,
+      "beat": 1,
+      "at": 1.8,
+      "head": "TAKEN OFF",
+      "text": "Atlético 5-2 Spurs, Champions League",
+      "sub": "BBC, Guardian · Mar 2026"
+     },
+     {
+      "kind": "note",
+      "x": 40,
+      "y": 300,
+      "w": 280,
+      "size": 110,
+      "rot": 2,
+      "beat": 2,
+      "at": 1.4,
+      "big": "15 YRS",
+      "text": "Tudor: \"I've never done this\""
+     },
+     {
+      "kind": "note",
+      "x": 730,
+      "y": 30,
+      "w": 270,
+      "size": 110,
+      "rot": 4,
+      "beat": 2,
+      "at": 3.6,
+      "big": "6",
+      "text": "Clean sheets this season"
+     },
+     {
+      "kind": "quote",
+      "x": 360,
+      "y": 300,
+      "w": 330,
+      "rot": -2,
+      "beat": 3,
+      "at": 0.3,
+      "text": "It was necessary to *preserve the guy*…",
+      "who": "Igor Tudor, Guardian, 2026"
+     },
+     {
+      "kind": "clip",
+      "x": 740,
+      "y": 300,
+      "w": 260,
+      "rot": 3,
+      "beat": 4,
+      "at": 1.2,
+      "head": "GAME ONE",
+      "text": "De Zerbi's first match: Sunderland away",
+      "sub": "Tottenham Hotspur · Apr 2026"
+     },
+     {
+      "kind": "stamp",
+      "x": 330,
+      "y": 175,
+      "w": 560,
+      "rot": -8,
+      "beat": 4,
+      "at": 2.6,
+      "text": "BACK IN GOAL"
+     }
+    ],
+    "strings": [
+     [
+      0,
+      1,
+      0.4
+     ],
+     [
+      2,
+      4,
+      0.4
+     ],
+     [
+      1,
+      2,
+      0.4
+     ],
+     [
+      3,
+      5,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Hook him, or back him? Tudor: first time in fifteen years. De Zerbi: six clean sheets this season.",
+   "caption": "Hook him, or back him? Tudor: first time in 15 years. De Zerbi: 6 clean sheets this season.",
+   "emotion": "excited"
+  },
+  {
+   "say": "Exhibit A: he did it to 'preserve the guy'.",
+   "emotion": "smug"
+  },
+  {
+   "say": "And the wild part? De Zerbi's very first game, Sunderland away. Kinský, back in goal.",
+   "emotion": "excited",
+   "hit": true
+  },
+  {
+   "say": "Outstanding in the last seven, said De Zerbi. New contract. Now? Spurs' number one.",
+   "emotion": "happy",
+   "card": {
+    "type": "chapter",
+    "kicker": "CHAPTER 3",
+    "year": "2026 · TOTTENHAM",
+    "text": "NEW CONTRACT.\nNOW SPURS'\n*NUMBER ONE*.",
+    "sub": "\"A risk? No, because he's a reliable guy.\" Roberto De Zerbi, BBC Sport, 2026",
+    "source": "Tottenham Hotspur, BBC Sport, ESPN"
+   }
+  },
+  {
+   "say": "Hook him or back him: Tudor or De Zerbi? Send this to a Spurs fan, and follow for the next Scout File.",
+   "emotion": "happy",
+   "card": {
+    "type": "outro",
+    "kicker": "YOUR VERDICT · WHO GOT IT RIGHT?",
+    "text": "*HOOK* HIM\nOR *BACK*\nHIM?",
+    "size": 130,
+    "source": "BBC Sport, Guardian, Tottenham Hotspur"
+   }
+  }
+ ]
+}

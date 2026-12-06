@@ -1,0 +1,129 @@
+{
+ "match": "ATH 1-1 RMA (LaLiga, San Mamés; RMA ten men from 33')",
+ "generated_at": "2026-12-06T17:53:45Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "RMA",
+   "type": "storyline",
+   "claim": "After the draw Real Madrid are second on 37 points, 8 behind leaders Barcelona (45), both with 16 games played",
+   "numbers": {
+    "rma_points": 37,
+    "bar_points": 45,
+    "gap": 8,
+    "games_played": 16
+   },
+   "strength": "medium",
+   "sources": [
+    {
+     "what": "ESPN LaLiga table on the match page (data/research/scrape_0d3eda613959.json)",
+     "url": "https://www.espn.co.uk/football/match/_/gameId/401882785/real-madrid-athletic-club"
+    },
+    {
+     "what": "ESPN/PA recap: 'The result leaves second-placed Real eight points behind leaders Barcelona' (data/research/scrape_2f8f9b674d2a.json)",
+     "url": "https://www.espn.co.uk/football/report/_/gameId/401882785"
+    },
+    {
+     "what": "BBC Sport La Liga table (Barcelona P16 Pts 45, Real Madrid P16 Pts 37; data/research/scrape_d46fd4bde014.json)",
+     "url": "https://www.bbc.com/sport/football/live/c60rk9vvqnert"
+    }
+   ],
+   "hook_angle": "Ten men, 65 duels won, one point. And Barcelona are now eight clear.",
+   "use_for": "hook|context",
+   "fresh_until": "2026-12-09"
+  },
+  {
+   "id": "t2",
+   "team": "RMA",
+   "type": "form",
+   "claim": "Real Madrid have failed to win two of their last three LaLiga games (lost 1-2 v Alavés, won 4-0 at Real Sociedad, drew 1-1 at Athletic)",
+   "numbers": {
+    "laliga_last3_wins": 1,
+    "laliga_last3_draws": 1,
+    "laliga_last3_losses": 1
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN results via data/form/86.json (Alavés L 1-2 28 Nov, Real Sociedad W 4-0 2 Dec; no gap in this stretch)",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/86"
+    },
+    {
+     "what": "this match 1-1 (insights.json match.score; ESPN match page FT)",
+     "url": "https://www.espn.co.uk/football/match/_/gameId/401882785/real-madrid-athletic-club"
+    },
+    {
+     "what": "BBC La Liga table form, last 6 oldest first: W W W L W D",
+     "url": "https://www.bbc.com/sport/football/live/c60rk9vvqnert"
+    }
+   ],
+   "hook_angle": "Five points dropped in three league games: Alavés, now ten-man Madrid at San Mamés.",
+   "use_for": "context|outro",
+   "fresh_until": "2026-12-09"
+  },
+  {
+   "id": "t3",
+   "team": "RMA",
+   "type": "storyline",
+   "claim": "Madrid had won the previous three meetings with Athletic (1-0 in April 2025, 3-0 away in December 2025, 4-2 in May 2026); this draw ends that run",
+   "numbers": {
+    "previous_wins_in_a_row_v_ATH": 3
+   },
+   "strength": "medium",
+   "sources": [
+    {
+     "what": "BBC Sport Head to Head, previous scores (data/research/scrape_d46fd4bde014.json)",
+     "url": "https://www.bbc.com/sport/football/live/c60rk9vvqnert"
+    },
+    {
+     "what": "ESPN Head-To-Head last 5 matchups (data/research/scrape_0d3eda613959.json)",
+     "url": "https://www.espn.co.uk/football/match/_/gameId/401882785/real-madrid-athletic-club"
+    }
+   ],
+   "hook_angle": "Three straight wins over Athletic. Then a red card after 33 minutes.",
+   "use_for": "context",
+   "fresh_until": "2026-12-13"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": [],
+  "status": "Reddit unreachable: engine/reddit.py match -> 'Reddit RSS error 404 on /r/soccer/search'; engine/reddit.py club RMA -> 'Reddit RSS error 404 on /r/realmadrid/hot/' (RSS mode, no Reddit API keys). No fan themes available."
+ },
+ "rejected": [
+  {
+   "claim": "Barcelona kept a six-point lead on Real Madrid (Sky Sports live blog snippet)",
+   "reason": "written before this round of matches; contradicts the current 8-point gap in ESPN and BBC tables. Use 8 (t1)."
+  },
+  {
+   "claim": "Tchouaméni (and Güler) recently signed new contracts (Sky Sports live blog snippet)",
+   "reason": "single outlet in a search snippet, not read in full; off the match story"
+  },
+  {
+   "claim": "Athletic unbeaten / winning run",
+   "reason": "Athletic's form (data/form/93.json WWLDWW before today) spans a gap (2026-11-07 to 2026-11-20); no clean run worth a talking point, and Athletic is not a watched club"
+  },
+  {
+   "claim": "Fan reaction to the red card / VAR decision",
+   "reason": "Reddit unreachable (404); no trusted outlet quote on the decision cached"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Did ten-man Madrid earn this point, or were they lucky to escape?",
+  "data_answer": "Athletic took 14 shots after the red card but only 0.94 xG, and scored from a corner; Madrid won 65 duels to 36 and Huijsen equalised five minutes later from a corner. A deserved point on defence, but it leaves Madrid 8 behind Barcelona.",
+  "evidence": [
+   "insights.json tactical_change (pre/post red split)",
+   "insights.json surprise_stat (duels 65-36)",
+   "insights.json best_player (Huijsen)",
+   "trends t1 (table)"
+  ],
+  "fan_heat": "unknown: Reddit unreachable today (RSS 404)",
+  "hook_angle": "Ten men for an hour, 65 duels won, and Barcelona still pull eight clear.",
+  "why": "No fan thread available; the table gap is the storyline fans care about and connects directly to the red-card data"
+ },
+ "credits_used": 5,
+ "notes": "Form files: data/form/86.json (RMA) and data/form/93.json (ATH) do NOT include today's 1-1 yet (ESPN results page not updated at 17:52Z, refreshed free). Today's result is taken from the match data. RMA form has a gap 2026-11-07 to 2026-11-21: do not claim runs across it (e.g. 'five wins in six'). Research: 2 Firecrawl searches (2 credits each, 'Athletic Club Real Madrid' 1 result: official line-up page; 'Real Madrid Tchouameni red card Athletic' 4 results) + 1 scrape of realmadrid.com line-up page (1 credit, fell back to Firecrawl, no useful content beyond the line-up intro). No post-match manager quotes found in trusted sources yet; BBC report not yet published at fetch time. ESPN recap says Athletic 'took the lead six minutes after the restart' (51', consistent with insights). Reddit: both steps ran and returned 404 (see fan_buzz.status)."
+}

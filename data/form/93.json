@@ -1,0 +1,75 @@
+{
+ "team_id": "93",
+ "source": "https://www.espn.co.uk/football/team/results/_/id/93",
+ "fetched_at": "2026-12-06T17:52:17Z",
+ "last": [
+  {
+   "date": "2026-12-01",
+   "opponent": "Numancia",
+   "venue": "A",
+   "score": "2-0",
+   "result": "W",
+   "pens": false,
+   "competition": "Spanish Copa del Rey",
+   "game_id": "401936399"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": "M\u00e1laga",
+   "venue": "A",
+   "score": "4-3",
+   "result": "W",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882790"
+  },
+  {
+   "date": "2026-11-20",
+   "opponent": "Espanyol",
+   "venue": "H",
+   "score": "0-1",
+   "result": "L",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882805"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": "Osasuna",
+   "venue": "A",
+   "score": "1-1",
+   "result": "D",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882811"
+  },
+  {
+   "date": "2026-11-01",
+   "opponent": "Real Sociedad",
+   "venue": "H",
+   "score": "2-1",
+   "result": "W",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882826"
+  },
+  {
+   "date": "2026-10-29",
+   "opponent": "AE Prat",
+   "venue": "A",
+   "score": "6-1",
+   "result": "W",
+   "pens": false,
+   "competition": "Spanish Copa del Rey",
+   "game_id": "401928513"
+  }
+ ],
+ "run_newest_first": "WWLDWW",
+ "wins": 4,
+ "draws": 1,
+ "losses": 1,
+ "gaps": [
+  "2026-11-07 to 2026-11-20"
+ ],
+ "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
+}

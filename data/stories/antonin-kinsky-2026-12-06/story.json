@@ -1,0 +1,94 @@
+{
+ "id": "antonin-kinsky-2026-12-06",
+ "player": "Antonín Kinský",
+ "club_key": "TOT",
+ "angle": "Taken off after 17 minutes of a 5-2 Champions League defeat at Atlético Madrid in March 2026, after two errors, by an interim coach who said he'd never done it in 15 years of coaching; nine months later he is Tottenham's first-choice keeper under De Zerbi, with a new contract and six clean sheets this season.",
+ "why_now": "In the news: BBC Sport (6 Dec 2026, 'How Kinsky became Tottenham's warrior goalkeeper') and ESPN (5-6 Dec 2026, his 'I don't care if they are champions' interview) ran pieces on his comeback before today's north London derby against Arsenal, which he started (ESPN line-up). Reddit digest and club subs all returned RSS 404 today, newest trends file is 2026-11-17 (stale), so picked via the News route (BBC Sport and Guardian football indexes, free fetch). Last Scout File was MCI (Enzo Fernández), so TOT is allowed (first Spurs Scout File).",
+ "open_loop": "A 22-year-old keeper hooked after 17 minutes of a Champions League game, consoled by team-mates and applauded by the home fans. How is he now Spurs' first-choice keeper, nine months later?",
+ "hook_suggestion": "Hooked after seventeen minutes. Nine months later, Spurs' number one.",
+ "hook_alternatives": [
+  "Subbed after seventeen minutes. Now he's in the derby.",
+  "His manager: 'I've never done this.' Nine months later…"
+ ],
+ "beats": [
+  {
+   "slot": "cold_open",
+   "fact": "On 10 March 2026, in Tottenham's 5-2 Champions League defeat at Atlético Madrid, goalkeeper Antonín Kinský (22, in for Guglielmo Vicario) was taken off in the 17th minute by interim head coach Igor Tudor after two errors that gifted goals; Vicario replaced him.",
+   "year": "2026",
+   "numbers": {"substituted_minute": 17, "final_score": "Atlético Madrid 5-2 Tottenham", "kinsky_errors_leading_to_goals": 2, "age_then": 22},
+   "quote": null,
+   "sources": [
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/live/cwyxjw5qvzqt", "cached": "data/research/scrape_d380ca9263db.json"},
+    {"outlet": "The Guardian", "url": "https://www.theguardian.com/football/2026/mar/10/humiliation-for-kinsky-as-tottenham-are-thrashed-by-atletico-madrid", "cached": "data/research/scrape_4bb2e7b4c919.json"},
+    {"outlet": "The Guardian", "url": "https://www.theguardian.com/football/2026/mar/10/tudor-says-he-was-protecting-kinsky-with-tottenham-substitution", "cached": "data/research/scrape_a335636d3d0c.json"}
+   ]
+  },
+  {
+   "slot": "setup",
+   "fact": "Spurs were 3-0 down after about 15 minutes: Kinský slipped for the first goal (Llorente), Van de Ven slipped for the second (Griezmann), and Kinský kicked the ball against his own leg for the third (Alvarez). Tudor then took him off. It was only his second start of the season.",
+   "year": "2026",
+   "numbers": {"score_when_substituted": "0-3", "minutes_in": 15, "start_of_season": 2},
+   "quote": null,
+   "sources": [
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/live/cwyxjw5qvzqt", "cached": "data/research/scrape_d380ca9263db.json"},
+    {"outlet": "The Guardian", "url": "https://www.theguardian.com/football/2026/mar/10/humiliation-for-kinsky-as-tottenham-are-thrashed-by-atletico-madrid", "cached": "data/research/scrape_4bb2e7b4c919.json"}
+   ],
+   "note": "'second start of the season' is Guardian only: use as card context at most, or drop."
+  },
+  {
+   "slot": "conflict",
+   "fact": "Tudor defended the substitution as his own decision and said it was to protect the goalkeeper: in 15 years of coaching he had never done it before.",
+   "year": "2026",
+   "numbers": {"tudor_years_coaching": 15},
+   "quote": {"text": "What happened is very rare. I've been coaching for 15 years, I've never done this. It was necessary to preserve the guy, preserve the team. Incredible situation, nothing to comment.", "who": "Igor Tudor, Tottenham interim head coach", "when": "10 March 2026", "where": "post-match, Metropolitano; reported by The Guardian (BBC Sport video headline: \"'Incredible situation' - Tudor reacts to controversial Kinsky substitution\")"},
+   "sources": [
+    {"outlet": "The Guardian", "url": "https://www.theguardian.com/football/2026/mar/10/tudor-says-he-was-protecting-kinsky-with-tottenham-substitution", "cached": "data/research/scrape_a335636d3d0c.json"},
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/live/cwyxjw5qvzqt", "cached": "data/research/scrape_d380ca9263db.json"}
+   ]
+  },
+  {
+   "slot": "twist",
+   "fact": "Kinský returned to Premier League duty in Roberto De Zerbi's first game in charge, away at Sunderland in April 2026. De Zerbi said he was 'outstanding over the final seven games of the season', and on 30 June 2026 Tottenham announced a new contract for him.",
+   "year": "2026",
+   "numbers": {"final_games_last_season": 7, "new_contract_announced": "30 June 2026"},
+   "quote": {"text": "Toni was outstanding over the final seven games of the season and a key part of what we achieved in that period.", "who": "Roberto De Zerbi, Tottenham head coach", "when": "30 June 2026", "where": "Tottenham Hotspur official site (contract announcement), also BBC Sport"},
+   "sources": [
+    {"outlet": "Tottenham Hotspur (official)", "url": "https://www.tottenhamhotspur.com/news/1075699/new-deal-for-kinsky", "cached": "data/research/scrape_577c4cb6a2e2.json"},
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/articles/cj4gzn87z4go", "cached": "data/research/scrape_013ec3724be1.json"},
+    {"outlet": "ESPN", "url": "https://www.espn.com/soccer/story/_/id/50696491/antonin-kinsky-tottenham-arsenal", "cached": "data/research/scrape_540ab2c7dccd.json"}
+   ]
+  },
+  {
+   "slot": "now",
+   "fact": "Kinský, now 23, is Tottenham's first-choice keeper this season and has kept six clean sheets (BBC: in 13 Premier League matches). He started today's north London derby against Arsenal.",
+   "year": "2026",
+   "numbers": {"clean_sheets_this_season": 6, "premier_league_matches_this_season": 13, "age_now": 23},
+   "quote": {"text": "A risk? No, because he's a reliable guy.", "who": "Roberto De Zerbi", "when": "December 2026", "where": "asked whether Kinsky's lack of Premier League games had been a concern when giving him the new contract; reported by BBC Sport, 6 Dec 2026"},
+   "sources": [
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/articles/cv36g4g9r1pxo", "cached": "data/research/scrape_346a411aa077.json"},
+    {"outlet": "ESPN", "url": "https://www.espn.com/soccer/story/_/id/50696491/antonin-kinsky-tottenham-arsenal", "cached": "data/research/scrape_540ab2c7dccd.json"},
+    {"outlet": "ESPN (line-up, Arsenal v Tottenham, 6 Dec 2026)", "url": "https://www.espn.co.uk/football/match/_/gameId/401879209/arsenal-tottenham-hotspur", "cached": "data/research/scrape_faf05780be90.json"}
+   ],
+   "note": "'in 13 Premier League matches' is BBC only; the count six is in BBC + ESPN."
+  }
+ ],
+ "quotes": [
+  {"text": "What happened is very rare. I've been coaching for 15 years, I've never done this. It was necessary to preserve the guy, preserve the team. Incredible situation, nothing to comment.", "who": "Igor Tudor, Tottenham interim head coach", "when": "10 March 2026", "where": "post-match press conference, Atlético Madrid 5-2 Tottenham", "source_url": "https://www.theguardian.com/football/2026/mar/10/tudor-says-he-was-protecting-kinsky-with-tottenham-substitution"},
+  {"text": "Toni was outstanding over the final seven games of the season and a key part of what we achieved in that period.", "who": "Roberto De Zerbi, Tottenham head coach", "when": "30 June 2026", "where": "Tottenham contract announcement", "source_url": "https://www.tottenhamhotspur.com/news/1075699/new-deal-for-kinsky"},
+  {"text": "A risk? No, because he's a reliable guy.", "who": "Roberto De Zerbi, Tottenham head coach", "when": "December 2026", "where": "reported by BBC Sport, 6 Dec 2026", "source_url": "https://www.bbc.co.uk/sport/football/articles/cv36g4g9r1pxo"},
+  {"text": "I think every person that has some difficulty, it's about not hiding but taking the lesson and carrying on. That is what I have done.", "who": "Antonín Kinský", "when": "December 2026", "where": "interview with BBC Sport, 6 Dec 2026", "source_url": "https://www.bbc.co.uk/sport/football/articles/cv36g4g9r1pxo"},
+  {"text": "I don't care if they are champions.", "who": "Antonín Kinský", "when": "December 2026, before the north London derby", "where": "reported by ESPN", "source_url": "https://www.espn.com/soccer/story/_/id/50696491/antonin-kinsky-tottenham-arsenal"},
+  {"text": "Let's not forget Kinsky was a huge part - if not the biggest reason - why Tottenham stayed up because of the saves he made towards the end of last season.", "who": "Paul Robinson, former Spurs goalkeeper", "when": "December 2026", "where": "to BBC Sport, 6 Dec 2026", "source_url": "https://www.bbc.co.uk/sport/football/articles/cv36g4g9r1pxo"}
+ ],
+ "outro_question": "Hook him or back him: who handled Kinský right, Tudor or De Zerbi?",
+ "rejected": [
+  {"claim": "Fans sing 'you're the Tottenham wall' to Wonderwall about him", "reason": "one source only (BBC Sport)"},
+  {"claim": "Four clean sheets in his past six Premier League games; 70.7% save rate; 72.9% passing", "reason": "one source only (BBC Sport)"},
+  {"claim": "New contract runs until 2031", "reason": "outlets unclear: 2031 was the length of his original 2025 deal (official site); the new deal's end date isn't stated by the club"},
+  {"claim": "Spurs lost six in a row for the first time in their history", "reason": "Guardian only; BBC counts Tudor's run differently (fourth successive loss)"},
+  {"claim": "Romero appeared to suggest the substitution", "reason": "Guardian's 'appeared to' is an interpretation, not a fact"},
+  {"claim": "'Worst night of his life' / mental-health framing", "reason": "red line: health or mental health beyond what the player said; keep to his own quote about taking the lesson"},
+  {"claim": "Made his Czech Republic debut", "reason": "one source only (BBC Sport); not needed"}
+ ],
+ "credits_used": 9
+}
