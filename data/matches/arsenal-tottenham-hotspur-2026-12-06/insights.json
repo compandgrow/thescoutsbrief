@@ -1,0 +1,292 @@
+{
+ "match": {
+  "home": "Tottenham Hotspur",
+  "away": "Arsenal",
+  "home_short": "TOT",
+  "away_short": "ARS",
+  "score": "1-1",
+  "competition": "Premier League",
+  "date": "2026-12-06",
+  "venue": "Tottenham Hotspur Stadium, London"
+ },
+ "data_mode": "web path (PitchAPI not connected) - no official player ratings; best/worst are Scout's pick from ESPN player stats (BBC Sport users' average ratings quoted only as supporting context)",
+ "headline": "Arsenal had 61% of the ball and 34 touches in Spurs' box to 18, but Tottenham out-created them 1.81 xG to 0.95 and hit the woodwork twice; Gabriel's 74th-minute header from Rice's free-kick earned the leaders a fifth straight draw in all competitions.",
+ "team_story": [
+  {
+   "label": "xG",
+   "home": 1.81,
+   "away": 0.95,
+   "why_it_matters": "Spurs created almost double Arsenal's chance quality with fewer passes; 1.73 of their xG came from open play to Arsenal's 0.73.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401879209/arsenal-tottenham-hotspur Team Stats 'Expected Goals 1.81 / 0.95' (data/research/scrape_faf05780be90.json); https://www.bbc.com/sport/football/live/c820qgwwkp40t Match Stats Expected 'xG 1.8094 / 0.9516', 'xG from open play 1.727 / 0.7258' (data/research/scrape_6f69040fcd84.json)"
+  },
+  {
+   "label": "Possession %",
+   "home": 38.9,
+   "away": 61.1,
+   "why_it_matters": "Arsenal had the ball (522 passes to 330, 91.4% accuracy) but it did not turn into chances; Spurs were happy without it.",
+   "source": "https://www.bbc.com/sport/football/live/c820qgwwkp40t Match Stats Basic Stats 'Overall possession 38.9% / 61.1%', Distribution 'Total passes 330 / 522', 'Pass accuracy % 82.7 / 91.4' (data/research/scrape_6f69040fcd84.json)"
+  },
+  {
+   "label": "Touches in opposition box",
+   "home": 18,
+   "away": 34,
+   "why_it_matters": "Arsenal got into the box almost twice as often and still produced 0.95 xG: lots of entries, few clear shots.",
+   "source": "https://www.bbc.com/sport/football/live/c820qgwwkp40t Match Stats 'Total touches inside the opposition box 18 / 34' (data/research/scrape_6f69040fcd84.json); https://www.espn.com/soccer/team-stats/_/gameId/401879209 Attack 'Touches In Opposition Box 18 / 34' (data/research/scrape_0997a5bcbbb2.json)"
+  },
+  {
+   "label": "Hit woodwork",
+   "home": 2,
+   "away": 0,
+   "why_it_matters": "Both of Spurs' were Porro in one sequence after the equaliser (post, then the rebound off the bar): the winner they did not get.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401879209 Shots 'Hit Woodwork 2 / 0' (data/research/scrape_0997a5bcbbb2.json); https://www.bbc.com/sport/football/live/c820qgwwkp40t Attack 'Hit woodwork 2 / 0' and report 'Pedro Porro struck the post with a low drive, then saw his effort from the rebound brush off the top of the bar' (data/research/scrape_6f69040fcd84.json)"
+  }
+ ],
+ "tactical_change": {
+  "team": "Arsenal",
+  "minute": 61,
+  "before": "4-2-3-1",
+  "after": "4-2-3-1 (shape unchanged in source; personnel change)",
+  "trigger": "triple substitution: Gyökeres for Havertz 61', Hincapié for Calafiori 61', Merino for Ødegaard 62' (Arteta: 'We needed different profiles and new energy')",
+  "effect": "Before the triple change (0-60') Arsenal had 7 shots worth 0.57 xG (0.08 per shot), 2 on target; after it (61'-end) 3 shots worth 0.37 xG (0.12 per shot), 2 on target and the goal. But the game opened up: Spurs went from 6 shots / 0.73 xG before 61' to 7 shots / 1.10 xG after, including Maddison's 0.55 xG chance at 67' and Porro's woodwork double. Arteta: 'it is true we also had to open up as well and Spurs had their chances.'",
+  "evidence": [
+   {
+    "label": "Arsenal xG per shot",
+    "before": 0.08,
+    "after": 0.12,
+    "source": "data/matches/arsenal-tottenham-hotspur-2026-12-06/derived.json (analysis.py over shots_espn.json, ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401879209/arsenal-tottenham-hotspur) ARS_pre_sub_0_60.xg_per_shot / ARS_post_sub_61_end.xg_per_shot"
+   },
+   {
+    "label": "Arsenal shots on target",
+    "before": 2,
+    "after": 2,
+    "source": "data/matches/arsenal-tottenham-hotspur-2026-12-06/derived.json (analysis.py over shots_espn.json, ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401879209/arsenal-tottenham-hotspur) ARS_pre_sub_0_60.on_target / ARS_post_sub_61_end.on_target (7 shots vs 3 shots)"
+   },
+   {
+    "label": "Spurs xG",
+    "before": 0.73,
+    "after": 1.1,
+    "source": "data/matches/arsenal-tottenham-hotspur-2026-12-06/derived.json (analysis.py over shots_espn.json, ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401879209/arsenal-tottenham-hotspur) TOT_pre_sub_0_60.xg / TOT_post_sub_61_end.xg"
+   },
+   {
+    "label": "Spurs shots",
+    "before": 6,
+    "after": 7,
+    "source": "data/matches/arsenal-tottenham-hotspur-2026-12-06/derived.json (analysis.py over shots_espn.json, ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401879209/arsenal-tottenham-hotspur) TOT_pre_sub_0_60.shots / TOT_post_sub_61_end.shots (60 min vs ~33 min)"
+   }
+  ],
+  "second_half_shift": {
+   "fact": "Arsenal's xG went from 0.14 in the first half (4 shots) to 0.80 in the second (6 shots); 3 of the 6 second-half shots were set pieces or corners.",
+   "source": "data/matches/arsenal-tottenham-hotspur-2026-12-06/derived.json (analysis.py over shots_espn.json, ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401879209/arsenal-tottenham-hotspur) ARS_1st / ARS_2nd"
+  },
+  "sub_source": "https://www.bbc.com/sport/football/live/c820qgwwkp40t line-ups 'K. Havertz V. Gyökeres 61'', 'R. Calafiori P. Hincapié 61'', 'M. Ødegaard(c) Mikel Merino 62'' (data/research/scrape_6f69040fcd84.json); https://www.espn.co.uk/football/match/_/gameId/401879209/arsenal-tottenham-hotspur Substitutions (data/research/scrape_faf05780be90.json); https://www.bbc.com/sport/football/live/c820qgwwkp40t live text entry 22 Arteta to Sky Sports 'We needed different profiles and new energy'; entry 08 Arteta to MOTD 'things we had to alter and change to be much more penetrative and direct ... we also had to open up as well and Spurs had their chances'; https://www.espn.co.uk/football/report/_/gameId/401879209 'Viktor Gyökeres sent on in a triple substitution' (data/research/scrape_db06db9d43e2.json)",
+  "confidence": "medium (subs and timing are certain; no source gives a new formation; post-sub window is ~33 min vs 60 min before, and small shot counts)"
+ },
+ "best_player": {
+  "name": "Mohammed Kudus",
+  "team": "Tottenham Hotspur",
+  "rating": null,
+  "stats": [
+   [
+    "goal",
+    "1 (37', acrobatic volley)"
+   ],
+   [
+    "xG of the shot",
+    "0.16"
+   ],
+   [
+    "xGOT of the shot",
+    "0.58"
+   ],
+   [
+    "touches",
+    "43"
+   ],
+   [
+    "BBC Sport users' average",
+    "7.88 (top of both teams)"
+   ]
+  ],
+  "why": "Scout's pick. Scored the game's best goal from a 0.16 xG chance, struck so well it was worth 0.58 xGOT, his first goal of the season. BBC Sport users made him Player of the match (7.88, highest of all 30 players).",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401879209 Kudus row: TCH 43, G 1, xG 0.16, SOG 1, SHOT 1 (data/research/scrape_13e034c705c7.json); shots_espn.json n=6 M. Kudus 37' xg 0.16 xgot 0.58 Goal; https://www.espn.co.uk/football/report/_/gameId/401879209 'acrobatic volley past Raya for a well-timed first goal of the season' (data/research/scrape_db06db9d43e2.json); https://www.bbc.com/sport/football/live/c820qgwwkp40t Player of the match 'M. Kudus Average rating 7.88' (data/research/scrape_6f69040fcd84.json)"
+ },
+ "runner_up_player": {
+  "name": "Andy Robertson",
+  "team": "Tottenham Hotspur",
+  "rating": null,
+  "stats": [
+   [
+    "assist",
+    "1 (Kudus 37')"
+   ],
+   [
+    "xA",
+    "0.26"
+   ],
+   [
+    "big chances created",
+    "1"
+   ],
+   [
+    "touches",
+    "64"
+   ],
+   [
+    "defensive interventions",
+    "6"
+   ]
+  ],
+  "why": "Scout's pick. Spurs' top xA creator and the most touches in their team; the assist was his 64th in the Premier League, level with Trent Alexander-Arnold for the most by a defender.",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401879209 Robertson row: TCH 64, A 1, xA 0.26, BCC 1, DINT 6, DUELW 4 (data/research/scrape_13e034c705c7.json); https://www.espn.co.uk/football/report/_/gameId/401879209 'Andy Robertson's 64th assist in the Premier League -- putting him level with Trent Alexander-Arnold as the defender with the most in the division' (data/research/scrape_db06db9d43e2.json)"
+ },
+ "honourable_mention": {
+  "name": "Sandro Tonali",
+  "team": "Tottenham Hotspur",
+  "stats": [
+   [
+    "touches",
+    "49"
+   ],
+   [
+    "xG",
+    "0.31 (shot saved by Raya, 36')"
+   ],
+   [
+    "defensive interventions",
+    "4"
+   ],
+   [
+    "duels won",
+    "5"
+   ],
+   [
+    "yellow card",
+    "38'"
+   ]
+  ],
+  "why": "Ran Spurs' midfield until 90'+2: second-best chance before the break, saved by Raya, and 4 defensive interventions. ESPN/PA: 'Tonali's endless energy tipped the balance back in Spurs' favour'.",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401879209 Tonali row: TCH 49, xG 0.31, SOG 1, DINT 4, DUELW 5 (data/research/scrape_13e034c705c7.json); shots_espn.json n=5; https://www.espn.co.uk/football/report/_/gameId/401879209 (data/research/scrape_db06db9d43e2.json); https://www.bbc.com/sport/football/live/c820qgwwkp40t line-ups 'S. Tonali 38', Yellow Card', 'A. Gray 92''"
+ },
+ "worst_player": {
+  "name": "Kai Havertz",
+  "team": "Arsenal",
+  "rating": null,
+  "stats": [
+   [
+    "minutes",
+    "61 (subbed for Gyökeres)"
+   ],
+   [
+    "shots",
+    "0"
+   ],
+   [
+    "xG",
+    "0.00"
+   ],
+   [
+    "touches",
+    "26"
+   ],
+   [
+    "defensive interventions",
+    "0"
+   ],
+   [
+    "BBC Sport users' average",
+    "3.95 (lowest of all 30 players)"
+   ]
+  ],
+  "why": "Scout's pick. Arsenal's starting striker played 61 minutes without a shot (0.00 xG, 0.01 xA) and with 26 touches, while his team had 34 touches in the box; replaced first in the triple change. BBC Sport users rated him lowest on the pitch (3.95) and BBC's ratings piece headline reads 'no Havertz threat'.",
+  "anger_worthy": true,
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401879209 Havertz row: TCH 26, G 0, A 0, xG 0.00, xA 0.01, SOG 0, SHOT 0, BCC 0, DINT 0, DUELW 3 (data/research/scrape_13e034c705c7.json); shots_espn.json (no K. Havertz shot; derived.json ARS_starters_with_0_shots); https://www.bbc.com/sport/football/live/c820qgwwkp40t line-ups 'K. Havertz V. Gyökeres 61'', Arsenal ratings 'K. Havertz Average Rating: 3.95', related link 'Tonali's all-action display but no Havertz threat' (data/research/scrape_6f69040fcd84.json)"
+ },
+ "worst_runner_up": {
+  "name": "Martin Ødegaard",
+  "team": "Arsenal",
+  "stats": [
+   [
+    "minutes",
+    "62"
+   ],
+   [
+    "touches",
+    "51"
+   ],
+   [
+    "shots",
+    "2 (1 on target)"
+   ],
+   [
+    "xG",
+    "0.09"
+   ],
+   [
+    "defensive interventions",
+    "0"
+   ],
+   [
+    "duels won",
+    "1"
+   ]
+  ],
+  "why": "Arsenal's captain and No. 10: 0.09 xG and 0.01 xA from 51 touches; BBC analysis says he and Bruno Guimarães were 'totally outshone in midfield'. Not anger-worthy on its own (his 52' shot was worth 0.53 xGOT).",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401879209 Ødegaard row: TCH 51, xG 0.09, xA 0.01, SOG 1, SHOT 2, DINT 0, DUELW 1 (data/research/scrape_13e034c705c7.json); shots_espn.json n=1, n=10; https://www.bbc.com/sport/football/live/c820qgwwkp40t 'Arsenal analysis: Poor Gunners can count themselves lucky' (data/research/scrape_6f69040fcd84.json)"
+ },
+ "goalkeeper_note": {
+  "fact": "Both keepers made 3 saves from 4 shots on target, but Raya faced 1.81 xG to Kinsky's 0.95; ESPN credits Raya with 2 big-chance saves, and his saves included Spurs' two best on-target chances (Tonali 0.31 xG at 36', Maddison 0.55 xG at 67').",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401879209 Raya row: GA 1, SV 3, SOGA 4, xGC 1.81, xGOTC 1.27, GP 0.27, BCS 2; Kinsky row: GA 1, SV 3, SOGA 4, xGC 0.95, xGOTC 1.31, GP 0.31 (data/research/scrape_13e034c705c7.json); shots_espn.json n=5 Tonali xg 0.31 Saved, n=17 Maddison xg 0.55 Saved"
+ },
+ "surprise_stat": {
+  "value": "6.95 km v 5.75 km",
+  "label": "high-speed running, Arsenal v Spurs",
+  "context": "The story was Spurs' energy, but Arsenal ran further at high speed (and covered 120.68 km to 118.71 km in total). Spurs won on what they did with the ball: 1.81 xG to 0.95 from 39% possession.",
+  "source": "https://www.bbc.com/sport/football/live/c820qgwwkp40t Match Stats 'High-speed Running Tottenham Hotspur 5.75 (Km) Arsenal 6.95 (Km)', 'Distance covered 118.71 / 120.68 (Km)' (data/research/scrape_6f69040fcd84.json)"
+ },
+ "momentum_note": {
+  "fact": "BBC's momentum table had Arsenal as the bigger threat in 20 of the 23 minutes from 10' to 32'; Spurs then owned every minute from 36' to 44', the spell of Tonali's chance and Kudus' goal.",
+  "source": "data/matches/arsenal-tottenham-hotspur-2026-12-06/derived.json (analysis.py over BBC Match momentum table view, https://www.bbc.com/sport/football/live/c820qgwwkp40t, data/research/scrape_6f69040fcd84.json) momentum.opening_10_32 / momentum.kudus_goal_spell_36_44"
+ },
+ "set_pieces": {
+  "fact": "Arsenal's equaliser was a 0.04 xG header from a Rice free-kick; set plays gave Arsenal 0.23 xG to Spurs' 0.08. Rice: 'It has been one of our weak points this season, not scoring enough from them.'",
+  "source": "shots_espn.json n=20 G. Magalhães 74' xg 0.04 xgot 0.17 Set Piece Goal; https://www.bbc.com/sport/football/live/c820qgwwkp40t Expected 'xG from set play 0.0824 / 0.2258', live text entry 04 Rice to MOTD (data/research/scrape_6f69040fcd84.json)"
+ },
+ "table_context": [
+  {
+   "fact": "Arsenal stay 1st on 31 points from 14 games, four clear of Manchester City (27); Spurs are 10th on 20.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401879209/arsenal-tottenham-hotspur English Premier League Table (data/research/scrape_faf05780be90.json); https://www.bbc.com/sport/football/live/c820qgwwkp40t Summary 'Draw leaves Gunners four points clear of Man City', Premier League table (data/research/scrape_6f69040fcd84.json)"
+  },
+  {
+   "fact": "Arsenal: fifth straight draw in all competitions (Newcastle 2-2, Dortmund 1-1, Man City 2-2, Brentford 1-1, Spurs 1-1) and fourth in a row in the league; last win 1-0 v Hull on 7 Nov.",
+   "source": "https://www.espn.co.uk/football/team/results/_/id/359 (data/research/scrape_ebf9fe6ffb4e.json); https://www.espn.co.uk/football/report/_/gameId/401879209 'fourth consecutive Premier League draw' (data/research/scrape_db06db9d43e2.json); https://www.espn.co.uk/football/match/_/gameId/401879209/arsenal-tottenham-hotspur commentary 'fifth straight draw across all competitions' (data/research/scrape_faf05780be90.json)"
+  },
+  {
+   "fact": "Spurs: unbeaten in four league games (W W D D) and one defeat in their last nine matches; they lost both league derbies last season 4-1.",
+   "source": "https://www.bbc.com/sport/football/live/c820qgwwkp40t Summary 'Spurs stay 10th, unbeaten in four games', Previous scores 'Tottenham Hotspur 1, Arsenal 4 22 Feb 2026', 'Arsenal 4, Tottenham Hotspur 1 23 Nov 2025' (data/research/scrape_6f69040fcd84.json); https://www.espn.co.uk/football/report/_/gameId/401879209 'only one defeat in their last nine matches' (data/research/scrape_db06db9d43e2.json)"
+  },
+  {
+   "fact": "A win would have been Spurs' first north London derby win since May 2022.",
+   "source": "https://www.bbc.com/sport/football/live/c820qgwwkp40t report 'Mohammed Kudus put Spurs on course for their first derby win since May 2022' (data/research/scrape_6f69040fcd84.json)"
+  }
+ ],
+ "result_context": {
+  "winner": null,
+  "loser": null,
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [],
+ "caveats": [
+  "No official player ratings; best/worst are Scout's pick from ESPN player stats (goals, xG/xGOT, xA, touches, shots, defensive interventions, duels). BBC Sport users' averages are fan votes, quoted only as supporting context, never as the rating.",
+  "Worst pick anger_worthy=true because the numbers are clearly poor for a starting striker (0 shots, 0.00 xG, 26 touches in 61 min, lowest BBC users' average 3.95), but no error led to a goal: keep the anger measured.",
+  "Both clubs are watched rivals and the result is a draw: banter=false, no banter_material. Keep the tone even between the two fan bases.",
+  "The 16' saved long shot: ESPN shot map, Match Leaders and player stats credit Gabriel (2 SOG), the ESPN/PA recap says Konsa ('30-yard effort'). Do not name the shooter on screen.",
+  "Porro's woodwork double: shot map lists both as 78' Off Target; BBC report says 'three minutes later' than the 74' goal. Say 'minutes after the equaliser'.",
+  "xG: team stats 1.81 / 0.95 (ESPN, BBC 1.8094 / 0.9516); shot-map sum 1.83 / 0.94 (rounding). Use team stats for totals, shot map for splits only.",
+  "Tactical change: formation stays 4-2-3-1 in every source; the change is personnel (triple sub). Post-sub window ~33 min vs 60 min before; shot counts are small.",
+  "Momentum counts are BBC per-minute 'team with most threat' labels (96 rows incl. stoppage), not a magnitude.",
+  "Fan comments on the BBC live page are not used as facts.",
+  "Firecrawl for this match's analysis: 0 credits, 0 calls (ESPN player stats and recap were free local scrapes). Month usage read 114/800 credits, 82 calls before; 118/800, 85 calls after, the +4 credits / +3 calls being another match's fetch (ESPN 401882784, Atlético v Betis) running in parallel per data/research/usage.json."
+ ]
+}
