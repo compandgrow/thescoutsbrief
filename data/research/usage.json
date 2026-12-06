@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 97,
+  "credits": 105,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -6025,6 +6025,46 @@
    {
     "at": "2026-12-06T17:50:39Z",
     "what": "local scrape https://www.espn.co.uk/football/player-stats/_/gameId/401882785",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:50:46Z",
+    "what": "search Kinsky Atletico Madrid Tudor",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-06T17:50:53Z",
+    "what": "scrape https://www.espn.com/soccer/story/_/id/50696491/antonin-kinsky-tottenham-arsenal",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-06T17:50:54Z",
+    "what": "search Kinsky taken off after 17 minutes Atletico Madrid Tudor",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-06T17:50:58Z",
+    "what": "local scrape https://www.theguardian.com/football/2026/mar/10/tudor-says-he-was-protecting-kinsky-with-tottenham-substitution",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:50:58Z",
+    "what": "local scrape https://www.theguardian.com/football/2026/mar/10/humiliation-for-kinsky-as-tottenham-are-thrashed-by-atletico-madrid",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:51:12Z",
+    "what": "search Antonin Kinsky signs new contract",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-06T17:51:22Z",
+    "what": "scrape https://www.tottenhamhotspur.com/news/1075699/new-deal-for-kinsky",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-06T17:51:38Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/articles/cj63nnekkejo",
     "credits": 0
    }
   ]

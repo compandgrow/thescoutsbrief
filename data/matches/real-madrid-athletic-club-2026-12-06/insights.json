@@ -1,0 +1,233 @@
+{
+ "match": {
+  "home": "Athletic Club",
+  "away": "Real Madrid",
+  "home_short": "ATH",
+  "away_short": "RMA",
+  "score": "1-1",
+  "competition": "LaLiga",
+  "date": "2026-12-06",
+  "venue": "San Mamés, Bilbao"
+ },
+ "data_mode": "web path (PitchAPI not connected) - no player ratings; best/worst are Scout's pick from ESPN player stats",
+ "headline": "Ten-man Real Madrid drew 1-1 at San Mamés: after Tchouaméni's 33rd-minute red card Athletic took 14 shots (0.94 xG) to Madrid's 7, but scored only from a corner, and Huijsen answered from a corner five minutes later.",
+ "team_story": [
+  {
+   "label": "xG",
+   "home": 1.1,
+   "away": 0.73,
+   "why_it_matters": "Athletic created more with the extra man but not much more: 1.10 xG from 18 shots is 0.06 per shot.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401882785/real-madrid-athletic-club Team Stats (data/research/scrape_0d3eda613959.json)"
+  },
+  {
+   "label": "Shots",
+   "home": 18,
+   "away": 9,
+   "why_it_matters": "Double the shots, but 13 of Athletic's 18 came after the red card and only 5 were on target.",
+   "source": "https://www.bbc.com/sport/football/live/c60rk9vvqnert Match Stats Basic Stats (data/research/scrape_d46fd4bde014.json); https://www.espn.com/soccer/team-stats/_/gameId/401882785 Shots"
+  },
+  {
+   "label": "Duels won",
+   "home": 36,
+   "away": 65,
+   "why_it_matters": "With ten men Madrid won 65 duels to 36: they defended by winning the ball back one-on-one.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401882785/real-madrid-athletic-club Team Stats (data/research/scrape_0d3eda613959.json)"
+  },
+  {
+   "label": "Fouls committed",
+   "home": 27,
+   "away": 8,
+   "why_it_matters": "Athletic fouled 27 times against ten men (6 yellow cards), breaking up their own rhythm; Madrid only fouled 8 times.",
+   "source": "https://www.bbc.com/sport/football/live/c60rk9vvqnert Match Stats Defence (data/research/scrape_d46fd4bde014.json); https://www.espn.co.uk/football/match/_/gameId/401882785/real-madrid-athletic-club Team Stats"
+  },
+  {
+   "label": "Possession %",
+   "home": 59.3,
+   "away": 40.7,
+   "why_it_matters": "Context: Athletic had the ball and 33 touches in the box to 19, so Madrid's point came from defending.",
+   "source": "https://www.bbc.com/sport/football/live/c60rk9vvqnert Match Stats Basic Stats (data/research/scrape_d46fd4bde014.json)"
+  }
+ ],
+ "tactical_change": {
+  "team": "Real Madrid",
+  "minute": 33,
+  "before": "4-2-3-1",
+  "after": "10 men (shape after the red card not stated by any source)",
+  "trigger": "red card: Tchouaméni sent off after VAR review for a challenge on Gerenabarrena",
+  "effect": "Before the red (0-33') Athletic had 4 shots / 0.16 xG; after it (34'-end) 14 shots / 0.94 xG and 6 corner shots. Madrid went from 2 shots / 0.13 xG to 7 shots / 0.63 xG over a longer spell and still scored, from a corner.",
+  "evidence": [
+   {
+    "label": "Athletic shots",
+    "before": 4,
+    "after": 14,
+    "source": "data/matches/real-madrid-athletic-club-2026-12-06/derived.json (analysis.py over shots_espn.json, ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401882785/real-madrid-athletic-club) ATH_pre_red_0_33 / ATH_post_red_34_end"
+   },
+   {
+    "label": "Athletic xG",
+    "before": 0.16,
+    "after": 0.94,
+    "source": "data/matches/real-madrid-athletic-club-2026-12-06/derived.json (analysis.py over shots_espn.json, ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401882785/real-madrid-athletic-club)"
+   },
+   {
+    "label": "Athletic shots from corners",
+    "before": 1,
+    "after": 6,
+    "source": "data/matches/real-madrid-athletic-club-2026-12-06/derived.json (analysis.py over shots_espn.json, ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401882785/real-madrid-athletic-club)"
+   },
+   {
+    "label": "Madrid shots",
+    "before": 2,
+    "after": 7,
+    "source": "data/matches/real-madrid-athletic-club-2026-12-06/derived.json (analysis.py over shots_espn.json, ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401882785/real-madrid-athletic-club) RMA_pre_red_0_33 / RMA_post_red_34_end"
+   }
+  ],
+  "red_card_source": "https://www.bbc.com/sport/football/live/c60rk9vvqnert line-ups 'A. Tchouaméni ... Red Card at 33 minutes' (data/research/scrape_d46fd4bde014.json); https://www.espn.co.uk/football/report/_/gameId/401882785 recap 'Tchouameni was sent off for a challenge on Gerenabarrena, the midfielder dismissed following VAR consultation' (data/research/scrape_2f8f9b674d2a.json)",
+  "confidence": "medium (split is clear in the shot map; Madrid's formation after the red card is not in any cached source; the post-red window is ~64 min vs 33 min before)"
+ },
+ "best_player": {
+  "name": "Dean Huijsen",
+  "team": "Real Madrid",
+  "rating": null,
+  "stats": [
+   [
+    "goal",
+    "1 (56', equaliser)"
+   ],
+   [
+    "xGOT of the goal",
+    "0.93"
+   ],
+   [
+    "defensive interventions",
+    "8"
+   ],
+   [
+    "touches",
+    "48"
+   ]
+  ],
+  "why": "Scout's pick. The centre-back scored the equaliser five minutes after Athletic went ahead, a 0.14 xG chance struck so well it was worth 0.93 xGOT, and made 8 defensive interventions while Madrid were a man down. ESPN/PA recap: 'Dean Huijsen rescued a point for 10-man Real Madrid'.",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401882785 Huijsen row: TCH 48, G 1, xG 0.14, SOG 1, DINT 8, DUELW 3 (data/research/scrape_dbb3e0c33aa9.json); shots_espn.json n=12 D. Huijsen 56' xg 0.14 xgot 0.93 From Corner Goal; https://www.espn.co.uk/football/report/_/gameId/401882785 (data/research/scrape_2f8f9b674d2a.json)"
+ },
+ "runner_up_player": {
+  "name": "Thibaut Courtois",
+  "team": "Real Madrid",
+  "rating": null,
+  "stats": [
+   [
+    "saves",
+    "4"
+   ],
+   [
+    "shots on target faced",
+    "5"
+   ],
+   [
+    "xGOT faced",
+    "1.27"
+   ],
+   [
+    "goals prevented",
+    "0.27"
+   ]
+  ],
+  "why": "Scout's pick. Faced 1.27 xGOT and conceded 1; tipped Sancet's 0.44 xGOT shot over (9') and made a low save from Navarro (85').",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401882785 Courtois row: GA 1, SV 4, SOGA 5, xGC 1.10, xGOTC 1.27, GP 0.27 (data/research/scrape_dbb3e0c33aa9.json); shots_espn.json n=4 Sancet xgot 0.44 Saved; https://www.espn.co.uk/football/report/_/gameId/401882785 'Thibaut Courtois tipped the shot over the crossbar', 'Courtois made a low save from Robert Navarro'"
+ },
+ "honourable_mention": {
+  "name": "Eduardo Camavinga",
+  "team": "Real Madrid",
+  "stats": [
+   [
+    "defensive interventions",
+    "12"
+   ],
+   [
+    "duels won",
+    "8"
+   ],
+   [
+    "yellow card",
+    "20'"
+   ]
+  ],
+  "why": "Played the whole match on a 20th-minute booking, and after the red card he was the only defensive midfielder left; 12 defensive interventions, the most in Madrid's team.",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401882785/real-madrid-athletic-club Match Leaders 'E. Camavinga 12 defensive interventions, 2 TKL, 8 DUELW' (data/research/scrape_0d3eda613959.json); https://www.espn.co.uk/football/player-stats/_/gameId/401882785 Camavinga row DINT 12 DUELW 8; https://www.bbc.com/sport/football/live/c60rk9vvqnert line-ups 'E. Camavinga Yellow Card at 20 minutes'"
+ },
+ "worst_player": {
+  "name": "Iñaki Williams",
+  "team": "Athletic Club",
+  "rating": null,
+  "stats": [
+   [
+    "touches",
+    "18"
+   ],
+   [
+    "shots",
+    "1 (blocked)"
+   ],
+   [
+    "xG",
+    "0.07"
+   ],
+   [
+    "minutes",
+    "90+ (not substituted)"
+   ]
+  ],
+  "why": "Scout's pick. Athletic's captain and striker played the full match, about an hour of it against ten men, and touched the ball 18 times, the fewest of any Athletic starter. One blocked shot worth 0.07 xG.",
+  "anger_worthy": false,
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401882785 I. Williams row: TCH 18, G 0, xG 0.07, SOG 0, SHOT 1 (data/research/scrape_dbb3e0c33aa9.json); shots_espn.json n=9 I. Williams 50' Blocked xg 0.07; https://www.bbc.com/sport/football/live/c60rk9vvqnert line-ups 'I. Williams(c), Captain' with no substitution"
+ },
+ "favourite_low_point": {
+  "fact": "Vinícius Júnior had 0 shots and 33 touches in 71 minutes before Mbappé replaced him; Mbappé then had 3 shots (0.36 xG), none on target.",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401882785 Vinícius row TCH 33, SHOT 0; Mbappé row TCH 13, xG 0.36, SOG 0, SHOT 3 (data/research/scrape_dbb3e0c33aa9.json); https://www.bbc.com/sport/football/live/c60rk9vvqnert line-ups 'Vinícius Júnior K. Mbappé 71''; derived.json RMA_starters_with_0_shots"
+ },
+ "goalkeeper_note": {
+  "fact": "Both goals came from corners: Laporte's header (0.30 xG, 51') and Huijsen's finish (0.14 xG, 56'), five minutes apart.",
+  "source": "data/matches/real-madrid-athletic-club-2026-12-06/derived.json (analysis.py over shots_espn.json, ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401882785/real-madrid-athletic-club) goals[]; https://www.espn.co.uk/football/match/_/gameId/401882785/real-madrid-athletic-club shot map n=10, n=12"
+ },
+ "surprise_stat": {
+  "value": "65-36",
+  "label": "duels won, Real Madrid v Athletic",
+  "context": "Madrid played 57 minutes plus stoppage time with ten men and still won 29 more duels than Athletic, who also committed 27 fouls to Madrid's 8.",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401882785/real-madrid-athletic-club Team Stats 'Duels Won 36 / 65', 'Fouls Committed 27 / 8' (data/research/scrape_0d3eda613959.json); https://www.bbc.com/sport/football/live/c60rk9vvqnert Fouls committed 27 / 8"
+ },
+ "set_pieces": {
+  "fact": "Athletic took 7 of their 18 shots from corners (8 corners to 4); 6 of those came after the red card.",
+  "source": "data/matches/real-madrid-athletic-club-2026-12-06/derived.json (analysis.py over shots_espn.json, ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401882785/real-madrid-athletic-club) ATH_all.corner_shots 7, ATH_post_red_34_end.corner_shots 6; https://www.bbc.com/sport/football/live/c60rk9vvqnert Corners taken 8 / 4"
+ },
+ "table_context": [
+  {
+   "fact": "Real Madrid are 2nd on 37 points from 16 games, 8 points behind leaders Barcelona (45 from 16).",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401882785/real-madrid-athletic-club LaLiga table (data/research/scrape_0d3eda613959.json); https://www.espn.co.uk/football/report/_/gameId/401882785 'The result leaves second-placed Real eight points behind leaders Barcelona' (data/research/scrape_2f8f9b674d2a.json)"
+  },
+  {
+   "fact": "Madrid had won the previous three meetings listed by BBC (1-0 Apr 2025, 3-0 at San Mamés Dec 2025, 4-2 May 2026).",
+   "source": "https://www.bbc.com/sport/football/live/c60rk9vvqnert Head to Head, Previous scores (data/research/scrape_d46fd4bde014.json)"
+  },
+  {
+   "fact": "Madrid's last six LaLiga results (oldest first): W W W L W D.",
+   "source": "https://www.bbc.com/sport/football/live/c60rk9vvqnert Spanish La Liga table, Form last 6 (data/research/scrape_d46fd4bde014.json)"
+  }
+ ],
+ "result_context": {
+  "winner": null,
+  "loser": null,
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [],
+ "caveats": [
+  "No official player ratings; best/worst are Scout's pick from ESPN player stats (touches, xG, defensive interventions, duels).",
+  "Worst pick is mild (anger_worthy false). Alternatives: Berchiche (5 shots, 0 on target, 0.26 xG) for Athletic; Vinícius (0 shots in 71 min) for Madrid, but Madrid were down to ten for most of his time, so no anger.",
+  "Tchouaméni (red card 33') is not eligible for worst player (under 45 minutes); his dismissal is the trigger, use it as the turning point, not as an angry beat unless the reel only states the fact (VAR review, challenge on Gerenabarrena).",
+  "Shots on target: team stats ATH 5 / RMA 3 (BBC, ESPN, Courtois SOGA 5); shot map has 4 ATH Saved/Goal and 6 Blocked (team stats say 5 blocked). Quote team totals from team stats, splits from the shot map only.",
+  "xG: ESPN team stats 1.10 / 0.73; shot-map sum 1.10 / 0.76 (Mbappé 0.37 in map vs 0.36 in player stats; rounding). Use 1.10 / 0.73 for full match; splits from shot map.",
+  "Possession: BBC 59.3/40.7, ESPN 59/41.",
+  "Madrid's shape after the red card is not in any cached source; do not show a formation change.",
+  "No manager quotes cached (BBC report not yet published at fetch time). Firecrawl for analysis: 0 credits (ESPN recap and player stats were free local fetches)."
+ ]
+}

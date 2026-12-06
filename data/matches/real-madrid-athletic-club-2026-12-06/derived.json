@@ -1,0 +1,296 @@
+{
+ "ATH_1st": {
+  "shots": 5,
+  "xg": 0.17,
+  "on_target": 1,
+  "blocked": 2,
+  "off_target": 2,
+  "goals": 0,
+  "xgot": 0.44,
+  "set_piece_shots": 1,
+  "corner_shots": 1,
+  "set_piece_xg": 0.01
+ },
+ "ATH_2nd": {
+  "shots": 13,
+  "xg": 0.93,
+  "on_target": 3,
+  "blocked": 4,
+  "off_target": 6,
+  "goals": 1,
+  "xgot": 0.83,
+  "set_piece_shots": 6,
+  "corner_shots": 6,
+  "set_piece_xg": 0.55
+ },
+ "ATH_all": {
+  "shots": 18,
+  "xg": 1.1,
+  "on_target": 4,
+  "blocked": 6,
+  "off_target": 8,
+  "goals": 1,
+  "xgot": 1.27,
+  "set_piece_shots": 7,
+  "corner_shots": 7,
+  "set_piece_xg": 0.56
+ },
+ "ATH_pre_red_0_33": {
+  "shots": 4,
+  "xg": 0.16,
+  "on_target": 1,
+  "blocked": 2,
+  "off_target": 1,
+  "goals": 0,
+  "xgot": 0.44,
+  "set_piece_shots": 1,
+  "corner_shots": 1,
+  "set_piece_xg": 0.01
+ },
+ "ATH_post_red_34_end": {
+  "shots": 14,
+  "xg": 0.94,
+  "on_target": 3,
+  "blocked": 4,
+  "off_target": 7,
+  "goals": 1,
+  "xgot": 0.83,
+  "set_piece_shots": 6,
+  "corner_shots": 6,
+  "set_piece_xg": 0.55
+ },
+ "ATH_after_mbappe_71_end": {
+  "shots": 9,
+  "xg": 0.41,
+  "on_target": 2,
+  "blocked": 1,
+  "off_target": 6,
+  "goals": 0,
+  "xgot": 0.14,
+  "set_piece_shots": 5,
+  "corner_shots": 5,
+  "set_piece_xg": 0.25
+ },
+ "RMA_1st": {
+  "shots": 2,
+  "xg": 0.13,
+  "on_target": 1,
+  "blocked": 1,
+  "off_target": 0,
+  "goals": 0,
+  "xgot": 0.68,
+  "set_piece_shots": 2,
+  "corner_shots": 1,
+  "set_piece_xg": 0.13
+ },
+ "RMA_2nd": {
+  "shots": 7,
+  "xg": 0.63,
+  "on_target": 2,
+  "blocked": 2,
+  "off_target": 3,
+  "goals": 1,
+  "xgot": 0.96,
+  "set_piece_shots": 4,
+  "corner_shots": 1,
+  "set_piece_xg": 0.3
+ },
+ "RMA_all": {
+  "shots": 9,
+  "xg": 0.76,
+  "on_target": 3,
+  "blocked": 3,
+  "off_target": 3,
+  "goals": 1,
+  "xgot": 1.64,
+  "set_piece_shots": 6,
+  "corner_shots": 2,
+  "set_piece_xg": 0.43
+ },
+ "RMA_pre_red_0_33": {
+  "shots": 2,
+  "xg": 0.13,
+  "on_target": 1,
+  "blocked": 1,
+  "off_target": 0,
+  "goals": 0,
+  "xgot": 0.68,
+  "set_piece_shots": 2,
+  "corner_shots": 1,
+  "set_piece_xg": 0.13
+ },
+ "RMA_post_red_34_end": {
+  "shots": 7,
+  "xg": 0.63,
+  "on_target": 2,
+  "blocked": 2,
+  "off_target": 3,
+  "goals": 1,
+  "xgot": 0.96,
+  "set_piece_shots": 4,
+  "corner_shots": 1,
+  "set_piece_xg": 0.3
+ },
+ "RMA_after_mbappe_71_end": {
+  "shots": 4,
+  "xg": 0.43,
+  "on_target": 1,
+  "blocked": 2,
+  "off_target": 1,
+  "goals": 0,
+  "xgot": 0.03,
+  "set_piece_shots": 2,
+  "corner_shots": 0,
+  "set_piece_xg": 0.15
+ },
+ "players_by_xg": [
+  [
+   "K. Mbappé",
+   "RMA",
+   3,
+   0,
+   0.37,
+   0
+  ],
+  [
+   "A. Laporte",
+   "ATH",
+   2,
+   1,
+   0.34,
+   1
+  ],
+  [
+   "Y. Berchiche",
+   "ATH",
+   5,
+   0,
+   0.25,
+   0
+  ],
+  [
+   "N. Williams",
+   "ATH",
+   4,
+   0,
+   0.2,
+   0
+  ],
+  [
+   "D. Huijsen",
+   "RMA",
+   1,
+   1,
+   0.14,
+   1
+  ],
+  [
+   "A. Rüdiger",
+   "RMA",
+   1,
+   1,
+   0.12,
+   0
+  ],
+  [
+   "Á. Berenguer",
+   "ATH",
+   2,
+   1,
+   0.07,
+   0
+  ],
+  [
+   "I. Williams",
+   "ATH",
+   1,
+   0,
+   0.07,
+   0
+  ],
+  [
+   "O. Sancet",
+   "ATH",
+   1,
+   1,
+   0.06,
+   0
+  ],
+  [
+   "J. Bellingham",
+   "RMA",
+   2,
+   0,
+   0.06,
+   0
+  ],
+  [
+   "C. Espí",
+   "RMA",
+   1,
+   1,
+   0.06,
+   0
+  ],
+  [
+   "R. Navarro",
+   "ATH",
+   1,
+   1,
+   0.05,
+   0
+  ],
+  [
+   "P. Canales",
+   "ATH",
+   1,
+   0,
+   0.04,
+   0
+  ],
+  [
+   "H. Rincón",
+   "ATH",
+   1,
+   0,
+   0.02,
+   0
+  ],
+  [
+   "A. Güler",
+   "RMA",
+   1,
+   0,
+   0.01,
+   0
+  ]
+ ],
+ "goals": [
+  [
+   "A. Laporte",
+   "ATH",
+   "51'",
+   0.3,
+   0.69,
+   "From Corner"
+  ],
+  [
+   "D. Huijsen",
+   "RMA",
+   "56'",
+   0.14,
+   0.93,
+   "From Corner"
+  ]
+ ],
+ "RMA_starters_with_0_shots": [
+  "Vinícius Júnior",
+  "Y. Diomande",
+  "E. Camavinga",
+  "F. Valverde",
+  "M. Cucurella",
+  "T. Courtois"
+ ],
+ "ATH_best_chance_xg": 0.3,
+ "RMA_best_chance_xg": 0.2
+}
