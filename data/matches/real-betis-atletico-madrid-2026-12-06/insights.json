@@ -1,0 +1,213 @@
+{
+ "match": {
+  "home": "Atlético de Madrid",
+  "away": "Real Betis",
+  "home_short": "ATM",
+  "away_short": "BET",
+  "score": "5-6",
+  "competition": "LaLiga",
+  "date": "2026-12-06",
+  "venue": "Riyadh Air Metropolitano, Madrid"
+ },
+ "data_mode": "web path (PitchAPI not connected) - no player ratings; best/worst are Scout's pick from ESPN player stats",
+ "headline": "Atlético created 3.21 xG to Betis' 1.85 and had 61% of the ball, but Betis put 9 of their 13 shots on target and scored 6 from 1.85 xG, the winner a 90'+9' counter-attack by Ezzalzouli.",
+ "team_story": [
+  {
+   "label": "xG",
+   "home": 3.21,
+   "away": 1.85,
+   "why_it_matters": "Atlético made the better chances and still lost: Betis scored 4.14 goals more than their xG (6 from 1.86 on the shot map), Atlético 1.77 more (5 from 3.23).",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401882784/real-betis-atletico-madrid Team Stats 'Expected Goals 3.21 / 1.85' (data/research/scrape_95dfa402ace7.json); data/matches/real-betis-atletico-madrid-2026-12-06/derived.json (analysis.py over shots_espn.json, ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401882784/real-betis-atletico-madrid) BET_goals_minus_xg, ATM_goals_minus_xg"
+  },
+  {
+   "label": "Shots on target (of shots)",
+   "home": "7 of 15",
+   "away": "9 of 13",
+   "why_it_matters": "Betis hit the target with 69% of their shots to Atlético's 47%, and 6 of their 9 on-target shots went in.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401882784 Shots block 'Shots on Goal 7 / 9', 'Shots 15 / 13' (data/research/scrape_27da2cac834c.json); https://www.espn.co.uk/football/match/_/gameId/401882784/real-betis-atletico-madrid Team Stats '7 (47%) / 9 (69%)'; https://www.bbc.com/sport/football/live/c6reg3nn87pwt Match Stats Shots on target 7 / 9"
+  },
+  {
+   "label": "Touches in opposition box",
+   "home": 28,
+   "away": 14,
+   "why_it_matters": "Atlético had double Betis' presence in the box with 60.6% possession; territory was not the problem.",
+   "source": "https://www.bbc.com/sport/football/live/c6reg3nn87pwt Match Stats Basic Stats 'Total touches inside the opposition box 28 / 14', 'Overall possession 60.6% / 39.4%' (data/research/scrape_f6f0b99b5b1c.json); https://www.espn.com/soccer/team-stats/_/gameId/401882784 Attack 'Touches In Opposition Box 28 / 14'"
+  },
+  {
+   "label": "One-on-one attempts",
+   "home": 0,
+   "away": 3,
+   "why_it_matters": "Betis got in behind: 3 one-on-ones to none, and both of Ezzalzouli's goals (46', 90'+9') came from fast breaks.",
+   "source": "https://www.bbc.com/sport/football/live/c6reg3nn87pwt Match Stats Attack 'One-on-one attempts 0 / 3' (data/research/scrape_f6f0b99b5b1c.json); data/matches/real-betis-atletico-madrid-2026-12-06/derived.json (analysis.py over shots_espn.json, ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401882784/real-betis-atletico-madrid) BET_all.fast_break_goals 2"
+  }
+ ],
+ "tactical_change": {
+  "team": "Atlético de Madrid",
+  "minute": 56,
+  "before": "4-4-2",
+  "after": "4-4-2 (like-for-like triple change; no source states a new shape)",
+  "trigger": "score state: 2-4 down after Betis scored three times in 9 minutes (46', 51', 55'); Simeone brought on Koke for Barrios, Mendoza for Cardoso and J. Álvarez for Lee Kang-In",
+  "effect": "Before the triple change (0-55') Atlético had 5 shots / 0.80 xG and Betis 10 shots / 1.06 xG. From 56' to the end Atlético had 10 shots / 2.43 xG and scored 3 (Baena 64', David 67' set up by Álvarez, Grimaldo pen 81'); Betis managed only 3 shots, but two of them (0.79 xG, both after Pellegrini's 70' changes Antony and Parrott) were goals.",
+  "evidence": [
+   {
+    "label": "Atlético shots",
+    "before": 5,
+    "after": 10,
+    "source": "data/matches/real-betis-atletico-madrid-2026-12-06/derived.json (analysis.py over shots_espn.json, ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401882784/real-betis-atletico-madrid) ATM_pre_triple_sub_0_55 / ATM_post_triple_sub_56_end"
+   },
+   {
+    "label": "Atlético xG",
+    "before": 0.8,
+    "after": 2.43,
+    "source": "data/matches/real-betis-atletico-madrid-2026-12-06/derived.json (analysis.py over shots_espn.json, ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401882784/real-betis-atletico-madrid) ATM_pre_triple_sub_0_55.xg / ATM_post_triple_sub_56_end.xg"
+   },
+   {
+    "label": "Betis shots",
+    "before": 10,
+    "after": 3,
+    "source": "data/matches/real-betis-atletico-madrid-2026-12-06/derived.json (analysis.py over shots_espn.json, ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401882784/real-betis-atletico-madrid) BET_pre_triple_sub_0_55 / BET_post_triple_sub_56_end"
+   },
+   {
+    "label": "Betis goals",
+    "before": 4,
+    "after": 2,
+    "source": "data/matches/real-betis-atletico-madrid-2026-12-06/derived.json (analysis.py over shots_espn.json, ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401882784/real-betis-atletico-madrid) BET_pre_triple_sub_0_55.goals / BET_post_triple_sub_56_end.goals"
+   }
+  ],
+  "sub_source": "https://www.bbc.com/sport/football/live/c6reg3nn87pwt line-ups 'Pablo Barrios Koke 56'', 'J. Cardoso Rodrigo Mendoza 56'', 'Lee Kang-In J. Alvarez 56'' (data/research/scrape_f6f0b99b5b1c.json); https://www.espn.co.uk/football/report/_/gameId/401882784 'Diego Simeone responded with a triple substitution and two goals in four minutes drew Atletico level', 'substitute Julián Álvarez set up David for a tap-in' (data/research/scrape_731f0fd029f5.json)",
+  "confidence": "medium (the swing in shots is clear and the recap links the triple change to the comeback, but the windows are unequal (~55 vs ~53 min incl. 9 added minutes), Atlético were chasing the game, and no source gives the shape after the change)"
+ },
+ "best_player": {
+  "name": "Abde Ezzalzouli",
+  "team": "Real Betis",
+  "rating": null,
+  "stats": [
+   [
+    "goals",
+    "2 (46', 90'+9' winner)"
+   ],
+   [
+    "shots / on target",
+    "3 / 3"
+   ],
+   [
+    "xG",
+    "0.75"
+   ],
+   [
+    "duels won",
+    "5"
+   ]
+  ],
+  "why": "Scout's pick. Scored the equaliser less than 20 seconds into the second half (ESPN recap) and the winner with the last kick, both on fast breaks; every one of his 3 shots hit the target. BBC: 'the only player to score twice on the night'. On the transparent score he is level with Deossa (10.08 v 10.09); the match-winner gets the nod.",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401882784 Ezzalzouli row: TCH 60, G 2, A 0, xG 0.75, SOG 3, SHOT 3, DINT 3, DUELW 5 (data/research/scrape_221fe9d99e19.json); shots_espn.json n=13 (46' Fast Break Goal xg 0.40), n=28 (90'+9' Fast Break Goal xg 0.31); https://www.bbc.com/sport/football/live/c6reg3nn87pwt report image caption; data/matches/real-betis-atletico-madrid-2026-12-06/derived.json (analysis.py over shots_espn.json, ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401882784/real-betis-atletico-madrid) scout_score"
+ },
+ "runner_up_player": {
+  "name": "Nelson Deossa",
+  "team": "Real Betis",
+  "rating": null,
+  "stats": [
+   [
+    "goal + assist",
+    "1 + 1"
+   ],
+   [
+    "defensive interventions",
+    "12"
+   ],
+   [
+    "duels won",
+    "8"
+   ],
+   [
+    "big chances created",
+    "1"
+   ]
+  ],
+  "why": "Scout's pick. Top of the transparent score (10.09): the ball over the top for Ezzalzouli's 46' goal, the 55' strike from 29 m for 4-2, plus 12 defensive interventions and 8 duels won from central midfield.",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401882784 Deossa row: TCH 54, G 1, A 1, xG 0.03, SOG 2, SHOT 2, BCC 1, DINT 12, DUELW 8 (data/research/scrape_221fe9d99e19.json); https://www.espn.co.uk/football/report/_/gameId/401882784 'A fine ball over the top from Nelson Deossa found Ezzalzouli'; shots_espn.json n=15"
+ },
+ "worst_player": {
+  "name": "Jan Oblak",
+  "team": "Atlético de Madrid",
+  "rating": null,
+  "stats": [
+   [
+    "goals conceded",
+    "6 from 9 shots on target"
+   ],
+   [
+    "saves",
+    "3"
+   ],
+   [
+    "xGOT faced",
+    "3.32"
+   ],
+   [
+    "goals prevented",
+    "-2.68"
+   ]
+  ],
+  "why": "Scout's pick. Atlético's captain faced on-target shots worth 3.32 expected goals and conceded 6: -2.68 goals prevented, the worst in the match (Valles -0.96). Two goals came from shots ESPN rates at 0.17 xGOT (Hernández, 'squeezing the ball beyond Jan Oblak') and 0.05 xGOT (Deossa from 29 m).",
+  "anger_worthy": true,
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401882784 Oblak row: GA 6, SV 3, SOGA 9, xGC 1.85, xGOTC 3.32, GP -2.68; Valles row GP -0.96 (data/research/scrape_221fe9d99e19.json); shots_espn.json n=14 (xgot 0.17), n=15 (xgot 0.05); https://www.espn.co.uk/football/report/_/gameId/401882784 (data/research/scrape_731f0fd029f5.json); https://www.bbc.com/sport/football/live/c6reg3nn87pwt line-ups 'J. Oblak(c), Captain'"
+ },
+ "surprise_stat": {
+  "value": "0.27",
+  "label": "combined xG of three of Betis' six goals (Isco 0.13, Hernández 0.13, Deossa 0.01)",
+  "context": "Half of Betis' goals came from chances worth barely a quarter of a goal together; Deossa's 4-2 came from a shot ESPN rated 0.01 xG.",
+  "source": "data/matches/real-betis-atletico-madrid-2026-12-06/derived.json (analysis.py over shots_espn.json, ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401882784/real-betis-atletico-madrid) BET_goals_xg_le_0.13 (shots_espn.json n=12, n=14, n=15)"
+ },
+ "milestone": {
+  "fact": "Atlético had not been involved in a game with 11 goals since 1950; the match had 10 different scorers.",
+  "source": "https://www.bbc.com/sport/football/live/c6reg3nn87pwt report: 'They had also not previously been involved in a game featuring 11 goals since 1950', 'a dramatic game that featured 10 different goalscorers' (data/research/scrape_f6f0b99b5b1c.json)"
+ },
+ "table_context": [
+  {
+   "fact": "Atlético stay 3rd on 34 points from 16 games, 11 behind leaders Barcelona (45) and 3 behind Real Madrid (37); Betis are 4th on 30 from 15, 4 behind with a game in hand.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401882784/real-betis-atletico-madrid Spanish LALIGA Table (data/research/scrape_95dfa402ace7.json); https://www.bbc.com/sport/football/live/c6reg3nn87pwt Spanish La Liga table"
+  },
+  {
+   "fact": "Betis have won the last two league meetings at Atlético's ground: 1-0 on 8 Feb 2026 and 6-5 tonight.",
+   "source": "https://www.bbc.com/sport/football/live/c6reg3nn87pwt Head to Head, Previous scores 'Atlético Madrid 0 , Real Betis 1 on the 8th of February 2026' (data/research/scrape_f6f0b99b5b1c.json)"
+  }
+ ],
+ "result_context": {
+  "winner": "Real Betis",
+  "loser": "Atlético de Madrid",
+  "banter": true,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [
+  {
+   "fact": "Atlético had conceded 14 goals in their previous 15 league games, then let in 6 at home in one night.",
+   "source": "https://www.bbc.com/sport/football/live/c6reg3nn87pwt report: 'having only conceded 14 goals in their 15 previous league matches this season'; Season so far 'Goals conceded Atlético Madrid 20' (data/research/scrape_f6f0b99b5b1c.json); https://www.espn.co.uk/football/match/_/gameId/401882784/real-betis-atletico-madrid header 5-6"
+  },
+  {
+   "fact": "Atlético had 61% of the ball, 28 touches in the Betis box to 14 and 3.21 xG to 1.85, and still lost.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401882784/real-betis-atletico-madrid Team Stats 'Expected Goals 3.21 / 1.85', 'Possession 61% / 39%' (data/research/scrape_95dfa402ace7.json); https://www.bbc.com/sport/football/live/c6reg3nn87pwt Match Stats 'Total touches inside the opposition box 28 / 14'"
+  },
+  {
+   "fact": "They led 2-0, and 5-4 after Grimaldo's 81st-minute penalty, and lost; Atlético have now dropped 8 points from winning positions this season, Betis 4.",
+   "source": "https://www.espn.co.uk/football/report/_/gameId/401882784 'Betis trailed 2-0, led 4-2 and then went 5-4 behind' (data/research/scrape_731f0fd029f5.json); data/matches/real-betis-atletico-madrid-2026-12-06/derived.json (analysis.py over shots_espn.json, ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401882784/real-betis-atletico-madrid) running_score; https://www.bbc.com/sport/football/live/c6reg3nn87pwt Season so far 'Points dropped from a winning position 8 / 4' (data/research/scrape_f6f0b99b5b1c.json)"
+  },
+  {
+   "fact": "Back-to-back league defeats: Atlético's last six LaLiga results read W L W W L L, after losing to Barcelona last time out.",
+   "source": "https://www.bbc.com/sport/football/live/c6reg3nn87pwt Spanish La Liga table, Form last 6 games oldest first, Atlético Madrid 'W L W W L L'; Form guide 'Atlético Madrid lose v Barcelona ... Primera División' (data/research/scrape_f6f0b99b5b1c.json)"
+  }
+ ],
+ "caveats": [
+  "No official player ratings; best/worst are Scout's pick. Transparent outfield score in analysis.py: 3*G + 2*A + xG + xA + 0.5*SOG + 0.5*BCC + 0.15*DINT + 0.15*DUELW + 0.01*TCH (ESPN player stats). Deossa 10.09 and Ezzalzouli 10.08 are a dead heat; Ezzalzouli chosen as the match-winner.",
+  "Worst pick is a goalkeeper, judged on ESPN goals prevented (-2.68), not on the outfield score. Lowest outfield starters with 45+ min were Barrios (1.69) and Cardoso (2.19), both taken off at 56'; no source names an individual error, so they are not used.",
+  "Shot map is complete despite only 28 shots in an 11-goal game: ESPN and BBC both give 15/13 shots, 7/9 on target; map agrees on shots, on target, blocked (3/1) and off target (5/3). xG map sum 3.23/1.86 vs team stats 3.21/1.85 (rounding); use 3.21/1.85 for full match, map only for splits.",
+  "Deossa's 55' goal is 0.01 xG / 0.05 xGOT on ESPN, yet the recap calls it 'a thunderous shot ... into the corner'; the xGOT looks low for that description. Use it in the surprise stat as ESPN's xG, not as proof of a goalkeeping error.",
+  "Grimaldo's penalty was retaken after encroachment; the map holds one penalty shot. Lee Kang-In's disallowed (offside) bicycle kick is not in the map.",
+  "Tactical change: formation unchanged per sources (like-for-like subs). Pre/post windows are unequal and Atlético were chasing the game, so the shot swing is partly score effect. Confidence medium.",
+  "Possession: BBC 60.6/39.4, ESPN 61/39.",
+  "BBC season-so-far and table form include this match; the BBC form guide (all comps) does not.",
+  "Player minutes in analysis.py are approximate (from sub minutes; added time ignored).",
+  "No manager quotes cached (only Ezzalzouli quote in BBC report). Firecrawl for analysis: 0 credits (ESPN recap and player stats were free local fetches)."
+ ]
+}
