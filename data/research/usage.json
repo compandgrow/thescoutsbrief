@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 92,
+  "credits": 93,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -5885,6 +5885,91 @@
    {
     "at": "2026-12-05T23:53:14Z",
     "what": "scrape https://www.reuters.com/sports/soccer/man-utd-v-coventry-delayed-after-protesters-stop-united-team-bus-training-ground-2026-12-05/",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-06T17:48:23Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/364",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:48:24Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/360",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:48:25Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/382",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:48:25Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/363",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:48:26Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/359",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:48:26Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/367",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:48:27Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/86",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:48:27Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/83",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:48:28Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/132",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:48:28Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/1068",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:48:29Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/160",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:48:30Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401879214/manchester-city-brentford",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:48:30Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401882783/celta-vigo-barcelona",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:48:31Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401879209/arsenal-tottenham-hotspur",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:48:32Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401882785/real-madrid-athletic-club",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:48:32Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401882784/real-betis-atletico-madrid",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:49:02Z",
+    "what": "scrape https://www.espn.com/soccer/team-stats/_/gameId/401882785",
     "credits": 1
    }
   ]
