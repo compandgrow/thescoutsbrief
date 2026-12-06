@@ -1,8 +1,28 @@
 {
  "team_id": "359",
  "source": "https://www.espn.co.uk/football/team/results/_/id/359",
- "fetched_at": "2026-11-29T23:49:30Z",
+ "fetched_at": "2026-12-06T23:48:55Z",
  "last": [
+  {
+   "date": "2026-12-06",
+   "opponent": "Tottenham Hotspur",
+   "venue": "A",
+   "score": "1-1",
+   "result": "D",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879209"
+  },
+  {
+   "date": "2026-12-02",
+   "opponent": "Brentford",
+   "venue": "A",
+   "score": "1-1",
+   "result": "D",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401878750"
+  },
   {
    "date": "2026-11-29",
    "opponent": "Manchester City",
@@ -42,31 +62,11 @@
    "pens": false,
    "competition": "English Premier League",
    "game_id": "401878760"
-  },
-  {
-   "date": "2026-11-04",
-   "opponent": "Slavia Prague",
-   "venue": "A",
-   "score": "2-1",
-   "result": "W",
-   "pens": false,
-   "competition": "UEFA Champions League",
-   "game_id": "401915381"
-  },
-  {
-   "date": "2026-11-01",
-   "opponent": "Liverpool",
-   "venue": "A",
-   "score": "1-0",
-   "result": "W",
-   "pens": false,
-   "competition": "English Premier League",
-   "game_id": "401879246"
   }
  ],
- "run_newest_first": "DDDWWW",
- "wins": 3,
- "draws": 3,
+ "run_newest_first": "DDDDDW",
+ "wins": 1,
+ "draws": 5,
  "losses": 0,
  "gaps": [
   "2026-11-07 to 2026-11-21"

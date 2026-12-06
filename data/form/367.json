@@ -1,0 +1,75 @@
+{
+ "team_id": "367",
+ "source": "https://www.espn.co.uk/football/team/results/_/id/367",
+ "fetched_at": "2026-12-06T23:48:55Z",
+ "last": [
+  {
+   "date": "2026-12-06",
+   "opponent": "Arsenal",
+   "venue": "H",
+   "score": "1-1",
+   "result": "D",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879209"
+  },
+  {
+   "date": "2026-12-03",
+   "opponent": "Fulham",
+   "venue": "H",
+   "score": "1-1",
+   "result": "D",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401878749"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": "Sunderland",
+   "venue": "A",
+   "score": "2-0",
+   "result": "W",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879224"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": "Ipswich Town",
+   "venue": "H",
+   "score": "2-0",
+   "result": "W",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401878754"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": "Leeds United",
+   "venue": "A",
+   "score": "0-1",
+   "result": "L",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401878758"
+  },
+  {
+   "date": "2026-10-31",
+   "opponent": "Crystal Palace",
+   "venue": "H",
+   "score": "2-0",
+   "result": "W",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401878761"
+  }
+ ],
+ "run_newest_first": "DDWWLW",
+ "wins": 3,
+ "draws": 2,
+ "losses": 1,
+ "gaps": [
+  "2026-11-07 to 2026-11-21"
+ ],
+ "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
+}
