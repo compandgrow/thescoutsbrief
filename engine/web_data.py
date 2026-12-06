@@ -119,12 +119,14 @@ def match_status(eid, slug):
     h = next((i for i, l in enumerate(lines) if l.startswith("# ") and " v " in l), None)
     ft_i, score = None, None
     if h is not None:
-        lo = max(0, h - 16)
+        # Goal-scorer lines sit between the header and the heading, so a high-scoring game pushes the
+        # status line far up: look further back, but read the scores only right around the status line.
+        lo = max(0, h - 40)
         st = [i for i in range(lo, h) if STATUS.match(lines[i])]
         if st:
             ft_i = st[-1]
-            home = [l for l in lines[lo:ft_i] if re.fullmatch(r"\d{1,2}", l)]
-            away = [l for l in lines[ft_i + 1:h] if re.fullmatch(r"\d{1,2}", l)]
+            home = [l for l in lines[max(lo, ft_i - 6):ft_i] if re.fullmatch(r"\d{1,2}", l)]
+            away = [l for l in lines[ft_i + 1:min(h, ft_i + 7)] if re.fullmatch(r"\d{1,2}", l)]
             if home and away:
                 score = (int(home[-1]), int(away[0]))
     pens = next((l for l in lines[:(h or 0) + 10] if re.search(r"win [\d-]+ on penalties|advances? [\d-]+ on penalties", l)), None)

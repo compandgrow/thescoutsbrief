@@ -1,7 +1,6 @@
 {
- "generated": "2026-12-06T18:20:05Z",
- "ready": [],
- "later_today": [
+ "generated": "2026-12-06T23:52:31Z",
+ "ready": [
   {
    "espn_id": "401879209",
    "slug": "arsenal-tottenham-hotspur",
@@ -12,12 +11,19 @@
     "Arsenal"
    ],
    "competition": "English Premier League",
-   "score": null,
+   "score": "1-1",
    "watched": [
     "ARS",
     "TOT"
    ],
-   "favourite_involved": false
+   "favourite_involved": false,
+   "winner_key": null,
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": true,
+   "why": "two watched clubs met"
   },
   {
    "espn_id": "401882784",
@@ -29,13 +35,21 @@
     "Real Betis"
    ],
    "competition": "Spanish LALIGA",
-   "score": null,
+   "score": "5-6",
    "watched": [
     "ATM"
    ],
-   "favourite_involved": false
+   "favourite_involved": false,
+   "winner_key": null,
+   "loser_key": "ATM",
+   "banter": true,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": true,
+   "why": "a rival lost (banter)"
   }
  ],
+ "later_today": [],
  "not_making": [
   {
    "espn_id": "401879214",

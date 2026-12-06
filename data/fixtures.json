@@ -1,36 +1,6 @@
 {
- "generated": "2026-12-05T23:48:40Z",
+ "generated": "2026-12-06T23:52:31Z",
  "fixtures": [
-  {
-   "espn_id": "401884718",
-   "slug": "sc-paderborn-07-bayern-munich",
-   "date": "2026-12-04",
-   "team": "BAY",
-   "teams_text": [
-    "Bayern Munich",
-    "SC Paderborn 07"
-   ],
-   "competition": "German Bundesliga",
-   "score": null,
-   "watched": [
-    "BAY"
-   ]
-  },
-  {
-   "espn_id": "401876378",
-   "slug": "paris-saint-germain-toulouse",
-   "date": "2026-12-04",
-   "team": "PSG",
-   "teams_text": [
-    "Toulouse",
-    "Paris Saint-Germain"
-   ],
-   "competition": "French Ligue 1",
-   "score": null,
-   "watched": [
-    "PSG"
-   ]
-  },
   {
    "espn_id": "401879214",
    "slug": "manchester-city-brentford",
