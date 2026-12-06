@@ -1,0 +1,19 @@
+{
+ "espn_id": "401882785",
+ "slug": "real-madrid-athletic-club-2026-12-06",
+ "date": "2026-12-06",
+ "teams": [
+  "Athletic Club",
+  "Real Madrid"
+ ],
+ "competition": "Spanish LALIGA",
+ "watched": [
+  "RMA"
+ ],
+ "sources": {
+  "espn_match": "https://www.espn.co.uk/football/match/_/gameId/401882785/real-madrid-athletic-club",
+  "espn_team_stats": "https://www.espn.com/soccer/team-stats/_/gameId/401882785",
+  "bbc_match": "https://www.bbc.com/sport/football/live/c60rk9vvqnert"
+ },
+ "shots_parsed": 27
+}

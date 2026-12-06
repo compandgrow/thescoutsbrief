@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 93,
+  "credits": 97,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -5971,6 +5971,61 @@
     "at": "2026-12-06T17:49:02Z",
     "what": "scrape https://www.espn.com/soccer/team-stats/_/gameId/401882785",
     "credits": 1
+   },
+   {
+    "at": "2026-12-06T17:49:09Z",
+    "what": "search Athletic Club v Real Madrid BBC Sport",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-06T17:49:10Z",
+    "what": "scrape https://www.bbc.com/sport/football/live/c60rk9vvqnert",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-06T17:49:25Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:49:26Z",
+    "what": "local scrape https://www.theguardian.com/football",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:49:50Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/articles/cv36g4g9r1pxo",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:49:51Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/articles/cj62pd236rk9o",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:49:51Z",
+    "what": "local scrape https://www.espn.co.uk/football/report/_/gameId/401882785",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:50:06Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/articles/cj4gzn87z4go",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:50:10Z",
+    "what": "scrape https://www.bbc.co.uk/sport/football/live/cwyxjw5qvzqt",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-06T17:50:29Z",
+    "what": "search Kinsky substituted 17 minutes Tudor Atletico Madrid",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T17:50:39Z",
+    "what": "local scrape https://www.espn.co.uk/football/player-stats/_/gameId/401882785",
+    "credits": 0
    }
   ]
  }
