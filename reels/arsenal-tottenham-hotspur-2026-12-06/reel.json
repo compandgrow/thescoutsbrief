@@ -1,0 +1,98 @@
+{
+ "id": "arsenal-tottenham-hotspur-2026-12-06",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": ["t1", "t2"],
+ "experiment": "format v7 with 2026-12-06 learnings: (a) hook a whole-number count for both clubs (shots 13 v 10) with the t1 streak named, no xG or decimal spoken or on the cover; (b) beat 1 = new information, a second surprise on a different measure (box touches 34 v 18), 8 words, no spoken decimal; (c) two-name question as the first words of beat 2 with one spoken number per name inside 2 s; (d) at most 35 s",
+ "angle_source": "talking_point",
+ "fan_question": "Kudus or Raya: man of the derby?",
+ "match": {
+  "pill": "TOT 1–1 ARS · PL",
+  "league": "PL"
+ },
+ "beats": [
+  {
+   "say": "Five straight draws. Spurs out-shot Arsenal thirteen to ten.",
+   "emotion": "smug",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "TOTTENHAM 1–1 ARSENAL · PL",
+    "text": "ARSENAL: *5*\nDRAWS IN A ROW\nSHOTS: SPURS *13–10*",
+    "stamp": "TABLE TOPPERS",
+    "source": "ESPN results (all comps) · ESPN team stats"
+   }
+  },
+  {
+   "say": "Arsenal: thirty-four touches in Spurs' box. Spurs: eighteen.",
+   "emotion": "shocked",
+   "card": {
+    "type": "compare",
+    "kicker": "IN THE BOX MORE. CREATED LESS.",
+    "teams": ["TOT", "ARS"],
+    "rows": [
+     {"label": "TOUCHES IN OPP. BOX", "a": 18, "b": 34, "fa": "18", "fb": "34"},
+     {"label": "xG", "a": 1.81, "b": 0.95, "fa": "1.81", "fb": "0.95"}
+    ],
+    "source": "BBC Sport Opta stats · ESPN team stats"
+   }
+  },
+  {
+   "say": "Kudus or Raya: man of the derby? Kudus: one goal. Raya: two big-chance saves.",
+   "emotion": "neutral",
+   "emote": [[2.2, "smug"]],
+   "card": {
+    "type": "compare",
+    "kicker": "MAN OF THE DERBY?",
+    "teams": ["KUDUS", "RAYA"],
+    "rows": [
+     {"label": "GOALS", "a": 1, "b": 0, "fa": "1", "fb": "—"},
+     {"label": "BIG-CHANCE SAVES", "a": 0, "b": 2, "fa": "—", "fb": "2"}
+    ],
+    "sub": "Kudus 37' volley: 0.16 xG, 0.58 xGOT · Raya faced 1.81 xG",
+    "source": "ESPN player stats · ESPN shot map"
+   }
+  },
+  {
+   "say": "Havertz. Sixty-one minutes up front. Zero shots. Twenty-six touches.",
+   "emotion": "disappointed",
+   "emote": [[2.8, "angry"]],
+   "card": {
+    "type": "player",
+    "verdict": "worst",
+    "kicker": "SCOUT'S PICK: WORST",
+    "name": "Kai Havertz",
+    "team": "Arsenal",
+    "stats": [["minutes", "61"], ["shots", "0"], ["xG", "0.00"], ["touches", "26"]],
+    "source": "ESPN player stats · BBC Sport line-ups"
+   }
+  },
+  {
+   "say": "Ha! Spurs hit the post and the bar in one move. Still no derby win since May twenty twenty-two.",
+   "emotion": "laughing",
+   "emote": [[2.6, "smug"]],
+   "hit": true,
+   "card": {
+    "type": "stat",
+    "kicker": "SPURS: HIT THE WOODWORK",
+    "value": "2",
+    "unit": "woodwork",
+    "label": "Arsenal: *0*",
+    "sub": "Last north London derby win: May 2022",
+    "source": "ESPN team stats · BBC Sport report · ESPN"
+   }
+  },
+  {
+   "say": "Five draws in all competitions. Still four points clear. Send this to the Spurs fan calling it a moral victory. Kudus or Raya?",
+   "emotion": "happy",
+   "emote": [[2.4, "smug"]],
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "KUDUS\nOR *RAYA*?",
+    "size": 120,
+    "source": "ESPN results · ESPN / BBC Sport PL table"
+   }
+  }
+ ]
+}

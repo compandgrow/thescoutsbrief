@@ -1,0 +1,73 @@
+{
+ "team_id": "244",
+ "source": "https://www.espn.co.uk/football/team/results/_/id/244",
+ "fetched_at": "2026-12-06T23:57:22Z",
+ "last": [
+  {
+   "date": "2026-12-06",
+   "opponent": "Atl\u00e9tico de Madrid",
+   "venue": "A",
+   "score": "6-5",
+   "result": "W",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882784"
+  },
+  {
+   "date": "2026-12-01",
+   "opponent": "CD Extremadura",
+   "venue": "A",
+   "score": "3-1",
+   "result": "W",
+   "pens": false,
+   "competition": "Spanish Copa del Rey",
+   "game_id": "401936406"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": "Rayo Vallecano",
+   "venue": "H",
+   "score": "0-1",
+   "result": "L",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882796"
+  },
+  {
+   "date": "2026-11-24",
+   "opponent": "Slovan Bratislava",
+   "venue": "A",
+   "score": "2-0",
+   "result": "W",
+   "pens": false,
+   "competition": "UEFA Champions League",
+   "game_id": "401915297"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": "Sevilla",
+   "venue": "A",
+   "score": "1-1",
+   "result": "D",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882797"
+  },
+  {
+   "date": "2026-11-12",
+   "opponent": "CD Artistico Navalcarnero",
+   "venue": "A",
+   "score": "3-2",
+   "result": "W",
+   "pens": false,
+   "competition": "Spanish Copa del Rey",
+   "game_id": "401928551"
+  }
+ ],
+ "run_newest_first": "WWLWDW",
+ "wins": 4,
+ "draws": 1,
+ "losses": 1,
+ "gaps": [],
+ "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
+}

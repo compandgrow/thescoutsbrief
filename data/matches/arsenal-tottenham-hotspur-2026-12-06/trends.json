@@ -1,0 +1,146 @@
+{
+ "match": "TOT 1-1 ARS",
+ "generated_at": "2026-12-06T23:58:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "ARS",
+   "type": "form",
+   "claim": "Arsenal have drawn five games in a row in all competitions (Newcastle 2-2, Dortmund 1-1, Man City 2-2, Brentford 1-1, Spurs 1-1), four of them in the Premier League; their last win was 1-0 v Hull on 7 Nov. They stay top, four points clear, and host Real Madrid in the Champions League on Wednesday.",
+   "numbers": {
+    "draws_in_a_row_all_comps": 5,
+    "league_draws_in_a_row": 4,
+    "points_clear_at_top": 4,
+    "last_win": "1-0 v Hull City, 2026-11-07",
+    "match_shots_TOT_v_ARS": "13-10"
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN results via data/form/359.json (DDDDDW newest first)",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/359"
+    },
+    {
+     "what": "ESPN story 'Madrid tie best way for Arsenal to break cycle of poor results': 'fifth successive draw', 'drawn five consecutive games across all competitions', 'Madrid's Champions League visit to Emirates Stadium on Wednesday' (data/research/scrape_7872a7f2e7f9.json)",
+     "url": "https://www.espn.com/soccer/story/_/id/50705610/arteta-real-madrid-arsenal-break-cycle"
+    },
+    {
+     "what": "ESPN match commentary 'fifth straight draw across all competitions' ... 'Real Madrid, who will visit London on Wednesday'; ESPN/PA recap 'fourth consecutive Premier League draw' (data/research/scrape_faf05780be90.json, scrape_db06db9d43e2.json)",
+     "url": "https://www.espn.co.uk/football/match/_/gameId/401879209/arsenal-tottenham-hotspur"
+    },
+    {
+     "what": "BBC Sport: form guide all comps (D Brentford, D Man City, D Dortmund, D Newcastle, W Hull), 'Draw leaves Gunners four points clear of Man City', Rice on 'Real Madrid on Wednesday' (data/research/scrape_6f69040fcd84.json)",
+     "url": "https://www.bbc.com/sport/football/live/c820qgwwkp40t"
+    },
+    {
+     "what": "Match shots TOT 13, ARS 10: ESPN team stats 'shots 13/10' (data/research/scrape_0997a5bcbbb2.json) and BBC Opta 'shots 13/10' (data/research/scrape_6f69040fcd84.json); ESPN shot map TOT 13 / ARS 10 (shots_espn.json)",
+     "url": "https://www.espn.com/soccer/team-stats/_/gameId/401879209"
+    }
+   ],
+   "gap_check": "data/form/359.json gap 2026-11-07 to 2026-11-21. The five draws (21 Nov to 6 Dec) all sit after the gap, so 'five in a row' is safe from the form file alone. 'Fifth straight' (i.e. the game before was not a draw) relies on the result across the gap (W v Hull 7 Nov), which ESPN commentary, the ESPN story and BBC's all-comps form guide all confirm. insights.json's 'fifth straight draw in all competitions' is verified.",
+   "hook_angle": "Five straight draws. Spurs out-shot the leaders thirteen to ten.",
+   "use_for": "hook|outro",
+   "fresh_until": "2026-12-09"
+  },
+  {
+   "id": "t2",
+   "team": "TOT",
+   "type": "storyline",
+   "claim": "Spurs' wait for a north London derby win goes on: their last one was in May 2022, and they lost both league derbies last season 4-1.",
+   "numbers": {
+    "last_derby_win": "May 2022",
+    "last_season_league_derbies": "1-4 (22 Feb 2026), 4-1 to Arsenal (23 Nov 2025)"
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "BBC Sport report 'Kudus put Spurs on course for their first derby win since May 2022'; previous scores TOT 1-4 ARS 22 Feb 2026, ARS 4-1 TOT 23 Nov 2025 (data/research/scrape_6f69040fcd84.json)",
+     "url": "https://www.bbc.com/sport/football/live/c820qgwwkp40t"
+    },
+    {
+     "what": "ESPN story 'Spurs hope of their first north London derby win since May 2022' (data/research/scrape_7872a7f2e7f9.json)",
+     "url": "https://www.espn.com/soccer/story/_/id/50705610/arteta-real-madrid-arsenal-break-cycle"
+    },
+    {
+     "what": "ESPN commentary 'Tottenham's long wait for a derby win goes on'; ESPN/PA recap 'De Zerbi had coincidentally been in attendance when Spurs last beat Arsenal in 2022' (data/research/scrape_faf05780be90.json, scrape_db06db9d43e2.json)",
+     "url": "https://www.espn.co.uk/football/report/_/gameId/401879209"
+    }
+   ],
+   "hook_angle": "No derby win since May 2022. Today: post, then bar.",
+   "use_for": "banter|context",
+   "fresh_until": "2026-12-13"
+  },
+  {
+   "id": "t3",
+   "team": "TOT",
+   "type": "form",
+   "claim": "Spurs are unbeaten in four Premier League games (Ipswich W 2-0, Sunderland W 2-0, Fulham D 1-1, Arsenal D 1-1) and stay 10th on 20 points.",
+   "numbers": {
+    "unbeaten_league_games": 4,
+    "league_position": 10,
+    "points": 20
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN results via data/form/367.json (DDWWLW newest first; the four unbeaten games all sit after the 2026-11-07 to 2026-11-21 gap)",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/367"
+    },
+    {
+     "what": "BBC Sport summary 'Spurs stay 10th, unbeaten in four games' (data/research/scrape_6f69040fcd84.json)",
+     "url": "https://www.bbc.com/sport/football/live/c820qgwwkp40t"
+    }
+   ],
+   "hook_angle": "Unbeaten in four, out-shot the leaders thirteen to ten, still no win.",
+   "use_for": "context",
+   "fresh_until": "2026-12-13"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": [],
+  "status": "Reddit unreachable (RSS mode, no API keys): engine/reddit.py match \"Tottenham Hotspur\" \"Arsenal\" -> 'Reddit RSS error 404 on /r/soccer/search'; club TOT -> 'Reddit RSS error 404 on /r/coys/hot/'; club ARS -> 'Reddit RSS error 404 on /r/Gunners/hot/'. Earlier in this run digest also returned 'Reddit RSS error 404 on /r/soccer/hot/'. No fan themes used."
+ },
+ "rejected": [
+  {
+   "claim": "Arteta: Madrid is 'the best way to break that cycle'; 'if somebody else thinks differently, put the boots and go there'",
+   "reason": "direct quotes from one trusted outlet only (ESPN story); not confirmed by a second outlet in our files. Fine as background, not for screen."
+  },
+  {
+   "claim": "Arteta: Arsenal have lost one game since the Community Shield in August, apart from the Carabao Cup",
+   "reason": "manager's own claim in one outlet (ESPN); not checkable from data/form (6 games only)"
+  },
+  {
+   "claim": "Spurs have one defeat in their last nine matches",
+   "reason": "one outlet (ESPN/PA recap); data/form/367.json covers only 6 games and has a gap"
+  },
+  {
+   "claim": "Robertson's 64th Premier League assist, level with Alexander-Arnold for most by a defender",
+   "reason": "one outlet (ESPN/PA recap) in our files; already in insights.json as player context, not a trend"
+  },
+  {
+   "claim": "Reddit fan themes",
+   "reason": "Reddit unreachable (404), nothing to confirm"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Are Arsenal's five straight draws bad luck, or are the leaders just not creating?",
+  "data_answer": "Not luck: 10th-placed Spurs out-shot them 13 to 10 and won the xG 1.81 to 0.95 with 39% of the ball. Arsenal got into the box more (34 touches to 18) but their starting striker Havertz had 0 shots in 61 minutes, and the equaliser was a 0.04 xG set-piece header. Raya's 2 big-chance saves and Porro hitting the post and the bar kept it level.",
+  "evidence": [
+   "trends.json t1 (data/form/359.json)",
+   "insights.json team_story xG, possession, touches in opposition box, hit woodwork",
+   "ESPN team stats shots 13/10 (data/research/scrape_0997a5bcbbb2.json)",
+   "insights.json worst_player Havertz",
+   "insights.json goalkeeper_note Raya BCS 2",
+   "insights.json set_pieces"
+  ],
+  "fan_heat": "no Reddit data (404); heat inferred from trusted coverage: ESPN ran a separate story on Arsenal's 'cycle of poor results', BBC analysis 'Poor Gunners can count themselves lucky'",
+  "hook_angle": "Five straight draws. Spurs out-shot Arsenal thirteen to ten.",
+  "why": "the leaders' draw streak is the story both fan bases know; the match data says Spurs were the better side, which keeps both sides arguing"
+ },
+ "credits_used": 5,
+ "notes": "Credits: forms 367 and 359 were cached/free (0). Search 'Tottenham Arsenal' --limit 5 --days 2 (2 credits; only the BBC highlights video). Search 'Arsenal Arteta draws' --limit 4 --days 3 (2 credits; ESPN story). Scrape of that ESPN story (1 credit; local fetch blocked by proxy 403, fell back to Firecrawl). Usage 118/800 before, 123/800 after (usage.json shows exactly these three calls in between). Reddit: all three calls failed with RSS 404 (exact errors in fan_buzz.status). Form gap 2026-11-07 to 2026-11-21 in both files: no run spans it except Arsenal's 'fifth straight', which three trusted pages confirm. Minutes to avoid: Porro's woodwork (shot map 78', BBC 'three minutes later' than 74'); the 16' saved shot's taker (Gabriel per ESPN data, Konsa per ESPN/PA recap). Possession: BBC 38.9/61.1, ESPN 39/61. BBC Sport player ratings are users' averages, not official. 'Champions Arsenal' in the ESPN/PA recap is not used."
+}

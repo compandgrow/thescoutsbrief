@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 123,
+  "credits": 125,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -6366,6 +6366,26 @@
     "at": "2026-12-06T23:55:30Z",
     "what": "scrape https://www.espn.com/soccer/story/_/id/50705610/arteta-real-madrid-arsenal-break-cycle",
     "credits": 1
+   },
+   {
+    "at": "2026-12-06T23:57:22Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/244",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T23:57:44Z",
+    "what": "search Atletico Madrid Real Betis",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-06T23:57:55Z",
+    "what": "search Atletico Madrid Simeone Betis",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-06T23:58:16Z",
+    "what": "local scrape https://www.espn.co.uk/football/table/_/league/esp.1",
+    "credits": 0
    }
   ]
  }
