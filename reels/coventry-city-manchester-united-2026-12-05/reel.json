@@ -1,0 +1,174 @@
+{
+ "id": "coventry-city-manchester-united-2026-12-05",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": [
+  "t1",
+  "t3"
+ ],
+ "experiment": "format v7 (kinetic hook + share CTA) with learnings.md asks: (a) favourite won with more chances, so the best_angle trend (t1, 11 league games without a win) is the hook's surprise next to the first-half shots 15 v 3, number first; (b) beat 1 = the counter-argument (second half 0-1) in 6 spoken words, whole numbers only, xG on the card; (c) question 'Turning point, or one good half?' as the first words of beat 2 (~7 s) with one number per side; (d) about 30-35 s",
+ "angle_source": "talking_point",
+ "fan_question": "Turning point, or one good half?",
+ "match": {
+  "pill": "MUN 3–1 COV · PL",
+  "league": "PL"
+ },
+ "beats": [
+  {
+   "say": "Eleven league games, no win. Then fifteen shots to three.",
+   "emotion": "excited",
+   "emote": [
+    [
+     1.9,
+     "smug"
+    ]
+   ],
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "MAN UTD 3–1 COVENTRY · PL",
+    "text": "*11* PL GAMES\nNO WIN. THEN:\n*15* v *3* SHOTS",
+    "stamp": "FIRST HALF",
+    "source": "ESPN/PA report · ESPN shot map"
+   },
+   "pause_after": 0.15
+  },
+  {
+   "say": "Second half? Coventry won it one-nil.",
+   "emotion": "shocked",
+   "emote": [
+    [
+     1.4,
+     "disappointed"
+    ]
+   ],
+   "card": {
+    "type": "compare",
+    "kicker": "SECOND HALF · 46'–90'",
+    "teams": [
+     "MAN UTD",
+     "COVENTRY"
+    ],
+    "rows": [
+     {
+      "label": "GOALS",
+      "a": 0,
+      "b": 1
+     },
+     {
+      "label": "xG (COV: 0.79 PEN)",
+      "a": 0.8,
+      "b": 1.08,
+      "fa": "0.80",
+      "fb": "1.08"
+     }
+    ],
+    "source": "ESPN shot map"
+   },
+   "pause_after": 0.15
+  },
+  {
+   "say": "Turning point, or one good half? Three-nil by minute thirty. Lammens still made six saves.",
+   "emotion": "excited",
+   "emote": [
+    [
+     2.2,
+     "neutral"
+    ]
+   ],
+   "card": {
+    "type": "compare",
+    "kicker": "TURNING POINT OR ONE GOOD HALF?",
+    "teams": [
+     "TURNING POINT",
+     "ONE GOOD HALF"
+    ],
+    "rows": [
+     {
+      "label": "UTD GOALS BY 30' · LAMMENS SAVES",
+      "a": 3,
+      "b": 6
+     }
+    ],
+    "source": "ESPN match page · ESPN match leaders"
+   }
+  },
+  {
+   "say": "Scout's pick: Fernandes. Two assists, one goal. Involved in all three.",
+   "emotion": "excited",
+   "emote": [
+    [
+     2.0,
+     "happy"
+    ]
+   ],
+   "hit": true,
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "BEST ON THE PITCH · SCOUT'S PICK",
+    "name": "Fernandes",
+    "team": "Manchester United",
+    "stats": [
+     [
+      "goals",
+      "1"
+     ],
+     [
+      "assists",
+      "2"
+     ],
+     [
+      "shots",
+      "5"
+     ],
+     [
+      "on target",
+      "3"
+     ]
+    ],
+    "source": "ESPN match leaders · ESPN commentary · BBC Sport"
+   }
+  },
+  {
+   "say": "Ha! Coventry's big chances? Zero. Their goal came from the spot.",
+   "emotion": "laughing",
+   "emote": [
+    [
+     2.4,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "stat",
+    "kicker": "COVENTRY · BIG CHANCES CREATED",
+    "value": 0,
+    "label": "BIG CHANCES",
+    "sub": "Their goal: Rudoni penalty, 53'",
+    "source": "ESPN team stats · ESPN match page"
+   },
+   "pause_after": 0.2
+  },
+  {
+   "say": "Still eighteenth, mind. Send this to the mate who says United go down. Turning point, or one good half?",
+   "emotion": "happy",
+   "emote": [
+    [
+     1.6,
+     "smug"
+    ],
+    [
+     4.6,
+     "happy"
+    ]
+   ],
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF · STILL 18TH",
+    "text": "TURNING POINT\nOR *ONE GOOD HALF*?",
+    "size": 100,
+    "source": "ESPN · BBC Sport (PL table)"
+   }
+  }
+ ]
+}

@@ -488,6 +488,15 @@
    "mode": "auto",
    "at": "2026-12-05",
    "scheduled_for": "2026-12-05T19:10:00Z"
+  },
+  {
+   "espn_id": "401879210",
+   "reel": "coventry-city-manchester-united-2026-12-05",
+   "zernio_post": "6b14a69e1608bd1470cb1660",
+   "status": "scheduled",
+   "mode": "auto",
+   "at": "2026-12-06",
+   "scheduled_for": "2026-12-06T01:04:00Z"
   }
  ],
  "skipped": [
