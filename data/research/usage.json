@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 126,
+  "credits": 134,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -6510,6 +6510,146 @@
    {
     "at": "2026-12-07T17:50:23Z",
     "what": "local scrape https://www.theguardian.com/football/2026/dec/07/premier-league-10-talking-points-from-the-weekends-action",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:50:38Z",
+    "what": "local scrape https://www.theguardian.com/football/kylian-mbappe",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:50:39Z",
+    "what": "local scrape https://www.theguardian.com/football/realmadrid",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:51:17Z",
+    "what": "local scrape https://www.theguardian.com/football/2022/may/21/all",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:51:18Z",
+    "what": "local scrape https://www.theguardian.com/football/2022/may/22/all",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:51:19Z",
+    "what": "local scrape https://www.theguardian.com/football/2023/jul/22/all",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:51:20Z",
+    "what": "local scrape https://www.theguardian.com/football/2023/jun/13/all",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:51:21Z",
+    "what": "local scrape https://www.theguardian.com/football/2024/jun/03/all",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:51:27Z",
+    "what": "local scrape https://www.theguardian.com/football/2023/jul/21/all",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:51:28Z",
+    "what": "local scrape https://www.theguardian.com/football/2023/jun/12/all",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:51:29Z",
+    "what": "local scrape https://www.theguardian.com/football/2024/jun/03/all",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:51:30Z",
+    "what": "local scrape https://www.theguardian.com/football/2024/jun/04/all",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:51:31Z",
+    "what": "local scrape https://www.theguardian.com/football/2024/feb/15/all",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:51:32Z",
+    "what": "local scrape https://www.theguardian.com/football/2024/may/10/all",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:51:38Z",
+    "what": "local scrape https://www.theguardian.com/football/2022/may/21/kylian-mbappe-decides-to-stay-at-psg-instead-of-joining-real-madrid",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:51:38Z",
+    "what": "local scrape https://www.theguardian.com/football/2023/jun/12/kylian-mbappe-stuns-psg-with-formal-decision-not-to-renew-contract-real-madrid",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:51:39Z",
+    "what": "local scrape https://www.theguardian.com/football/2023/jul/21/psg-put-kylian-mbappe-up-for-sale-after-leaving-him-out-of-pre-season-tour",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:51:40Z",
+    "what": "local scrape https://www.theguardian.com/football/2024/feb/15/kylian-mbappe-tells-psg-leave-summer-real-madrid-premier-league",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:51:47Z",
+    "what": "search Kylian Mbappe signs new PSG contract rejects Real Madrid La Liga complaint",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-07T17:51:48Z",
+    "what": "search Mbappe left out of PSG Japan pre-season tour squad",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-07T17:51:55Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/61528610",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:51:55Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/66275510",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:51:56Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/68309952",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:52:05Z",
+    "what": "search Official announcement Kylian Mbappe Real Madrid five seasons",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-07T17:52:06Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/66079624",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:52:29Z",
+    "what": "scrape https://www.realmadrid.com/en-US/news/football/first-team/latest-news/comunicado-oficial-mbappe-03-06-2024",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-07T17:52:34Z",
+    "what": "scrape https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-jugador-mahou-cinco-estrellas-de-la-temporada-27-05-2026",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-07T17:52:39Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401882785/real-madrid-athletic-club",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:52:43Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/fixtures/_/id/86/esp.real_madrid",
     "credits": 0
    }
   ]

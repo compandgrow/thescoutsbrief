@@ -1,0 +1,97 @@
+{
+ "id": "kylian-mbappe-2026-12-07",
+ "player": "Kylian Mbappé",
+ "club_key": "RMA",
+ "angle": "In May 2022 Mbappé said no to Real Madrid live on the Parc des Princes pitch and La Liga called the deal 'scandalous'; a year later PSG left him out of their Japan tour and said letting him go for free was 'impossible'; he turned down a world-record £259m Al-Hilal offer, and in June 2024 Real Madrid announced him for five seasons.",
+ "why_now": "In the news: Real Madrid visit Arsenal in the Champions League on Wednesday 9 Dec 2026 (ESPN fixtures; Guardian), and Mourinho started Mbappé on the bench in Sunday's 1-1 at Athletic (Guardian European roundup 6 Dec; ESPN line-up). Reddit digest failed today (RSS 404), newest trends file is 2026-11-17 (stale), so picked via the News route (BBC Sport, Guardian, Sky, ESPN football indexes, free fetch). Last posted Scout File was MCI (Enzo Fernández); the Kinsky (TOT) story from 2026-12-06 is also on disk; RMA is neither, and a favourite after two rivals. First Mbappé Scout File (he appears only as a side character in the Neymar file).",
+ "open_loop": "21 May 2022: Mbappé, 23, stands on the Parc des Princes pitch with PSG's president, holding up his new contract: he has just turned down Real Madrid. Two years later Real Madrid announce him. What happened in between?",
+ "hook_suggestion": "He said no to Real Madrid. Two years later…",
+ "hook_alternatives": [
+  "La Liga called his new contract 'scandalous'. Then PSG banished him.",
+  "He rejected Real Madrid. Then he rejected 259 million pounds."
+ ],
+ "beats": [
+  {
+   "slot": "cold_open",
+   "fact": "On 21 May 2022 Kylian Mbappé, 23, turned down a move to Real Madrid and signed a new contract with Paris Saint-Germain; he and club president Nasser Al-Khelaifi announced it on the Parc des Princes pitch before PSG's last Ligue 1 game of the season, against Metz.",
+   "year": "2022",
+   "numbers": {"age_then": 23, "date": "21 May 2022"},
+   "quote": {"text": "I am convinced that here I can continue to grow within a club that gives itself all the means to perform at the highest level.", "who": "Kylian Mbappé", "when": "21 May 2022", "where": "PSG club statement, reported by BBC Sport and The Guardian"},
+   "sources": [
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/61528610", "cached": "data/research/scrape_7470a3d5b8e6.json"},
+    {"outlet": "The Guardian", "url": "https://www.theguardian.com/football/2022/may/21/kylian-mbappe-decides-to-stay-at-psg-instead-of-joining-real-madrid", "cached": "data/research/scrape_5903a40b9006.json"}
+   ]
+  },
+  {
+   "slot": "setup",
+   "fact": "Spain's La Liga reacted the same night, calling the deal 'scandalous' and announcing a complaint to Uefa (BBC: also to French and EU authorities). La Liga president Javier Tebas called it an 'INSULT to football' on social media.",
+   "year": "2022",
+   "numbers": {},
+   "quote": {"text": "What PSG is going to do by renewing Mbappe with large amounts of money after losing 700m euros in recent seasons and having more than 600m euros in wages, is an INSULT to football.", "who": "Javier Tebas, La Liga president", "when": "21 May 2022", "where": "post on social media, reported by BBC Sport"},
+   "sources": [
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/61528610", "cached": "data/research/scrape_7470a3d5b8e6.json"},
+    {"outlet": "The Guardian", "url": "https://www.theguardian.com/football/2022/may/21/kylian-mbappe-decides-to-stay-at-psg-instead-of-joining-real-madrid", "cached": "data/research/scrape_5903a40b9006.json"}
+   ],
+   "note": "'scandalous' + complaint: BBC and Guardian. Tebas's 'INSULT' quote is BBC only: use it as a quote card (quotes need one trusted outlet), not as an extra fact."
+  },
+  {
+   "slot": "conflict",
+   "fact": "In June 2023 Mbappé told PSG in a letter he would not take up the option of a further year on his contract, which meant he could leave for free in 2024. PSG president Nasser Al-Khelaifi said that was 'impossible', and in July 2023 PSG left Mbappé out of their squad for the pre-season tour of Japan, wanting to sell him rather than lose him for nothing.",
+   "year": "2023",
+   "numbers": {"option_years": 1},
+   "quote": {"text": "We cannot let the best player in the world right now leave for free. That is impossible.", "who": "Nasser Al-Khelaifi, PSG president", "when": "5 July 2023", "where": "news conference unveiling Luis Enrique as PSG manager; reported by BBC Sport (the Guardian reports the same remark in a different translation)"},
+   "sources": [
+    {"outlet": "The Guardian", "url": "https://www.theguardian.com/football/2023/jun/12/kylian-mbappe-stuns-psg-with-formal-decision-not-to-renew-contract-real-madrid", "cached": "data/research/scrape_b29589322fa7.json"},
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/66079624", "cached": "data/research/scrape_03771885a808.json"},
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/66275510", "cached": "data/research/scrape_3b2dd435827e.json"},
+    {"outlet": "The Guardian", "url": "https://www.theguardian.com/football/2023/jul/21/psg-put-kylian-mbappe-up-for-sale-after-leaving-him-out-of-pre-season-tour", "cached": "data/research/scrape_6547624cf096.json"}
+   ],
+   "note": "Use the BBC wording of the Al-Khelaifi quote verbatim; the two outlets' translations differ, so don't mix them. BBC 66275510 says 'tour of Japan and South Korea'; Guardian and BBC Feb 2024 say Japan: 'Japan' is safe."
+  },
+  {
+   "slot": "twist",
+   "fact": "That summer Saudi club Al-Hilal made a world-record £259m offer for him; Mbappé turned it down (BBC: he refused to meet their representatives). In February 2024 he told PSG he would leave at the end of the season.",
+   "year": "2023",
+   "numbers": {"al_hilal_offer_gbp": "£259m", "told_psg_he_would_leave": "February 2024"},
+   "quote": null,
+   "sources": [
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/68309952", "cached": "data/research/scrape_e46903de8891.json"},
+    {"outlet": "The Guardian", "url": "https://www.theguardian.com/football/2024/feb/15/kylian-mbappe-tells-psg-leave-summer-real-madrid-premier-league", "cached": "data/research/scrape_41d98137ec0f.json"}
+   ]
+  },
+  {
+   "slot": "now",
+   "fact": "On 3 June 2024 Real Madrid announced Mbappé would join for the next five seasons. In 2025/26 he scored 42 goals in 44 matches, top scorer in La Liga (25, the Pichichi) and the Champions League (15). On Sunday 6 Dec 2026 José Mourinho started him on the bench in a 1-1 draw at Athletic; on Wednesday 9 Dec Real Madrid play at Arsenal in the Champions League.",
+   "year": "2024",
+   "numbers": {"contract_seasons": 5, "announced": "3 June 2024", "goals_2025_26": 42, "matches_2025_26": 44, "laliga_goals_2025_26": 25, "ucl_goals_2025_26": 15, "next_match": "Arsenal v Real Madrid, Wed 9 Dec 2026, Champions League"},
+   "quote": null,
+   "sources": [
+    {"outlet": "Real Madrid (official)", "url": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/comunicado-oficial-mbappe-03-06-2024", "cached": "data/research/scrape_997b292a57e8.json"},
+    {"outlet": "Real Madrid (official)", "url": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-jugador-mahou-cinco-estrellas-de-la-temporada-27-05-2026", "cached": "data/research/scrape_28944c2cf1c3.json"},
+    {"outlet": "The Guardian", "url": "https://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventus", "cached": "data/research/scrape_3bc3cc9077ed.json"},
+    {"outlet": "ESPN (line-up, Real Madrid at Athletic Club, 6 Dec 2026)", "url": "https://www.espn.co.uk/football/match/_/gameId/401882785/real-madrid-athletic-club", "cached": "data/research/scrape_0d3eda613959.json"},
+    {"outlet": "ESPN (Real Madrid fixtures)", "url": "https://www.espn.co.uk/football/team/fixtures/_/id/86/esp.real_madrid", "cached": "data/research/scrape_8e899b1d4f9a.json"}
+   ],
+   "note": "Signing + 2025/26 numbers: one official source (realmadrid.com). Bench: Guardian + ESPN line-up. No reason for the bench was given in either source, so don't imply a fallout; say only that he started on the bench."
+  }
+ ],
+ "quotes": [
+  {"text": "I am convinced that here I can continue to grow within a club that gives itself all the means to perform at the highest level.", "who": "Kylian Mbappé", "when": "21 May 2022", "where": "PSG club statement on his new contract", "source_url": "https://www.bbc.co.uk/sport/football/61528610"},
+  {"text": "What PSG is going to do by renewing Mbappe with large amounts of money after losing 700m euros in recent seasons and having more than 600m euros in wages, is an INSULT to football.", "who": "Javier Tebas, La Liga president", "when": "21 May 2022", "where": "social media post, reported by BBC Sport", "source_url": "https://www.bbc.co.uk/sport/football/61528610"},
+  {"text": "This type of agreement threatens the economic sustainability of European football", "who": "La Liga (official statement)", "when": "21 May 2022", "where": "La Liga statement, reported by BBC Sport", "source_url": "https://www.bbc.co.uk/sport/football/61528610"},
+  {"text": "We cannot let the best player in the world right now leave for free. That is impossible.", "who": "Nasser Al-Khelaifi, PSG president", "when": "5 July 2023", "where": "Luis Enrique unveiling news conference, reported by BBC Sport", "source_url": "https://www.bbc.co.uk/sport/football/66079624"}
+ ],
+ "outro_question": "Who won this saga: Mbappé, PSG or Real Madrid?",
+ "rejected": [
+  {"claim": "Length of the 2022 PSG contract (three years / until 2025)", "reason": "outlets disagree: BBC and Guardian 2022 say three years; BBC 2024 says two years plus a one-year option. Don't state the length."},
+  {"claim": "He joined Real Madrid 'on a free'", "reason": "not stated as a completed fact by 2 outlets or the official announcement (only as the prospect while his contract was running out). Say 'when his PSG contract ran out' only if the writer needs it; the official source confirms the five-season deal."},
+  {"claim": "Salary and signing-bonus figures of the 2022 deal (£20m after tax, £21m net, 150m euro signing fee, >£100m bonus)", "reason": "figures differ between outlets or come from one source/'believed' wording"},
+  {"claim": "Hat-trick in the 5-0 win over Metz on the day he signed", "reason": "one source only (BBC Sport photo caption)"},
+  {"claim": "He returned to PSG training after 'very constructive and positive' talks", "reason": "one source only (BBC Sport)"},
+  {"claim": "PSG's unpaid-wages dispute with Mbappé (league commission, labour court)", "reason": "red line: court case"},
+  {"claim": "Real Madrid posters on his childhood bedroom wall / met Ronaldo at 14", "reason": "one source only; childhood/private life, not needed"},
+  {"claim": "Why Mourinho benched him against Athletic", "reason": "no reason given by a trusted source; don't speculate (rotation, form, fallout are all unconfirmed)"},
+  {"claim": "Al-Hilal bid in euros (300m)", "reason": "use the £259m both BBC and Guardian give; the 300m figure appears only in a Guardian URL slug"}
+ ],
+ "credits_used": 8
+}
