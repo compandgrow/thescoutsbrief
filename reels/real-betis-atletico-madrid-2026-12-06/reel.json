@@ -3,7 +3,8 @@
  "format_version": 7,
  "trend_used": "t1",
  "trends_used": [
-  "t1"
+  "t1",
+  "t3"
  ],
  "experiment": "format v7 with 2026-12-06 learnings: (a) hook = one measure for both clubs in whole numbers, hertha-style (Betis six v Atlético's 14 conceded in 15), no xG or decimal spoken or on the cover; (b) beat 1 = new information (the surprise_stat, 3 of the 6 goals were half-chances), 7 words, xG only on the card; (c) two-name question as the first words of beat 2 with one spoken number per name inside 2 s; (d) at most 35 s",
  "angle_source": "talking_point",
@@ -75,7 +76,7 @@
    }
   },
   {
-   "say": "Ha! Two-nil up. Five-four up. Still lost. Eight points dropped from winning positions.",
+   "say": "Ha! Two-nil up. Five-four up. Still lost. Eleven points behind Barça.",
    "emotion": "laughing",
    "emote": [
     [
@@ -89,8 +90,8 @@
     "kicker": "BANTER ALERT",
     "text": "2–0 UP.\n5–4 UP.\n*LOST* 5–6.",
     "stamp": "BOTTLED IT",
-    "sub": "8 pts dropped from winning positions",
-    "source": "ESPN/PA recap · BBC Sport season stats",
+    "sub": "Atlético: 3rd, 11 pts behind Barcelona",
+    "source": "ESPN/PA recap · ESPN LaLiga table",
     "size": 84
    }
   },
