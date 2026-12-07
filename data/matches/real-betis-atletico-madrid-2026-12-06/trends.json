@@ -1,0 +1,123 @@
+{
+ "match": "ATM 5-6 BET",
+ "generated_at": "2026-12-06T23:59:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "ATM",
+   "type": "storyline",
+   "claim": "Atlético had conceded 14 goals in their 15 previous LaLiga matches this season, then conceded 6 at home to Betis; they have now conceded 20 in 16 league games.",
+   "numbers": {
+    "conceded_before_tonight": 14,
+    "league_games_before_tonight": 15,
+    "conceded_tonight": 6,
+    "conceded_now": 20,
+    "league_games_now": 16
+   },
+   "strength": "medium",
+   "sources": [
+    {
+     "what": "BBC Sport report (David Watkinson): 'Third-place Atletico had one of the best defensive records in La Liga having only conceded 14 goals in their 15 previous league matches this season'; BBC LaLiga table Atlético P16 GA 20 (data/research/scrape_f6f0b99b5b1c.json)",
+     "url": "https://www.bbc.com/sport/football/live/c6reg3nn87pwt"
+    },
+    {
+     "what": "ESPN LaLiga table, fetched 2026-12-06T23:58:16Z: Atlético GP 16, A 20 (20 - 6 tonight = 14 in 15) (data/research/scrape_659039196db4.json); ESPN match page header 5-6 (data/research/scrape_95dfa402ace7.json)",
+     "url": "https://www.espn.co.uk/football/table/_/league/esp.1"
+    }
+   ],
+   "hook_angle": "Betis six. Atlético had conceded fourteen in fifteen league games.",
+   "use_for": "hook|banter",
+   "fresh_until": "2026-12-09"
+  },
+  {
+   "id": "t2",
+   "team": "ATM",
+   "type": "form",
+   "claim": "Atlético have lost two in a row in all competitions (1-2 at Barcelona on 2 Dec, 5-6 at home to Betis tonight), both in LaLiga.",
+   "numbers": {
+    "defeats_in_a_row_all_comps": 2,
+    "previous_result": "L 1-2 at Barcelona, 2026-12-02, LaLiga"
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN results via data/form/1068.json (newest first LWWWLL; tonight's game not yet on the results page at 23:48Z) + tonight's 5-6 from the ESPN match page header",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/1068"
+    },
+    {
+     "what": "BBC LaLiga table, Atlético last 6 league games oldest first 'W L W W L L' (includes tonight) (data/research/scrape_f6f0b99b5b1c.json)",
+     "url": "https://www.bbc.com/sport/football/live/c6reg3nn87pwt"
+    }
+   ],
+   "hook_angle": "Second defeat in a row, and this one had eleven goals.",
+   "use_for": "context|banter",
+   "fresh_until": "2026-12-12"
+  },
+  {
+   "id": "t3",
+   "team": "ATM",
+   "type": "storyline",
+   "claim": "Atlético stay 3rd on 34 points from 16 games, 11 behind leaders Barcelona (45); Betis are 4th on 30 from 15, 4 behind Atlético with a game in hand.",
+   "numbers": {
+    "atm_points": 34,
+    "atm_games": 16,
+    "gap_to_barcelona": 11,
+    "barcelona_points": 45,
+    "bet_points": 30,
+    "bet_games": 15,
+    "bet_gap_to_atm": 4
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN LaLiga table (data/research/scrape_659039196db4.json; also on the match page, scrape_95dfa402ace7.json)",
+     "url": "https://www.espn.co.uk/football/table/_/league/esp.1"
+    },
+    {
+     "what": "BBC Sport LaLiga table (data/research/scrape_f6f0b99b5b1c.json)",
+     "url": "https://www.bbc.com/sport/football/live/c6reg3nn87pwt"
+    }
+   ],
+   "hook_angle": "Eleven behind Barça. And Betis are four behind them, game in hand.",
+   "use_for": "outro|context",
+   "fresh_until": "2026-12-13"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": [],
+  "status": "Reddit unreachable (RSS mode, no Reddit API keys): engine/reddit.py match \"Atlético de Madrid\" \"Real Betis\" -> 'Reddit RSS error 404 on /r/soccer/search'; retry match \"Atletico Madrid\" \"Betis\" -> 'Reddit RSS error 404 on /r/soccer/search'; engine/reddit.py club ATM -> 'Reddit RSS error 404 on /r/atletico/hot/'. Earlier in this run, reddit.py digest -> 'Reddit RSS error 404 on /r/soccer/hot/'. No fan themes available."
+ },
+ "rejected": [
+  {
+   "claim": "Atlético had not been involved in a game with 11 goals since 1950",
+   "reason": "only one trusted outlet (BBC report); the ESPN recap confirms the 11 goals ('11-goal epic') but not the 1950 record, and the news search found no second source. Weak for trends; insights.json carries it as a BBC-sourced milestone."
+  },
+  {
+   "claim": "Betis have won their last two league visits to Atlético (1-0 on 8 Feb 2026, 6-5 tonight)",
+   "reason": "one outlet (BBC head-to-head); ESPN's head-to-head block is ambiguous. Kept in insights.json table_context only."
+  },
+  {
+   "claim": "Manager reaction (Simeone / Pellegrini)",
+   "reason": "no manager quotes found in trusted sources (searches returned 1 ESPN video clip and 0 results); never invent quotes."
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Oblak or the defence: who's to blame for six?",
+  "data_answer": "Both. Oblak made 3 saves from 9 shots on target and had the worst goals prevented in the match (-2.68, Valles -0.96), but the defence let Betis in for 3 one-on-ones to none, and three of the six goals came from chances worth 0.27 xG combined.",
+  "evidence": [
+   "trends.json t1 (14 conceded in 15, then 6)",
+   "insights.json worst_player (Oblak GA 6, SV 3, SOGA 9, GP -2.68)",
+   "insights.json team_story one-on-one attempts 0 / 3",
+   "insights.json surprise_stat 0.27 combined xG"
+  ],
+  "fan_heat": "unknown: Reddit unreachable (404); angle chosen from the strongest talking point",
+  "hook_angle": "Betis six. Atlético had conceded fourteen in fifteen league games.",
+  "why": "the league's tightest-looking defence leaking six at home is the surprise; the match data can test whether the keeper or the back line is to blame"
+ },
+ "credits_used": 2,
+ "notes": "Firecrawl: 123/800 before, 125/800 after = 2 credits (search 'Atletico Madrid Real Betis' --limit 5 --days 2: 1 result, an ESPN video clip; search 'Atletico Madrid Simeone Betis' --limit 4 --days 3: 0 results, 0 credits charged; ESPN LaLiga table scrape was a free local fetch). Form: data/form/1068.json (ATM, fetched 2026-12-06T23:48:57Z) does NOT include tonight's 5-6 yet (newest entry L 1-2 at Barcelona 2 Dec) and has a gap 2026-11-08 to 2026-11-22: do not claim runs across it (e.g. 'three defeats in six'). data/form/244.json (BET, 23:57:22Z) includes tonight: WWLWDW newest first (two wins in a row in all competitions, the other a Copa del Rey tie at Extremadura). Reddit: all steps attempted, all 404 (see fan_buzz.status). No trusted report contradicts insights.json minutes or numbers. 1950 milestone is BBC-only (see rejected)."
+}
