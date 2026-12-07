@@ -1,0 +1,179 @@
+{
+ "id": "story-kylian-mbappe-2026-12-07",
+ "series": "scout-files",
+ "story_id": "kylian-mbappe-2026-12-07",
+ "format_version": "story-2",
+ "experiment": "user 3-Dec structure (enzo #1; kinsky on disk, not yet posted): name + open-loop cold open ('...later'), 12-word plain new-conflict beat 1, two-sided question as the first evidence line (~9 s) with each side's move said within 2 s, this week's news (bench, Arsenal) before the outro, question repeated in the outro",
+ "presenter": "frog2d",
+ "music": "noir",
+ "match": {
+  "pill": "SCOUT FILES #13 · KYLIAN MBAPPÉ",
+  "league": "STORY"
+ },
+ "beats": [
+  {
+   "say": "Mbappé said no to Real Madrid. Two years later…",
+   "caption": "Mbappé said no to Real Madrid. Two years later…",
+   "emotion": "shocked",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "SCOUT FILES #13 · KYLIAN MBAPPÉ",
+    "text": "SAID *NO* TO\nREAL MADRID.\n2 YEARS LATER…",
+    "stamp": "CASE OPEN",
+    "source": "BBC Sport, Guardian, Real Madrid"
+   },
+   "max_pause": 0.1,
+   "tempo": 1.1
+  },
+  {
+   "say": "La Liga called it scandalous. Then PSG dropped him from their tour.",
+   "caption": "La Liga called it 'scandalous'. Then PSG dropped him from their tour.",
+   "emotion": "smug",
+   "card": {
+    "type": "board",
+    "kicker": "THE EVIDENCE",
+    "source": "BBC Sport, Guardian",
+    "items": [
+     {
+      "kind": "clip",
+      "x": 40,
+      "y": 30,
+      "w": 290,
+      "rot": -3,
+      "beat": 1,
+      "at": 0.0,
+      "head": "'SCANDALOUS'",
+      "text": "La Liga on his new PSG deal",
+      "sub": "BBC, Guardian · 21 May 2022"
+     },
+     {
+      "kind": "quote",
+      "x": 370,
+      "y": 30,
+      "w": 320,
+      "rot": 2,
+      "beat": 1,
+      "at": 1.0,
+      "text": "…is an *INSULT to football*.",
+      "who": "Javier Tebas, La Liga president · BBC Sport, 2022"
+     },
+     {
+      "kind": "clip",
+      "x": 740,
+      "y": 40,
+      "w": 260,
+      "rot": 4,
+      "beat": 1,
+      "at": 2.6,
+      "head": "LEFT OUT",
+      "text": "PSG's pre-season tour of Japan",
+      "sub": "BBC, Guardian · Jul 2023"
+     },
+     {
+      "kind": "note",
+      "x": 40,
+      "y": 300,
+      "w": 250,
+      "size": 110,
+      "rot": 2,
+      "beat": 2,
+      "at": 1.6,
+      "big": "1 YR",
+      "text": "Extra year he turned down · Jun 2023"
+     },
+     {
+      "kind": "quote",
+      "x": 320,
+      "y": 300,
+      "w": 390,
+      "rot": -2,
+      "beat": 2,
+      "at": 3.0,
+      "text": "We cannot let the best player in the world right now leave for free. *That is impossible.*",
+      "who": "Nasser Al-Khelaifi, PSG president · BBC Sport, Jul 2023"
+     },
+     {
+      "kind": "note",
+      "x": 750,
+      "y": 300,
+      "w": 250,
+      "size": 100,
+      "rot": 3,
+      "beat": 3,
+      "at": 2.2,
+      "big": "£259M",
+      "text": "Al-Hilal's world-record offer · 2023"
+     },
+     {
+      "kind": "stamp",
+      "x": 330,
+      "y": 175,
+      "w": 560,
+      "rot": -8,
+      "beat": 3,
+      "at": 4.6,
+      "text": "TURNED DOWN"
+     }
+    ],
+    "strings": [
+     [0, 1, 0.4],
+     [1, 2, 0.4],
+     [2, 4, 0.4],
+     [3, 4, 0.4],
+     [4, 5, 0.4]
+    ]
+   }
+  },
+  {
+   "say": "Mbappé or PSG: who won? He turned down the extra year. PSG's president: \"That is impossible.\"",
+   "caption": "Mbappé or PSG: who won? He turned down the extra year. PSG's president: \"That is impossible.\"",
+   "emotion": "angry"
+  },
+  {
+   "say": "And the wild part? Al-Hilal offered a world-record two hundred and fifty-nine million pounds. Again: no.",
+   "caption": "And the wild part? Al-Hilal offered a world-record £259m. Again: no.",
+   "emotion": "excited",
+   "hit": true
+  },
+  {
+   "say": "June twenty twenty-four: Real Madrid announced him. Last season? Forty-two goals in forty-four games.",
+   "caption": "June 2024: Real Madrid announced him. Last season? 42 goals in 44 games.",
+   "emotion": "smug",
+   "card": {
+    "type": "stat",
+    "kicker": "REAL MADRID · 2025/26",
+    "value": 42,
+    "unit": "GOALS",
+    "label": "in *44* matches",
+    "sub": "Top scorer in La Liga (25) and the Champions League (15) · announced 3 June 2024",
+    "source": "Real Madrid (official)"
+   }
+  },
+  {
+   "say": "Sunday, Mourinho started him on the bench. Wednesday? Arsenal.",
+   "caption": "Sunday, Mourinho started him on the bench. Wednesday? Arsenal.",
+   "emotion": "smug",
+   "card": {
+    "type": "chapter",
+    "kicker": "THIS WEEK",
+    "year": "6 DEC 2026 · ATHLETIC 1-1 REAL MADRID",
+    "text": "STARTED ON\nTHE *BENCH*.\nNEXT: *ARSENAL*.",
+    "sub": "Champions League · Arsenal v Real Madrid · Wed 9 Dec",
+    "source": "Guardian, ESPN"
+   }
+  },
+  {
+   "say": "Mbappé, PSG or Real Madrid: who won? Send this to a PSG fan. Follow for the next Scout File.",
+   "caption": "Mbappé, PSG or Real Madrid: who won? Send this to a PSG fan. Follow for the next Scout File.",
+   "emotion": "happy",
+   "card": {
+    "type": "outro",
+    "kicker": "YOUR VERDICT · WHO WON THE SAGA?",
+    "text": "*MBAPPÉ*, *PSG*\nOR REAL\n*MADRID*?",
+    "size": 120,
+    "source": "BBC Sport, Guardian, Real Madrid"
+   }
+  }
+ ]
+}
