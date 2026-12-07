@@ -658,5 +658,13 @@
    "reason": "Barcelona 4-1 Celta Vigo: rival didn't lose to an unwatched club",
    "at": "2026-12-07"
   }
+ ],
+ "escalated": [
+  {
+   "espn_id": "401882784",
+   "reel": "real-betis-atletico-madrid-2026-12-06",
+   "reason": "two reviewer FIX rounds used (layout only; facts verified); final cover fix not re-reviewed; not posted, awaiting user",
+   "at": "2026-12-07"
+  }
  ]
 }
