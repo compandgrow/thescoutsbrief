@@ -1,30 +1,6 @@
 {
- "generated": "2026-12-06T23:52:31Z",
+ "generated": "2026-12-07T17:48:13Z",
  "ready": [
-  {
-   "espn_id": "401879209",
-   "slug": "arsenal-tottenham-hotspur",
-   "date": "2026-12-06",
-   "team": "ARS",
-   "teams_text": [
-    "Tottenham Hotspur",
-    "Arsenal"
-   ],
-   "competition": "English Premier League",
-   "score": "1-1",
-   "watched": [
-    "ARS",
-    "TOT"
-   ],
-   "favourite_involved": false,
-   "winner_key": null,
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": true,
-   "why": "two watched clubs met"
-  },
   {
    "espn_id": "401882784",
    "slug": "real-betis-atletico-madrid",
@@ -50,52 +26,5 @@
   }
  ],
  "later_today": [],
- "not_making": [
-  {
-   "espn_id": "401879214",
-   "slug": "manchester-city-brentford",
-   "date": "2026-12-05",
-   "team": "MCI",
-   "teams_text": [
-    "Brentford",
-    "Manchester City"
-   ],
-   "competition": "English Premier League",
-   "score": "1-1",
-   "watched": [
-    "MCI"
-   ],
-   "favourite_involved": false,
-   "winner_key": null,
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": false,
-   "why": "rival didn't lose to an unwatched club"
-  },
-  {
-   "espn_id": "401882783",
-   "slug": "celta-vigo-barcelona",
-   "date": "2026-12-05",
-   "team": "BAR",
-   "teams_text": [
-    "Barcelona",
-    "Celta Vigo"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": "4-1",
-   "watched": [
-    "BAR"
-   ],
-   "favourite_involved": false,
-   "winner_key": "BAR",
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": false,
-   "why": "rival didn't lose to an unwatched club"
-  }
- ]
+ "not_making": []
 }
