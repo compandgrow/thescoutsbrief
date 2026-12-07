@@ -2,7 +2,9 @@
  "id": "real-betis-atletico-madrid-2026-12-06",
  "format_version": 7,
  "trend_used": "t1",
- "trends_used": ["t1"],
+ "trends_used": [
+  "t1"
+ ],
  "experiment": "format v7 with 2026-12-06 learnings: (a) hook = one measure for both clubs in whole numbers, hertha-style (Betis six v Atlético's 14 conceded in 15), no xG or decimal spoken or on the cover; (b) beat 1 = new information (the surprise_stat, 3 of the 6 goals were half-chances), 7 words, xG only on the card; (c) two-name question as the first words of beat 2 with one spoken number per name inside 2 s; (d) at most 35 s",
  "angle_source": "talking_point",
  "fan_question": "Oblak or the defence: who's to blame for six?",
@@ -37,25 +39,50 @@
    }
   },
   {
-   "say": "Oblak or the defence: who's to blame? Oblak: three saves. Defence: three one-on-ones allowed.",
+   "say": "Oblak or the defence? Oblak: three saves. Defence: three one-on-ones allowed.",
    "emotion": "neutral",
-   "emote": [[2.4, "smug"]],
+   "emote": [
+    [
+     1.6,
+     "smug"
+    ]
+   ],
    "card": {
     "type": "compare",
     "kicker": "WHO'S TO BLAME FOR SIX?",
-    "teams": ["OBLAK", "DEFENCE"],
+    "teams": [
+     "OBLAK",
+     "DEFENCE"
+    ],
     "rows": [
-     {"label": "SAVES", "a": 3, "b": 0, "fa": "3", "fb": "—"},
-     {"label": "ONE-ON-ONES ALLOWED", "a": 0, "b": 3, "fa": "—", "fb": "3"}
+     {
+      "label": "SAVES",
+      "a": 3,
+      "b": 0,
+      "fa": "3",
+      "fb": "—"
+     },
+     {
+      "label": "ONE-ON-ONES ALLOWED",
+      "a": 0,
+      "b": 3,
+      "fa": "—",
+      "fb": "3"
+     }
     ],
     "sub": "Betis: 9 shots on target · Atlético one-on-ones: 0",
     "source": "ESPN player stats · BBC Sport Opta stats"
    }
   },
   {
-   "say": "Ha! Two-nil up. Five-four up in the eighty-first minute. Still lost. Eight points dropped from winning positions this season.",
+   "say": "Ha! Two-nil up. Five-four up. Still lost. Eight points dropped from winning positions.",
    "emotion": "laughing",
-   "emote": [[3.6, "smug"]],
+   "emote": [
+    [
+     2.4,
+     "smug"
+    ]
+   ],
    "hit": true,
    "card": {
     "type": "banter",
@@ -67,9 +94,11 @@
    }
   },
   {
-   "say": "Jan Oblak. The captain. Minus two point six eight goals prevented, the worst in the match.",
+   "say": "Jan Oblak. Minus two point six eight goals prevented. Worst in the match.",
    "emotion": "angry",
-   "slam": [2.0],
+   "slam": [
+    2.0
+   ],
    "card": {
     "type": "player",
     "verdict": "worst",
@@ -77,14 +106,36 @@
     "name": "Jan Oblak",
     "team": "Atlético de Madrid",
     "rating": "–",
-    "stats": [["conceded", "6 from 9 on target"], ["saves", "3"], ["xGOT faced", "3.32"], ["goals prevented", "-2.68"]],
+    "stats": [
+     [
+      "conceded",
+      "6 from 9 on target"
+     ],
+     [
+      "saves",
+      "3"
+     ],
+     [
+      "xGOT faced",
+      "3.32"
+     ],
+     [
+      "goals prevented",
+      "-2.68"
+     ]
+    ],
     "source": "ESPN player stats"
    }
   },
   {
    "say": "Send this to the Atlético fan who bragged about that defence. Oblak or the defence?",
    "emotion": "happy",
-   "emote": [[0.2, "smug"]],
+   "emote": [
+    [
+     0.2,
+     "smug"
+    ]
+   ],
    "card": {
     "type": "outro",
     "kicker": "@THESCOUTBRIEF",
