@@ -89,8 +89,9 @@
     "kicker": "BANTER ALERT",
     "text": "2–0 UP.\n5–4 UP.\n*LOST* 5–6.",
     "stamp": "BOTTLED IT",
-    "sub": "Atlético: 8 points dropped from winning positions this season",
-    "source": "ESPN/PA recap · BBC Sport season stats"
+    "sub": "8 pts dropped from winning positions",
+    "source": "ESPN/PA recap · BBC Sport season stats",
+    "size": 84
    }
   },
   {
@@ -109,11 +110,7 @@
     "stats": [
      [
       "conceded",
-      "6 from 9 on target"
-     ],
-     [
-      "saves",
-      "3"
+      "6"
      ],
      [
       "xGOT faced",
