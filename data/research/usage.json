@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 125,
+  "credits": 126,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -6445,6 +6445,71 @@
    {
     "at": "2026-12-07T17:48:13Z",
     "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401882784/real-betis-atletico-madrid",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:49:07Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:49:13Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/articles/c94gndrd8dmzo",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:49:19Z",
+    "what": "local scrape https://www.theguardian.com/football",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:49:23Z",
+    "what": "local scrape https://www.theguardian.com/football/2026/dec/07/real-betis-atletico-madrid-6-5-la-liga",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:49:38Z",
+    "what": "local scrape https://www.skysports.com/football/news",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:49:42Z",
+    "what": "local scrape https://www.espn.co.uk/football/",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:49:49Z",
+    "what": "local scrape https://www.espn.co.uk/football/story/_/id/50643449/premier-league-arsenal-man-city-var-viktor-gyokeres",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:50:07Z",
+    "what": "scrape https://www.theguardian.com/football/viktor-gyokeres",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-07T17:50:08Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/teams/arsenal",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:50:16Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:50:17Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/articles/c893reykwez5o",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:50:23Z",
+    "what": "local scrape https://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventus",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-07T17:50:23Z",
+    "what": "local scrape https://www.theguardian.com/football/2026/dec/07/premier-league-10-talking-points-from-the-weekends-action",
     "credits": 0
    }
   ]

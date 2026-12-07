@@ -1,0 +1,14 @@
+# coventry-city-manchester-united-2026-12-05 — 24 h review (40.7 h after posting; Instagram data 37.1 h old)
+Scores: hook 50.8% skipped · held 7.99s of 33.4s (0.242) · 0.0/1k reach · 0 comments · 134 views
+vs channel median: hook better (50.8% v match 54.75%; worse than the v6 median 46.2%), held better (7.99 s v 6.78 s; ratio 0.242 v 0.202), value level (0.0 v 0.0)
+Main reason: the hook and beat 1 both did their job (the t1 winless run named in a whole-number hook, then a 6-word counter-argument), so the average viewer stayed to the end of beat 1, but left at the very first words of the question (7.99 s v question start 7.92 s): "Turning point, or one good half?" names no one and puts no number on either side, so there was nothing new to stay for, and nothing to take a side on.
+Viewers left during: end of beat 1 "Second half? Coventry won it one-nil." (4.62–7.77 s) / first word of beat 2 "Turning point, or one good half?…" (7.92–14.21 s), about 0.1 s into the question
+What worked:
+- Hook "Eleven league games, no win. Then fifteen shots to three." = the `best_angle` t1 streak named (as asked when the favourite wins with more chances), 10 words, whole numbers, "no win" by 2.16 s, kinetic card "*11* PL GAMES / NO WIN. THEN: / *15* v *3* SHOTS": skip 50.8%, the best of the 4 v7 reels.
+- Beat 1 "Second half? Coventry won it one-nil." = 6 words, whole numbers, new information that keeps the question open (counter-argument, xG 0.80 v 1.08 on the card only). The average viewer stayed through all of it, the 2nd v7 reel to do so (psg-toulouse the 1st). Length 33.4 s: the first v7 reel inside 35 s.
+- Day-1 timeline (6 Dec): 134 views, reach 122, 0 likes/comments/shares/saves/follows; the 37-h snapshot is identical (all views on day 1). Reach 122 beats the v7 median (97) but stays under the match median (141). 0 likes of any kind; share line at about 27 s never reached.
+What should have worked:
+- Make the question a two-sided number, said in the same breath, so beat 2 opens with new numbers: "Turning point? Fifteen shots, then nine. Coventry: three, then seven." (United 15 → 9, Coventry 3 → 7 by half, insights `tactical_change`), card rows "1ST HALF 15 v 3 / 2ND HALF 9 v 7".
+- Or fold the question into beat 1 so it lands by about 6 s: "Second half? Coventry won it one-nil. Turning point, or one good half?" and open beat 2 with the `surprise_stat`: "Coventry: ten shots, none off target. Lammens: six saves."
+- Hook unchanged in substance (it worked); tighten the card to say it as a contrast: kicker "MAN UTD 3–1 COVENTRY · PL", text "*11* GAMES NO WIN\nTHEN *15* v *3*", stamp "FIRST HALF". Cut the Fernandes beat (14.5–20.1 s), which nobody reached, to get to about 28 s.
+Test next time: the question must bring new numbers: after the question's first word, one number per side inside 2 s, never a question on its own (and never only numbers the viewer has already heard).
