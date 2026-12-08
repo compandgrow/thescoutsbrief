@@ -73,7 +73,7 @@
      {
       "kind": "note",
       "x": 40,
-      "y": 300,
+      "y": 265,
       "w": 250,
       "size": 110,
       "rot": 2,
@@ -85,18 +85,18 @@
      {
       "kind": "quote",
       "x": 320,
-      "y": 300,
-      "w": 390,
+      "y": 265,
+      "w": 340,
       "rot": -2,
       "beat": 2,
       "at": 3.0,
-      "text": "We cannot let the best player in the world right now leave for free. *That is impossible.*",
-      "who": "Nasser Al-Khelaifi, PSG president · BBC Sport, Jul 2023"
+      "text": "…leave for free. *That is impossible.*",
+      "who": "Nasser Al-Khelaifi, PSG president · BBC, 2023"
      },
      {
       "kind": "note",
       "x": 750,
-      "y": 300,
+      "y": 265,
       "w": 250,
       "size": 100,
       "rot": 3,
@@ -107,9 +107,9 @@
      },
      {
       "kind": "stamp",
-      "x": 330,
-      "y": 175,
-      "w": 560,
+      "x": 590,
+      "y": 250,
+      "w": 420,
       "rot": -8,
       "beat": 3,
       "at": 4.6,
@@ -117,11 +117,31 @@
      }
     ],
     "strings": [
-     [0, 1, 0.4],
-     [1, 2, 0.4],
-     [2, 4, 0.4],
-     [3, 4, 0.4],
-     [4, 5, 0.4]
+     [
+      0,
+      1,
+      0.4
+     ],
+     [
+      1,
+      2,
+      0.4
+     ],
+     [
+      2,
+      4,
+      0.4
+     ],
+     [
+      3,
+      4,
+      0.4
+     ],
+     [
+      4,
+      5,
+      0.4
+     ]
     ]
    }
   },
@@ -146,7 +166,7 @@
     "value": 42,
     "unit": "GOALS",
     "label": "in *44* matches",
-    "sub": "Top scorer in La Liga (25) and the Champions League (15) · announced 3 June 2024",
+    "sub": "Top scorer: La Liga 25 · Champions League 15",
     "source": "Real Madrid (official)"
    }
   },
@@ -159,7 +179,6 @@
     "kicker": "THIS WEEK",
     "year": "6 DEC 2026 · ATHLETIC 1-1 REAL MADRID",
     "text": "STARTED ON\nTHE *BENCH*.\nNEXT: *ARSENAL*.",
-    "sub": "Champions League · Arsenal v Real Madrid · Wed 9 Dec",
     "source": "Guardian, ESPN"
    }
   },
