@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 134,
+  "credits": 136,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -6786,6 +6786,71 @@
     "at": "2026-12-08T17:48:05Z",
     "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401915286/paris-saint-germain-aston-villa",
     "credits": 0
+   },
+   {
+    "at": "2026-12-08T18:01:52Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/61528610",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T18:01:53Z",
+    "what": "local scrape https://www.theguardian.com/football/2022/may/21/kylian-mbappe-decides-to-stay-at-psg-instead-of-joining-real-madrid",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T18:01:54Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/66079624",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T18:01:54Z",
+    "what": "local scrape https://www.theguardian.com/football/2023/jun/12/kylian-mbappe-stuns-psg-with-formal-decision-not-to-renew-contract-real-madrid",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T18:01:55Z",
+    "what": "local scrape https://www.theguardian.com/football/2023/jul/21/psg-put-kylian-mbappe-up-for-sale-after-leaving-him-out-of-pre-season-tour",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T18:01:56Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/66275510",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T18:01:56Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/68309952",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T18:01:57Z",
+    "what": "local scrape https://www.theguardian.com/football/2024/feb/15/kylian-mbappe-tells-psg-leave-summer-real-madrid-premier-league",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T18:01:57Z",
+    "what": "local scrape https://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventus",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T18:01:58Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401882785/real-madrid-athletic-club",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T18:01:59Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/fixtures/_/id/86/esp.real_madrid",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T18:02:34Z",
+    "what": "scrape https://www.realmadrid.com/en-US/news/football/first-team/latest-news/comunicado-oficial-mbappe-03-06-2024",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-08T18:02:37Z",
+    "what": "scrape https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-jugador-mahou-cinco-estrellas-de-la-temporada-27-05-2026",
+    "credits": 1
    }
   ]
  }
