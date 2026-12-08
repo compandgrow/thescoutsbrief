@@ -1,8 +1,18 @@
 {
  "team_id": "132",
  "source": "https://www.espn.co.uk/football/team/results/_/id/132",
- "fetched_at": "2026-12-04T23:48:42Z",
+ "fetched_at": "2026-12-08T23:47:53Z",
  "last": [
+  {
+   "date": "2026-12-08",
+   "opponent": "Slavia Prague",
+   "venue": "H",
+   "score": "3-5",
+   "result": "L",
+   "pens": false,
+   "competition": "UEFA Champions League",
+   "game_id": "401915284"
+  },
   {
    "date": "2026-12-04",
    "opponent": "SC Paderborn 07",
@@ -52,24 +62,12 @@
    "pens": false,
    "competition": "German Bundesliga",
    "game_id": "401884736"
-  },
-  {
-   "date": "2026-11-07",
-   "opponent": "Mainz",
-   "venue": "A",
-   "score": "2-1",
-   "result": "W",
-   "pens": false,
-   "competition": "German Bundesliga",
-   "game_id": "401884740"
   }
  ],
- "run_newest_first": "WWDLDW",
- "wins": 3,
+ "run_newest_first": "LWWDLD",
+ "wins": 2,
  "draws": 2,
- "losses": 1,
- "gaps": [
-  "2026-11-07 to 2026-11-20"
- ],
+ "losses": 2,
+ "gaps": [],
  "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
 }

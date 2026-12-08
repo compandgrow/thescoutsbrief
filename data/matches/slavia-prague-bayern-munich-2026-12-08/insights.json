@@ -1,0 +1,329 @@
+{
+ "match": {
+  "home": "Bayern Munich",
+  "away": "Slavia Prague",
+  "home_short": "BAY",
+  "away_short": "SLA",
+  "score": "3-5",
+  "competition": "UEFA Champions League",
+  "date": "2026-12-08",
+  "espn_id": "401915284",
+  "venue": "Allianz Arena"
+ },
+ "data_mode": "web path (no PitchAPI) - ESPN match page, ESPN team stats, ESPN player stats, ESPN shot map, ESPN commentary (62'+), ESPN recap, BBC report + Opta match stats; no player ratings, best/worst are Scout's pick",
+ "headline": "Bayern had 71% of the ball, 23 shots and 1.48 xG, and lost 5-3 at home: Slavia scored five goals from seven shots and 0.98 xG, while Ulreich made zero saves.",
+ "goals": [
+  {
+   "team": "BAY",
+   "player": "Hiroki Ito",
+   "minute": "5'",
+   "assist": "Aleksandar Pavlović"
+  },
+  {
+   "team": "SLA",
+   "player": "David Jurásek",
+   "minute": "19'",
+   "assist": "Wiktor Nowak"
+  },
+  {
+   "team": "SLA",
+   "player": "Oskar Kubiak",
+   "minute": "40'",
+   "assist": "David Jurásek"
+  },
+  {
+   "team": "SLA",
+   "player": "David Jurásek",
+   "minute": "45'+1'",
+   "assist": "Michal Sadílek"
+  },
+  {
+   "team": "BAY",
+   "player": "Lennart Karl",
+   "minute": "49'",
+   "assist": "Aleksandar Pavlović"
+  },
+  {
+   "team": "SLA",
+   "player": "Oskar Kubiak",
+   "minute": "64'",
+   "assist": "David Jurásek"
+  },
+  {
+   "team": "BAY",
+   "player": "Michael Olise",
+   "minute": "76'",
+   "assist": "Joshua Kimmich"
+  },
+  {
+   "team": "SLA",
+   "player": "Mubarak Suleiman",
+   "minute": "78'",
+   "assist": "Emmanuel Ayaosi"
+  }
+ ],
+ "goals_source": "https://www.espn.co.uk/football/match/_/gameId/401915284/slavia-prague-bayern-munich header (scorers + minutes, data/research/scrape_e958e4be3a9e.json); assists from https://www.espn.co.uk/football/commentary/_/gameId/401915284 (scrape_ecd3a7839d73.json, 64'/76'/78') and https://www.espn.co.uk/football/report/_/gameId/401915284 (scrape_d722916342cb.json, 5'/19'/40'/45'+1'/49')",
+ "team_story": [
+  {
+   "label": "Shots",
+   "home": 23,
+   "away": 7,
+   "why_it_matters": "Bayern took 16 more shots and still conceded two more goals than they scored.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401915284 Shots (data/research/scrape_666e7fa42512.json); BBC Opta 'Shots 23 v 7' https://www.bbc.com/sport/football/live/cm1dvkzg93vqt (scrape_017fc7661135.json)"
+  },
+  {
+   "label": "Goals from those shots",
+   "home": 3,
+   "away": 5,
+   "why_it_matters": "Slavia: 5 goals from 7 shots (71.4% conversion). Bayern: 3 from 23.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915284/slavia-prague-bayern-munich header 3-5; shots from https://www.espn.com/soccer/team-stats/_/gameId/401915284; conversion = derived.json SLP_conversion_pct"
+  },
+  {
+   "label": "xG",
+   "home": 1.48,
+   "away": 0.98,
+   "why_it_matters": "Bayern created more, Slavia finished everything: 5 goals from under one expected goal.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915284/slavia-prague-bayern-munich Team Stats 'Expected Goals' (scrape_e958e4be3a9e.json); BBC Opta xG 1.4803 v 0.9793"
+  },
+  {
+   "label": "Possession %",
+   "home": 71,
+   "away": 29,
+   "why_it_matters": "Total control of the ball, no control of the game.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915284/slavia-prague-bayern-munich Team Stats 'Possession' (BBC Opta 71.4 v 28.6)"
+  },
+  {
+   "label": "Touches in opposition box",
+   "home": 48,
+   "away": 11,
+   "why_it_matters": "Bayern lived in Slavia's box; Slavia needed 11 touches in Bayern's for five goals.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401915284 Attack 'Touches In Opposition Box'; BBC Opta 'Total touches inside the opposition box 48 v 11'"
+  },
+  {
+   "label": "Goalkeeper saves",
+   "home": 0,
+   "away": 6,
+   "why_it_matters": "Every Slavia shot on target went in.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915284/slavia-prague-bayern-munich Team Stats 'Saves 0 v 6'; BBC Opta 'Goalkeeper saves 0 v 6'"
+  }
+ ],
+ "tactical_change": {
+  "team": "Bayern Munich",
+  "minute": 46,
+  "before": "4-2-3-1",
+  "after": "4-2-3-1 (shape unchanged in source)",
+  "trigger": "1-3 down at half-time: double change, Nathaniel Brown for Hiroki Ito (left-back) and forward Noah Codjo-Evora for defensive midfielder Tom Bischof (ESPN 45', BBC 46'); Davies for Stanišić 69'",
+  "effect": "the second-half shift: Bayern's shot volume barely moved (11 shots / 0.84 xG before the break, 12 / 0.63 after, shot-map sums) and they scored twice, but Slavia scored twice from three second-half shots, including a 0.63 xG fast break at 64'. More attack, same leak.",
+  "evidence": [
+   {
+    "label": "Bayern shots (1st half / 2nd half)",
+    "before": 11,
+    "after": 12,
+    "source": "derived.json MUN_1st / MUN_2nd (ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401915284/slavia-prague-bayern-munich)"
+   },
+   {
+    "label": "Bayern xG, shot-map sum (1st / 2nd)",
+    "before": 0.84,
+    "after": 0.63,
+    "source": "derived.json MUN_1st.xg / MUN_2nd.xg"
+   },
+   {
+    "label": "Bayern goals (1st / 2nd)",
+    "before": 1,
+    "after": 2,
+    "source": "ESPN header goal minutes; derived.json"
+   },
+   {
+    "label": "Slavia shots (1st / 2nd)",
+    "before": 4,
+    "after": 3,
+    "source": "derived.json SLP_1st / SLP_2nd"
+   },
+   {
+    "label": "Slavia goals (1st / 2nd)",
+    "before": 3,
+    "after": 2,
+    "source": "ESPN header goal minutes; derived.json"
+   }
+  ],
+  "confidence": "low (no formation change in any source; the half-time subs did not change Bayern's chance quality in the numbers)"
+ },
+ "best_player": {
+  "name": "David Jurásek",
+  "team": "Slavia Prague",
+  "rating": null,
+  "stats": [
+   [
+    "goals",
+    "2"
+   ],
+   [
+    "assists",
+    "2"
+   ],
+   [
+    "big chances created",
+    "2"
+   ],
+   [
+    "shots",
+    "3"
+   ]
+  ],
+  "why": "Two goals and two assists from the left: scored the 19' equaliser and the 45'+1' goal for 3-1, and crossed for both Kubiak goals (40', 64'). Involved in four of Slavia's five goals. Scout's pick (no ratings on the web path).",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401915284 Jurásek row G 2 A 2 BCC 2 SHOT 3 (data/research/scrape_9e2643259829.json); https://www.espn.co.uk/football/commentary/_/gameId/401915284 64' 'That's two goals and two assists today for Jurasek'; ESPN header goal minutes"
+ },
+ "worst_player": {
+  "name": "Sven Ulreich",
+  "team": "Bayern Munich",
+  "rating": null,
+  "stats": [
+   [
+    "shots on target faced",
+    "5"
+   ],
+   [
+    "saves",
+    "0"
+   ],
+   [
+    "goals conceded",
+    "5"
+   ],
+   [
+    "goals prevented (xGOT)",
+    "-2.83"
+   ]
+  ],
+  "why": "Five shots on target, five goals, zero saves. ESPN's goals-prevented figure is -2.83: he conceded 2.83 more than the 2.17 xGOT he faced. Jurásek's 45'+1' goal had an xGOT of 0.06. Scout's pick (no ratings); 90 minutes.",
+  "anger_worthy": true,
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401915284 Ulreich GA 5 SV 0 SOGA 5 xGOTC 2.17 GP -2.83 (scrape_9e2643259829.json); Jurásek 45'+1' xGOT 0.06 from ESPN shot map (shots_espn.json n=15)"
+ },
+ "other_candidates": {
+  "worst_alt": {
+   "name": "Kim Min-jae",
+   "why": "ESPN commentary 78': \"Kim's sloppy playing the ball out of defence, and Slavia ruthlessly punish him\" (the 5-3 goal). One source only; his ESPN numbers (8 duels won, 6 defensive interventions) are otherwise fine.",
+   "source": "https://www.espn.co.uk/football/commentary/_/gameId/401915284 78' (scrape_ecd3a7839d73.json); https://www.espn.co.uk/football/player-stats/_/gameId/401915284"
+  },
+  "bayern_best": {
+   "name": "Michael Olise",
+   "stats": [
+    [
+     "goals",
+     "1"
+    ],
+    [
+     "xA",
+     "1.09"
+    ],
+    [
+     "shots",
+     "4"
+    ],
+    [
+     "duels won",
+     "9"
+    ]
+   ],
+   "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401915284 Olise row"
+  },
+  "kubiak": {
+   "name": "Oskar Kubiak",
+   "stats": [
+    [
+     "goals",
+     "2"
+    ],
+    [
+     "shots",
+     "2"
+    ],
+    [
+     "xG",
+     "0.70"
+    ]
+   ],
+   "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401915284 Kubiak row"
+  }
+ },
+ "surprise_stat": {
+  "value": "5 from 7",
+  "label": "Slavia goals from shots",
+  "context": "0.98 xG; four of the five goals came from chances under 0.10 xG (Jurásek 0.08 and 0.04, Kubiak 0.07, Suleiman 0.07); the only big one was Kubiak's 0.63 at 64'.",
+  "source": "derived.json SLP_shots / SLP_goals_from_shots_under_0_10_xg (ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401915284/slavia-prague-bayern-munich); shots 7 from https://www.espn.com/soccer/team-stats/_/gameId/401915284"
+ },
+ "records_and_context": [
+  {
+   "fact": "Bayern allowed five goals at home in the Champions League for the first time",
+   "source": "https://www.espn.co.uk/football/report/_/gameId/401915284 headline 'Bayern allow five goals at home in UCL for first time' (scrape_d722916342cb.json)"
+  },
+  {
+   "fact": "Slavia became the first visiting team to score five goals in any UEFA competition against Bayern",
+   "source": "https://www.espn.co.uk/football/report/_/gameId/401915284 'Slavia made history as they became the first visiting team to score five goals in any UEFA competition against Bayern'"
+  },
+  {
+   "fact": "Slavia's first ever away win in the Champions League (two outlets)",
+   "source": "BBC https://www.bbc.com/sport/football/live/cm1dvkzg93vqt caption 'This was the first time Slavia Prague had ever won an away match in the Champions League'; https://www.espn.co.uk/football/commentary/_/gameId/401915284 FT 'their first ever away win in the competition - and only their second overall'"
+  },
+  {
+   "fact": "Bayern had been on a 40-game unbeaten home run in the group/league phase",
+   "source": "https://www.espn.co.uk/football/commentary/_/gameId/401915284 FT summary 'protecting a 40-game unbeaten home run in the group/league phase' (one outlet)"
+  },
+  {
+   "fact": "Only the third time Bayern conceded three first-half goals in a Champions League home game",
+   "source": "BBC report https://www.bbc.com/sport/football/live/cm1dvkzg93vqt (one outlet)"
+  },
+  {
+   "fact": "Bayern 16th with 8 points, three below the top eight, two league-phase games left including a trip to Manchester United",
+   "source": "BBC report https://www.bbc.com/sport/football/live/cm1dvkzg93vqt; ESPN table https://www.espn.co.uk/football/match/_/gameId/401915284/slavia-prague-bayern-munich (Bayern 16th 8 pts)"
+  },
+  {
+   "fact": "Bayern points dropped from a winning position in this UCL season: 10",
+   "source": "BBC Head to Head 'Season so far' https://www.bbc.com/sport/football/live/cm1dvkzg93vqt 'Points dropped from a winning position Bayern Munich 10 Slavia Prague 3'"
+  },
+  {
+   "fact": "Slavia were winless in the competition before this match",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915284/slavia-prague-bayern-munich PA teaser 'previously winless Slavia Prague'; https://www.espn.co.uk/football/report/_/gameId/401915284 'their first win in this season's competition'"
+  },
+  {
+   "fact": "Four days earlier (Fri 4 Dec, 1-0 v Paderborn) Ulreich was named man of the match after making six saves",
+   "numbers": {
+    "saves_v_paderborn": 6
+   },
+   "source": "https://www.espn.co.uk/football/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga 'Sven Ulreich was named man of the match after making six saves in Bayern Munich's victory over Paderborn' (data/research/scrape_03e54b99a3ec.json); 'Friday's Bundesliga victory over Paderborn' from https://www.espn.co.uk/football/report/_/gameId/401915284"
+  }
+ ],
+ "result_context": {
+  "winner": "SLA",
+  "loser": "BAY",
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": true
+ },
+ "banter_material": [],
+ "self_dig_material": [
+  {
+   "fact": "71% possession, 23 shots, lost 5-3",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915284/slavia-prague-bayern-munich Team Stats; https://www.espn.com/soccer/team-stats/_/gameId/401915284"
+  },
+  {
+   "fact": "Bayern keeper saves: 0",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915284/slavia-prague-bayern-munich Team Stats 'Saves 0 v 6'"
+  },
+  {
+   "fact": "10 points dropped from winning positions in the UCL this season (they led 1-0 here)",
+   "source": "BBC Season so far https://www.bbc.com/sport/football/live/cm1dvkzg93vqt"
+  }
+ ],
+ "caveats": [
+  "No player ratings (web path): best and worst are Scout's pick from ESPN player stats + shot map.",
+  "BBC report text says Slavia scored 'five goals from six shots on target', but BBC Opta and ESPN both say 5 on target and Bayern 0 saves. Use 5 / 7 shots; never 'six'.",
+  "Big chances created differ between ESPN pages (2 v 2 match page, 1 v 2 team-stats page): not used.",
+  "xG: header 1.48 v 0.98; shot-map sums 1.47 v 0.93. Quote the header; shot-map sums only for halves, labelled.",
+  "ESPN goals-prevented -2.83 uses xGOTC 2.17; our shot-map xGOT sum is 2.19 (-2.81). Quote ESPN's -2.83 / 2.17.",
+  "Olise's 76' goal described as 'deflected' (ESPN commentary) and 'stunning strike' (ESPN recap): do not characterise it.",
+  "40-game home run and 'third time three first-half goals' are single-outlet claims (ESPN commentary / BBC): context only unless trend-scout confirms.",
+  "Half-time subs listed at 45' (ESPN) and 46' (BBC).",
+  "Injuries (Kane, Musiala, Gnabry, Saibari; Díaz clutching his back 72') are context only; never mock them."
+ ]
+}

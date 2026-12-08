@@ -1,0 +1,177 @@
+{
+ "id": "slavia-prague-bayern-munich-2026-12-08",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": [
+  "t1",
+  "t2"
+ ],
+ "experiment": "learnings (j): hook held-type (shots for both clubs, whole numbers, t1 stakes 'first ever away win' spoken, no xG on the cover), so beat 1 IS the two-name question with one number per name in the same breath, starting by about 4 s; xG only from beat 2, on the card; favourite lost: no gloating, broken-record story (t2), self-aware dig only; at most 35 s",
+ "angle_source": "talking_point",
+ "fan_question": "Jurásek or Ulreich: who decided Bayern 3-5 Slavia?",
+ "match": {
+  "pill": "BAY 3–5 SLA · UCL",
+  "league": "UCL"
+ },
+ "beats": [
+  {
+   "say": "Bayern twenty-three shots, Slavia seven. Slavia's first ever away win.",
+   "emotion": "shocked",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "BAYERN 3–5 SLAVIA · UCL",
+    "text": "BAYERN SHOTS *23*\nSLAVIA *7*\nSLAVIA WON *5–3*",
+    "stamp": "FIRST AWAY WIN",
+    "source": "ESPN team stats · BBC Sport · FC Bayern preview"
+   }
+  },
+  {
+   "say": "Jurásek or Ulreich? Two goals, two assists. Zero saves.",
+   "emotion": "disappointed",
+   "emote": [
+    [
+     1.1,
+     "shocked"
+    ]
+   ],
+   "card": {
+    "type": "compare",
+    "kicker": "WHO DECIDED IT?",
+    "teams": [
+     "JURÁSEK",
+     "ULREICH"
+    ],
+    "rows": [
+     {
+      "label": "GOALS",
+      "a": 2,
+      "b": 0,
+      "fa": "2",
+      "fb": "—"
+     },
+     {
+      "label": "ASSISTS",
+      "a": 2,
+      "b": 0,
+      "fa": "2",
+      "fb": "—"
+     },
+     {
+      "label": "SAVES",
+      "a": 0,
+      "b": 0,
+      "fa": "—",
+      "fb": "0"
+     }
+    ],
+    "sub": "Ulreich: 5 shots on target faced, 5 goals",
+    "source": "ESPN player stats · ESPN commentary"
+   }
+  },
+  {
+   "say": "Slavia's expected goals: under one. They scored five.",
+   "emotion": "shocked",
+   "card": {
+    "type": "compare",
+    "kicker": "FINISHED EVERYTHING",
+    "teams": [
+     "BAY",
+     "SLA"
+    ],
+    "rows": [
+     {
+      "label": "xG",
+      "a": 1.48,
+      "b": 0.98,
+      "fa": "1.48",
+      "fb": "0.98"
+     },
+     {
+      "label": "GOALS",
+      "a": 3,
+      "b": 5,
+      "fa": "3",
+      "fb": "5"
+     }
+    ],
+    "sub": "4 of Slavia's 5 goals came from chances under 0.10 xG",
+    "source": "ESPN team stats · ESPN shot map · BBC Sport Opta"
+   }
+  },
+  {
+   "say": "Sixty-three Champions League home games unbeaten against sides outside the big five. Over.",
+   "emotion": "disappointed",
+   "pause_after": 0.35,
+   "card": {
+    "type": "stat",
+    "kicker": "BROKEN RECORD",
+    "value": "63",
+    "unit": "unbeaten",
+    "label": "UCL home games v teams outside Europe's *top 5* leagues",
+    "sub": "57 W · 6 D · no such home loss since Dec 1997",
+    "source": "FC Bayern official preview"
+   }
+  },
+  {
+   "say": "Ulreich. Friday: six saves, man of the match. Tonight: zero saves, five conceded. Even I can't defend that.",
+   "emotion": "disappointed",
+   "emote": [
+    [
+     3.4,
+     "angry"
+    ],
+    [
+     6.2,
+     "smug"
+    ]
+   ],
+   "slam": [
+    4.6
+   ],
+   "card": {
+    "type": "player",
+    "verdict": "worst",
+    "kicker": "SCOUT'S PICK: WORST",
+    "name": "Sven Ulreich",
+    "team": "Bayern Munich",
+    "stats": [
+     [
+      "on target faced",
+      "5"
+     ],
+     [
+      "saves",
+      "0"
+     ],
+     [
+      "goals conceded",
+      "5"
+     ],
+     [
+      "goals prevented",
+      "-2.83"
+     ]
+    ],
+    "source": "ESPN player stats · ESPN (Paderborn report)"
+   }
+  },
+  {
+   "say": "Send this to the one Slavia fan you know. Jurásek or Ulreich?",
+   "emotion": "happy",
+   "emote": [
+    [
+     0.2,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "JURÁSEK\nOR *ULREICH*?",
+    "size": 110,
+    "source": "ESPN · BBC Sport"
+   }
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "match": "BAY 3-5 SLA (UCL league phase MD6, Allianz Arena)",
+ "generated_at": "2026-12-08T23:55:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "SLA",
+   "type": "milestone",
+   "claim": "Slavia Prague had never won an away match in the Champions League (12 away games: 5 draws, 7 defeats) until tonight's 5-3 at Bayern",
+   "numbers": {
+    "away_games_before": 12,
+    "draws_before": 5,
+    "defeats_before": 7,
+    "away_wins_before": 0
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "FC Bayern official preview (7 Dec): 'Slavia Prague have yet to win an away match in the Champions League. In 12 matches, they've drawn five and lost seven.' (data/research/scrape_7d742fb140ec.json)",
+     "url": "https://fcbayern.com/en/news/matchpreviews/2026/12/preview-fc-bayern-vs.-slavia-prague-cl-md-6"
+    },
+    {
+     "what": "BBC Sport report caption: 'This was the first time Slavia Prague had ever won an away match in the Champions League' (data/research/scrape_017fc7661135.json)",
+     "url": "https://www.bbc.com/sport/football/live/cm1dvkzg93vqt"
+    },
+    {
+     "what": "ESPN commentary FT: 'their first ever away win in the competition' (data/research/scrape_ecd3a7839d73.json)",
+     "url": "https://www.espn.co.uk/football/commentary/_/gameId/401915284"
+    }
+   ],
+   "hook_angle": "Slavia had never won away in the Champions League. Then: seven shots, five goals.",
+   "use_for": "hook|context",
+   "fresh_until": "2026-12-11"
+  },
+  {
+   "id": "t2",
+   "team": "BAY",
+   "type": "milestone",
+   "claim": "Before tonight Bayern were unbeaten in their last 63 Champions League home games against teams from outside Europe's top five leagues (57 wins, 6 draws), with no such home defeat since December 1997. Slavia (Czech league) beat them 5-3.",
+   "numbers": {
+    "unbeaten_run": 63,
+    "wins": 57,
+    "draws": 6,
+    "last_such_home_defeat": "December 1997"
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "FC Bayern official preview: 'FC Bayern have not lost a Champions League home game against a team from outside Europe's top five leagues since December 1997. In their last 63 such matches, they've recorded 57 wins and six draws.' (scrape_7d742fb140ec.json)",
+     "url": "https://fcbayern.com/en/news/matchpreviews/2026/12/preview-fc-bayern-vs.-slavia-prague-cl-md-6"
+    },
+    {
+     "what": "Result 3-5 from ESPN match page (insights.json match.score)",
+     "url": "https://www.espn.co.uk/football/match/_/gameId/401915284/slavia-prague-bayern-munich"
+    }
+   ],
+   "hook_angle": "Sixty-three home games unbeaten against non-big-five sides. Ended by a five-three.",
+   "use_for": "story|context",
+   "fresh_until": "2026-12-11",
+   "caution": "Say it exactly as the club states it: 'not lost at home in the Champions League to a team from outside Europe's top five leagues since December 1997'. Do not say 'first home defeat since 1997'."
+  },
+  {
+   "id": "t3",
+   "team": "BAY",
+   "type": "form",
+   "claim": "Bayern have lost their last two Champions League games (1-2 at Lille, 3-5 v Slavia) and are 16th in the league phase on 8 points, three points below the top eight, with two games left including a trip to Manchester United",
+   "numbers": {
+    "ucl_defeats_in_a_row": 2,
+    "position": 16,
+    "points": 8,
+    "points_below_top8": 3,
+    "games_left": 2,
+    "last6_all_comps": "LWWDLD (2W 2D 2L)"
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN results via data/form/132.json (no gaps): 2026-11-25 L 1-2 at Lille (UCL), 2026-12-08 L 3-5 v Slavia (UCL); no UCL game in between",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/132"
+    },
+    {
+     "what": "BBC report: '16th in the table with eight points - three points below the top eight - with two league phase games remaining, including a trip to Manchester United'",
+     "url": "https://www.bbc.com/sport/football/live/cm1dvkzg93vqt"
+    },
+    {
+     "what": "ESPN UCL table after the match: Bayern 16th, 8 pts; ESPN recap 'slipped to 16th in the standings with two more league phase games to play'",
+     "url": "https://www.espn.co.uk/football/report/_/gameId/401915284"
+    }
+   ],
+   "hook_angle": "Two Champions League defeats in a row. Sixteenth. Next stop: Old Trafford.",
+   "use_for": "context|outro",
+   "fresh_until": "2026-12-15"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": [],
+  "status": "Reddit unreachable: engine/reddit.py match 'Bayern Munich' 'Slavia Prague' -> 'Reddit RSS error 404 on /r/soccer/search'; engine/reddit.py club BAY -> 'Reddit RSS error 404 on /r/fcbayern/hot/' (no API keys, RSS mode). No fan themes used."
+ },
+ "rejected": [
+  {
+   "claim": "Bayern had a 40-game unbeaten home run in the group/league phase",
+   "reason": "one outlet only (ESPN commentary); different scope from the official 63-game figure"
+  },
+  {
+   "claim": "Only the third time Bayern conceded three first-half goals in a Champions League home game",
+   "reason": "one outlet only (BBC report)"
+  },
+  {
+   "claim": "Slavia the first visiting team to score five against Bayern in any UEFA competition / Bayern conceded five at home in the UCL for the first time",
+   "reason": "one outlet only (ESPN recap); not confirmed by a second trusted outlet or official source"
+  },
+  {
+   "claim": "Slavia scored five goals from six shots on target",
+   "reason": "BBC report text contradicts BBC Opta and ESPN stats (5 on target, 0 Bayern saves): use neither 'six'; use 5 from 7 shots"
+  },
+  {
+   "claim": "Slavia's first Champions League win in 19 years",
+   "reason": "one outlet (BBC); ESPN says 'only their second overall' without a date. Not needed"
+  },
+  {
+   "claim": "Bayern injuries (Kane, Musiala, Gnabry, Neuer, Laimer, Saibari) as an excuse/angle",
+   "reason": "context only; red line on injuries; not the story of the numbers"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "How do you have 71% of the ball and 23 shots and lose 5-3 at home to a side that had never won away in the Champions League?",
+  "data_answer": "Slavia scored five from seven shots (0.98 xG); four of the five goals came from chances under 0.10 xG. Every shot on target went in: Ulreich made zero saves, -2.83 goals prevented. Bayern had 48 touches in Slavia's box to 11 and still only 1.48 xG.",
+  "evidence": [
+   "insights.json team_story Shots/Goals/xG/Possession/Goalkeeper saves",
+   "insights.json surprise_stat",
+   "insights.json worst_player (Ulreich)",
+   "trends t1"
+  ],
+  "fan_heat": "unknown: Reddit unreachable (RSS 404)",
+  "hook_angle": "Seventy-one percent of the ball. Lost five-three. At home.",
+  "why": "No fan thread available; the biggest storyline (Slavia's first ever UCL away win, official + 2 outlets) lands on the cleanest data story (5 goals from 7 shots, 0 saves)."
+ },
+ "credits_used": 3,
+ "notes": "Form: data/form/132.json (Bayern, no gaps) and data/form/494.json (Slavia; ESPN only lists their UCL games, gaps between all results - no Slavia run claims). Credits: 1 news search (2 credits, only result = fcbayern.com preview) + 1 scrape of that preview (local fetch blocked by proxy 403 -> Firecrawl, 1 credit). Reddit: both calls returned RSS 404, fan_buzz empty. Match-report figures that differ from insights.json: BBC report 'six shots on target' (stats say 5) - avoid. ESPN commentary 'possession (71.5%)' vs 71% on the stat card - say 71."
+}

@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 136,
+  "credits": 159,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -6925,6 +6925,156 @@
    {
     "at": "2026-12-08T23:47:56Z",
     "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401915286/paris-saint-germain-aston-villa",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:48:43Z",
+    "what": "scrape https://www.espn.com/soccer/team-stats/_/gameId/401915371",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-08T23:48:43Z",
+    "what": "scrape https://www.espn.com/soccer/team-stats/_/gameId/401915286",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-08T23:48:43Z",
+    "what": "scrape https://www.espn.com/soccer/team-stats/_/gameId/401915284",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-08T23:48:47Z",
+    "what": "search Bayern Munich v Slavia Prague BBC Sport",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-08T23:48:48Z",
+    "what": "scrape https://www.bbc.com/sport/football/live/cm1dvkzg93vqt",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-08T23:48:49Z",
+    "what": "search Manchester United v RB Leipzig BBC Sport",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-08T23:48:50Z",
+    "what": "search Aston Villa v Paris Saint-Germain BBC Sport",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-08T23:48:50Z",
+    "what": "scrape https://www.bbc.com/sport/football/live/c64gnmyrdxj0t",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-08T23:48:51Z",
+    "what": "scrape https://www.bbc.com/sport/football/live/c6rmgld78ykrt",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-08T23:49:20Z",
+    "what": "local scrape https://www.espn.co.uk/football/commentary/_/gameId/401915371",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:49:20Z",
+    "what": "local scrape https://www.espn.co.uk/football/report/_/gameId/401915371",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:49:29Z",
+    "what": "local scrape https://www.espn.co.uk/football/commentary/_/gameId/401915284",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:49:29Z",
+    "what": "local scrape https://www.espn.co.uk/football/report/_/gameId/401915284",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:49:33Z",
+    "what": "local scrape https://www.espn.co.uk/football/player-stats/_/gameId/401915286",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:49:33Z",
+    "what": "local scrape https://www.espn.co.uk/football/commentary/_/gameId/401915286",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:49:44Z",
+    "what": "local scrape https://www.espn.co.uk/football/report/_/gameId/401915286",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:49:46Z",
+    "what": "local scrape https://www.theguardian.com/football/2026/dec/08/manchester-united-rb-leipzig-champions-league-match-report",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:49:49Z",
+    "what": "local scrape https://www.espn.co.uk/football/player-stats/_/gameId/401915284",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:51:24Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/362",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:51:47Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/494",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:51:48Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/11420",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:52:04Z",
+    "what": "search Bayern Munich Slavia Prague",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-08T23:52:05Z",
+    "what": "search Manchester United RB Leipzig",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-08T23:52:12Z",
+    "what": "scrape https://fcbayern.com/en/news/matchpreviews/2026/12/preview-fc-bayern-vs.-slavia-prague-cl-md-6",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-08T23:52:13Z",
+    "what": "local scrape https://www.espn.co.uk/football/player-stats/_/gameId/401915371",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:52:46Z",
+    "what": "search Aston Villa PSG",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-08T23:53:06Z",
+    "what": "search Luis Enrique PSG Aston Villa draw",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-08T23:53:14Z",
+    "what": "scrape https://www.psg.fr/en/content/compte-rendu-paris-arrache-le-nul-a-aston-villa-paris-saint-germain-uefa-champions-league-2026-2027/",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-08T23:53:29Z",
+    "what": "scrape https://www.psg.fr/en/content/luis-enrique-on-a-fait-preuve-de-caractere-reactions-aston-villa-paris-saint-germain-uefa-champions-league-2026-2027",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-08T23:54:19Z",
+    "what": "local scrape https://www.espn.co.uk/football/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga",
     "credits": 0
    }
   ]

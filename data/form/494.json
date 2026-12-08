@@ -1,0 +1,78 @@
+{
+ "team_id": "494",
+ "source": "https://www.espn.co.uk/football/team/results/_/id/494",
+ "fetched_at": "2026-12-08T23:51:47Z",
+ "last": [
+  {
+   "date": "2026-12-08",
+   "opponent": "Bayern Munich",
+   "venue": "A",
+   "score": "5-3",
+   "result": "W",
+   "pens": false,
+   "competition": "UEFA Champions League",
+   "game_id": "401915284"
+  },
+  {
+   "date": "2026-11-25",
+   "opponent": "Villarreal",
+   "venue": "H",
+   "score": "0-1",
+   "result": "L",
+   "pens": false,
+   "competition": "UEFA Champions League",
+   "game_id": "401915293"
+  },
+  {
+   "date": "2026-11-04",
+   "opponent": "Arsenal",
+   "venue": "H",
+   "score": "1-2",
+   "result": "L",
+   "pens": false,
+   "competition": "UEFA Champions League",
+   "game_id": "401915381"
+  },
+  {
+   "date": "2026-10-20",
+   "opponent": "Fenerbahce",
+   "venue": "A",
+   "score": "2-2",
+   "result": "D",
+   "pens": false,
+   "competition": "UEFA Champions League",
+   "game_id": "401915403"
+  },
+  {
+   "date": "2026-10-13",
+   "opponent": "Sabah FK",
+   "venue": "A",
+   "score": "0-2",
+   "result": "L",
+   "pens": false,
+   "competition": "UEFA Champions League",
+   "game_id": "401915436"
+  },
+  {
+   "date": "2026-09-10",
+   "opponent": "Lens",
+   "venue": "H",
+   "score": "2-3",
+   "result": "L",
+   "pens": false,
+   "competition": "UEFA Champions League",
+   "game_id": "401915440"
+  }
+ ],
+ "run_newest_first": "WLLDLL",
+ "wins": 1,
+ "draws": 1,
+ "losses": 4,
+ "gaps": [
+  "2026-11-25 to 2026-12-08",
+  "2026-11-04 to 2026-11-25",
+  "2026-10-20 to 2026-11-04",
+  "2026-09-10 to 2026-10-13"
+ ],
+ "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
+}
