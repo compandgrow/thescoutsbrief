@@ -1,0 +1,243 @@
+{
+ "match": {
+  "home": "Manchester United",
+  "away": "RB Leipzig",
+  "home_short": "MUN",
+  "away_short": "RBL",
+  "score": "1-1",
+  "competition": "UEFA Champions League",
+  "date": "2026-12-08",
+  "league": "UCL",
+  "venue": "Old Trafford",
+  "espn_id": "401915371"
+ },
+ "data_mode": "web (ESPN match/team-stats/player-stats/commentary/report + Guardian report + shared BBC live page, all cached); no official player ratings and no BBC Opta stats for this match, so best/worst are labelled \"Scout's pick\"",
+ "headline": "Leipzig took 28 shots to United's 8 and built 2.39 xG, yet needed their 23rd shot, a 0.03 xG effort through Lammens' legs, to cancel out Mount's opener; Heaven then missed the biggest chance of the night (0.56 xG) in stoppage time.",
+ "team_story": [
+  {
+   "label": "Shots",
+   "home": 8,
+   "away": 28,
+   "why_it_matters": "Leipzig shot three and a half times as often. United survived on blocks (9 Leipzig shots blocked) and Lammens.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401915371 (data/research/scrape_d2834ce0df49.json) Shots '8Shots28', 'Shots Blocked' 1/9; Guardian https://www.theguardian.com/football/2026/dec/08/manchester-united-rb-leipzig-champions-league-match-report (data/research/scrape_6a9dcc392700.json) 'They would finish with 28 to United's eight'; shot map 8 MAN / 28 RBL data/matches/rb-leipzig-manchester-united-2026-12-08/shots_espn.json via analysis.py (derived.json MAN_all, RBL_all)"
+  },
+  {
+   "label": "Touches in opposition box",
+   "home": 18,
+   "away": 46,
+   "why_it_matters": "Possession was level (51/49) but Leipzig lived in United's box: 46 touches to 18.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401915371 (data/research/scrape_d2834ce0df49.json) Attack '18Touches In Opposition Box46'; https://www.espn.co.uk/football/match/_/gameId/401915371/rb-leipzig-manchester-united (data/research/scrape_7468d29ad23c.json) Team Stats 'Possession 51% / 49%'"
+  },
+  {
+   "label": "xG",
+   "home": "1.22",
+   "away": 2.39,
+   "why_it_matters": "Leipzig made roughly twice the chance value. United's total is inflated by one shot: Heaven's 0.56 miss in stoppage time.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915371/rb-leipzig-manchester-united (data/research/scrape_7468d29ad23c.json) Team Stats 'Expected Goals 1.22 / 2.39'; https://www.espn.co.uk/football/commentary/_/gameId/401915371 (data/research/scrape_2c14de719cf7.json) summary 'United recorded 1.33 xG in total, compared to the 2.39 put up by Leipzig' (United figure disagrees: say 'about 1.2' or avoid); Heaven 0.56 data/matches/rb-leipzig-manchester-united-2026-12-08/shots_espn.json via analysis.py (derived.json biggest_chance)"
+  },
+  {
+   "label": "Saves",
+   "home": 6,
+   "away": 4,
+   "why_it_matters": "Lammens faced 7 shots on target and saved 6; the one that beat him was the softest chance of the lot.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915371/rb-leipzig-manchester-united (data/research/scrape_7468d29ad23c.json) Match Leaders 'S. Lammens 6 saves, 7 SOGA, 2.39 xGC'; Team Stats 'Saves 6 / 4', 'Shots on Goal 5 (62%) / 7 (25%)'"
+  }
+ ],
+ "tactical_change": {
+  "team": "Manchester United",
+  "minute": 53,
+  "before": "4-2-3-1",
+  "after": "4-2-3-1 (no formation change in source)",
+  "trigger": "double substitution at 53' (Dalot for Shaw, Dorgu for Zirkzee), then Maguire for Mazraoui and Fletcher for Cunha at 75'",
+  "effect": "The second-half shift: Leipzig took 19 shots worth 1.89 xG up to the 53rd minute, then 9 shots worth 0.51 xG after it (0.39 from 54'-74' incl. the goal, 0.12 from 75' on). United's xG from 75' on was 0.68, though 0.56 of that is Heaven's one miss. Pochettino: 'we were enjoying the last 15 minutes of the game. We were in control'. ESPN 72': 'United have looked most dangerous on the counter-attack tonight'.",
+  "evidence": [
+   {
+    "label": "Leipzig xG (shot map)",
+    "before": 1.89,
+    "after": 0.51,
+    "source": "data/matches/rb-leipzig-manchester-united-2026-12-08/shots_espn.json via analysis.py (derived.json RBL_1_to_53, RBL_xg_after_53 / RBL_shots_after_53)"
+   },
+   {
+    "label": "Leipzig shots",
+    "before": 19,
+    "after": 9,
+    "source": "data/matches/rb-leipzig-manchester-united-2026-12-08/shots_espn.json via analysis.py (derived.json RBL_1_to_53, RBL_xg_after_53 / RBL_shots_after_53)"
+   },
+   {
+    "label": "United xG from 75'",
+    "before": 0.56,
+    "after": 0.68,
+    "source": "data/matches/rb-leipzig-manchester-united-2026-12-08/shots_espn.json via analysis.py (derived.json MAN_xg_before_75, MAN_75_on)"
+   },
+   {
+    "label": "Pochettino",
+    "before": null,
+    "after": "'enjoying the last 15 minutes ... in control'",
+    "source": "Guardian https://www.theguardian.com/football/2026/dec/08/manchester-united-rb-leipzig-champions-league-match-report (data/research/scrape_6a9dcc392700.json)"
+   }
+  ],
+  "confidence": "medium (subs and minute splits are hard data; no formation change listed, so this is a half-to-half shift; part of Leipzig's drop is score state after their 63' equaliser, and United's late xG is mostly one chance)"
+ },
+ "best_player": {
+  "name": "Mason Mount",
+  "team": "Manchester United",
+  "rating": null,
+  "label": "Scout's pick",
+  "stats": [
+   [
+    "goals",
+    "1"
+   ],
+   [
+    "shots on target",
+    "2 of 2"
+   ],
+   [
+    "defensive interventions",
+    "14"
+   ],
+   [
+    "duels won",
+    "9"
+   ]
+  ],
+  "why": "Scored the opener (0.27 xG shot, first touch then finish from Zirkzee's pass) and, playing as one of the two deep midfielders, made 14 defensive interventions and won 9 duels (joint most for United with Mazraoui). Both his shots were on target. ESPN commentary: 'brilliant performance from the United number seven', standing ovation at 87'. Caveat: Guardian also flags him for the loose ball before Nusa hit the bar.",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401915371 (data/research/scrape_421bdb9dc8a8.json) Manchester United midfielders row 'M. Mount: TCH 60, G 1, xG 0.32, SOG 2, SHOT 2, DINT 14, DUELW 9'; data/matches/rb-leipzig-manchester-united-2026-12-08/shots_espn.json via analysis.py (derived.json goals n=15, xg 0.27); https://www.espn.co.uk/football/commentary/_/gameId/401915371 (data/research/scrape_2c14de719cf7.json) 87' 'brilliant performance from the United number seven'; https://www.theguardian.com/football/2026/dec/08/manchester-united-rb-leipzig-champions-league-match-report (data/research/scrape_6a9dcc392700.json) 'Mount partnered Andrey Santos in the deep-lying midfielder roles'"
+ },
+ "worst_player": {
+  "name": "Ayden Heaven",
+  "team": "Manchester United",
+  "rating": null,
+  "label": "Scout's pick",
+  "stats": [
+   [
+    "minutes",
+    "90"
+   ],
+   [
+    "biggest chance of the match",
+    "0.56 xG"
+   ],
+   [
+    "on target",
+    "0 of 1"
+   ],
+   [
+    "defensive interventions",
+    "7"
+   ]
+  ],
+  "why": "Missed the biggest chance of the night (0.56 xG, off target) unmarked from Maguire's cross in stoppage time with the score 1-1; Guardian also flags his early failure to see the ball out for a goal kick that led to Baumgartner's chance, and ESPN a careless pass at 90'+3' that gave Leipzig a corner. Played the full 90 (no sub listed). Otherwise 64 touches, 7 defensive interventions, 5 duels won (ESPN player stats), so this is about one costly moment, not a disastrous night: keep the anger short.",
+  "anger_worthy": true,
+  "source": "data/matches/rb-leipzig-manchester-united-2026-12-08/shots_espn.json via analysis.py (derived.json biggest_chance 'A. Heaven 90'+1' 0.56 Off Target'); https://www.espn.co.uk/football/commentary/_/gameId/401915371 (data/research/scrape_2c14de719cf7.json) 90'+2' 'HEAVEN HAS TO SCORE!!!!', 90'+3' 'careless pass from Heaven'; Guardian https://www.theguardian.com/football/2026/dec/08/manchester-united-rb-leipzig-champions-league-match-report (data/research/scrape_6a9dcc392700.json) 'the unmarked Ayden Heaven had not fluffed his finish from a superb Harry Maguire cross', 'Heaven's failure to see the ball out for a goal kick'; https://www.espn.co.uk/football/match/_/gameId/401915371/rb-leipzig-manchester-united (data/research/scrape_7468d29ad23c.json) lineup (Heaven started, not in the substitution list); https://www.espn.co.uk/football/player-stats/_/gameId/401915371 (data/research/scrape_421bdb9dc8a8.json) defenders row 'A. Heaven: TCH 64, xG 0.56, SOG 0, SHOT 1, DINT 7, DUELW 5'"
+ },
+ "surprise_stat": {
+  "value": "0.03",
+  "label": "xG of Baku's equaliser, Leipzig's 23rd shot",
+  "context": "Leipzig's first 22 shots were worth 2.02 xG and none went in; the goal was one of their lowest-value shots, through Lammens' legs from a tight angle.",
+  "source": "data/matches/rb-leipzig-manchester-united-2026-12-08/shots_espn.json via analysis.py (derived.json goals n=27 'R. Baku 63' 0.03', RBL_goal_shot_number=23, RBL_xg_before_goal_shot); https://www.espn.co.uk/football/report/_/gameId/401915371 (data/research/scrape_a4418f991628.json) 'their 23rd shot of the evening through Senne Lammens' legs from a tight angle'; Guardian https://www.theguardian.com/football/2026/dec/08/manchester-united-rb-leipzig-champions-league-match-report (data/research/scrape_6a9dcc392700.json) 'scoring with their 23rd shot'"
+ },
+ "records": [
+  {
+   "fact": "United have conceded in each of their last 17 games in all competitions, their longest run without a clean sheet since a 22-game streak in Oct 1963-Feb 1964",
+   "source": "https://www.espn.co.uk/football/report/_/gameId/401915371 (data/research/scrape_a4418f991628.json) (one outlet: ESPN/PA)"
+  },
+  {
+   "fact": "Mount's goal was his first Champions League goal in close to five years",
+   "source": "https://www.espn.co.uk/football/report/_/gameId/401915371 (data/research/scrape_a4418f991628.json) (one outlet: ESPN)"
+  },
+  {
+   "fact": "Pochettino missed out on back-to-back wins (after beating Coventry 3-1 on Saturday)",
+   "source": "https://www.espn.co.uk/football/report/_/gameId/401915371 (data/research/scrape_a4418f991628.json) 'eyed a second win in a row after getting off the mark in Saturday's victory over Coventry City'; https://www.espn.com/soccer/team-stats/_/gameId/401915371 (data/research/scrape_d2834ce0df49.json) last results 'vsCOV W3-1'"
+  },
+  {
+   "fact": "Before tonight, nine of United's last 10 games had at least three goals",
+   "source": "https://www.espn.co.uk/football/commentary/_/gameId/401915371 (data/research/scrape_2c14de719cf7.json) 79' (one outlet)"
+  },
+  {
+   "fact": "Lammens: 6 saves from 7 shots on target faced; goals prevented +0.03 (xGOT faced 1.03, conceded 1)",
+   "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401915371 (data/research/scrape_421bdb9dc8a8.json) goalkeepers 'S. Lammens: GA 1, SV 6, SOGA 7, xGC 2.39, xGOTC 1.03, GP 0.03'"
+  }
+ ],
+ "table_context": {
+  "fact": "United 17th in the 36-team league phase on 8 points (P6 W2 D2 L2, GD 0) with two games left; top 24 go through (9th-24th to the play-off). Leipzig 23rd on 7.",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401915371/rb-leipzig-manchester-united (data/research/scrape_7468d29ad23c.json) UEFA Champions League Table; https://www.espn.co.uk/football/report/_/gameId/401915371 (data/research/scrape_a4418f991628.json) 'eight points from six games and down in 17th place', 'top 24 teams ... after eight games will progress'; https://www.bbc.com/sport/football/live/c64gnmyrdxj0t (data/research/scrape_c40de3549028.json) BBC table 22:02 'Position 9 ... 24: Play-off'"
+ },
+ "result_context": {
+  "winner": null,
+  "loser": null,
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "opponent_jab_material": [
+  {
+   "fact": "Leipzig: 28 shots, 1 goal. 21 of the 28 were off target or blocked",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401915371 (data/research/scrape_d2834ce0df49.json) Shots 28, Blocked 9; data/matches/rb-leipzig-manchester-united-2026-12-08/shots_espn.json via analysis.py (derived.json RBL_all off_target 12 + blocked 9)"
+  },
+  {
+   "fact": "Leipzig had 46 touches in United's box and 2.39 xG and scored once, with a 0.03 xG shot",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401915371 (data/research/scrape_d2834ce0df49.json) '46'; https://www.espn.co.uk/football/match/_/gameId/401915371/rb-leipzig-manchester-united (data/research/scrape_7468d29ad23c.json) xG 2.39; data/matches/rb-leipzig-manchester-united-2026-12-08/shots_espn.json via analysis.py (derived.json goals)"
+  },
+  {
+   "fact": "Gruda set up the goal (xA 0.65, most on the pitch) but his own 5 shots went 0 for 5",
+   "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401915371 (data/research/scrape_421bdb9dc8a8.json) RB Leipzig forwards row 'B. Gruda: TCH 66, G 0, A 1, xG 0.33, xA 0.65, SOG 1, SHOT 5'; https://www.theguardian.com/football/2026/dec/08/manchester-united-rb-leipzig-champions-league-match-report (data/research/scrape_6a9dcc392700.json) 'Brajan Gruda was Leipzig's most influential player'"
+  },
+  {
+   "fact": "Baumgartner: 4 shots, 0.95 xG, no goal. Nusa: 6 shots (most on the pitch), no goal, hit the bar",
+   "source": "data/matches/rb-leipzig-manchester-united-2026-12-08/shots_espn.json via analysis.py (derived.json players_by_xg); https://www.espn.co.uk/football/match/_/gameId/401915371/rb-leipzig-manchester-united (data/research/scrape_7468d29ad23c.json) Match Leaders 'A. Nusa 6, 1 SOG, 0.24 xG'; https://www.espn.co.uk/football/report/_/gameId/401915371 (data/research/scrape_a4418f991628.json) 'Antonio Nusa and Brajan Gruda hit the crossbar'"
+  },
+  {
+   "fact": "Nusa afterwards: 'It's a little crazy it only ended 1-1'",
+   "source": "https://www.bbc.com/sport/football/live/c64gnmyrdxj0t (data/research/scrape_c40de3549028.json) Nusa to TNT Sports (one outlet)"
+  }
+ ],
+ "self_aware_material": [
+  {
+   "fact": "17 games in a row without a clean sheet",
+   "source": "https://www.espn.co.uk/football/report/_/gameId/401915371 (data/research/scrape_a4418f991628.json) (one outlet)"
+  },
+  {
+   "fact": "Heaven's 0.56 xG stoppage-time miss, off target",
+   "source": "data/matches/rb-leipzig-manchester-united-2026-12-08/shots_espn.json via analysis.py (derived.json biggest_chance); Guardian https://www.theguardian.com/football/2026/dec/08/manchester-united-rb-leipzig-champions-league-match-report (data/research/scrape_6a9dcc392700.json)"
+  },
+  {
+   "fact": "BBC's Simon Stone: 'The word vulnerable sums Manchester United up'",
+   "source": "https://www.bbc.com/sport/football/live/c64gnmyrdxj0t (data/research/scrape_c40de3549028.json)"
+  }
+ ],
+ "banter_material": [],
+ "caveats": [
+  "No official player ratings on the web path: best/worst are 'Scout's pick', built from ESPN player stats (touches, xG, xA, shots, defensive interventions, duels), goals and commentary. Player minutes are inferred from the lineup and substitution list.",
+  "United xG disagrees: ESPN team stats 1.22 vs ESPN commentary 1.33 vs shot map 1.24. Use Leipzig's 2.39 (agreed) and say United 'about 1.2' or avoid. Half/minute splits use the shot map.",
+  "Leipzig accurate passes 389 (match page) vs 386 (team-stats page): not used.",
+  "BBC page is a shared live stream: no Opta stats, lineups or momentum for this match.",
+  "ESPN commentary cached from 71' only; cards before 71' unknown.",
+  "Heaven miss minute: shot map 90'+1', commentary 90'+2'. Say 'stoppage time'.",
+  "17-game clean-sheet run, Mount 'first UCL goal in close to five years' are single-outlet (ESPN).",
+  "Leipzig's second-half drop is partly score state (they equalised at 63'); confidence medium.",
+  "Firecrawl for data/analysis: ESPN team-stats + BBC live page fetched by web_data.py; ESPN commentary, ESPN report, ESPN player stats and Guardian report were free local fetches; no analyst searches."
+ ],
+ "runner_up_best": {
+  "name": "Matthijs de Ligt",
+  "team": "Manchester United",
+  "rating": null,
+  "label": "Scout's pick (runner-up)",
+  "stats": [
+   [
+    "defensive interventions",
+    "19"
+   ],
+   [
+    "accurate passes",
+    "51 of 59"
+   ],
+   [
+    "touches",
+    "76"
+   ]
+  ],
+  "why": "Most defensive interventions on the pitch (19; Leipzig's top was Lukeba with 9) and United's top passer, on a night Leipzig had 28 shots and 9 were blocked.",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401915371/rb-leipzig-manchester-united (data/research/scrape_7468d29ad23c.json) Match Leaders 'Defensive Interventions 19 M. de Ligt', 'Accurate Passes 51 M. de Ligt 59 PASS', Lukeba 9; https://www.espn.co.uk/football/player-stats/_/gameId/401915371 (data/research/scrape_421bdb9dc8a8.json) defenders row 'TCH 76, DINT 19, DUELW 2'; https://www.espn.com/soccer/team-stats/_/gameId/401915371 (data/research/scrape_d2834ce0df49.json) 'Shots Blocked' 1/9"
+ }
+}

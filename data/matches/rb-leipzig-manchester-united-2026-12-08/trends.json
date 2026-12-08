@@ -1,0 +1,148 @@
+{
+ "match": "MUN 1-1 RBL (Champions League league phase, 8 Dec 2026)",
+ "generated_at": "2026-12-08T23:58:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "RBL",
+   "type": "form",
+   "claim": "Leipzig scored in each of their last six games in all competitions, including five at Bayer Leverkusen in the German Cup a week ago; at Old Trafford 28 shots produced one goal.",
+   "numbers": {
+    "games_scoring_in_a_row": 6,
+    "goals_at_leverkusen": 5,
+    "shots_tonight": 28,
+    "goals_tonight": 1
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN results via data/form/11420.json: D 1-1 MUN, L 1-3 Mainz, W 5-4 at Leverkusen (German Cup, 2026-12-02), D 2-2 Freiburg, W 3-1 Lens, W 5-1 Union Berlin; no gaps",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/11420",
+     "cache": "data/form/11420.json"
+    },
+    {
+     "what": "ESPN team stats 'Shots' 8/28",
+     "url": "https://www.espn.com/soccer/team-stats/_/gameId/401915371",
+     "cache": "data/research/scrape_d2834ce0df49.json"
+    },
+    {
+     "what": "Guardian 'They would finish with 28 to United's eight'",
+     "url": "https://www.theguardian.com/football/2026/dec/08/manchester-united-rb-leipzig-champions-league-match-report",
+     "cache": "data/research/scrape_6a9dcc392700.json"
+    }
+   ],
+   "hook_angle": "Five goals at Leverkusen last week. Twenty-eight shots at Old Trafford. One goal.",
+   "use_for": "banter|context",
+   "fresh_until": "2026-12-11"
+  },
+  {
+   "id": "t2",
+   "team": "MUN",
+   "type": "storyline",
+   "claim": "United are 17th of 36 in the Champions League league phase on 8 points after six games; the top 24 go through (9th-24th to the play-off), with Bayern at home and Villarreal away still to play.",
+   "numbers": {
+    "position": 17,
+    "points": 8,
+    "played": 6,
+    "games_left": 2,
+    "qualify_top": 24
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN/PA report: 'eight points from six games and down in 17th place', 'The top 24 teams from the 36-team table after eight games will progress', 'Bayern Munich's January visit and a trip to Villarreal'",
+     "url": "https://www.espn.co.uk/football/report/_/gameId/401915371",
+     "cache": "data/research/scrape_a4418f991628.json"
+    },
+    {
+     "what": "BBC UCL table, last updated 8 Dec 22:02: Manchester United position 17, P6 W2 D2 L2, 8 pts; key 'Position 9 ... 24: Play-off'",
+     "url": "https://www.bbc.com/sport/football/live/c64gnmyrdxj0t",
+     "cache": "data/research/scrape_c40de3549028.json"
+    },
+    {
+     "what": "ESPN UCL table on the match page: Manchester United 6 2 2 2 0 8",
+     "url": "https://www.espn.co.uk/football/match/_/gameId/401915371/rb-leipzig-manchester-united",
+     "cache": "data/research/scrape_7468d29ad23c.json"
+    },
+    {
+     "what": "data/fixtures.json: MUN v Bayern Munich 2027-01-20 (UCL), Villarreal v MUN 2027-01-27 (UCL)",
+     "url": "https://www.espn.co.uk/football/team/fixtures/_/id/360",
+     "cache": "data/fixtures.json"
+    }
+   ],
+   "hook_angle": "Seventeenth. Two games left. Bayern next in Europe.",
+   "use_for": "context|outro",
+   "fresh_until": "2027-01-19"
+  },
+  {
+   "id": "t3",
+   "team": "MUN",
+   "type": "form",
+   "claim": "United have conceded in every one of their last six games in all competitions (D 1-1, W 3-1, L 1-2, L 0-4, D 2-2, L 0-4): 14 goals against.",
+   "numbers": {
+    "games": 6,
+    "games_conceded_in": 6,
+    "goals_against": 14,
+    "run_newest_first": "DWLLDL"
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN results via data/form/360.json (no gaps): 1-1 RBL, 3-1 Coventry, 1-2 Newcastle, 0-4 Brentford, 2-2 Sporting, 0-4 Liverpool",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/360",
+     "cache": "data/form/360.json"
+    },
+    {
+     "what": "ESPN/PA headline 'Man United's leaky defense strikes again'; report: conceded in each of their last 17 games in all competitions (single outlet for the 17)",
+     "url": "https://www.espn.co.uk/football/report/_/gameId/401915371",
+     "cache": "data/research/scrape_a4418f991628.json"
+    }
+   ],
+   "hook_angle": "Six games, six without a clean sheet. Tonight Leipzig needed twenty-three shots.",
+   "use_for": "context|self-aware dig",
+   "fresh_until": "2026-12-13"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": [],
+  "status": "Reddit unavailable: `engine/reddit.py match \"Manchester United\" \"RB Leipzig\"` -> 'Reddit RSS error 404 on /r/soccer/search'; `engine/reddit.py club MUN` -> 'Reddit RSS error 404 on /r/reddevils/hot/' (RSS mode, no API keys). No fan themes captured."
+ },
+ "rejected": [
+  {
+   "claim": "United have conceded in 17 straight games, longest run since 1963-64",
+   "reason": "one outlet only (ESPN/PA report); the computed six-game run (t3) is used instead. Guardian only says 'they have to improve defensively'."
+  },
+  {
+   "claim": "Mount's first Champions League goal in close to five years",
+   "reason": "one outlet only (ESPN report)"
+  },
+  {
+   "claim": "Pochettino bringing 'optimism back to Old Trafford' / fans tuning in to Pochettino",
+   "reason": "opinion (Guardian, BBC Simon Stone), not a fact; usable only as attributed quote"
+  },
+  {
+   "claim": "Glazers-out chants and balloons before kick-off",
+   "reason": "off-pitch ownership protest; single outlet (Guardian); not about the football in this match"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "data",
+  "fan_question": "Good point or two points dropped?",
+  "data_answer": "By the numbers United got lucky: Leipzig had 28 shots to 8, 46 box touches to 18 and 2.39 xG, and only scored with a 0.03 xG shot, their 23rd. But United had the best chance of the night (Heaven, 0.56 xG) in stoppage time, and after the 53rd-minute changes Leipzig's xG fell from 1.89 to 0.51.",
+  "evidence": [
+   "insights.json team_story (shots, box touches, xG)",
+   "insights.json surprise_stat (0.03, 23rd shot)",
+   "insights.json worst_player (Heaven 0.56)",
+   "insights.json tactical_change (1.89 -> 0.51)",
+   "trends.json t1"
+  ],
+  "fan_heat": "unknown: Reddit unreachable (RSS 404). Question framed from the post-match quotes on both sides: Pochettino 'very positive given the circumstances' (ESPN headline) vs Nusa 'I think we could have had all three' (BBC).",
+  "hook_angle": "Twenty-eight shots against us. One goal. Still could've won it.",
+  "why": "No fan thread available; the biggest gap in the match data (28 shots v 8, a 1-1) is the scroll-stopper, and Leipzig's goal-happy form (t1) gives the cheeky opponent jab."
+ },
+ "credits_used": 2,
+ "notes": "Form for 360 and 11420 were free local fetches. One news search ('Manchester United RB Leipzig', --days 2): 2 credits, returned only the ESPN live blog (not scraped; match data already covers it). No paid scrape. Reddit failed (RSS 404 on /r/soccer and /r/reddevils), recorded in fan_buzz.status. Minute note: Heaven's miss is 90'+1' on the ESPN shot map, 90'+2' in ESPN commentary: say 'stoppage time'. United xG: 1.22 (ESPN team stats) vs 1.33 (ESPN commentary): avoid the exact United figure. Next match: Crystal Palace away, Sunday 13 Dec (Premier League; data/fixtures.json + ESPN commentary)."
+}

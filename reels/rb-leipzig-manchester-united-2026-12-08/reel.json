@@ -1,0 +1,164 @@
+{
+ "id": "rb-leipzig-manchester-united-2026-12-08",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": [
+  "t1",
+  "t2"
+ ],
+ "experiment": "learnings (j): hook held-style whole-number count for both clubs with the paradox spoken (shots 28 v 8, still 1-1), no xG on the cover; beat 1 IS the two-name question with one spoken number per name in the same breath (Lammens six saves / Heaven one stoppage-time sitter), starting by about 4 s; best_angle streak (t1, five at Leverkusen) in beat 2; at most 35 s",
+ "angle_source": "data",
+ "fan_question": "Lammens or Heaven: who decided this draw?",
+ "match": {
+  "pill": "MUN 1–1 RBL · UCL",
+  "league": "UCL"
+ },
+ "beats": [
+  {
+   "say": "Leipzig: twenty-eight shots. United: eight. Still one-one.",
+   "emotion": "smug",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "MAN UTD 1–1 RB LEIPZIG · UCL",
+    "text": "LEIPZIG *28* SHOTS\nUNITED 8\nSTILL 1–1",
+    "stamp": "LOVELY FINISHING",
+    "source": "ESPN team stats · ESPN shot map"
+   }
+  },
+  {
+   "say": "Lammens or Heaven? Six saves. One stoppage-time sitter, missed.",
+   "emotion": "neutral",
+   "emote": [
+    [
+     1.1,
+     "shocked"
+    ]
+   ],
+   "card": {
+    "type": "compare",
+    "kicker": "WHO DECIDED IT?",
+    "teams": [
+     "LAMMENS",
+     "HEAVEN"
+    ],
+    "rows": [
+     {
+      "label": "SAVES",
+      "a": 6,
+      "b": 0,
+      "fa": "6",
+      "fb": "—"
+     },
+     {
+      "label": "BEST CHANCE OF THE NIGHT (xG)",
+      "a": 0,
+      "b": 0.56,
+      "fa": "—",
+      "fb": "0.56"
+     }
+    ],
+    "sub": "Lammens: 6 saves from 7 on target · Heaven: unmarked, off target, stoppage time",
+    "source": "ESPN player stats · ESPN shot map · ESPN commentary"
+   }
+  },
+  {
+   "say": "Ha! Five goals at Leverkusen last week. Here? Twenty-three shots for one.",
+   "emotion": "laughing",
+   "emote": [
+    [
+     2.6,
+     "smug"
+    ]
+   ],
+   "hit": true,
+   "card": {
+    "type": "stat",
+    "kicker": "LEIPZIG'S GOAL CAME ON SHOT NO.",
+    "value": "23",
+    "unit": "shots",
+    "label": "Baku 63': *0.03* xG",
+    "sub": "Leipzig won 5-4 at Leverkusen on 2 Dec (German Cup)",
+    "source": "ESPN shot map · ESPN report · The Guardian · ESPN results"
+   }
+  },
+  {
+   "say": "Then Pochettino's double change on fifty-three. Leipzig: nineteen shots before, nine after.",
+   "emotion": "happy",
+   "card": {
+    "type": "compare",
+    "kicker": "AFTER THE 53' DOUBLE CHANGE",
+    "teams": [
+     "1–53'",
+     "54'–FT"
+    ],
+    "rows": [
+     {
+      "label": "LEIPZIG SHOTS",
+      "a": 19,
+      "b": 9,
+      "fa": "19",
+      "fb": "9"
+     },
+     {
+      "label": "LEIPZIG xG",
+      "a": 1.89,
+      "b": 0.51,
+      "fa": "1.89",
+      "fb": "0.51"
+     }
+    ],
+    "sub": "Dalot for Shaw, Dorgu for Zirkzee · Leipzig still equalised on 63'",
+    "source": "ESPN shot map · ESPN line-ups"
+   }
+  },
+  {
+   "say": "Mount: the goal, both shots on target, fourteen defensive interventions.",
+   "emotion": "excited",
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "SCOUT'S PICK: BEST",
+    "name": "Mason Mount",
+    "team": "Manchester United",
+    "stats": [
+     [
+      "goals",
+      "1"
+     ],
+     [
+      "shots on target",
+      "2 of 2"
+     ],
+     [
+      "def. interventions",
+      "14"
+     ],
+     [
+      "duels won",
+      "9"
+     ]
+    ],
+    "source": "ESPN player stats · ESPN commentary"
+   }
+  },
+  {
+   "say": "Send this to the Leipzig fan still counting those twenty-eight shots. Lammens or Heaven?",
+   "emotion": "happy",
+   "emote": [
+    [
+     0.2,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "LAMMENS\nOR *HEAVEN*?",
+    "size": 120,
+    "sub": "United 17th on 8 pts · top 24 go through · Bayern next in Europe",
+    "source": "ESPN / BBC Sport UCL table · ESPN report"
+   }
+  }
+ ]
+}
