@@ -1,8 +1,28 @@
 {
  "team_id": "160",
  "source": "https://www.espn.co.uk/football/team/results/_/id/160",
- "fetched_at": "2026-12-04T23:52:23Z",
+ "fetched_at": "2026-12-08T23:47:54Z",
  "last": [
+  {
+   "date": "2026-12-08",
+   "opponent": "Aston Villa",
+   "venue": "A",
+   "score": "1-1",
+   "result": "D",
+   "pens": false,
+   "competition": "UEFA Champions League",
+   "game_id": "401915286"
+  },
+  {
+   "date": "2026-12-04",
+   "opponent": "Toulouse",
+   "venue": "A",
+   "score": "2-0",
+   "result": "W",
+   "pens": false,
+   "competition": "French Ligue 1",
+   "game_id": "401876378"
+  },
   {
    "date": "2026-11-28",
    "opponent": "Lorient",
@@ -42,31 +62,11 @@
    "pens": false,
    "competition": "French Ligue 1",
    "game_id": "401876407"
-  },
-  {
-   "date": "2026-11-03",
-   "opponent": "Villarreal",
-   "venue": "A",
-   "score": "6-0",
-   "result": "W",
-   "pens": false,
-   "competition": "UEFA Champions League",
-   "game_id": "401915309"
-  },
-  {
-   "date": "2026-10-30",
-   "opponent": "Le Havre AC",
-   "venue": "A",
-   "score": "5-1",
-   "result": "W",
-   "pens": false,
-   "competition": "French Ligue 1",
-   "game_id": "401876421"
   }
  ],
- "run_newest_first": "WDWWWW",
- "wins": 5,
- "draws": 1,
+ "run_newest_first": "DWWDWW",
+ "wins": 4,
+ "draws": 2,
  "losses": 0,
  "gaps": [
   "2026-11-07 to 2026-11-21"

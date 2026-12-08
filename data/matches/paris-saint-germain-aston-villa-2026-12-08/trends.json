@@ -1,0 +1,110 @@
+{
+ "match": "AVL 1-1 PSG (UCL league phase MD6, Villa Park)",
+ "generated_at": "2026-12-08T23:56:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "PSG",
+   "type": "quote",
+   "claim": "Luis Enrique called it 'a brilliant point' but admitted 'our performance was a far cry from what we're used to'.",
+   "numbers": {},
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "Official PSG reactions page (PSG TV), section 'Luis Enrique': 'It's a brilliant point. We're continuing to get good results, even though it's clear this wasn't our game ... our performance was a far cry from what we're used to.' (data/research/scrape_399d484695a6.json)",
+     "url": "https://www.psg.fr/en/content/luis-enrique-on-a-fait-preuve-de-caractere-reactions-aston-villa-paris-saint-germain-uefa-champions-league-2026-2027"
+    }
+   ],
+   "hook_angle": "Twelve shots, none on target. The thirteenth earned a 'brilliant point'.",
+   "use_for": "hook|context",
+   "fresh_until": "2026-12-11"
+  },
+  {
+   "id": "t2",
+   "team": "PSG",
+   "type": "form",
+   "claim": "PSG are still unbeaten in this season's Champions League: 4 wins, 2 draws, 3rd on 14 points after six games.",
+   "numbers": {"ucl_played": 6, "ucl_wins": 4, "ucl_draws": 2, "ucl_losses": 0, "ucl_points": 14, "ucl_position": 3},
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN match page header '4-2-0, 14 PTS' and UEFA Champions League Table (Paris Saint-Germain 6 4 2 0 +15 14) (data/research/scrape_2b09c4f0fd13.json)",
+     "url": "https://www.espn.co.uk/football/match/_/gameId/401915286/paris-saint-germain-aston-villa"
+    },
+    {
+     "what": "BBC Sport UCL table, Last Updated 8th December 2026 at 22:02: Paris Saint-Germain position 3, P6 W4 D2 L0, 14 pts (data/research/scrape_497d7d95baa7.json)",
+     "url": "https://www.bbc.com/sport/football/live/c6rmgld78ykrt"
+    },
+    {
+     "what": "Official PSG match report: 'maintaining their unbeaten record in the competition this season' (data/research/scrape_fc1f4d6d2e3c.json)",
+     "url": "https://www.psg.fr/en/content/compte-rendu-paris-arrache-le-nul-a-aston-villa-paris-saint-germain-uefa-champions-league-2026-2027/"
+    }
+   ],
+   "hook_angle": "Still unbeaten in Europe. Just don't ask how.",
+   "use_for": "context|outro",
+   "fresh_until": "2026-12-15"
+  },
+  {
+   "id": "t3",
+   "team": "AVL",
+   "type": "form",
+   "claim": "Aston Villa have won one of their last six in all competitions (D D W D L D, newest first, including this draw): four draws.",
+   "numbers": {"last6_wins": 1, "last6_draws": 4, "last6_losses": 1},
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN results via data/form/362.json (no gaps): 08 Dec D 1-1 PSG, 05 Dec D 3-3 Crystal Palace, 02 Dec W 2-1 Everton, 28 Nov D 2-2 Ipswich, 24 Nov L 0-1 Galatasaray, 21 Nov D 0-0 Sunderland",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/362"
+    }
+   ],
+   "hook_angle": "Twenty shots, seven on target, one goal. Villa's fourth draw in six.",
+   "use_for": "banter",
+   "fresh_until": "2026-12-12"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": [],
+  "status": "Reddit unreachable: `python3 engine/reddit.py match \"Aston Villa\" \"Paris Saint-Germain\"` -> 'Reddit RSS error 404 on /r/soccer/search'; `python3 engine/reddit.py club PSG` -> 'Reddit RSS error 404 on /r/psg/hot/' (no Reddit API keys, RSS mode)."
+ },
+ "rejected": [
+  {
+   "claim": "Aston Villa 'one win in 10'",
+   "reason": "single outlet (BBC live text), not checkable against data/form/362.json (only 6 results); use the computed 1 in 6 instead"
+  },
+  {
+   "claim": "Villa 'unbeaten in 16 European home games'",
+   "reason": "single outlet (ESPN/PA report); it is also Villa's positive, not needed"
+  },
+  {
+   "claim": "PSG had never gone without a shot on target in a group/league-phase game since 2003; last time May 2021 v Man City",
+   "reason": "single outlet (ESPN commentary 81'), and it was said before Pacho's goal, so no record was actually set. Do not use."
+  },
+  {
+   "claim": "Villa denied two penalties",
+   "reason": "fan opinion (BBC live comment); ESPN commentary 75' says ref and VAR judged Safonov got the ball first. Not a fact."
+  },
+  {
+   "claim": "PSG 15-match unbeaten record in the competition (winning 14)",
+   "reason": "single outlet (BBC report) and hard to square with the 2-2 v Roma this season inside that run; the official 'unbeaten this season' (t2) is enough"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Luis Enrique says it's a brilliant point. Was it a robbery?",
+  "data_answer": "Villa had 7 shots on target to 1, 41 touches in the box to 21, and Safonov made 6 saves; PSG went 12 shots without one on target. But xG was almost level, 1.82 v 1.72: PSG made big chances (Torres 0.50, Hakimi 0.28) and missed the target. Not a robbery on chances, a robbery on finishing and goalkeeping.",
+  "evidence": [
+   "insights.json team_story (shots on target 7 v 1, possession 37 v 63, xG 1.82 v 1.72, saves 0 v 6)",
+   "insights.json surprise_stat (PSG first shot on target was the equaliser; 12 shots before it, 0 on target)",
+   "insights.json best_player Safonov (6 saves, GP +0.47)",
+   "psg.fr reactions page (Luis Enrique quote)"
+  ],
+  "fan_heat": "unknown: Reddit unreachable (RSS 404)",
+  "hook_angle": "Twelve shots, none on target. The thirteenth earned a 'brilliant point'.",
+  "why": "the manager's own words set up the data contrast (a 'brilliant point' from a 'far cry' performance), and the one-shot-on-target number lands inside 3 s"
+ },
+ "credits_used": 6,
+ "notes": "Credits (trend-scout): search 'Aston Villa PSG' 2, search 'Luis Enrique PSG Aston Villa draw' 2, psg.fr match report 1 (local fetch failed, Firecrawl), psg.fr reactions page 1 (local fetch 403, Firecrawl) = 6. Form for 160 and 362 was free (cached/local). PSG form file 160 has a gap 2026-11-07 to 2026-11-21: no all-competition PSG run is claimed. MINUTE CONFLICTS: Pacho's equaliser is 88' on ESPN (header, shot map, commentary) and BBC ('two minutes left'), but 89' on psg.fr; avoid stating the minute on screen or in voice ('late', 'with two minutes left' is safe only if you cite BBC). Goretzka's opener is 35' on ESPN/BBC/psg.fr but 36 on Sky's live blog: say 35' only if needed, or avoid. Ferran Torres' disallowed goal: psg.fr says 56' (chip from a Hakimi cross, offside); ESPN/BBC give no minute. psg.fr says Pacho's goal was his third for PSG, all three in the Champions League (official, single source OK); BBC says his first of the season (consistent). psg.fr calls PSG 'reigning UEFA Europa League champions' (an error on the page; ignore). Head-to-head storyline (fourth meeting in under two years; PSG won the 2026 Super Cup 2-1 in Vienna per psg.fr and the 2024-25 QF 5-4 on aggregate per ESPN match page + ESPN live) is solid but was left out of the top 3; usable as context. Ibrahim Mbaye joined Villa from PSG last summer (psg.fr report + ESPN preview snippet): usable as context, never as a personal jab."
+}

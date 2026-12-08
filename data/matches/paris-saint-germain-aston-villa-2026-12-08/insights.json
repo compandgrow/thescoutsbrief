@@ -1,0 +1,215 @@
+{
+ "match": {
+  "home": "Aston Villa",
+  "away": "Paris Saint-Germain",
+  "home_short": "AVL",
+  "away_short": "PSG",
+  "score": "1-1",
+  "competition": "UEFA Champions League",
+  "date": "2026-12-08",
+  "venue": "Villa Park"
+ },
+ "data_mode": "web (ESPN match page, ESPN team stats, ESPN player stats, ESPN commentary 65'+, ESPN/PA report, BBC Sport page with report, lineups and Opta match stats); no player ratings, best/worst are Scout's pick.",
+ "headline": "PSG had 63% of the ball and 591 passes at Villa Park but went 87 minutes without a shot on target (12 shots, 1.44 xG, none on target); their first one, Pacho's 88' header from Vitinha's free-kick cross, rescued a 1-1 after Safonov made 6 saves to keep Villa to Goretzka's 35' goal.",
+ "goals": [
+  {
+   "minute": "35'",
+   "player": "Leon Goretzka",
+   "team": "Aston Villa",
+   "xg": 0.48,
+   "xgot": 0.71,
+   "situation": "Fast Break",
+   "assist": "Johan Manzambi",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915286/paris-saint-germain-aston-villa (data/research/scrape_2b09c4f0fd13.json) shot map shot 14 of 33 (Goal, 0.48 xG, 0.71 xGOT, 12 m, Fast Break); assist: https://www.espn.co.uk/football/player-stats/_/gameId/401915286 (data/research/scrape_9b7fc45b6435.json) J. Manzambi A 1; https://www.espn.co.uk/football/report/_/gameId/401915286 (data/research/scrape_22236b81d017.json) 'Kamara won possession with a sliding tackle, Manzambi made headway down the left and picked out Goretzka ... sent Vitinha flying with a cutback and then produced a fine finish'"
+  },
+  {
+   "minute": "88'",
+   "player": "Willian Pacho",
+   "team": "Paris Saint-Germain",
+   "xg": 0.28,
+   "xgot": 0.76,
+   "situation": "Set Piece (header)",
+   "assist": "Vitinha",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915286/paris-saint-germain-aston-villa (data/research/scrape_2b09c4f0fd13.json) shot map shot 32 of 33 (Goal, 0.28 xG, 0.76 xGOT, 8 m, Set Piece, Header); https://www.espn.co.uk/football/commentary/_/gameId/401915286 (data/research/scrape_dcdf3c01206b.json) 88' 'Vitinha whips over an inviting cross ... Pacho meets it with a powerful close-range header ... with PSG's very first shot on target!' [Pacho Goal][Vitinha Assist]"
+  }
+ ],
+ "team_story": [
+  {
+   "label": "Shots on target",
+   "home": 7,
+   "away": 1,
+   "why_it_matters": "PSG's only shot on target was the 88' equaliser; before it they had 12 shots, 0 on target.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401915286 (data/research/scrape_4d07a1ddd352.json) Shots on Goal 7 v 1; BBC Opta https://www.bbc.com/sport/football/live/c6rmgld78ykrt (data/research/scrape_497d7d95baa7.json) Shots on target 7 v 1; data/matches/paris-saint-germain-aston-villa-2026-12-08/derived.json PSG_0_87 (12 shots, 0 on target, 1.44 xG)"
+  },
+  {
+   "label": "Possession",
+   "home": 37,
+   "away": 63,
+   "why_it_matters": "PSG had the ball (591 passes v 340, 88% v 80% accurate) but Villa had the box: 41 touches in the opposition box v 21.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915286/paris-saint-germain-aston-villa (data/research/scrape_2b09c4f0fd13.json) Team Stats Possession 37% v 63%; https://www.espn.com/soccer/team-stats/_/gameId/401915286 (data/research/scrape_4d07a1ddd352.json) Passes 340 v 591, Accurate Passes 271 (80%) v 517 (88%), Touches In Opposition Box 41 v 21"
+  },
+  {
+   "label": "xG",
+   "home": 1.82,
+   "away": 1.72,
+   "why_it_matters": "Almost level on chance quality even though Villa took 7 more shots (20 v 13): PSG's chances were bigger, they just didn't hit the target.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915286/paris-saint-germain-aston-villa (data/research/scrape_2b09c4f0fd13.json) Team Stats Expected Goals 1.82 v 1.72; https://www.espn.com/soccer/team-stats/_/gameId/401915286 (data/research/scrape_4d07a1ddd352.json) Shots 20 v 13"
+  },
+  {
+   "label": "Goalkeeper saves",
+   "home": 0,
+   "away": 6,
+   "why_it_matters": "Safonov made 6 saves; Suzuki faced one shot on target all night and it went in.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915286/paris-saint-germain-aston-villa (data/research/scrape_2b09c4f0fd13.json) Team Stats Saves 0 v 6; https://www.espn.co.uk/football/player-stats/_/gameId/401915286 (data/research/scrape_9b7fc45b6435.json) Z. Suzuki GA 1, SV 0, SOGA 1"
+  }
+ ],
+ "tactical_change": {
+  "team": "Paris Saint-Germain",
+  "minute": 46,
+  "before": "4-2-3-1 with Akliouche",
+  "after": "4-2-3-1 with Ferran Torres for Akliouche at half-time (no shape change stated in any source); later Godts for Mayulu 61', L. Hernández for N. Mendes and Ndjantou for Dembélé 74'",
+  "trigger": "sub at half-time, 1-0 down",
+  "effect": "The second-half shift: PSG's xG went from 0.33 (6 shots, first half) to 1.39 (7 shots, second half), while Villa's fell from 1.18 (11 shots) to 0.65 (9 shots). Torres himself had the biggest chance of the match (0.50 xG, 82', off target) and a goal ruled out for offside.",
+  "evidence": [
+   {
+    "label": "PSG xG",
+    "before": 0.33,
+    "after": 1.39,
+    "source": "data/matches/paris-saint-germain-aston-villa-2026-12-08/derived.json PSG_1H / PSG_2H (ESPN shot map)"
+   },
+   {
+    "label": "Villa xG",
+    "before": 1.18,
+    "after": 0.65,
+    "source": "data/matches/paris-saint-germain-aston-villa-2026-12-08/derived.json AVL_1H / AVL_2H (ESPN shot map)"
+   },
+   {
+    "label": "PSG shots on target",
+    "before": 0,
+    "after": 1,
+    "source": "data/matches/paris-saint-germain-aston-villa-2026-12-08/derived.json PSG_1H / PSG_2H"
+   }
+  ],
+  "confidence": "medium: the xG swing is clear in the shot map, but the score state (Villa leading) also drives it, and no source says the half-time sub changed the shape"
+ },
+ "best_player": {
+  "name": "Matvey Safonov",
+  "team": "Paris Saint-Germain",
+  "rating": null,
+  "stats": [
+   ["saves", "6"],
+   ["shots on target faced", "7"],
+   ["goals prevented", "+0.47"],
+   ["big chance saves", "1"]
+  ],
+  "why": "Scout's pick: 6 saves from 7 shots on target, goals prevented +0.47, 1 big chance save (incl. McGinn 70' and Manzambi 72' with his foot). Without him the 88' header is a consolation.",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401915286 (data/research/scrape_9b7fc45b6435.json) M. Safonov GA 1, SV 6, SOGA 7, xGC 1.82, xGOTC 1.47, GP 0.47, BCS 1; https://www.espn.co.uk/football/commentary/_/gameId/401915286 (data/research/scrape_dcdf3c01206b.json) 70' 'sticks out a strong right arm to stop McGinn's goalbound shot', 72' 'low drive blocked by Safonov's foot'"
+ },
+ "assist_maker": {
+  "name": "Vitinha",
+  "team": "Paris Saint-Germain",
+  "stats": [
+   ["touches", "133"],
+   ["accurate passes", "95 of 106"],
+   ["assists", "1"],
+   ["shots on target", "0 of 4"]
+  ],
+  "why": "Most touches on the pitch and the free-kick cross for Pacho's 88' header; also 4 shots, none on target, and a 90'+4' yellow for a tactical foul.",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401915286 (data/research/scrape_9b7fc45b6435.json) Vitinha TCH 133, A 1, SOG 0, SHOT 4; https://www.espn.co.uk/football/match/_/gameId/401915286/paris-saint-germain-aston-villa (data/research/scrape_2b09c4f0fd13.json) Match Leaders Accurate Passes 95 (106 PASS, 1 BCC); BBC lineups Vitinha yellow 90'+4 (data/research/scrape_497d7d95baa7.json)"
+ },
+ "goalscorer": {
+  "name": "Willian Pacho",
+  "team": "Paris Saint-Germain",
+  "stats": [
+   ["goals", "1"],
+   ["shots", "1"],
+   ["defensive interventions", "12"]
+  ],
+  "why": "One shot, one goal, his first of the season (BBC), plus 12 defensive interventions.",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401915286 (data/research/scrape_9b7fc45b6435.json) W. Pacho TCH 70, G 1, SHOT 1, SOG 1, DINT 12; https://www.bbc.com/sport/football/live/c6rmgld78ykrt (data/research/scrape_497d7d95baa7.json) image caption 'scored his first goal of the season to level'"
+ },
+ "opponent_star": {
+  "name": "Leon Goretzka",
+  "team": "Aston Villa",
+  "stats": [
+   ["goals", "1"],
+   ["xG", "0.69"],
+   ["shots", "3"],
+   ["defensive interventions", "7"]
+  ],
+  "why": "Scored the opener and had the most xG of any player (0.69).",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401915286 (data/research/scrape_9b7fc45b6435.json) L. Goretzka TCH 42, G 1, xG 0.69, SOG 1, SHOT 3, DINT 7"
+ },
+ "worst_player": {
+  "name": "Ferran Torres",
+  "team": "Paris Saint-Germain",
+  "rating": null,
+  "stats": [
+   ["touches", "4"],
+   ["xG", "0.50"],
+   ["shots on target", "0"],
+   ["goals", "0"]
+  ],
+  "why": "Scout's pick (played 46'-FT): 4 touches in a whole half, the biggest chance of the match (0.50 xG, 82', off target), and his goal was ruled out for offside. A self-aware dig at our own side is earned on a night PSG went 87 minutes without a shot on target.",
+  "anger_worthy": true,
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401915286 (data/research/scrape_9b7fc45b6435.json) F. Torres TCH 4, G 0, xG 0.50, SOG 0, SHOT 1; https://www.espn.co.uk/football/match/_/gameId/401915286/paris-saint-germain-aston-villa (data/research/scrape_2b09c4f0fd13.json) shot map shot 30 of 33 (82', 0.50 xG, Off Target, 9 m); https://www.espn.co.uk/football/report/_/gameId/401915286 (data/research/scrape_22236b81d017.json) 'halftime substitute Ferran Torres have a goal disallowed for a clear offside' and 'Torres then skied a clear chance over'; sub 46' (BBC lineups, data/research/scrape_497d7d95baa7.json)"
+ },
+ "surprise_stat": {
+  "value": "88'",
+  "label": "minute of PSG's first shot on target, and it was the equaliser",
+  "context": "PSG had 12 shots worth 1.44 xG before it, none on target. ESPN commentary at 81': PSG last failed to record a shot on target in a Champions League match in May 2021 (away to Man City) and it had never happened to them in the group or league phase since such records began in 2003.",
+  "source": "data/matches/paris-saint-germain-aston-villa-2026-12-08/derived.json PSG_first_on_target / PSG_0_87; https://www.espn.co.uk/football/commentary/_/gameId/401915286 (data/research/scrape_dcdf3c01206b.json) 81' and 88' ('PSG's very first shot on target')"
+ },
+ "table_context": {
+  "fact": "After the match: PSG 3rd on 14 points (4-2-0, GD +15), unbeaten in this season's league phase; Aston Villa 9th on 10 (3-1-2, GD +5), outside the top eight (automatic last-16 spots). PSG remain four points ahead of Villa.",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401915286/paris-saint-germain-aston-villa (data/research/scrape_2b09c4f0fd13.json) UEFA Champions League Table + header records; https://www.bbc.com/sport/football/live/c6rmgld78ykrt (data/research/scrape_497d7d95baa7.json) table 'Last Updated 8th December 2026 at 22:02' and key (positions 1-8: 8th Finals)"
+ },
+ "head_to_head": {
+  "fact": "Fourth meeting in under two years: PSG beat Villa in the 2026 UEFA Super Cup in August and knocked them out of the 2024-25 Champions League quarter-finals 5-4 on aggregate.",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401915286/paris-saint-germain-aston-villa (data/research/scrape_2b09c4f0fd13.json) Head-To-Head last 3 ('Paris Saint-Germain advance 5-4 on aggregate') and wrap-up 'Meeting for the fourth time in under two years'; https://www.bbc.com/sport/football/live/c6rmgld78ykrt (data/research/scrape_497d7d95baa7.json) 'PSG - who beat Villa in the Super Cup in August'"
+ },
+ "result_context": {
+  "winner": null,
+  "loser": null,
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [],
+ "wind_up_material_on_opponent": [
+  {
+   "fact": "Villa had 20 shots, 7 on target and 41 touches in the PSG box, and scored once.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401915286 (data/research/scrape_4d07a1ddd352.json) Shots 20, Shots on Goal 7, Touches In Opposition Box 41"
+  },
+  {
+   "fact": "Suzuki faced one shot on target all night (SOGA 1, 0 saves) and it went in.",
+   "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401915286 (data/research/scrape_9b7fc45b6435.json) Z. Suzuki GA 1, SV 0, SOGA 1"
+  },
+  {
+   "fact": "Villa's last 6 in all competitions: 1 win (D D W D L D, newest first, incl. this match).",
+   "source": "data/form/362.json (https://www.espn.co.uk/football/team/results/_/id/362)"
+  },
+  {
+   "fact": "Nicolas Jackson thought he'd won it at 85', but was ruled offside.",
+   "source": "https://www.espn.co.uk/football/commentary/_/gameId/401915286 (data/research/scrape_dcdf3c01206b.json) 85' 'GOAL RULED OUT! ... ever so slightly offside!'"
+  }
+ ],
+ "suspensions": {
+  "fact": "McGinn (65') and Kamara (90') were booked and both miss Villa's next Champions League game v Borussia Dortmund (ESPN commentary).",
+  "source": "https://www.espn.co.uk/football/commentary/_/gameId/401915286 (data/research/scrape_dcdf3c01206b.json) 65' 'triggering a one-match UEFA ban', 90' 'He'll also miss next month's clash with Dortmund'"
+ },
+ "caveats": [
+  "No player ratings on the web path: best/worst are Scout's pick from ESPN player stats and the shot map.",
+  "Two disallowed goals (Ferran Torres, second half; Jackson 85') were both offside and are not goals or shots in the shot map. Torres' disallowed goal minute is not given in any source: don't state one.",
+  "xG: ESPN team stats 1.82 v 1.72 (BBC Opta 1.8216 v 1.7208); shot-map sums 1.83 v 1.72 (rounding). Use 1.82 / 1.72 for totals; windows from the shot map.",
+  "Corners: ESPN 7 v 5 'corners won', BBC 6 v 5 'corners taken'. Avoid or quote with the source.",
+  "Torres' 0.50 xG miss: ESPN shot map minute 82', ESPN commentary entry 83'. Say 'late on' or use 82' from the shot map.",
+  "Akliouche sub minute: ESPN 45', BBC 46' (half-time). Say 'at half-time'.",
+  "Villa penalty shouts (BBC fan comment; 75' Safonov/Mbaye, ref and VAR said keeper got the ball first) are opinions, not facts. Don't claim penalties were denied.",
+  "ESPN commentary 74' says 'Nuno Tavares': a slip, it was Nuno Mendes (subs list).",
+  "BBC report text says Villa are '10th'; the BBC and ESPN tables after the match show 9th on 10 points. Use the table.",
+  "PSG were without Kvaratskhelia, Doué and Fabián Ruiz (ESPN/PA report, single outlet): reason not stated.",
+  "The 2021/2003 shot-on-target record line is from ESPN commentary only (single outlet) and was said at 81', before Pacho's goal: use only as 'they nearly had zero', never as a record that was set.",
+  "Firecrawl for this match by data collection: ESPN team stats 1 + BBC search 2 + BBC match page 1 (+ BBC UCL live hub 1, shared). Analyst: 0 (player stats, commentary, report and form were free local fetches)."
+ ]
+}
