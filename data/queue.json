@@ -1,7 +1,6 @@
 {
- "generated": "2026-12-08T17:48:05Z",
- "ready": [],
- "later_today": [
+ "generated": "2026-12-08T23:47:56Z",
+ "ready": [
   {
    "espn_id": "401915371",
    "slug": "rb-leipzig-manchester-united",
@@ -12,28 +11,18 @@
     "RB Leipzig"
    ],
    "competition": "UEFA Champions League",
-   "score": null,
+   "score": "1-1",
    "watched": [
     "MUN"
    ],
-   "favourite_involved": true
-  },
-  {
-   "espn_id": "401915285",
-   "slug": "manchester-city-barcelona",
-   "date": "2026-12-08",
-   "team": "MCI",
-   "teams_text": [
-    "Barcelona",
-    "Manchester City"
-   ],
-   "competition": "UEFA Champions League",
-   "score": null,
-   "watched": [
-    "BAR",
-    "MCI"
-   ],
-   "favourite_involved": false
+   "favourite_involved": true,
+   "winner_key": null,
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": true,
+   "why": "a favourite played"
   },
   {
    "espn_id": "401915284",
@@ -45,11 +34,18 @@
     "Slavia Prague"
    ],
    "competition": "UEFA Champions League",
-   "score": null,
+   "score": "3-5",
    "watched": [
     "BAY"
    ],
-   "favourite_involved": true
+   "favourite_involved": true,
+   "winner_key": null,
+   "loser_key": "BAY",
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": true,
+   "make_reel": true,
+   "why": "a favourite played"
   },
   {
    "espn_id": "401915286",
@@ -61,12 +57,45 @@
     "Paris Saint-Germain"
    ],
    "competition": "UEFA Champions League",
-   "score": null,
+   "score": "1-1",
    "watched": [
     "PSG"
    ],
-   "favourite_involved": true
+   "favourite_involved": true,
+   "winner_key": null,
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": true,
+   "why": "a favourite played"
   }
  ],
- "not_making": []
+ "later_today": [],
+ "not_making": [
+  {
+   "espn_id": "401915285",
+   "slug": "manchester-city-barcelona",
+   "date": "2026-12-08",
+   "team": "MCI",
+   "teams_text": [
+    "Barcelona",
+    "Manchester City"
+   ],
+   "competition": "UEFA Champions League",
+   "score": "2-1",
+   "watched": [
+    "BAR",
+    "MCI"
+   ],
+   "favourite_involved": false,
+   "winner_key": "BAR",
+   "loser_key": "MCI",
+   "banter": true,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": true,
+   "why": "over the per-run cap, next run"
+  }
+ ]
 }

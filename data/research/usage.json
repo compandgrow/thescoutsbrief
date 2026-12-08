@@ -6851,6 +6851,81 @@
     "at": "2026-12-08T18:02:37Z",
     "what": "scrape https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-jugador-mahou-cinco-estrellas-de-la-temporada-27-05-2026",
     "credits": 1
+   },
+   {
+    "at": "2026-12-08T23:47:49Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/364",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:47:49Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/360",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:47:50Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/382",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:47:50Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/363",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:47:51Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/359",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:47:51Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/367",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:47:51Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/86",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:47:52Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/83",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:47:53Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/132",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:47:53Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/1068",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:47:54Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/160",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:47:54Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401915371/rb-leipzig-manchester-united",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:47:55Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401915285/manchester-city-barcelona",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:47:56Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401915284/slavia-prague-bayern-munich",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-08T23:47:56Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401915286/paris-saint-germain-aston-villa",
+    "credits": 0
    }
   ]
  }
