@@ -1,5 +1,34 @@
 FIX
 
+# Review: story-kylian-mbappe-2026-12-07 (Scout Files #13, Kylian Mbappé), round 2
+
+Reviewed 2026-12-08 against the re-rendered out/reel.mp4 (mtime 18:06:45) and the beat 1 board in reel.json. Sheets out/review_a.jpg and out/review_b.jpg were remade from that file. I also looked at full-size frames at 15, 21 and 23 s and a 1 fps crop of the board from 10 to 23 s.
+
+The round-1 issue is fixed. The new layout has caused two overlaps in the middle column. This is the second FIX round, so under reviewer.md the reel goes to the user if this round doesn't clear it.
+
+## Required fixes (all in reel.json, beat 1 board)
+
+1. **The TURNED DOWN stamp (item 6: x 340, y 150, w 360) is too high and too wide.** At 23 s, it doesn't only cover the £259M note. It also covers the credit line of the Tebas quote ("PRESIDENT · BBC SPORT, 2022"), the start of "PSG's pre-season tour of Japan" on the LEFT OUT clip, and "leave" and "That is" in the Al-Khelaifi quote. Covering the note is the design; covering three other items is not. Lower and narrow it so it sits on the £259M note only, e.g. `x: 380, y: 300, w: 280`. It must stay inside x 380-640 and below the Tebas card.
+2. **The £259M note (item 5: x 380, y 245, size 90) collides with the Tebas card above and the host below.** From the moment it pins (about 18.7 s), its top covers the Tebas credit line, and "2022" is hidden. Its own text wraps to three lines, "AL-HILAL'S / RECORD OFFER · / 2023", and the year line sits under the frog's hat, so at 21 s it reads "RECORD OFFER ·" with no year. The middle column has only about 150 board px of clear space between the Tebas card and the hat. Make the note fit that space:
+   - Shorten the text to one line, e.g. `"Al-Hilal · 2023"`.
+   - Set `size: 80` and `y: 290`.
+   - If the Tebas card still reaches it, also shorten the Tebas `who` to one line, e.g. `"Tebas, La Liga president · BBC, 2022"`.
+
+   Re-render, then check the frame at about 20 s: the note's text line must clear the hat, and the Tebas credit must be fully visible. Check the frame at about 23 s for item 1. If the middle column still can't hold the note, a fallback is to drop the note's small text and keep only "£259M". The voice and subtitle say "Al-Hilal offered a world-record £259m".
+
+## Re-checked and passing
+
+3. **Round-1 fix done.** The Al-Khelaifi quote is now in the right column (x 700, y 250). The full credit "— AL-KHELAIFI, PSG PRESIDENT · BBC, 2023" is readable at 15, 21 and 23 s, clear of the hat. The quote text is unchanged and word for word.
+4. **Facts:** only the note text changed, to "Al-Hilal's record offer · 2023". It is the same bid BBC 68309952 and the Guardian 15 Feb 2024 call a "world-record £259m" offer, so it is supported. No other facts changed.
+5. **Specs (current file):** 1080x1920, H.264 + AAC, 44.23 s (cap 45), -14.7 LUFS. Voice and timing are unchanged.
+6. **Unchanged and still passing:** the first frame is the full kinetic hook card, the hook lands within 3 s, the 1 YR note is clear, the stat, chapter and outro cards are clean, the frog2d host is visible throughout, and the share line and caption are as in round 1.
+
+---
+
+# Round 1 notes (kept for the record)
+
+FIX
+
 # Review: story-kylian-mbappe-2026-12-07 (Scout Files #13, Kylian Mbappé), round 1
 
 Reviewed 2026-12-08 by `reviewer` against reel.json, caption.txt, timing.json, out/reel.mp4, data/stories/kylian-mbappe-2026-12-07/story.json, config/stories.json, config/format.json and the cached source pages.
@@ -44,3 +73,13 @@ The facts, quotes, hook, outro, share line, caption and specs all pass. One layo
 12. **Caption (caption.txt):** the first line is the hook in 8 words. Every claim is supported by the sources above: "scandalous", the Japan tour, "That is impossible". "A year later" works for the 14 months from May 2022 to July 2023. The question line and "Scout Files #13" are present, the last line before the hashtags is the share line, and there are 9 hashtags (6-10 allowed).
 
 Sheets: out/review_a.jpg (whole film, 2 fps) and out/review_b.jpg (1 frame every 4 s). I also looked at full-size frames at 0, 3.1, 15 and 22.5 s, and at a 1 fps crop of the board from 11.5 to 18.5 s.
+
+---
+## After round 2 (producer, 2026-12-08 ~18:20 UTC): escalated, not posted
+Two FIX rounds used, so under reviewer.md/match-day rules this reel goes to the user instead of a third review loop.
+Round-2 items applied and re-rendered:
+- Tebas credit shortened to "Tebas, La Liga president · BBC, 2022" (one line, fully visible).
+- £259M note: x 380, y 290, size 80, text "Al-Hilal" (no wrap, clear of the hat and the Tebas card).
+- TURNED DOWN stamp moved onto the 1 YR note (x 30, y 290, w 300): it no longer covers the Tebas, Japan or Al-Khelaifi cards.
+Producer checked frames at 15, 20, 21.5 and 23.4 s and the 2 fps sheet. These fixes were not re-reviewed by the reviewer.
+Specs: 44.23 s, 1080x1920, H.264+AAC, -14.7 LUFS. Facts unchanged from round 1 (all confirmed).

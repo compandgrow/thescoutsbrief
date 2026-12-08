@@ -56,7 +56,7 @@
       "beat": 1,
       "at": 1.0,
       "text": "…is an *INSULT to football*.",
-      "who": "Javier Tebas, La Liga president · BBC Sport, 2022"
+      "who": "Tebas, La Liga president · BBC, 2022"
      },
      {
       "kind": "clip",
@@ -96,20 +96,20 @@
      {
       "kind": "note",
       "x": 380,
-      "y": 245,
+      "y": 290,
       "w": 260,
-      "size": 90,
+      "size": 80,
       "rot": -2,
       "beat": 3,
       "at": 2.2,
       "big": "£259M",
-      "text": "Al-Hilal's record offer · 2023"
+      "text": "Al-Hilal"
      },
      {
       "kind": "stamp",
-      "x": 340,
-      "y": 150,
-      "w": 360,
+      "x": 30,
+      "y": 290,
+      "w": 300,
       "rot": -8,
       "beat": 3,
       "at": 4.6,
