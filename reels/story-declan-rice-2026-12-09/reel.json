@@ -12,41 +12,144 @@
  },
  "beats": [
   {
-   "say": "Declan Rice. Released by Chelsea at fourteen. Now Arsenal's until twenty thirty-one.",
-   "caption": "Declan Rice. Released by Chelsea at 14. Now Arsenal's until 2031.",
+   "say": "Released by Chelsea at fourteen. Now Arsenal's until twenty thirty-one.",
+   "caption": "Released by Chelsea at 14. Now Arsenal's until 2031.",
    "emotion": "shocked",
    "hit": true,
    "card": {
     "type": "kinetic",
     "kicker": "SCOUT FILES #13 · DECLAN RICE",
-    "text": "RELEASED\nAT *14*.\nNOW ARSENAL'S\nTILL *2031*.",
+    "text": "RELEASED AT *14*.\nNOW ARSENAL'S\nTILL *2031*.",
     "stamp": "CASE OPEN",
-    "source": "BBC Sport, Sky Sports, Guardian, Premier League"
+    "source": "BBC Sport, Sky Sports, Guardian, Premier League",
+    "word_at": [
+     1.15,
+     2.42,
+     2.9,
+     3.75,
+     3.95,
+     4.2,
+     4.65
+    ],
+    "stamp_at": 5.9,
+    "stamp_dy": 30
    }
   },
   {
-   "say": "Then Arsenal paid West Ham a club-record hundred and five million.",
-   "caption": "Then Arsenal paid West Ham a club-record £105 million.",
+   "say": "Then Arsenal paid West Ham a hundred and five million.",
+   "caption": "Then Arsenal paid West Ham £105 million.",
    "emotion": "smug",
    "card": {
     "type": "board",
     "kicker": "THE EVIDENCE",
     "source": "BBC Sport, Sky Sports, Guardian, Premier League",
     "items": [
-     {"kind": "clip", "x": 40, "y": 30, "w": 290, "rot": -3, "beat": 1, "at": 0.0, "head": "RELEASED AT 14", "text": "Let go by Chelsea's academy", "sub": "Premier League, Guardian, Sky"},
-     {"kind": "note", "x": 380, "y": 30, "w": 290, "size": 110, "rot": 2, "beat": 1, "at": 2.0, "big": "£105M", "text": "Club record, from West Ham · 2023"},
-     {"kind": "note", "x": 720, "y": 30, "w": 290, "size": 100, "rot": 4, "beat": 2, "at": 1.6, "big": "22 + 37", "text": "Goals + assists, 177 games"},
-     {"kind": "clip", "x": 750, "y": 310, "w": 260, "rot": -2, "beat": 2, "at": 3.4, "head": "CHAMPIONS", "text": "Premier League 2025-26", "sub": "First title in 22 years"},
-     {"kind": "quote", "x": 30, "y": 300, "w": 330, "rot": -2, "beat": 3, "at": 0.3, "text": "When Chelsea let me go it was *really deflating*.", "who": "Declan Rice, Soccer AM, 2018 (via Sky Sports)"},
-     {"kind": "clip", "x": 400, "y": 310, "w": 310, "rot": 3, "beat": 4, "at": 1.2, "head": "ARSENAL 3-0 REAL MADRID", "text": "Two free-kicks. His first ever.", "sub": "BBC Sport · 8 Apr 2025"},
-     {"kind": "stamp", "x": 330, "y": 190, "w": 440, "rot": -8, "beat": 4, "at": 3.6, "text": "FIRST EVER"}
+     {
+      "kind": "clip",
+      "x": 40,
+      "y": 30,
+      "w": 290,
+      "rot": -3,
+      "beat": 1,
+      "at": 0.0,
+      "head": "RELEASED AT 14",
+      "text": "Let go by Chelsea's academy",
+      "sub": "Premier League, Guardian, Sky"
+     },
+     {
+      "kind": "note",
+      "x": 380,
+      "y": 30,
+      "w": 290,
+      "size": 90,
+      "rot": 2,
+      "beat": 1,
+      "at": 2.0,
+      "big": "£105M",
+      "text": "From West Ham"
+     },
+     {
+      "kind": "note",
+      "x": 720,
+      "y": 30,
+      "w": 290,
+      "size": 100,
+      "rot": 4,
+      "beat": 2,
+      "at": 1.6,
+      "big": "22 + 37",
+      "text": "Goals + assists, 177 games"
+     },
+     {
+      "kind": "clip",
+      "x": 400,
+      "y": 250,
+      "w": 285,
+      "rot": 3,
+      "beat": 2,
+      "at": 3.4,
+      "head": "CHAMPIONS",
+      "text": "Premier League 2025-26"
+     },
+     {
+      "kind": "quote",
+      "x": 30,
+      "y": 300,
+      "w": 300,
+      "rot": -2,
+      "beat": 3,
+      "at": 0.3,
+      "text": "When Chelsea let me go it was *really deflating*.",
+      "who": "Declan Rice, Soccer AM, 2018 (via Sky Sports)"
+     },
+     {
+      "kind": "clip",
+      "x": 745,
+      "y": 250,
+      "w": 255,
+      "rot": -2,
+      "beat": 4,
+      "at": 1.0,
+      "head": "3-0 v MADRID",
+      "text": "Two free-kicks. His first ever.",
+      "sub": "BBC Sport · Apr 2025"
+     },
+     {
+      "kind": "stamp",
+      "x": 800,
+      "y": 455,
+      "rot": -8,
+      "beat": 4,
+      "at": 5.8,
+      "text": "x2"
+     }
     ],
     "strings": [
-     [0, 1, 0.4],
-     [1, 2, 0.4],
-     [2, 3, 0.4],
-     [0, 4, 0.4],
-     [4, 5, 0.4]
+     [
+      0,
+      1,
+      0.4
+     ],
+     [
+      1,
+      2,
+      0.4
+     ],
+     [
+      2,
+      3,
+      0.4
+     ],
+     [
+      0,
+      4,
+      0.4
+     ],
+     [
+      4,
+      5,
+      0.4
+     ]
     ]
    }
   },
@@ -61,8 +164,8 @@
    "emotion": "disappointed"
   },
   {
-   "say": "And the wild part? Real Madrid, April twenty twenty-five. His first ever free-kick goal. Then another. Same night. This week? Madrid again.",
-   "caption": "And the wild part? Real Madrid, April 2025. His first ever free-kick goal. Then another. Same night. This week? Madrid again.",
+   "say": "Real Madrid, April twenty twenty-five. His first ever free-kick goal. Then another. Same night. This week? Madrid again.",
+   "caption": "Real Madrid, April 2025. His first ever free-kick goal. Then another. Same night. This week? Madrid again.",
    "emotion": "excited",
    "hit": true
   },
