@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 159,
+  "credits": 166,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -7151,6 +7151,66 @@
     "at": "2026-12-09T17:48:10Z",
     "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401915366/atletico-madrid-psv-eindhoven",
     "credits": 0
+   },
+   {
+    "at": "2026-12-09T17:48:56Z",
+    "what": "scrape https://www.espn.com/soccer/team-stats/_/gameId/401915285",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-09T17:49:05Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-09T17:49:06Z",
+    "what": "search Barcelona v Manchester City BBC Sport",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-09T17:49:09Z",
+    "what": "scrape https://www.bbc.com/sport/football/live/cwdr1z4162p2t",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-09T17:49:24Z",
+    "what": "scrape https://www.bbc.co.uk/sport/football/live/cw808jljdgp2t",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-09T17:49:25Z",
+    "what": "scrape https://www.bbc.com/sport/football/live/cm4gn4ex71v4t",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-09T17:49:26Z",
+    "what": "local scrape https://www.bbc.com/sport/football/articles/c6j9mpvgwd9eo",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-09T17:49:29Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/teams/arsenal",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-09T17:49:30Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/teams/real-madrid",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-09T17:49:30Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/european",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-09T17:49:40Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-09T17:49:51Z",
+    "what": "scrape https://www.arsenal.com/news",
+    "credits": 1
    }
   ]
  }
