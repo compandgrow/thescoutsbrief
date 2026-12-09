@@ -1,0 +1,110 @@
+{
+ "id": "declan-rice-2026-12-09",
+ "player": "Declan Rice",
+ "club_key": "ARS",
+ "angle": "Released by Chelsea's academy at 14, picked up by West Ham, bought by Arsenal for a club-record £105m, scored the first free-kicks of his career (two in one night) against Real Madrid, and this week signed a new Arsenal contract to 2031 - bargain or overpay?",
+ "why_now": "In the news: signed a new Arsenal contract to 2031 on 8 Dec 2026 (BBC Sport, Sky Sports, Guardian), and Arsenal host Real Madrid in the Champions League on 9 Dec 2026, the club he scored two free-kicks against in April 2025. Reddit digest failed again today (RSS 404 on /r/soccer/hot/, no digest written; newest trends file 2026-11-17), so the story was picked from trusted news (BBC Sport football index and Arsenal team page, free fetch). Last Scout File was MCI (Enzo Fernández), so ARS is allowed (last ARS file: Max Dowman, 14 Nov). Alternatives considered: Bellingham diving/red-card row (already a Scout File), Emiliano Martínez remarks on Birmingham (not a watched club, about a city), Man City 958-page document (legal, red line), Eriksen retirement (health, red line).",
+ "open_loop": "Chelsea let him go at 14; this week Arsenal locked him in to 2031 after paying a club-record £105m. How did a released 14-year-old become a £105m player - and was he worth it?",
+ "hook_suggestion": "Declan Rice. Released by Chelsea at fourteen. Now Arsenal's until 2031.",
+ "hook_alternatives": [
+  "Chelsea released him at fourteen. Arsenal just locked him in.",
+  "Released at fourteen. A club-record £105m later…"
+ ],
+ "two_sided_question": "£105m: bargain or overpay? Side A (overpay): £105m club-record fee. Side B (bargain): 22 goals, 37 assists in 177 games, and the 2025-26 Premier League title.",
+ "beats": [
+  {
+   "slot": "cold_open",
+   "fact": "Declan Rice was released by Chelsea's academy at the age of 14. On 8 Dec 2026 he signed a new Arsenal contract that runs until 2031, with a club option for a further year; his previous deal was due to expire in summer 2028.",
+   "year": "2026",
+   "numbers": {"age_released": 14, "contract_until": 2031, "option_years": 1, "previous_deal_expiry": 2028},
+   "quote": null,
+   "sources": [
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro", "cached": "data/research/scrape_d50cac951431.json"},
+    {"outlet": "Sky Sports", "url": "https://www.skysports.com/football/news/13519251/declan-rice-contract-arsenal-midfielder-extends-deal-at-premier-league-champions-until-2031-with-option-of-further-year", "cached": "data/research/scrape_9fbc4ac597c1.json"},
+    {"outlet": "The Guardian", "url": "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid", "cached": "data/research/scrape_5876be8c34c0.json"},
+    {"outlet": "Premier League (official)", "url": "https://www.premierleague.com/en/news/4475251/declan-rice-rise-from-released-by-chelsea-to-playing-for-west-ham-england-arsenal", "cached": "data/research/scrape_c2f02745aa3c.json"},
+    {"outlet": "The Guardian", "url": "https://www.theguardian.com/football/2026/jun/13/making-england-declan-rice-world-cup-west-ham-arsenal", "cached": "data/research/scrape_700d6ea310ee.json"}
+   ]
+  },
+  {
+   "slot": "setup",
+   "fact": "After Chelsea released him he joined West Ham (2014). Arsenal signed him from West Ham for £105m in summer 2023, a club record and, at the time, the most expensive British player ever.",
+   "year": "2023",
+   "numbers": {"fee_gbp": "£105m", "joined_west_ham": 2014},
+   "quote": null,
+   "sources": [
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro", "cached": "data/research/scrape_d50cac951431.json"},
+    {"outlet": "Sky Sports", "url": "https://www.skysports.com/football/news/13519251/declan-rice-contract-arsenal-midfielder-extends-deal-at-premier-league-champions-until-2031-with-option-of-further-year", "cached": "data/research/scrape_9fbc4ac597c1.json", "note": "'club-record £105m deal from West Ham in 2023'"},
+    {"outlet": "The Guardian", "url": "https://www.theguardian.com/football/2026/jun/13/making-england-declan-rice-world-cup-west-ham-arsenal", "cached": "data/research/scrape_700d6ea310ee.json", "note": "'the most expensive British player ever, joining Arsenal for £105m'"},
+    {"outlet": "Sky Sports", "url": "https://www.skysports.com/football/news/12047438/declan-rice-chelsea-lb50m-bid-reports-dismissed-by-west-ham", "cached": "data/research/scrape_3d333a7cf277.json", "note": "'Since joining in 2014'"}
+   ]
+  },
+  {
+   "slot": "conflict",
+   "fact": "The case for 'bargain': for Arsenal he has 22 goals and 37 assists in 177 games in all competitions, and played a key role as Arsenal won the 2025-26 Premier League, ending a 22-year wait for the title.",
+   "year": "2026",
+   "numbers": {"apps": 177, "goals": 22, "assists": 37, "title": "Premier League 2025-26", "title_wait_years": 22},
+   "quote": null,
+   "sources": [
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro", "cached": "data/research/scrape_d50cac951431.json"},
+    {"outlet": "Sky Sports", "url": "https://www.skysports.com/football/news/13519251/declan-rice-contract-arsenal-midfielder-extends-deal-at-premier-league-champions-until-2031-with-option-of-further-year", "cached": "data/research/scrape_9fbc4ac597c1.json"}
+   ]
+  },
+  {
+   "slot": "setup",
+   "fact": "Rice on the Chelsea release (said in 2018 on Soccer AM, reported by Sky Sports): it was 'really deflating'. West Ham academy boss Tony Carr recalls scout Dave Hunt saying Rice had 'a bit more to him' (Guardian, 25 Dec 2025).",
+   "year": "2014",
+   "numbers": {},
+   "quote": "When Chelsea let me go it was really deflating.",
+   "sources": [
+    {"outlet": "Sky Sports", "url": "https://www.skysports.com/football/news/12047438/declan-rice-chelsea-lb50m-bid-reports-dismissed-by-west-ham", "cached": "data/research/scrape_3d333a7cf277.json"},
+    {"outlet": "The Guardian", "url": "https://www.theguardian.com/football/2025/dec/25/a-quick-learner-how-declan-rice-went-from-chelsea-reject-to-arsenals-rolls-royce", "cached": "data/research/scrape_eb80d2405e40.json"}
+   ]
+  },
+  {
+   "slot": "twist",
+   "fact": "On 8 April 2025, in the Champions League quarter-final first leg, Arsenal beat Real Madrid 3-0 and Rice scored two direct free-kicks - the first free-kick goals of his career.",
+   "year": "2025",
+   "numbers": {"free_kick_goals": 2, "score": "Arsenal 3-0 Real Madrid", "date": "8 April 2025"},
+   "quote": "To score my first free-kick in a game is a special one.",
+   "sources": [
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/articles/cgrg2e4xq7do", "cached": "data/research/scrape_0196b4f21f1c.json"},
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/articles/cwy77px3zq0o", "cached": "data/research/scrape_c02dda4a3d50.json"},
+    {"outlet": "The Guardian", "url": "https://www.theguardian.com/football/2026/jun/13/making-england-declan-rice-world-cup-west-ham-arsenal", "cached": "data/research/scrape_700d6ea310ee.json", "note": "Cresswell: 'That was the first time he'd scored a free-kick in his career'"},
+    {"outlet": "The Guardian", "url": "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid", "cached": "data/research/scrape_5876be8c34c0.json"}
+   ]
+  },
+  {
+   "slot": "now",
+   "fact": "Arsenal host Real Madrid in the Champions League on Wednesday 9 Dec 2026 (20:00 UK); Rice is set to face them after returning from a dead leg. Use 'this week' / 'again', not the result (unknown at writing time).",
+   "year": "2026",
+   "numbers": {"date": "9 Dec 2026"},
+   "quote": null,
+   "sources": [
+    {"outlet": "The Guardian", "url": "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid", "cached": "data/research/scrape_5876be8c34c0.json"},
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/live/cw808jljdgp2t", "cached": "data/research/scrape_869487b781e5.json"}
+   ]
+  }
+ ],
+ "quotes": [
+  {"text": "When Chelsea let me go it was really deflating.", "who": "Declan Rice", "when": "2018", "where": "Soccer AM, reported by Sky Sports", "source_url": "https://www.skysports.com/football/news/12047438/declan-rice-chelsea-lb50m-bid-reports-dismissed-by-west-ham"},
+  {"text": "I was released by Chelsea at 14 years old.", "who": "Declan Rice", "when": "2018", "where": "Soccer AM, reported by Sky Sports", "source_url": "https://www.skysports.com/football/news/12047438/declan-rice-chelsea-lb50m-bid-reports-dismissed-by-west-ham"},
+  {"text": "We should take a look at this kid Chelsea have released. I think he's got a bit more to him.", "who": "Dave Hunt, West Ham scout (as recalled by Tony Carr)", "when": "published 25 Dec 2025", "where": "The Guardian", "source_url": "https://www.theguardian.com/football/2025/dec/25/a-quick-learner-how-declan-rice-went-from-chelsea-reject-to-arsenals-rolls-royce"},
+  {"text": "To score my first free-kick in a game is a special one.", "who": "Declan Rice", "when": "8 April 2025", "where": "Amazon Prime, after Arsenal 3-0 Real Madrid, reported by BBC Sport", "source_url": "https://www.bbc.co.uk/sport/football/articles/cgrg2e4xq7do"},
+  {"text": "I don't think I'll sleep tonight.", "who": "Declan Rice", "when": "8 April 2025", "where": "Amazon Prime, reported by BBC Sport", "source_url": "https://www.bbc.co.uk/sport/football/articles/cgrg2e4xq7do"},
+  {"text": "That was the first time he'd scored a free-kick in his career.", "who": "Aaron Cresswell, former West Ham team-mate", "when": "published 13 Jun 2026", "where": "The Guardian", "source_url": "https://www.theguardian.com/football/2026/jun/13/making-england-declan-rice-world-cup-west-ham-arsenal"}
+ ],
+ "outro_question": "£105m: bargain or overpay? (Side A: club-record £105m. Side B: 22 goals, 37 assists, a league title.)",
+ "rejected": [
+  {"claim": "Wage figures (£240k/week now; 'more than £300,000 a week' new deal; matches Saka as highest-paid)", "reason": "'understood'/'believed' reporting, figures differ between outlets; money detail not needed"},
+  {"claim": "Named Arsenal's Player of the Year 2025-26", "reason": "one source only (Sky Sports)"},
+  {"claim": "Six assists this season, top of the assist leaderboard; no goals yet this season", "reason": "one source each (Sky; Guardian)"},
+  {"claim": "Chelsea £50m bid for Rice (2020)", "reason": "rumour: reports dismissed by West Ham"},
+  {"claim": "Souness and Keane criticised his goal output at the time of the move", "reason": "one source only (Guardian), and 'is said to have registered with him' is hearsay"},
+  {"claim": "Fifpro workload report (205 appearances in three seasons), dead leg", "reason": "health/workload angle, not needed; red line risk"},
+  {"claim": "Family details (his dad told him of the release, tears, brothers, mum driving him to training)", "reason": "private life / family"},
+  {"claim": "Seven years in Chelsea's academy", "reason": "one source only (Sky)"},
+  {"claim": "Arsenal v Real Madrid result on 9 Dec 2026", "reason": "not played at writing time"}
+ ],
+ "credits_used": 7
+}

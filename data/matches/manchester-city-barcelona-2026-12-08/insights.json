@@ -1,0 +1,64 @@
+{
+ "match": {"home": "Barcelona", "away": "Manchester City", "home_short": "BAR", "away_short": "MCI", "score": "2-1", "competition": "UEFA Champions League", "date": "2026-12-08", "venue": "Spotify Camp Nou"},
+ "data_mode": "web (ESPN match page, ESPN team stats, ESPN player stats, ESPN commentary 65'+, ESPN/PA report, BBC Sport live page with report, City ratings, user ratings, lineups and Opta match stats, BBC analysis article). Ratings: BBC journalist ratings (City only) and BBC user averages (both teams).",
+ "headline": "Barcelona out-shot City 16 to 8 and out-created them 1.34 xG to 0.82, and more than half of City's xG (0.43) came from set plays; City put 6 of 8 on target and hit the woodwork twice, but Donnarumma's flap for Fermín's opener and Raphinha's 78' winner, five minutes after Haaland's equaliser, sent Barca top and City down to 10th.",
+ "goals": [
+  {"minute": "34'", "player": "Fermín López", "team": "Barcelona", "xg": 0.28, "xgot": 0.96, "situation": "Regular Play (header)", "assist": null,
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915285/manchester-city-barcelona (data/research/scrape_67d6f3953290.json) shot map 10 of 24 (Goal, 0.28 xG, 0.96 xGOT, 7 m, Header); https://www.espn.co.uk/football/report/_/gameId/401915285 (data/research/scrape_d0118582070d.json) 'Gordon drove into the area and his cross was only pushed into the air by Donnarumma. Lopez followed up at the back post to head in.'"},
+  {"minute": "73'", "player": "Erling Haaland", "team": "Manchester City", "xg": 0.25, "xgot": 0.86, "situation": "Set Piece (header)", "assist": "Antoine Semenyo (cross, deflected)",
+   "source": "ESPN match page (scrape_67d6f3953290.json) shot map 21 of 24 (Goal, 0.25 xG, 0.86 xGOT, 5 m, Set Piece); ESPN commentary https://www.espn.co.uk/football/commentary/_/gameId/401915285 (scrape_eefdcb06325d.json) 73' 'Semenyo blasts past Kounde on the left and sends in a cross that loops up to the back post off the defender's boot'"},
+  {"minute": "78'", "player": "Raphinha", "team": "Barcelona", "xg": 0.27, "xgot": 0.26, "situation": "Regular Play", "assist": "Dani Olmo",
+   "source": "ESPN match page (scrape_67d6f3953290.json) shot map 22 of 24 (Goal, 0.27 xG, 0.26 xGOT, 13 m); ESPN player stats https://www.espn.co.uk/football/player-stats/_/gameId/401915285 (scrape_cc98ee03fca5.json) D. Olmo A 1; ESPN commentary 78' 'Olmo's delightful first-time pass was pivotal there'"}
+ ],
+ "team_story": [
+  {"label": "Shots", "home": 16, "away": 8, "why_it_matters": "Barca took twice as many shots: BBC: 'City had eight shots, half the amount that Barca managed'.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401915285 (data/research/scrape_d1b897b89458.json) Shots 16 v 8; BBC Opta https://www.bbc.com/sport/football/live/cm4gn4ex71v4t (data/research/scrape_a0a0778ed19e.json) Shots 16 v 8"},
+  {"label": "xG", "home": 1.34, "away": 0.82, "why_it_matters": "Barca created the better chances; City's 0.82 leaned on set plays (0.43) with just 0.39 from open play v Barca's 1.25.",
+   "source": "ESPN match page (scrape_67d6f3953290.json) Team Stats Expected Goals 1.34 v 0.82; BBC Opta (scrape_a0a0778ed19e.json) xG 1.3395 v 0.8193, xG from open play 1.2468 v 0.3922, xG from set play 0.0927 v 0.427; ESPN commentary wrap-up 'Man City's 0.82 – over half of which came from set-pieces (0.43)'"},
+  {"label": "Shots on target", "home": 6, "away": 6, "why_it_matters": "City were accurate (6 of 8 on target, 75%) and hit the woodwork twice (Fernández, Khusanov); Barca needed 16 shots for their 6.",
+   "source": "ESPN match page (scrape_67d6f3953290.json) Team Stats Shots on Goal 6 (38%) v 6 (75%); ESPN team stats (scrape_d1b897b89458.json) Hit Woodwork 0 v 2; BBC Opta (scrape_a0a0778ed19e.json) Shots on target 6 v 6, Hit woodwork 0 v 2"},
+  {"label": "Successful final-third passes", "home": 88, "away": 46, "why_it_matters": "Barca had the ball where it mattered nearly twice as often, on 58% possession.",
+   "source": "BBC Opta (scrape_a0a0778ed19e.json) Successful final third passes 88 v 46, possession 57.4% v 42.6%; ESPN match page Team Stats Possession 58% v 42%"}
+ ],
+ "tactical_change": {
+  "team": "Manchester City", "minute": 66,
+  "before": "4-2-3-1 with Fernández, Nunes and Doku",
+  "after": "4-2-3-1 (no shape change in any source) with Cherki for Fernández, Rico Lewis for Nunes and Semenyo for Doku, after O'Reilly for the booked Anderson at 50'",
+  "trigger": "triple sub at 1-0 down",
+  "effect": "The 66th-minute triple change: City had 4 shots and 0.42 xG in the first 65 minutes, then 4 shots and 0.40 xG in the last 28 minutes plus added time, and the equaliser came from substitute Semenyo's cross 7 minutes later. Barca went from 14 shots (1.01 xG) before 66' to 2 after, but one was Raphinha's winner on the break.",
+  "evidence": [
+   {"label": "City shots", "before": 4, "after": 4, "source": "data/matches/manchester-city-barcelona-2026-12-08/derived.json MNC_0_65 / MNC_66_on (from shots_espn.json, ESPN shot map)"},
+   {"label": "City xG", "before": 0.42, "after": 0.40, "source": "derived.json MNC_0_65 / MNC_66_on"},
+   {"label": "Barca shots", "before": 14, "after": 2, "source": "derived.json BAR_0_65 / BAR_66_on"}
+  ],
+  "confidence": "medium"
+ },
+ "best_player": {"name": "Raphinha", "team": "Barcelona", "rating": 8.22,
+  "stats": [["Shots", "7"], ["xG", "0.55"], ["On target", "2"], ["Goals", "1"]],
+  "why": "BBC user player of the match (8.22). Most shots on the pitch (7), the highest xG (0.55), and the 78' winner on the break, his 26th goal of the season (BBC).",
+  "source": "BBC user ratings (scrape_a0a0778ed19e.json) 'Player of the match Number: 11 Raphinha Average rating 8.22'; ESPN player stats (scrape_cc98ee03fca5.json) Raphinha 54 TCH, 1 G, 0.55 xG, 0.30 xA, 2 SOG, 7 SHOT, 1 BCC; ESPN Match Leaders 'Raphinha 2 SOG, 0.55 xG, 7'; BBC report (scrape_a0a0778ed19e.json) 'Raphinha scored his 26th goal of the season for Barcelona'"},
+ "worst_player": {"name": "Gianluigi Donnarumma", "team": "Manchester City", "rating": 5,
+  "stats": [["BBC rating", "5"], ["Goals conceded", "2"], ["Saves", "4"], ["Goals prevented", "-0.23"]],
+  "why": "Pushed Gordon's cross up into the air for Fermín's opener (BBC: 'flapped', 'made a meal of Barca's opening goal'). Conceded 2 from 1.77 xGOT faced (goals prevented -0.23), while Joan García at the other end was +0.49. BBC rating 5, BBC users 4.84: lowest of any City player who played 45+ minutes.",
+  "anger_worthy": true,
+  "source": "BBC Man City ratings (scrape_a0a0778ed19e.json) 'Gianluigi Donnarumma: Made a meal of Barca's opening goal and his distribution was suspect at times ... 5'; BBC user ratings G. Donnarumma 4.84 (Lewis 4.45, sub on 66', is the only City player lower); ESPN player stats (scrape_cc98ee03fca5.json) Donnarumma GA 2, SV 4, SOGA 6, xGC 1.34, xGOTC 1.77, GP -0.23; J. García GP 0.49; ESPN report 'his cross was only pushed into the air by Donnarumma'"},
+ "surprise_stat": {"value": "2", "label": "Big chances City created", "context": "Maresca: 'You don't see many teams in this stadium create six clear chances.' ESPN counts 2 big chances created (Barca 3) and BBC Opta has City at 0.39 xG from open play.",
+  "source": "BBC article https://www.bbc.com/sport/football/articles/c6j9mpvgwd9eo (data/research/scrape_94e3eb6e6022.json) Maresca quote; BBC live (scrape_a0a0778ed19e.json) Maresca to Uefa 'create five or six clear chances and come away with a defeat'; ESPN team stats (scrape_d1b897b89458.json) Big Chances Created 3 v 2; BBC Opta xG from open play 1.2468 v 0.3922"},
+ "result_context": {"winner": "Barcelona", "loser": "Manchester City", "banter": true, "banter_by_favourite": false, "favourite_lost": false},
+ "banter_material": [
+  {"fact": "City have won two of their last 11 matches in all competitions.", "source": "ESPN report (scrape_d0118582070d.json) 'Enzo Maresca's side have now won just two of their last 11 matches in all competitions'; BBC article (scrape_94e3eb6e6022.json) 'won only two of their past 11 games in all competitions'"},
+  {"fact": "Of City's 0.82 xG, 0.43 came from set plays: 0.39 from open play against Barca's 1.25.", "source": "BBC Opta (scrape_a0a0778ed19e.json) xG from open play 1.2468 v 0.3922, xG from set play 0.0927 v 0.427; ESPN commentary wrap-up 'over half of which came from set-pieces (0.43)'"},
+  {"fact": "City sit 10th in the Champions League table on 10 points, outside the top eight; Barca are top on 15.", "source": "ESPN match page UCL table (scrape_67d6f3953290.json) Barcelona 6 5 0 1 +12 15, Manchester City 6 3 1 2 +4 10 (10th); BBC (scrape_a0a0778ed19e.json) League position Barcelona 1st, Manchester City 10th"},
+  {"fact": "City have lost six of their seven Champions League meetings with Barcelona.", "source": "BBC article (scrape_94e3eb6e6022.json) image caption 'Manchester City have now lost six of their seven Champions League meetings with Barcelona' (BBC only)"},
+  {"fact": "Hit the woodwork twice; Barca 0.", "source": "ESPN team stats (scrape_d1b897b89458.json) Hit Woodwork 0 v 2; BBC Opta Hit woodwork 0 v 2"}
+ ],
+ "caveats": [
+  "Ratings: BBC journalist ratings are City only (out of 10); BBC user averages cover both teams. Best = BBC user player of the match; worst = lowest BBC journalist + user rating among City players with 45+ minutes.",
+  "ESPN shot-map outcomes for City's two woodwork hits disagree with ESPN/BBC reports (Fernández 23' 'Saved', Khusanov 90'+2' 'Blocked'). Use team-stats totals (8 shots, 6 on target, 2 woodwork); don't state per-shot outcomes for those two.",
+  "Barca xG 1.34 (ESPN team stats / BBC Opta), not the shot-map sum 1.38; Raphinha 0.55 (ESPN player stats), not the shot-map sum 0.58.",
+  "Raphinha's '26th goal of the season' and City's 'six of seven UCL meetings with Barca lost' are BBC only; Haaland's '63rd strike in as many appearances' is ESPN commentary only.",
+  "Do not use City's off-field financial case (in ESPN and BBC coverage) for banter: banter is about results, tables and numbers.",
+  "web_data.py picked the wrong BBC page (Barcelona 4-1 Celta Vigo, scrape_44f18ce67a1c.json); the correct BBC page is cm4gn4ex71v4t (scrape_a0a0778ed19e.json).",
+  "Pre/post-66' splits are minutes 1-65 v 66-90'+4 (unequal lengths)."
+ ]
+}

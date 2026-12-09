@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 166,
+  "credits": 175,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -7210,6 +7210,96 @@
    {
     "at": "2026-12-09T17:49:51Z",
     "what": "scrape https://www.arsenal.com/news",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-09T17:50:01Z",
+    "what": "search Declan Rice new contract Arsenal 2031",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-09T17:50:07Z",
+    "what": "local scrape https://www.skysports.com/football/news/13519251/declan-rice-contract-arsenal-midfielder-extends-deal-at-premier-league-champions-until-2031-with-option-of-further-year",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-09T17:50:08Z",
+    "what": "local scrape https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-09T17:50:10Z",
+    "what": "local scrape https://www.espn.co.uk/football/commentary/_/gameId/401915285",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-09T17:50:11Z",
+    "what": "local scrape https://www.espn.co.uk/football/report/_/gameId/401915285",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-09T17:50:12Z",
+    "what": "local scrape https://www.espn.co.uk/football/player-stats/_/gameId/401915285",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-09T17:50:19Z",
+    "what": "search Declan Rice released by Chelsea academy aged 14 West Ham",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-09T17:50:30Z",
+    "what": "scrape https://www.premierleague.com/en/news/4475251/declan-rice-rise-from-released-by-chelsea-to-playing-for-west-ham-england-arsenal",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-09T17:50:31Z",
+    "what": "local scrape https://www.theguardian.com/football/2025/dec/25/a-quick-learner-how-declan-rice-went-from-chelsea-reject-to-arsenals-rolls-royce",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-09T17:50:32Z",
+    "what": "local scrape https://www.theguardian.com/football/2026/jun/13/making-england-declan-rice-world-cup-west-ham-arsenal",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-09T17:50:33Z",
+    "what": "local scrape https://www.skysports.com/football/news/12047438/declan-rice-chelsea-lb50m-bid-reports-dismissed-by-west-ham",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-09T17:51:04Z",
+    "what": "local scrape https://www.skysports.com/football/news/13596475/declan-rice-arsenals-total-player-and-lb105m-bargain-can-unlock-more-levels-after-agreeing-new-contract",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-09T17:51:13Z",
+    "what": "scrape https://www.bbc.co.uk/search?q=Rice+free-kicks+Arsenal+Real+Madrid+3-0&d=SPORT_GNL",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-09T17:51:16Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/articles/cwy77px3zq0o",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-09T17:51:22Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/articles/cgrg2e4xq7do",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-09T17:52:28Z",
+    "what": "search Barcelona Manchester City",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-09T17:52:33Z",
+    "what": "local scrape https://www.skysports.com/football/news/13621471/barcelona-2-1-man-city-barca-underline-champions-league-credentials-with-statement-win",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-09T17:52:36Z",
+    "what": "scrape https://www.fcbarcelona.com/en/football/first-team/news/4620669/fc-barcelona-21-manchester-city-tabletoppers",
     "credits": 1
    }
   ]

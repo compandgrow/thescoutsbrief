@@ -1,0 +1,82 @@
+{
+ "id": "story-declan-rice-2026-12-09",
+ "series": "scout-files",
+ "story_id": "declan-rice-2026-12-09",
+ "format_version": "story-2",
+ "experiment": "user 3-Dec structure #2 of 3: name + contradiction with this week's news (2031 contract) in the cold open, 11-word new-fact beat 1 (£105m pinned), two-sided question as the first evidence line (~8 s) with the other side's numbers said within 2 s, repeated in the outro",
+ "presenter": "frog2d",
+ "music": "noir",
+ "match": {
+  "pill": "SCOUT FILES #13 · DECLAN RICE",
+  "league": "STORY"
+ },
+ "beats": [
+  {
+   "say": "Declan Rice. Released by Chelsea at fourteen. Now Arsenal's until twenty thirty-one.",
+   "caption": "Declan Rice. Released by Chelsea at 14. Now Arsenal's until 2031.",
+   "emotion": "shocked",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "SCOUT FILES #13 · DECLAN RICE",
+    "text": "RELEASED\nAT *14*.\nNOW ARSENAL'S\nTILL *2031*.",
+    "stamp": "CASE OPEN",
+    "source": "BBC Sport, Sky Sports, Guardian, Premier League"
+   }
+  },
+  {
+   "say": "Then Arsenal paid West Ham a club-record hundred and five million.",
+   "caption": "Then Arsenal paid West Ham a club-record £105 million.",
+   "emotion": "smug",
+   "card": {
+    "type": "board",
+    "kicker": "THE EVIDENCE",
+    "source": "BBC Sport, Sky Sports, Guardian, Premier League",
+    "items": [
+     {"kind": "clip", "x": 40, "y": 30, "w": 290, "rot": -3, "beat": 1, "at": 0.0, "head": "RELEASED AT 14", "text": "Let go by Chelsea's academy", "sub": "Premier League, Guardian, Sky"},
+     {"kind": "note", "x": 380, "y": 30, "w": 290, "size": 110, "rot": 2, "beat": 1, "at": 2.0, "big": "£105M", "text": "Club record, from West Ham · 2023"},
+     {"kind": "note", "x": 720, "y": 30, "w": 290, "size": 100, "rot": 4, "beat": 2, "at": 1.6, "big": "22 + 37", "text": "Goals + assists, 177 games"},
+     {"kind": "clip", "x": 750, "y": 310, "w": 260, "rot": -2, "beat": 2, "at": 3.4, "head": "CHAMPIONS", "text": "Premier League 2025-26", "sub": "First title in 22 years"},
+     {"kind": "quote", "x": 30, "y": 300, "w": 330, "rot": -2, "beat": 3, "at": 0.3, "text": "When Chelsea let me go it was *really deflating*.", "who": "Declan Rice, Soccer AM, 2018 (via Sky Sports)"},
+     {"kind": "clip", "x": 400, "y": 310, "w": 310, "rot": 3, "beat": 4, "at": 1.2, "head": "ARSENAL 3-0 REAL MADRID", "text": "Two free-kicks. His first ever.", "sub": "BBC Sport · 8 Apr 2025"},
+     {"kind": "stamp", "x": 330, "y": 190, "w": 440, "rot": -8, "beat": 4, "at": 3.6, "text": "FIRST EVER"}
+    ],
+    "strings": [
+     [0, 1, 0.4],
+     [1, 2, 0.4],
+     [2, 3, 0.4],
+     [0, 4, 0.4],
+     [4, 5, 0.4]
+    ]
+   }
+  },
+  {
+   "say": "So: bargain, or overpay? Twenty-two goals. Thirty-seven assists. And a league title.",
+   "caption": "So: bargain, or overpay? 22 goals. 37 assists. And a league title.",
+   "emotion": "excited"
+  },
+  {
+   "say": "Exhibit A. Chelsea let him go. 'Really deflating,' he said. West Ham's scout? 'A bit more to him.'",
+   "caption": "Exhibit A. Chelsea let him go. 'Really deflating,' he said. West Ham's scout? 'A bit more to him.'",
+   "emotion": "disappointed"
+  },
+  {
+   "say": "And the wild part? Real Madrid, April twenty twenty-five. His first ever free-kick goal. Then another. Same night. This week? Madrid again.",
+   "caption": "And the wild part? Real Madrid, April 2025. His first ever free-kick goal. Then another. Same night. This week? Madrid again.",
+   "emotion": "excited",
+   "hit": true
+  },
+  {
+   "say": "A hundred and five million: bargain, or overpay? Send this to a Chelsea fan, and follow for the next Scout File.",
+   "caption": "£105m: bargain, or overpay? Send this to a Chelsea fan, and follow for the next Scout File.",
+   "emotion": "happy",
+   "card": {
+    "type": "outro",
+    "kicker": "YOUR VERDICT · £105M",
+    "text": "*BARGAIN*\nOR\n*OVERPAY*?",
+    "size": 130,
+    "source": "BBC Sport, Sky Sports, Guardian, Premier League"
+   }
+  }
+ ]
+}

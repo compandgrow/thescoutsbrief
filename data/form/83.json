@@ -1,8 +1,28 @@
 {
  "team_id": "83",
  "source": "https://www.espn.co.uk/football/team/results/_/id/83",
- "fetched_at": "2026-12-02T23:48:41Z",
+ "fetched_at": "2026-12-09T17:48:06Z",
  "last": [
+  {
+   "date": "2026-12-08",
+   "opponent": "Manchester City",
+   "venue": "H",
+   "score": "2-1",
+   "result": "W",
+   "pens": false,
+   "competition": "UEFA Champions League",
+   "game_id": "401915285"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": "Celta Vigo",
+   "venue": "H",
+   "score": "4-1",
+   "result": "W",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882783"
+  },
   {
    "date": "2026-12-02",
    "opponent": "Atl\u00e9tico de Madrid",
@@ -42,34 +62,12 @@
    "pens": false,
    "competition": "Spanish LALIGA",
    "game_id": "401882804"
-  },
-  {
-   "date": "2026-11-08",
-   "opponent": "Atl\u00e9tico de Madrid",
-   "venue": "A",
-   "score": "2-1",
-   "result": "W",
-   "pens": false,
-   "competition": "Spanish LALIGA",
-   "game_id": "401882816"
-  },
-  {
-   "date": "2026-11-03",
-   "opponent": "Aston Villa",
-   "venue": "H",
-   "score": "3-0",
-   "result": "W",
-   "pens": false,
-   "competition": "UEFA Champions League",
-   "game_id": "401915387"
   }
  ],
  "run_newest_first": "WWWWWW",
  "wins": 6,
  "draws": 0,
  "losses": 0,
- "gaps": [
-  "2026-11-08 to 2026-11-22"
- ],
+ "gaps": [],
  "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
 }
