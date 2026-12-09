@@ -1,78 +1,6 @@
 {
- "generated": "2026-12-08T23:47:56Z",
+ "generated": "2026-12-09T17:48:11Z",
  "ready": [
-  {
-   "espn_id": "401915371",
-   "slug": "rb-leipzig-manchester-united",
-   "date": "2026-12-08",
-   "team": "MUN",
-   "teams_text": [
-    "Manchester United",
-    "RB Leipzig"
-   ],
-   "competition": "UEFA Champions League",
-   "score": "1-1",
-   "watched": [
-    "MUN"
-   ],
-   "favourite_involved": true,
-   "winner_key": null,
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": true,
-   "why": "a favourite played"
-  },
-  {
-   "espn_id": "401915284",
-   "slug": "slavia-prague-bayern-munich",
-   "date": "2026-12-08",
-   "team": "BAY",
-   "teams_text": [
-    "Bayern Munich",
-    "Slavia Prague"
-   ],
-   "competition": "UEFA Champions League",
-   "score": "3-5",
-   "watched": [
-    "BAY"
-   ],
-   "favourite_involved": true,
-   "winner_key": null,
-   "loser_key": "BAY",
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": true,
-   "make_reel": true,
-   "why": "a favourite played"
-  },
-  {
-   "espn_id": "401915286",
-   "slug": "paris-saint-germain-aston-villa",
-   "date": "2026-12-08",
-   "team": "PSG",
-   "teams_text": [
-    "Aston Villa",
-    "Paris Saint-Germain"
-   ],
-   "competition": "UEFA Champions League",
-   "score": "1-1",
-   "watched": [
-    "PSG"
-   ],
-   "favourite_involved": true,
-   "winner_key": null,
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": true,
-   "why": "a favourite played"
-  }
- ],
- "later_today": [],
- "not_making": [
   {
    "espn_id": "401915285",
    "slug": "manchester-city-barcelona",
@@ -95,7 +23,59 @@
    "banter_by_favourite": false,
    "favourite_lost": false,
    "make_reel": true,
-   "why": "over the per-run cap, next run"
+   "why": "two watched clubs met"
   }
- ]
+ ],
+ "later_today": [
+  {
+   "espn_id": "401915369",
+   "slug": "fc-porto-liverpool",
+   "date": "2026-12-09",
+   "team": "LIV",
+   "teams_text": [
+    "Liverpool",
+    "FC Porto"
+   ],
+   "competition": "UEFA Champions League",
+   "score": null,
+   "watched": [
+    "LIV"
+   ],
+   "favourite_involved": false
+  },
+  {
+   "espn_id": "401915367",
+   "slug": "real-madrid-arsenal",
+   "date": "2026-12-09",
+   "team": "ARS",
+   "teams_text": [
+    "Arsenal",
+    "Real Madrid"
+   ],
+   "competition": "UEFA Champions League",
+   "score": null,
+   "watched": [
+    "ARS",
+    "RMA"
+   ],
+   "favourite_involved": true
+  },
+  {
+   "espn_id": "401915366",
+   "slug": "atletico-madrid-psv-eindhoven",
+   "date": "2026-12-09",
+   "team": "ATM",
+   "teams_text": [
+    "PSV Eindhoven",
+    "Atl\u00e9tico de Madrid"
+   ],
+   "competition": "UEFA Champions League",
+   "score": null,
+   "watched": [
+    "ATM"
+   ],
+   "favourite_involved": false
+  }
+ ],
+ "not_making": []
 }
