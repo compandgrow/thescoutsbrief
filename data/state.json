@@ -515,6 +515,15 @@
    "mode": "auto",
    "at": "2026-12-07",
    "scheduled_for": "2026-12-07T01:22:00Z"
+  },
+  {
+   "espn_id": "401915371",
+   "reel": "rb-leipzig-manchester-united-2026-12-08",
+   "zernio_post": "6b18a6bb57138c7c0112d340",
+   "status": "scheduled",
+   "mode": "auto",
+   "at": "2026-12-09",
+   "scheduled_for": "2026-12-09T01:54:00Z"
   }
  ],
  "skipped": [
