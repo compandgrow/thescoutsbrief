@@ -200,7 +200,7 @@ function build(c) {
     // fit the longest line to the card width (Anton is about 0.47 em per character)
     const longest = Math.max(...c.text.split("\n").map((l) => l.replace(/\*/g, "").length));
     const size = Math.min(c.size || 118, Math.floor(940 / (longest * 0.47)));
-    d.innerHTML = `${kick}<div class="kin" style="font-size:${size}px">${lines}</div>${c.stamp ? `<div class="kstamp">${esc(c.stamp)}</div>` : ""}`;
+    d.innerHTML = `${kick}<div class="kin" style="font-size:${size}px">${lines}</div>${c.stamp ? `<div class="kstamp"${c.stamp_dy ? ` style="margin-top:${-26 + Number(c.stamp_dy)}px"` : ""}>${esc(c.stamp)}</div>` : ""}`;
   } else if (c.type === "board") {
     // evidence board: pinned clippings, notes, quotes and stamps, red strings, a slow camera across it
     const items = (c.items || []).map((it, i) => {
@@ -367,6 +367,7 @@ function drawCard(s, t) {
     const k = expo(p(t, s.start + 0.2, s.start + 1.4));
     const n = Number(c.value);
     if (!Number.isFinite(n)) { s.el.querySelector(".counter").textContent = String(c.value); }  // non-numeric value (e.g. "8'", "19th"): show as-is, no count-up
+    else if (Math.abs(n) <= 1 || c.count === false) { s.el.querySelector(".counter").textContent = String(c.value); }  // never count up to 0/1 (a false "0" on screen): show the final value from the first frame
     else {
       const v = n * k, dec = c.decimals ?? (String(c.value).split(".")[1] || "").length;
       s.el.querySelector(".counter").textContent = v.toFixed(dec);
