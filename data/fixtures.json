@@ -1,113 +1,6 @@
 {
- "generated": "2026-12-06T23:52:31Z",
+ "generated": "2026-12-09T23:51:38Z",
  "fixtures": [
-  {
-   "espn_id": "401879214",
-   "slug": "manchester-city-brentford",
-   "date": "2026-12-05",
-   "team": "MCI",
-   "teams_text": [
-    "Brentford",
-    "Manchester City"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "MCI"
-   ]
-  },
-  {
-   "espn_id": "401882783",
-   "slug": "celta-vigo-barcelona",
-   "date": "2026-12-05",
-   "team": "BAR",
-   "teams_text": [
-    "Barcelona",
-    "Celta Vigo"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": null,
-   "watched": [
-    "BAR"
-   ]
-  },
-  {
-   "espn_id": "401879213",
-   "slug": "liverpool-chelsea",
-   "date": "2026-12-05",
-   "team": "LIV",
-   "teams_text": [
-    "Chelsea",
-    "Liverpool"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "LIV",
-    "CHE"
-   ]
-  },
-  {
-   "espn_id": "401879210",
-   "slug": "coventry-city-manchester-united",
-   "date": "2026-12-05",
-   "team": "MUN",
-   "teams_text": [
-    "Manchester United",
-    "Coventry City"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "MUN"
-   ]
-  },
-  {
-   "espn_id": "401879209",
-   "slug": "arsenal-tottenham-hotspur",
-   "date": "2026-12-06",
-   "team": "ARS",
-   "teams_text": [
-    "Tottenham Hotspur",
-    "Arsenal"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "ARS",
-    "TOT"
-   ]
-  },
-  {
-   "espn_id": "401882785",
-   "slug": "real-madrid-athletic-club",
-   "date": "2026-12-06",
-   "team": "RMA",
-   "teams_text": [
-    "Athletic Club",
-    "Real Madrid"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": null,
-   "watched": [
-    "RMA"
-   ]
-  },
-  {
-   "espn_id": "401882784",
-   "slug": "real-betis-atletico-madrid",
-   "date": "2026-12-06",
-   "team": "ATM",
-   "teams_text": [
-    "Atl\u00e9tico de Madrid",
-    "Real Betis"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": null,
-   "watched": [
-    "ATM"
-   ]
-  },
   {
    "espn_id": "401915371",
    "slug": "rb-leipzig-manchester-united",
@@ -1012,6 +905,82 @@
    "score": null,
    "watched": [
     "MUN"
+   ]
+  },
+  {
+   "espn_id": "401939112",
+   "slug": "liverpool-nottingham-forest",
+   "date": "2027-01-09",
+   "team": "LIV",
+   "teams_text": [
+    "Nottingham Forest",
+    "Liverpool"
+   ],
+   "competition": "English FA Cup",
+   "score": null,
+   "watched": [
+    "LIV"
+   ]
+  },
+  {
+   "espn_id": "401938986",
+   "slug": "manchester-united-chelsea",
+   "date": "2027-01-09",
+   "team": "MUN",
+   "teams_text": [
+    "Chelsea",
+    "Manchester United"
+   ],
+   "competition": "English FA Cup",
+   "score": null,
+   "watched": [
+    "MUN",
+    "CHE"
+   ]
+  },
+  {
+   "espn_id": "401938981",
+   "slug": "manchester-city-exeter-city",
+   "date": "2027-01-09",
+   "team": "MCI",
+   "teams_text": [
+    "Exeter City",
+    "Manchester City"
+   ],
+   "competition": "English FA Cup",
+   "score": null,
+   "watched": [
+    "MCI"
+   ]
+  },
+  {
+   "espn_id": "401939126",
+   "slug": "arsenal-bradford-city",
+   "date": "2027-01-09",
+   "team": "ARS",
+   "teams_text": [
+    "Bradford City",
+    "Arsenal"
+   ],
+   "competition": "English FA Cup",
+   "score": null,
+   "watched": [
+    "ARS"
+   ]
+  },
+  {
+   "espn_id": "401938982",
+   "slug": "tottenham-hotspur-mansfield-town",
+   "date": "2027-01-09",
+   "team": "TOT",
+   "teams_text": [
+    "Mansfield Town",
+    "Tottenham Hotspur"
+   ],
+   "competition": "English FA Cup",
+   "score": null,
+   "watched": [
+    "TOT"
    ]
   },
   {
