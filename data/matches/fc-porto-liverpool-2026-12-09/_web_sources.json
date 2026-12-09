@@ -1,0 +1,19 @@
+{
+ "espn_id": "401915369",
+ "slug": "fc-porto-liverpool-2026-12-09",
+ "date": "2026-12-09",
+ "teams": [
+  "Liverpool",
+  "FC Porto"
+ ],
+ "competition": "UEFA Champions League",
+ "watched": [
+  "LIV"
+ ],
+ "sources": {
+  "espn_match": "https://www.espn.co.uk/football/match/_/gameId/401915369/fc-porto-liverpool",
+  "espn_team_stats": "https://www.espn.com/soccer/team-stats/_/gameId/401915369",
+  "bbc_match": "https://www.bbc.com/sport/football/live/crd91gngjeqnt"
+ },
+ "shots_parsed": 35
+}

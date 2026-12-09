@@ -1,8 +1,18 @@
 {
  "team_id": "359",
  "source": "https://www.espn.co.uk/football/team/results/_/id/359",
- "fetched_at": "2026-12-06T23:48:55Z",
+ "fetched_at": "2026-12-09T23:51:22Z",
  "last": [
+  {
+   "date": "2026-12-09",
+   "opponent": "Real Madrid",
+   "venue": "H",
+   "score": "2-4",
+   "result": "L",
+   "pens": false,
+   "competition": "UEFA Champions League",
+   "game_id": "401915367"
+  },
   {
    "date": "2026-12-06",
    "opponent": "Tottenham Hotspur",
@@ -52,24 +62,12 @@
    "pens": false,
    "competition": "English Premier League",
    "game_id": "401879232"
-  },
-  {
-   "date": "2026-11-07",
-   "opponent": "Hull City",
-   "venue": "H",
-   "score": "1-0",
-   "result": "W",
-   "pens": false,
-   "competition": "English Premier League",
-   "game_id": "401878760"
   }
  ],
- "run_newest_first": "DDDDDW",
- "wins": 1,
+ "run_newest_first": "LDDDDD",
+ "wins": 0,
  "draws": 5,
- "losses": 0,
- "gaps": [
-  "2026-11-07 to 2026-11-21"
- ],
+ "losses": 1,
+ "gaps": [],
  "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
 }

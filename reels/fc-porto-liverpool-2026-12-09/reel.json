@@ -1,0 +1,159 @@
+{
+ "id": "fc-porto-liverpool-2026-12-09",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": [
+  "t1",
+  "t2"
+ ],
+ "experiment": "learnings (j): whole-number hook for both clubs (shots on target 7 v 3) with the paradox and the best_angle stakes (t1, Porto's first win in England) in 10 words, no xG on the cover; beat 1 IS the two-name question with one spoken number per name (Koumas zero on target / Alisson one save), starting by about 4 s; at most 35 s",
+ "angle_source": "talking_point",
+ "fan_question": "Koumas or Alisson: who cost Liverpool?",
+ "match": {
+  "pill": "LIV 1–2 POR · UCL",
+  "league": "UCL"
+ },
+ "beats": [
+  {
+   "say": "Liverpool: seven on target. Porto: three. First win in England.",
+   "emotion": "smug",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "LIVERPOOL 1–2 PORTO · UCL",
+    "text": "LIV *7* ON TARGET\nPORTO 3\n1ST WIN IN ENGLAND",
+    "stamp": "BOTTLED IT",
+    "source": "ESPN team stats · BBC Sport · ESPN report · The Guardian"
+   }
+  },
+  {
+   "say": "Koumas or Alisson? Zero on target. One save.",
+   "emotion": "neutral",
+   "emote": [
+    [
+     1.2,
+     "shocked"
+    ]
+   ],
+   "card": {
+    "type": "compare",
+    "kicker": "WHO COST LIVERPOOL?",
+    "teams": [
+     "KOUMAS",
+     "ALISSON"
+    ],
+    "rows": [
+     {
+      "label": "SHOTS ON TARGET",
+      "a": 0,
+      "b": 0,
+      "fa": "0 of 2",
+      "fb": "—"
+     },
+     {
+      "label": "SAVES",
+      "a": 0,
+      "b": 1,
+      "fa": "—",
+      "fb": "1 of 3"
+     }
+    ],
+    "sub": "Koumas: 0.91 xG, missed the 0.77 xG chance at 0-0 · Alisson: −1.00 goals prevented",
+    "source": "ESPN player stats · ESPN shot map"
+   }
+  },
+  {
+   "say": "Ha! Porto: zero shots on target for seventy-nine minutes. Then three. Two went in.",
+   "emotion": "laughing",
+   "emote": [
+    [
+     3.4,
+     "smug"
+    ]
+   ],
+   "hit": true,
+   "card": {
+    "type": "banter",
+    "kicker": "BANTER ALERT",
+    "text": "PORTO: *0*\nON TARGET\nFOR 79 MINUTES",
+    "stamp": "THEN TWO GOALS",
+    "size": 110,
+    "sub": "From 80': 3 on target, 2 goals · ESPN win probability for Porto after Wirtz's goal: 4.4%",
+    "source": "ESPN shot map · ESPN commentary"
+   }
+  },
+  {
+   "say": "Scout's pick: Diogo Costa. Six saves from seven on target.",
+   "emotion": "excited",
+   "emote": [
+    [
+     1.6,
+     "happy"
+    ]
+   ],
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "BEST ON THE PITCH · SCOUT'S PICK",
+    "name": "Diogo Costa",
+    "team": "FC Porto",
+    "stats": [
+     [
+      "saves",
+      "6"
+     ],
+     [
+      "shots on target faced",
+      "7"
+     ],
+     [
+      "goals prevented",
+      "+0.81"
+     ],
+     [
+      "goals conceded",
+      "1"
+     ]
+    ],
+    "source": "ESPN player stats · ESPN match leaders"
+   }
+  },
+  {
+   "say": "After Wirtz scored, Liverpool: zero shots on target. Iraola? Very happy until the very end.",
+   "emotion": "smug",
+   "emote": [
+    [
+     4.0,
+     "laughing"
+    ]
+   ],
+   "card": {
+    "type": "stat",
+    "kicker": "LIVERPOOL AFTER WIRTZ'S 60' GOAL",
+    "value": "0",
+    "unit": "shots on target",
+    "label": "5 shots, *0.49* xG",
+    "sub": "Iraola: \"I was very happy with the game until the very end.\"",
+    "source": "ESPN shot map · BBC Sport (TNT Sports interview)"
+   }
+  },
+  {
+   "say": "Send this to the Liverpool fan who says they controlled it. Koumas or Alisson?",
+   "emotion": "happy",
+   "emote": [
+    [
+     0.2,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "KOUMAS\nOR *ALISSON*?",
+    "size": 120,
+    "sub": "Two defeats in a row · Liverpool 7th on 12 pts · top 8 go straight through",
+    "source": "ESPN results · ESPN / BBC Sport UCL table"
+   }
+  }
+ ]
+}

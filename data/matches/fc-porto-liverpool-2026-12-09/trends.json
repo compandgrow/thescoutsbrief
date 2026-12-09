@@ -1,0 +1,144 @@
+{
+ "match": "LIV 1-2 FCP (UCL league phase MD6, Anfield)",
+ "generated_at": "2026-12-09T23:58:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "FCP",
+   "type": "storyline",
+   "claim": "Porto had never won in England: this was their first ever win on English soil, after 25 previous visits without a win",
+   "numbers": {
+    "previous_visits_to_england_without_win": 25
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN/PA report (data/research/scrape_bdbd26ef2f4e.json): 'first ever victory on English soil', 'after 25 visits to England, they finally left with a win'",
+     "url": "https://www.espn.co.uk/football/report/_/gameId/401915369"
+    },
+    {
+     "what": "Guardian report, Andy Hunter (data/research/scrape_f4261e04a9e3.json): 'After 25 previous visits to England without a win'",
+     "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report"
+    },
+    {
+     "what": "BBC Sport report (data/research/scrape_3455c2cbdcfa.json): 'their first-ever triumph on English soil'",
+     "url": "https://www.bbc.com/sport/football/live/crd91gngjeqnt"
+    }
+   ],
+   "hook_angle": "25 trips to England, zero wins. Then Liverpool happened.",
+   "use_for": "hook",
+   "fresh_until": "2026-12-12"
+  },
+  {
+   "id": "t2",
+   "team": "LIV",
+   "type": "form",
+   "claim": "Liverpool have lost two in a row in all competitions (0-3 at Chelsea, 1-2 v Porto at home) and drop to 7th in the Champions League league phase",
+   "numbers": {
+    "losses_in_a_row": 2,
+    "ucl_position": 7,
+    "ucl_points": 12
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN results via data/form/364.json (run LLWDWW, no gaps)",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/364"
+    },
+    {
+     "what": "BBC: 'have now lost two successive games after Saturday's 3-0 defeat by Chelsea'; table Liverpool 7th, 12 pts",
+     "url": "https://www.bbc.com/sport/football/live/crd91gngjeqnt"
+    },
+    {
+     "what": "Guardian: 'Liverpool endured a second successive defeat'",
+     "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report"
+    }
+   ],
+   "hook_angle": "Two defeats in four days, and this one was 1-0 up with ten minutes left.",
+   "use_for": "banter",
+   "fresh_until": "2026-12-13"
+  },
+  {
+   "id": "t3",
+   "team": "LIV",
+   "type": "milestone",
+   "claim": "Wirtz's opener was his eighth goal in his past nine games for club and country",
+   "numbers": {
+    "goals": 8,
+    "games": 9
+   },
+   "strength": "medium",
+   "sources": [
+    {
+     "what": "BBC: 'eight goals in his past nine games for club and country'",
+     "url": "https://www.bbc.com/sport/football/live/crd91gngjeqnt"
+    },
+    {
+     "what": "Guardian: 'an eighth goal in his past nine outings for club and country'",
+     "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report"
+    }
+   ],
+   "hook_angle": "Wirtz scores again. Eight in nine. Didn't help.",
+   "use_for": "context",
+   "fresh_until": "2026-12-12"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": [],
+  "status": "Reddit unreachable: `engine/reddit.py match \"Liverpool\" \"Porto\"` -> 'Reddit RSS error 404 on /r/soccer/search'; `engine/reddit.py club LIV` -> 'Reddit RSS error 404 on /r/LiverpoolFC/hot/'. No API keys set (RSS mode)."
+ },
+ "rejected": [
+  {
+   "claim": "First time Liverpool led a major European match as late as the 80th minute and lost",
+   "reason": "one outlet only (ESPN report)"
+  },
+  {
+   "claim": "Porto's win probability dropped to 4.4% after Wirtz's goal",
+   "reason": "one outlet only (ESPN commentary); fine as an on-screen 'ESPN win probability' data point only if credited, not as a trend"
+  },
+  {
+   "claim": "Porto's first ever win over Liverpool (L7 D3 in previous 10)",
+   "reason": "one outlet only (ESPN report); ESPN/BBC H2H only show the last 3-5 meetings"
+  },
+  {
+   "claim": "Porto lost 22 of their previous 25 visits to England / lost the last six there",
+   "reason": "one outlet each (Guardian / ESPN)"
+  },
+  {
+   "claim": "Porto unbeaten in six (data/form/437.json WDWWWW)",
+   "reason": "includes a Taca de Portugal shoot-out (1-1, pens) - officially a draw; Porto is not the reel's focus"
+  },
+  {
+   "claim": "Pre-match tributes to Diogo Jota (BBC, ESPN, Guardian)",
+   "reason": "red line: tragedy reference. Never in reel or caption"
+  },
+  {
+   "claim": "Sainz booked for removing his shirt (Guardian: tribute to his late mother)",
+   "reason": "red line: family bereavement. Do not mention the booking or celebration"
+  },
+  {
+   "claim": "Van Dijk missed out (BBC 'some pain', Guardian 'knee problem', ESPN 'night off')",
+   "reason": "sources disagree on the reason; injury - no jokes"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "How did Liverpool lose a game they controlled for 80 minutes?",
+  "data_answer": "Porto had 0 shots on target until the 80th minute, then 3 on target and 2 goals; Liverpool had 2.13 xG to 1.44 and 43 box touches to 20 but scored once, had 0 shots on target after Wirtz's 60th-minute goal and just 1 shot from the 80th. Koumas alone missed 0.77 xG at 0-0.",
+  "evidence": [
+   "insights.json team_story xG / shots on target / shots from 80'",
+   "insights.json surprise_stat (0 Porto shots on target in 79 minutes)",
+   "insights.json tactical_change (LIV 0 on target after the goal)",
+   "insights.json worst_player (Koumas)",
+   "trends.json t1 (first win in England, 25 visits)"
+  ],
+  "fan_heat": "no Reddit data (RSS 404); BBC/TNT reaction: Owen Hargreaves 'How did Liverpool give it away? They had it all under control.'; Iraola 'I think we played really well for 80 minutes'",
+  "hook_angle": "Porto: 25 trips to England, zero wins. Zero shots on target for 79 minutes. Then...",
+  "why": "No fan thread available; the strongest verified storyline (historic first win in England, 3 outlets) lines up exactly with the match data (Porto's 0 shots on target until 80')"
+ },
+ "credits_used": 0,
+ "notes": "Trend-scout Firecrawl credits: 0 (form 364 was cached by fixture-scout; form 437 and the Guardian report were free local fetches; the one news search 'Liverpool Porto' --days 2 returned 0 results and was logged at 0 credits). Did not run a second search: three trusted reports (ESPN, BBC, Guardian) already cached. Data-collector used 4 credits (ESPN team-stats scrape 1, BBC search 2, BBC live page 1). Numbers from reports that differ from insights.json: Porto xG 1.39 in ESPN commentary vs 1.44 used; avoid 1.39. Iraola quote in Guardian ('I think we deserved to win') fits the angle. Remaining UCL games: Inter Milan and Lens (BBC); next PL: Leeds at home (BBC/ESPN)."
+}

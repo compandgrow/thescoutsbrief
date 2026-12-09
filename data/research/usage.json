@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 183,
+  "credits": 185,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -7495,6 +7495,31 @@
    {
     "at": "2026-12-09T23:53:33Z",
     "what": "local scrape https://www.theguardian.com/football/2026/dec/09/arsenal-real-madrid-champions-league-match-report",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-09T23:55:30Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/437",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-09T23:55:41Z",
+    "what": "search Liverpool Porto",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-09T23:55:49Z",
+    "what": "local scrape https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-09T23:55:54Z",
+    "what": "search Arsenal Real Madrid",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-09T23:56:02Z",
+    "what": "local scrape https://www.espn.co.uk/football/story/_/id/50734994/champions-league-madrid-kylian-mbappe-rips-arsenal-apart",
     "credits": 0
    }
   ]

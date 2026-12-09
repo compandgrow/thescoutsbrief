@@ -1,0 +1,73 @@
+{
+ "team_id": "437",
+ "source": "https://www.espn.co.uk/football/team/results/_/id/437",
+ "fetched_at": "2026-12-09T23:55:30Z",
+ "last": [
+  {
+   "date": "2026-12-09",
+   "opponent": "Liverpool",
+   "venue": "A",
+   "score": "2-1",
+   "result": "W",
+   "pens": false,
+   "competition": "UEFA Champions League",
+   "game_id": "401915369"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": "Santa Clara",
+   "venue": "A",
+   "score": "2-2",
+   "result": "D",
+   "pens": false,
+   "competition": "Portuguese Primeira Liga",
+   "game_id": "401885377"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": "Sporting CP",
+   "venue": "H",
+   "score": "2-0",
+   "result": "W",
+   "pens": false,
+   "competition": "Portuguese Primeira Liga",
+   "game_id": "401885387"
+  },
+  {
+   "date": "2026-11-24",
+   "opponent": "Feyenoord Rotterdam",
+   "venue": "A",
+   "score": "1-0",
+   "result": "W",
+   "pens": false,
+   "competition": "UEFA Champions League",
+   "game_id": "401915294"
+  },
+  {
+   "date": "2026-11-20",
+   "opponent": "Paredes",
+   "venue": "H",
+   "score": "1-1",
+   "result": "W",
+   "pens": true,
+   "competition": "Taca de Portugal",
+   "game_id": "401931821"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": "Vit\u00f3ria de Guimaraes",
+   "venue": "A",
+   "score": "2-1",
+   "result": "W",
+   "pens": false,
+   "competition": "Portuguese Primeira Liga",
+   "game_id": "401885394"
+  }
+ ],
+ "run_newest_first": "WDWWWW",
+ "wins": 5,
+ "draws": 1,
+ "losses": 0,
+ "gaps": [],
+ "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
+}

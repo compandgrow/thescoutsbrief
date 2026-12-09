@@ -1,0 +1,254 @@
+{
+ "match": {
+  "home": "Liverpool",
+  "away": "FC Porto",
+  "home_short": "LIV",
+  "away_short": "FCP",
+  "score": "1-2",
+  "competition": "UEFA Champions League",
+  "date": "2026-12-09",
+  "league": "UCL",
+  "venue": "Anfield",
+  "espn_id": "401915369"
+ },
+ "data_mode": "web (ESPN match/team-stats/player-stats/commentary/report + shared BBC live page with Opta match stats, lineups and BBC Liverpool player ratings, + Guardian report, all cached); no official player ratings for both teams, so best/worst are labelled \"Scout's pick\" (BBC journalist marks for Liverpool quoted as support)",
+ "headline": "Liverpool built 2.13 xG from 21 shots and led from the 60th minute, but Porto, with zero shots on target for 79 minutes, put 3 on target from the 80th and scored twice to win 2-1 at Anfield: Porto's first ever win in England.",
+ "team_story": [
+  {
+   "label": "xG",
+   "home": 2.13,
+   "away": 1.44,
+   "why_it_matters": "Liverpool created more and better chances but scored once: 1 goal from 2.13 xG (-1.13). Porto's 2 goals came from 0.40 xG of goal-scoring shots.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915369/fc-porto-liverpool (data/research/scrape_51a96f2e1466.json) Team Stats 'Expected Goals 2.13 / 1.44'; https://www.bbc.com/sport/football/live/crd91gngjeqnt (data/research/scrape_3455c2cbdcfa.json) Match Stats 'xG Liverpool 2.1296 Porto 1.4409'; data/matches/fc-porto-liverpool-2026-12-09/shots_espn.json via analysis.py (derived.json finishing_goals_minus_xg LIV -1.13, FCP_goal_xg_sum 0.40). Note: ESPN commentary summary says Porto 1.39 and the shot-map sum is 1.49; use 2.13 vs 1.44."
+  },
+  {
+   "label": "Shots on target",
+   "home": 7,
+   "away": 3,
+   "why_it_matters": "Porto's 3 shots on target all came from the 80th minute on, and 2 of them went in. Diogo Costa made 6 saves, Alisson 1.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401915369 (data/research/scrape_5a9bc016f627.json) 'Shots on Goal 7 / 3'; https://www.bbc.com/sport/football/live/crd91gngjeqnt (data/research/scrape_3455c2cbdcfa.json) 'Shots on target Liverpool 7 Porto 3', 'Goalkeeper saves 1 / 6'; data/matches/fc-porto-liverpool-2026-12-09/shots_espn.json via analysis.py (derived.json FCP_before_60 / FCP_60_to_79 on_target_shotmap 0, FCP_80_on on_target_shotmap 3 goals 2). Shot map counts LIV on target as 6, team stats 7: use 7."
+  },
+  {
+   "label": "Touches in opposition box",
+   "home": 43,
+   "away": 20,
+   "why_it_matters": "Territory was all Liverpool: more than double Porto's box touches, 59% possession, 133 successful final-third passes to 47.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401915369 (data/research/scrape_5a9bc016f627.json) Attack '43 Touches In Opposition Box 20'; https://www.bbc.com/sport/football/live/crd91gngjeqnt (data/research/scrape_3455c2cbdcfa.json) 'Total touches inside the opposition box Liverpool 43 Porto 20', 'Overall possession 58.8% / 41.2%', 'Successful final third passes Liverpool 133 Porto 47'"
+  },
+  {
+   "label": "Shots from 80'",
+   "home": 1,
+   "away": 6,
+   "why_it_matters": "After 79 minutes of control Liverpool managed one shot (0.03 xG, off target) in the final 10+ minutes while Porto took six, three on target, two goals.",
+   "source": "data/matches/fc-porto-liverpool-2026-12-09/shots_espn.json via analysis.py (derived.json LIV_80_on shots 1 xg 0.03, FCP_80_on shots 6 on_target 3 goals 2)"
+  }
+ ],
+ "tactical_change": {
+  "team": "Liverpool",
+  "minute": 65,
+  "before": "4-2-3-1",
+  "after": "4-2-3-1 (no formation change in source)",
+  "trigger": "score state (1-0 up at 60') and double substitution at 65' (Isak for Koumas, Munoz for Ngumoha), Gakpo for Barcola 73'",
+  "effect": "The second-half shift after the lead: before Wirtz's 60th-minute goal Liverpool had 15 shots worth 1.57 xG; after it they took 5 more, none on target (0.49 xG). Porto had 1 shot (0.02 xG) from 60' to 79', then 6 shots, 3 on target and 2 goals from 80'. ESPN commentary: 'the tempo of the game fell off soon after'; 70' 'Porto haven't really offered anything since falling behind'. Iraola: 'I think we played really well for 80 minutes'. Gomez: 'Maybe being complacent and not trying to punish them with a second and third'.",
+  "evidence": [
+   {
+    "label": "Liverpool shots on target after the 60' goal",
+    "before": 5,
+    "after": 0,
+    "source": "data/matches/fc-porto-liverpool-2026-12-09/shots_espn.json via analysis.py (derived.json LIV_before_60 on_target_shotmap 5, LIV_after_wirtz_goal on_target_shotmap 0)"
+   },
+   {
+    "label": "Liverpool shots before / after the 60' goal",
+    "before": 15,
+    "after": 5,
+    "source": "data/matches/fc-porto-liverpool-2026-12-09/shots_espn.json via analysis.py (derived.json LIV_before_60 shots, LIV_after_wirtz_goal shots)"
+   },
+   {
+    "label": "Porto shots on target, up to 79' / from 80'",
+    "before": 0,
+    "after": 3,
+    "source": "data/matches/fc-porto-liverpool-2026-12-09/shots_espn.json via analysis.py (derived.json FCP_before_60 + FCP_60_to_79 on_target_shotmap, FCP_80_on)"
+   },
+   {
+    "label": "Gomez",
+    "before": null,
+    "after": "'Maybe being complacent and not trying to punish them with a second and third'",
+    "source": "https://www.bbc.com/sport/football/live/crd91gngjeqnt (data/research/scrape_3455c2cbdcfa.json)"
+   },
+   {
+    "label": "Guardian",
+    "before": null,
+    "after": "'their display deteriorated following a raft of substitutions from 65 minutes onwards'; 'Iraola claimed tiredness was also a factor'",
+    "source": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report (data/research/scrape_f4261e04a9e3.json)"
+   }
+  ],
+  "confidence": "medium (shot-map splits and subs are hard data; no formation change, and the cause is the score state as much as the subs)"
+ },
+ "best_player": {
+  "name": "Diogo Costa",
+  "team": "FC Porto",
+  "rating": null,
+  "label": "Scout's pick",
+  "stats": [
+   [
+    "saves",
+    "6"
+   ],
+   [
+    "shots on target faced",
+    "7"
+   ],
+   [
+    "goals prevented",
+    "+0.81"
+   ],
+   [
+    "xG on target faced",
+    "1.81"
+   ]
+  ],
+  "why": "Kept Porto in it while Liverpool dominated: 6 saves from 7 shots on target, conceding once from 1.81 xGOT faced (+0.81 goals prevented, the best number on the pitch). Without him there is no late comeback. Alternatives: Wirtz (goal, 5 shots, 3 on target, BBC 7) and Barcola (assist, 3 big chances created, 1.20 xA, BBC 7) on the losing side; Sainz (winner from 4 touches) as a cameo.",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401915369 (data/research/scrape_827544db727e.json) goalkeepers 'D. Costa: GA 1, SV 6, SOGA 7, xGC 2.13, xGOTC 1.81, GP 0.81'; https://www.espn.co.uk/football/match/_/gameId/401915369/fc-porto-liverpool (data/research/scrape_51a96f2e1466.json) Match Leaders 'D. Costa 6 saves, 7 SOGA, 2.13 xGC'"
+ },
+ "worst_player": {
+  "name": "Lewis Koumas",
+  "team": "Liverpool",
+  "rating": 5,
+  "rating_source": "BBC Sport journalist rating (out of 10)",
+  "label": "Scout's pick",
+  "stats": [
+   [
+    "minutes",
+    "65"
+   ],
+   [
+    "xG",
+    "0.91"
+   ],
+   [
+    "shots on target",
+    "0 of 2"
+   ],
+   [
+    "touches",
+    "18"
+   ]
+  ],
+  "why": "Started up front for the rested Isak and missed the biggest chance of the match: a 0.77 xG fast-break chance from 5 metres at 37', off target, with the score 0-0. Finished with 0.91 xG from 2 shots and none on target, and 18 touches (fewest of Liverpool's outfield starters) before being replaced at 65'. BBC 5/10 ('missed a big chance in the first half, though the ball did come to him from Barcola at an awkward height'); Guardian 'volleyed an excellent chance wide from close range from an awkward Barcola cross'. Mitigation: awkward delivery, so keep the anger to the numbers. Runner-up: Alisson (1 save from 3 shots on target, -1.00 goals prevented; BBC 5 'should perhaps have done better for the winner', but Guardian says he 'superbly thwarted' Sainz's first shot, so sources are mixed).",
+  "anger_worthy": true,
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401915369 (data/research/scrape_827544db727e.json) forwards row 'L. Koumas: TCH 18, G 0, xG 0.91, SOG 0, SHOT 2'; data/matches/fc-porto-liverpool-2026-12-09/shots_espn.json via analysis.py (derived.json biggest_chance 'L. Koumas 37' 0.77 Off Target', players_by_xg); https://www.bbc.com/sport/football/live/crd91gngjeqnt (data/research/scrape_3455c2cbdcfa.json) Liverpool ratings 'Lewis Koumas ... missed a big chance in the first half ... 5', 'Koumas (on 65, ...)' -> subs 'Isak (on 65, Koumas)'; https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report (data/research/scrape_f4261e04a9e3.json) 'volleyed an excellent chance wide from close range'; https://www.espn.co.uk/football/match/_/gameId/401915369/fc-porto-liverpool (data/research/scrape_51a96f2e1466.json) substitutions 'A. Isak for L. Koumas 65''"
+ },
+ "surprise_stat": {
+  "value": "0",
+  "label": "Porto shots on target in the first 79 minutes",
+  "context": "Porto's first shot on target came in the 80th minute and went in (Pepe, 0.11 xG, deflected off Nyoni). From then on: 3 on target, 2 goals. ESPN: Porto's win probability dropped to 4.4% after Wirtz's goal.",
+  "source": "data/matches/fc-porto-liverpool-2026-12-09/shots_espn.json via analysis.py (derived.json FCP_before_60 / FCP_60_to_79 on_target_shotmap 0, FCP_on_target_list); https://www.espn.com/soccer/team-stats/_/gameId/401915369 (data/research/scrape_5a9bc016f627.json) 'Shots on Goal 7 / 3'; https://www.espn.co.uk/football/match/_/gameId/401915369/fc-porto-liverpool (data/research/scrape_51a96f2e1466.json) commentary summary 'two goals from just three efforts on target', 'The visitors' win probability dropped to 4.4% after Wirtz's goal' (4.4% one outlet: ESPN)"
+ },
+ "records": [
+  {
+   "fact": "Porto's first ever win on English soil",
+   "source": "https://www.espn.co.uk/football/report/_/gameId/401915369 (data/research/scrape_bdbd26ef2f4e.json) 'claim their first ever victory on English soil'; https://www.bbc.com/sport/football/live/crd91gngjeqnt (data/research/scrape_3455c2cbdcfa.json) 'their first-ever triumph on English soil' (two outlets); https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report (data/research/scrape_f4261e04a9e3.json) 'After 25 previous visits to England without a win'"
+  },
+  {
+   "fact": "After 25 visits to England, Porto finally won, having lost the last six in a row",
+   "source": "https://www.espn.co.uk/football/report/_/gameId/401915369 (data/research/scrape_bdbd26ef2f4e.json) 'after 25 visits to England, they finally left with a win'; https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report (data/research/scrape_f4261e04a9e3.json) 'After 25 previous visits to England without a win' (two outlets for 25 visits; 'lost the last six' ESPN only)"
+  },
+  {
+   "fact": "Porto's first ever win over Liverpool: they had lost seven and drawn three of the previous 10 meetings",
+   "source": "https://www.espn.co.uk/football/report/_/gameId/401915369 (data/research/scrape_bdbd26ef2f4e.json) (one outlet: ESPN); consistent with ESPN H2H last 5 (last 5 meetings: Liverpool 4 wins, 1 draw) on https://www.espn.co.uk/football/match/_/gameId/401915369/fc-porto-liverpool (data/research/scrape_51a96f2e1466.json) and BBC previous scores LIV 2-0, 5-1, 4-1"
+  },
+  {
+   "fact": "First time Liverpool had led a major European match as late as the 80th minute and lost",
+   "source": "https://www.espn.co.uk/football/report/_/gameId/401915369 (data/research/scrape_bdbd26ef2f4e.json) (one outlet: ESPN)"
+  },
+  {
+   "fact": "Two straight defeats for Liverpool: 3-0 at Chelsea on Saturday, then this",
+   "source": "https://www.bbc.com/sport/football/live/crd91gngjeqnt (data/research/scrape_3455c2cbdcfa.json) 'have now lost two successive games after Saturday's 3-0 defeat by Chelsea'; https://www.espn.com/soccer/team-stats/_/gameId/401915369 (data/research/scrape_5a9bc016f627.json) last five '12/5/26 @CHE L3-0'; https://www.espn.co.uk/football/report/_/gameId/401915369 (data/research/scrape_bdbd26ef2f4e.json) 'two straight losses'"
+  },
+  {
+   "fact": "Koumas: 0.91 xG from 2 shots, 0 on target; the 0.77 xG chance at 37' (5 m, fast break) was the biggest of the match",
+   "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401915369 (data/research/scrape_827544db727e.json) forwards row 'L. Koumas: TCH 18, xG 0.91, SOG 0, SHOT 2'; data/matches/fc-porto-liverpool-2026-12-09/shots_espn.json via analysis.py (derived.json biggest_chance, LIV_koumas_37_xg)"
+  },
+  {
+   "fact": "Sainz (on 85') scored the winner with 4 touches: 2 shots, 2 on target, 1 goal",
+   "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401915369 (data/research/scrape_827544db727e.json) FCP forwards row 'B. Sainz: TCH 4, G 1, xG 0.42, SOG 2, SHOT 2'"
+  },
+  {
+   "fact": "Wirtz's goal was his eighth in his past nine games for club and country",
+   "source": "https://www.bbc.com/sport/football/live/crd91gngjeqnt (data/research/scrape_3455c2cbdcfa.json) 'eight goals in his past nine games for club and country'; https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report (data/research/scrape_f4261e04a9e3.json) 'an eighth goal in his past nine outings for club and country' (two outlets)"
+  }
+ ],
+ "table_context": {
+  "fact": "Liverpool drop to 7th on 12 points (P6 W4 D0 L2, GD +6) with two games left (Inter Milan, Lens); top 8 go straight to the round of 16. Porto up to 14th on 9. ESPN: Liverpool are 'four points short of the expected minimum requirement of 16'.",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401915369/fc-porto-liverpool (data/research/scrape_51a96f2e1466.json) UEFA Champions League Table 'Liverpool 6 4 0 2 +6 12', 'FC Porto 6 3 0 3 +1 9'; https://www.bbc.com/sport/football/live/crd91gngjeqnt (data/research/scrape_3455c2cbdcfa.json) table 22:53 'Liverpool, Position 7, Points 12', 'Porto, Position 14, Points 9', 'Position 1-8: 8th Finals'; remaining games Inter Milan and Lens; https://www.espn.co.uk/football/report/_/gameId/401915369 (data/research/scrape_bdbd26ef2f4e.json) 'four points short of the expected minimum requirement of 16'"
+ },
+ "quotes": [
+  {
+   "who": "Andoni Iraola (Liverpool)",
+   "quote": "I think we played really well for 80 minutes.",
+   "source": "https://www.bbc.com/sport/football/live/crd91gngjeqnt (data/research/scrape_3455c2cbdcfa.json)"
+  },
+  {
+   "who": "Andoni Iraola (Liverpool)",
+   "quote": "Honestly I was very happy with the game until the very end.",
+   "source": "https://www.bbc.com/sport/football/live/crd91gngjeqnt (data/research/scrape_3455c2cbdcfa.json)"
+  },
+  {
+   "who": "Kostas Tsimikas (Liverpool)",
+   "quote": "The result says a lot. It says the problem we have right now.",
+   "source": "https://www.bbc.com/sport/football/live/crd91gngjeqnt (data/research/scrape_3455c2cbdcfa.json); also https://www.espn.co.uk/football/match/_/gameId/401915369/fc-porto-liverpool (data/research/scrape_51a96f2e1466.json) news 'kept making same mistake'"
+  },
+  {
+   "who": "Owen Hargreaves (TNT Sports)",
+   "quote": "How did Liverpool give it away? They had it all under control.",
+   "source": "https://www.bbc.com/sport/football/live/crd91gngjeqnt (data/research/scrape_3455c2cbdcfa.json)"
+  },
+  {
+   "who": "Francesco Farioli (Porto)",
+   "quote": "To make it at Anfield against Liverpool is even more special.",
+   "source": "https://www.bbc.com/sport/football/live/crd91gngjeqnt (data/research/scrape_3455c2cbdcfa.json)"
+  }
+ ],
+ "result_context": {
+  "winner": "FC Porto",
+  "loser": "Liverpool",
+  "banter": true,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [
+  {
+   "fact": "Liverpool led from the 60th minute; Porto had zero shots on target until the 80th, then scored with two of their three. 'I was very happy with the game until the very end' (Iraola).",
+   "source": "data/matches/fc-porto-liverpool-2026-12-09/shots_espn.json via analysis.py (derived.json FCP on-target splits, FCP_on_target_list); https://www.bbc.com/sport/football/live/crd91gngjeqnt (data/research/scrape_3455c2cbdcfa.json) Iraola quote"
+  },
+  {
+   "fact": "2.13 xG, 21 shots, 43 box touches, one goal. Porto scored two from three shots on target.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915369/fc-porto-liverpool (data/research/scrape_51a96f2e1466.json) Team Stats xG 2.13; https://www.espn.com/soccer/team-stats/_/gameId/401915369 (data/research/scrape_5a9bc016f627.json) Shots 21, touches in box 43; https://www.espn.co.uk/football/match/_/gameId/401915369/fc-porto-liverpool (data/research/scrape_51a96f2e1466.json) commentary summary 'two goals from just three efforts on target'"
+  },
+  {
+   "fact": "Porto had never won in England (first ever win on English soil, two outlets) and had never beaten Liverpool (ESPN: L7 D3 in 10 before tonight). They did both at Anfield.",
+   "source": "https://www.espn.co.uk/football/report/_/gameId/401915369 (data/research/scrape_bdbd26ef2f4e.json); https://www.bbc.com/sport/football/live/crd91gngjeqnt (data/research/scrape_3455c2cbdcfa.json)"
+  },
+  {
+   "fact": "Two defeats in four days: 3-0 at Chelsea, now 1-2 at home to Porto; down to 7th in the league phase.",
+   "source": "https://www.bbc.com/sport/football/live/crd91gngjeqnt (data/research/scrape_3455c2cbdcfa.json); https://www.espn.com/soccer/team-stats/_/gameId/401915369 (data/research/scrape_5a9bc016f627.json) last five; https://www.espn.co.uk/football/match/_/gameId/401915369/fc-porto-liverpool (data/research/scrape_51a96f2e1466.json) table"
+  },
+  {
+   "fact": "ESPN: Porto's win probability was 4.4% after Wirtz's goal.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915369/fc-porto-liverpool (data/research/scrape_51a96f2e1466.json) commentary summary (one outlet)"
+  }
+ ],
+ "caveats": [
+  "Web path: no PitchAPI, no official player ratings for both sides. Best/worst are Scout's picks; BBC journalist ratings exist for Liverpool players only (Alisson 5, Koumas 5, Wirtz 7, Barcola 7, Nyoni 7).",
+  "Porto xG: 1.44 (ESPN team stats, BBC Opta, Alisson xGC) vs 1.39 (ESPN commentary summary) vs 1.49 (shot-map sum). Use 1.44.",
+  "Liverpool shots on target: 7 (ESPN team stats, BBC, Diogo Costa SOGA) vs 6 on the shot map. Use 7; shot-map splits are only used for Porto's on-target timeline and Liverpool's 0 on target after the goal (both consistent with team totals).",
+  "Possession 59/41 (ESPN, rounded) vs 58.8/41.2 (BBC).",
+  "Wirtz form: '8 goals in his past 9 for club and country' is confirmed by BBC + Guardian (use it); ESPN's 'five goals in three assists in his last seven' is garbled, don't use.",
+  "Van Dijk's absence reason differs (BBC 'some pain', Guardian 'knee problem', ESPN 'night off'): don't state a reason; no injury jokes.",
+  "'First time Liverpool led a major European match as late as the 80th minute and lost', '25 visits', 'L7 D3 in 10', '4.4%': one outlet each (ESPN). 'First win on English soil': ESPN + BBC.",
+  "RED LINE: both reports describe a pre-match tribute to the late Diogo Jota. Nothing about it in the reel or caption (config/teams.json: no tragedy references). Porto sub André Silva (#19) is a different person; refer to him only as a player if at all.",
+  "No research searches by the analyst (0 Firecrawl calls): all facts from pages cached by the data collector.",
+  "RED LINE: Sainz's yellow card was for removing his shirt to show a tribute to his mother, who died this year (Guardian). Do not mention the shirt/celebration booking or joke about it.",
+  "Alisson: sources mixed on the winner (ESPN 'squirms between the Brazilian keeper's hands', BBC 'should perhaps have done better', Guardian 'superbly thwarted' the first shot then 'swept the rebound past the exposed keeper'), so he is runner-up, not worst."
+ ]
+}

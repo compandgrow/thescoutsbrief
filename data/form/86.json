@@ -1,8 +1,28 @@
 {
  "team_id": "86",
  "source": "https://www.espn.co.uk/football/team/results/_/id/86",
- "fetched_at": "2026-12-06T17:52:25Z",
+ "fetched_at": "2026-12-09T23:51:23Z",
  "last": [
+  {
+   "date": "2026-12-09",
+   "opponent": "Arsenal",
+   "venue": "A",
+   "score": "4-2",
+   "result": "W",
+   "pens": false,
+   "competition": "UEFA Champions League",
+   "game_id": "401915367"
+  },
+  {
+   "date": "2026-12-06",
+   "opponent": "Athletic Club",
+   "venue": "A",
+   "score": "1-1",
+   "result": "D",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882785"
+  },
   {
    "date": "2026-12-02",
    "opponent": "Real Sociedad",
@@ -42,34 +62,12 @@
    "pens": false,
    "competition": "Spanish LALIGA",
    "game_id": "401882798"
-  },
-  {
-   "date": "2026-11-07",
-   "opponent": "Valencia",
-   "venue": "A",
-   "score": "3-0",
-   "result": "W",
-   "pens": false,
-   "competition": "Spanish LALIGA",
-   "game_id": "401882808"
-  },
-  {
-   "date": "2026-11-04",
-   "opponent": "AEK Athens",
-   "venue": "A",
-   "score": "3-2",
-   "result": "W",
-   "pens": false,
-   "competition": "UEFA Champions League",
-   "game_id": "401915383"
   }
  ],
- "run_newest_first": "WLWWWW",
- "wins": 5,
- "draws": 0,
+ "run_newest_first": "WDWLWW",
+ "wins": 4,
+ "draws": 1,
  "losses": 1,
- "gaps": [
-  "2026-11-07 to 2026-11-21"
- ],
+ "gaps": [],
  "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
 }
