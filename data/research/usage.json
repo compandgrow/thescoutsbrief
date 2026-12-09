@@ -7301,6 +7301,11 @@
     "at": "2026-12-09T17:52:36Z",
     "what": "scrape https://www.fcbarcelona.com/en/football/first-team/news/4620669/fc-barcelona-21-manchester-city-tabletoppers",
     "credits": 1
+   },
+   {
+    "at": "2026-12-09T18:04:45Z",
+    "what": "local scrape https://www.theguardian.com/football/2023/jul/15/declan-rice-west-ham-arsenal-105m-deal",
+    "credits": 0
    }
   ]
  }
