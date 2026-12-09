@@ -1,36 +1,38 @@
-# Review: paris-saint-germain-aston-villa-2026-12-08 (round 1)
+# Review: paris-saint-germain-aston-villa-2026-12-08 (round 2)
 
-FIX
+PASS
 
-1. **Beat 4 (Suzuki stat card), render:** the count-up shows **"0 on target faced"** at full opacity for about 0.3-0.5 s (about 21.6-22.0 s, and in review_a/review_b), next to "SUZUKI SAVES: 0". That is a false number on screen, and anyone who pauses there sees "0 faced, 0 saves" while the voice says one. Change: no count-up for this card. Render `value` "1" from the first frame of the beat (start the counter at the final value, or turn off the count animation when value <= 1), then re-render.
-2. **Beat 0 (kinetic hook = cover), render:** when it comes to rest, the "BRILLIANT POINT" stamp covers the lower part of the "ON TARGET" line. You can see this on frame 0 (the cover) and from about 4.4 s. Change: move the stamp down (about 40-60 px at 1080 wide) or shrink it, so it sits under "ON TARGET" without touching the letters. Keep the slam-in. Check frame 0 again after the re-render.
+## Round-1 fixes, checked on the new out/reel.mp4
+1. **Beat 4 (Suzuki stat card):** fixed. I looked at frames from 21.4 to 22.3 s at 10 fps (out/review_r2_suzuki.jpg). The value shows "1 on target faced" from the first frame of the card, with no "0" frame at any point. It is the same in review_a and review_b.
+2. **Beat 0 (kinetic hook / cover):** fixed. On frame 0 (out/review_first.jpg), the "BRILLIANT POINT" stamp now sits under "ON TARGET" with a clear gap. I looked at frames from 4.5 to 5.4 s (out/review_r2_hook.jpg). The stamp crosses the line only for about 0.1 s while it slams in, and then comes to rest clear of the letters. The slam-in is kept, as asked.
 
-## Checked and OK
-- **Facts (cached raw pages opened):**
-  - Shots on target 7 v 1: scrape_4d07a1ddd352 "7Shots on Goal1", and the ESPN match page 7 (35%) v 1 (8%).
-  - Shot map: AVL 6 saved + 1 goal, PSG 1 goal.
-  - xG 1.82 v 1.72 and big chances created 3 v 2: ESPN match page Team Stats and team-stats page.
-  - Saves 0 v 6, and Safonov SV 6 / SOGA 7: scrape_9b7fc45b6435.
-  - Suzuki GA 1 / SV 0 / SOGA 1.
-  - Pacho SHOT 1, G 1, SOG 1.
-  - Villa 20 shots.
-  - Ferran Torres: TCH 4, xG 0.50, SOG 0, SHOT 1. The shot-map entry at 82' (0.50, Off Target) is the biggest xG of the match. "Wide" matches the ESPN commentary at 83' ("fires wide of the left-hand post"). He came on at half-time.
-  - Luis Enrique "It's a brilliant point": found verbatim on the psg.fr reactions page (scrape_399d484695a6).
-  - "Still unbeaten in this Champions League": PSG 6-4-2-0, 14 pts, 3rd (ESPN table), "4-2-0, 14 PTS", and psg.fr report "maintaining their unbeaten record in the competition this season" (scrape_fc1f4d6d2e3c). It is talking point t2 (strong).
-  - The 2003 shot-on-target "record" and the "15-match unbeaten" line are rejected claims, and neither is used.
-- **Hook:** 9 words, and the payoff ("seven on target... PSG: one") is spoken by about 2.8 s (voice.wav silence gaps). Frame 0 shows the whole payoff card.
-- **Tone:** the Torres anger is a self-aware dig, backed by numbers. The Suzuki jab and the robbery CTA are about football only. No red lines crossed. No swearing.
-- **Banter:** banter is false (draw), and there is no rival-loss banter beat claimed.
-- **Trends:** trends.json exists, and the Reddit attempt is logged (RSS 404). No fan-buzz claims. The "unbeaten" line comes from t2. The robbery angle is the reel_angle fan question.
+## Full re-check (all OK)
+- **Facts (cached pages opened again):**
+  - scrape_4d07a1ddd352: "7Shots on Goal1", "20Shots13" and "3Big Chances Created2".
+  - scrape_2b09c4f0fd13: xG 1.82 / 1.72, and 7 (35%) v 1 (8%) shots on goal.
+  - scrape_9b7fc45b6435: Safonov GA 1 / SV 6 / SOGA 7, Suzuki GA 1 / SV 0 / SOGA 1, and PSG "4-2-0, 14 PTS".
+  - scrape_399d484695a6 (psg.fr): Luis Enrique, verbatim: "It's a brilliant point".
+  - scrape_fc1f4d6d2e3c (psg.fr): "maintaining their unbeaten record in the competition this season".
+  - The Ferran Torres and Pacho numbers were checked in round 1. reel.json and the caption have not changed since then (the only change in commit 46aab50 is templates/match-reel.html).
+- **Hook:**
+  - 9 words. The payoff is spoken by about 2.8 s (voice.wav silencedetect: the second phrase ends at 2.79 s). The audio is unchanged.
+  - Frame 0 shows the full payoff (VILLA 7 / PSG 1 / ON TARGET) and the stamp.
+- **Watch:**
+  - No clipped or overlapping text at rest, and no empty cards. The captions match each card. Emotions fit each beat: smug hook, angry Torres, laughing Suzuki.
+  - The card fade-outs between beats are normal transitions.
+- **Tone and banter:** 2-3 jabs (Torres, Suzuki, the robbery CTA). Each is about football and backed by a number. No red lines crossed and no swearing. Banter is false (a draw), which is correct.
+- **Trends:**
+  - trends.json exists, and the Reddit attempt is logged (RSS 404).
+  - "Unbeaten" is talking point t2 (strong), and the Enrique quote is t1 (strong).
+  - No rejected claims are used, and there are no fan-buzz claims.
 - **Specs:**
-  - Video: 1080x1920, H.264 + AAC.
-  - Length: 35.3 s, which is within the 40 s max.
-  - Beats: 6, the longest 6.6 s.
+  - Video: 1080x1920, H.264 + AAC, 30 fps.
+  - Length: 35.3 s (the maximum is 40 s).
+  - Beats: 6.
   - Spoken words: 73.
   - Loudness: -14.7 LUFS.
-  - Spoken decimals: none.
-- **Share CTA:** in the outro and as the caption's last line before the hashtags.
+- **Motion v2 and share CTA:** the hook is a kinetic card and fits the frame. The share line is in the outro and is the caption's last line before the hashtags.
 - **Caption:**
   - The first line is the hook plus the debate question.
   - 9 hashtags.
-  - Every number checks out: 41 v 21 box touches, 12 shots before the equaliser with none on target, xG, big chances, 4-2-0, 3rd on 14.
+  - Every number in it is sourced (checked in round 1, unchanged).
