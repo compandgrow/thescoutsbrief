@@ -1,4 +1,38 @@
-FIX
+PASS
+
+# Review: story-declan-rice-2026-12-09 (Scout Files #13, Declan Rice), round 2
+
+Reviewed 2026-12-09 against the re-voiced and re-rendered out/reel.mp4 (40.63 s), the updated reel.json, caption.txt and timing.json. I remade out/review_a.jpg and out/review_b.jpg from this file and checked frames 0, 140 and 150 (the hook stamp) at full size.
+
+All three round-1 fixes are done. Nothing new is blocking.
+
+1. **Fix 1 (hook) done.** Beat 0 now says "Released by Chelsea at fourteen. Now Arsenal's until twenty thirty-one." That is 10 words.
+   - Silencedetect on voice.wav: "Released" 0.05-0.46 s, "by Chelsea" 0.55-1.25 s, "at fourteen." 1.40-2.27 s. The payoff ends at 2.27 s, inside 3 s.
+   - Kinetic `word_at` was re-timed to the new audio: 14 lands at about 1.55 s and 2031 at about 4.05 s.
+   - The CASE OPEN stamp (`stamp_at` 4.4) is held for about 0.7 s before the cut.
+   - Frame 0 (the cover) shows the full card "RELEASED AT 14. NOW ARSENAL'S TILL 2031." with the stamp, and no line is clipped.
+   - The name is on screen from frame 0 in the kicker and pill.
+2. **Fix 2 ("club-record") done.**
+   - Beat 1 now reads "Then Arsenal paid West Ham a hundred and five million." (caption: "£105 million").
+   - caption.txt now reads "Arsenal paid £105m for him."
+   - The £105m fee from West Ham is confirmed by BBC (scrape_d50cac951431), Sky (scrape_9fbc4ac597c1) and the Guardian (scrape_fe108cc8f65c, 15 Jul 2023).
+   - "club record" is no longer used anywhere.
+3. **Fix 3 (length) done.** "And the wild part?" is cut. The reel is now 40.63 s: the voice ends at 39.38 s and the file has a 1.2 s tail. That is inside the 45 s cap and at the top of the 30-40 s target.
+   - Board item 5 (3-0 v MADRID) was re-timed and pins on "Real Madrid" at about 24.0 s.
+   - The x2 stamp lands on "Then another" at about 28.3 s.
+4. **Board / 7d re-checked on the new render.**
+   - The £105M note pins as "hundred and five million" is said, at about 7.0 s.
+   - 22 + 37 and CHAMPIONS pin during beat 2.
+   - The Rice quote pins during beat 3.
+   - No items overlap. The x2 stamp sits only on its own clip, and the hat stays clear of the CHAMPIONS clip.
+   - Every item is visible before the outro.
+   - The share line "Send this to a Chelsea fan" is in the outro script, and it is the caption's last line before the hashtags.
+5. **Facts unchanged from round 1 and still confirmed** in the cached pages (see the round-1 notes below): 14, 2031, £105m from West Ham, 22 goals + 37 assists in 177 games, the 2025-26 title, the verbatim "really deflating" and "a bit more to him", and the two free-kicks v Real Madrid on 8 Apr 2025 as his first ever. Nothing comes from `rejected` or `never`. The host is frog2d and is visible throughout.
+6. **Specs:** 1080x1920, H.264 + AAC, 30 fps, 40.63 s, 6 beats, -14.7 LUFS.
+
+---
+
+# Round 1 notes (kept for the record; verdict was FIX)
 
 # Review: story-declan-rice-2026-12-09 (Scout Files #13, Declan Rice), round 1
 

@@ -23,15 +23,15 @@
     "stamp": "CASE OPEN",
     "source": "BBC Sport, Sky Sports, Guardian, Premier League",
     "word_at": [
-     1.15,
-     2.42,
-     2.9,
-     3.75,
-     3.95,
-     4.2,
-     4.65
+     0.0,
+     1.33,
+     1.5,
+     2.92,
+     3.15,
+     3.6,
+     4.0
     ],
-    "stamp_at": 5.9,
+    "stamp_at": 4.4,
     "stamp_dy": 30
    }
   },
@@ -64,7 +64,7 @@
       "size": 90,
       "rot": 2,
       "beat": 1,
-      "at": 2.0,
+      "at": 1.5,
       "big": "£105M",
       "text": "From West Ham"
      },
@@ -109,7 +109,7 @@
       "w": 255,
       "rot": -2,
       "beat": 4,
-      "at": 1.0,
+      "at": 0.3,
       "head": "3-0 v MADRID",
       "text": "Two free-kicks. His first ever.",
       "sub": "BBC Sport · Apr 2025"
@@ -120,7 +120,7 @@
       "y": 455,
       "rot": -8,
       "beat": 4,
-      "at": 5.8,
+      "at": 4.6,
       "text": "x2"
      }
     ],

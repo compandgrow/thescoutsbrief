@@ -84,6 +84,13 @@
    "club_key": "MCI",
    "zernio_post": "6b1303f502383aaffc057875",
    "scheduled_for": "2026-12-04T19:18:00Z"
+  },
+  {
+   "id": "declan-rice-2026-12-09",
+   "player": "Declan Rice",
+   "club_key": "ARS",
+   "zernio_post": "6b19a3488fa5cf87ed5ce54c",
+   "scheduled_for": "2026-12-09T19:51:00Z"
   }
  ],
  "skipped": []

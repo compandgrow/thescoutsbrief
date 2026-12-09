@@ -551,6 +551,16 @@
    "mode": "auto",
    "at": "2026-12-09",
    "scheduled_for": "2026-12-09T19:45:00Z"
+  },
+  {
+   "id": "story-declan-rice-2026-12-09",
+   "reel": "story-declan-rice-2026-12-09",
+   "series": "scout-files",
+   "zernio_post": "6b19a3488fa5cf87ed5ce54c",
+   "status": "scheduled",
+   "mode": "auto",
+   "at": "2026-12-09",
+   "scheduled_for": "2026-12-09T19:51:00Z"
   }
  ],
  "skipped": [
