@@ -23,7 +23,9 @@
     "kicker": "BAYERN 3–5 SLAVIA · UCL",
     "text": "BAYERN SHOTS *23*\nSLAVIA *7*\nSLAVIA WON *5–3*",
     "stamp": "FIRST AWAY WIN",
-    "source": "ESPN team stats · BBC Sport · FC Bayern preview"
+    "source": "ESPN team stats · BBC Sport · FC Bayern preview",
+    "size": 100,
+    "stamp_dy": 50
    }
   },
   {
@@ -147,10 +149,6 @@
      [
       "goals conceded",
       "5"
-     ],
-     [
-      "goals prevented",
-      "-2.83"
      ]
     ],
     "source": "ESPN player stats · ESPN (Paderborn report)"
