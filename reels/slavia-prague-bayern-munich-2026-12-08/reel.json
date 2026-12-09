@@ -15,18 +15,28 @@
  },
  "beats": [
   {
-   "say": "Bayern twenty-three shots, Slavia seven. Slavia's first ever away win.",
+   "say": "Twenty-three shots, lost five-three. Slavia's first Champions League away win.",
    "emotion": "shocked",
    "hit": true,
    "card": {
     "type": "kinetic",
     "kicker": "BAYERN 3–5 SLAVIA · UCL",
-    "text": "BAYERN SHOTS *23*\nSLAVIA *7*\nSLAVIA WON *5–3*",
-    "stamp": "FIRST AWAY WIN",
+    "text": "BAYERN SHOTS *23*\nLOST *5–3*\nSLAVIA 7",
+    "stamp": "FIRST UCL AWAY WIN",
     "source": "ESPN team stats · BBC Sport · FC Bayern preview",
     "size": 100,
-    "stamp_dy": 50
-   }
+    "stamp_dy": 50,
+    "word_at": [
+     0.0,
+     0.2,
+     0.4,
+     1.4,
+     1.85,
+     2.75
+    ],
+    "stamp_at": 4.3
+   },
+   "max_pause": 0.25
   },
   {
    "say": "Jurásek or Ulreich? Two goals, two assists. Zero saves.",
@@ -69,7 +79,8 @@
     ],
     "sub": "Ulreich: 5 shots on target faced, 5 goals",
     "source": "ESPN player stats · ESPN commentary"
-   }
+   },
+   "max_pause": 0.28
   },
   {
    "say": "Slavia's expected goals: under one. They scored five.",
@@ -99,7 +110,8 @@
     ],
     "sub": "4 of Slavia's 5 goals came from chances under 0.10 xG",
     "source": "ESPN team stats · ESPN shot map · BBC Sport Opta"
-   }
+   },
+   "max_pause": 0.28
   },
   {
    "say": "Sixty-three Champions League home games unbeaten against sides outside the big five. Over.",
@@ -113,23 +125,25 @@
     "label": "UCL home games v teams outside Europe's *top 5* leagues",
     "sub": "57 W · 6 D · no such home loss since Dec 1997",
     "source": "FC Bayern official preview"
-   }
+   },
+   "max_pause": 0.5,
+   "tempo": 1.06
   },
   {
-   "say": "Ulreich. Friday: six saves, man of the match. Tonight: zero saves, five conceded. Even I can't defend that.",
+   "say": "Friday: six saves. Tonight: zero saves, five conceded. Even I can't defend that.",
    "emotion": "disappointed",
    "emote": [
     [
-     3.4,
+     1.7,
      "angry"
     ],
     [
-     6.2,
+     5.0,
      "smug"
     ]
    ],
    "slam": [
-    4.6
+    3.85
    ],
    "card": {
     "type": "player",
@@ -152,7 +166,8 @@
      ]
     ],
     "source": "ESPN player stats · ESPN (Paderborn report)"
-   }
+   },
+   "max_pause": 0.28
   },
   {
    "say": "Send this to the one Slavia fan you know. Jurásek or Ulreich?",
@@ -169,7 +184,9 @@
     "text": "JURÁSEK\nOR *ULREICH*?",
     "size": 110,
     "source": "ESPN · BBC Sport"
-   }
+   },
+   "max_pause": 0.28,
+   "tempo": 1.06
   }
  ]
 }
