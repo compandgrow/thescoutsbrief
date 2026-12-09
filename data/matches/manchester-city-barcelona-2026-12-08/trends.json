@@ -1,0 +1,69 @@
+{
+ "match": "BAR 2-1 MCI (UCL league phase, 2026-12-08)",
+ "generated_at": "2026-12-09T17:55:00Z",
+ "talking_points": [
+  {"id": "t1", "team": "MCI", "type": "quote",
+   "claim": "Maresca said City created 'five, six clear chances' at the Camp Nou and the defeat was 'too much punishment'. The data: 2 big chances created (Barca 3), 0.82 xG, of which 0.39 from open play.",
+   "numbers": {"clear_chances_claimed": "five, six", "big_chances_created": 2, "xg": 0.82, "open_play_xg": 0.39, "set_play_xg": 0.43},
+   "strength": "strong",
+   "sources": [
+    {"what": "Sky Sports report, Maresca to Amazon Prime: 'To come here and create five, six clear chances and to go home with a defeat, it's quite sad'", "url": "https://www.skysports.com/football/news/13621471/barcelona-2-1-man-city-barca-underline-champions-league-credentials-with-statement-win"},
+    {"what": "BBC live page, Maresca to Uefa: 'create five or six clear chances and come away with a defeat is sad'; BBC article: 'You don't see many teams in this stadium create six clear chances'", "url": "https://www.bbc.com/sport/football/live/cm4gn4ex71v4t"},
+    {"what": "BBC analysis article (Maresca quote, 'too much punishment')", "url": "https://www.bbc.com/sport/football/articles/c6j9mpvgwd9eo"},
+    {"what": "ESPN team stats: Big Chances Created 3 v 2", "url": "https://www.espn.com/soccer/team-stats/_/gameId/401915285"},
+    {"what": "BBC Opta match stats: xG 1.34 v 0.82, xG open play 1.25 v 0.39, set play 0.09 v 0.43 (insights.json team_story/banter_material)", "url": "https://www.bbc.com/sport/football/live/cm4gn4ex71v4t"}
+   ],
+   "hook_angle": "Maresca saw six clear chances. The data counted two.",
+   "use_for": "hook",
+   "fresh_until": "2026-12-12"},
+  {"id": "t2", "team": "MCI", "type": "form",
+   "claim": "Man City have won two of their last 11 matches in all competitions (including this defeat).",
+   "numbers": {"wins": 2, "matches": 11},
+   "strength": "strong",
+   "sources": [
+    {"what": "ESPN/PA report: 'Enzo Maresca's side have now won just two of their last 11 matches in all competitions'", "url": "https://www.espn.co.uk/football/report/_/gameId/401915285"},
+    {"what": "BBC analysis: 'won only two of their past 11 games in all competitions'", "url": "https://www.bbc.com/sport/football/articles/c6j9mpvgwd9eo"},
+    {"what": "Sky Sports: 'have now won just two of their last 11 matches in all competitions'", "url": "https://www.skysports.com/football/news/13621471/barcelona-2-1-man-city-barca-underline-champions-league-credentials-with-statement-win"},
+    {"what": "Consistent with ESPN results via data/form/382.json (last 6: L D W D D D, 1 win)", "url": "https://www.espn.co.uk/football/team/results/_/id/382"}
+   ],
+   "hook_angle": "Two wins in eleven. And the manager wants credit for chances.",
+   "use_for": "banter",
+   "fresh_until": "2026-12-13"},
+  {"id": "t3", "team": "BAR", "type": "form",
+   "claim": "Barcelona have won six in a row in all competitions.",
+   "numbers": {"wins_in_a_row": 6},
+   "strength": "strong",
+   "sources": [{"what": "ESPN results via data/form/83.json (W W W W W W, 22 Nov to 8 Dec, no gaps)", "url": "https://www.espn.co.uk/football/team/results/_/id/83"}],
+   "hook_angle": "Six straight wins for Barca; City's two wins in eleven look worse next to it.",
+   "use_for": "context",
+   "fresh_until": "2026-12-12"}
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [
+   {"theme": "Donnarumma's handling for the opener (BBC users rated him 4.84, lowest City player with 45+ minutes; BBC journalist rating 5)", "share": "aggregate BBC user ratings, not Reddit", "confirmed_by": "BBC ratings + ESPN/Sky reports (Donnarumma pushed/parried Gordon's cross to Fermín); insights.json worst_player", "use_for": "outro question"},
+   {"theme": "Were City unlucky (woodwork twice, 6 of 8 on target) or second best (16 shots v 8, xG 1.34 v 0.82)?", "share": "editorial debate (Maresca 'too much punishment' v Flick 'we deserved it')", "confirmed_by": "Sky Sports quotes; ESPN team stats; BBC Opta", "use_for": "outro question"}
+  ],
+  "club_subs": []
+ },
+ "rejected": [
+  {"claim": "Raphinha's 26th goal of the season", "reason": "only one outlet (BBC); official FCB page gives his 'fifth UEFA Champions League goal of the season', a different scope. Fine as a sourced fact in insights.json, not as a trend."},
+  {"claim": "City have lost six of their seven Champions League meetings with Barcelona", "reason": "only one outlet (BBC article)"},
+  {"claim": "Haaland's 63rd Champions League goal in 63 appearances", "reason": "only one outlet (ESPN commentary)"},
+  {"claim": "City lost seven of 12 UCL away games since 2024-25 (only Club Brugge more)", "reason": "only one outlet (BBC article)"},
+  {"claim": "City's Premier League financial case / club hierarchy at the Camp Nou", "reason": "off-pitch; banter is about results, tables and numbers"},
+  {"claim": "Enzo Fernández hit the post", "reason": "sources disagree: ESPN/BBC/Sky reports say post; ESPN shot map and the official FCB report say Joan García saved it. Use 'hit the woodwork twice' (team stats) without naming the first one"}
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Were City really unlucky, like Maresca says, or just second best?",
+  "data_answer": "Maresca counted five or six clear chances; ESPN counts 2 big chances, and City's 0.82 xG leaned on set plays (0.43) with 0.39 from open play against Barca's 1.25. Barca had 16 shots to City's 8. City were accurate (6 of 8 on target, woodwork twice) but the chances were Barca's.",
+  "evidence": ["trends.json t1", "insights.json surprise_stat", "insights.json team_story Shots / xG / Shots on target", "insights.json banter_material set-play xG"],
+  "fan_heat": "Reddit unavailable this run; Maresca quote carried by BBC and Sky Sports; City at two wins in 11 (ESPN, BBC, Sky)",
+  "hook_angle": "Maresca saw six clear chances. The data counted two.",
+  "why": "the manager's claim is the post-match talking point in BBC and Sky coverage, and the match data settles it"
+ },
+ "credits_used": 3,
+ "notes": "Reddit unavailable: `engine/reddit.py match \"Barcelona\" \"Manchester City\"` -> 'Reddit RSS error 404 on /r/soccer/search'; `club MCI` -> 404 on /r/MCFC/hot/; `club BAR` -> 404 on /r/Barca/hot/. No fan_buzz thread; themes come from BBC aggregate user ratings and editorial debate, not Reddit. Credits for this step: search 'Barcelona Manchester City' (2) + fcbarcelona.com scrape (1, local fetch blocked by proxy 403); Sky scrape and form pages were free local fetches. Minute discrepancy: Sky key moments put Khusanov's post at 90+1, ESPN commentary at 90'+2' -> don't say the minute. Fermín's goal is his '10th goal of the season' per the official FCB report (unused). Barca were without Lamine Yamal (ESPN, Sky), Pedri and Frenkie de Jong (Sky) -> injuries, not for banter."
+}

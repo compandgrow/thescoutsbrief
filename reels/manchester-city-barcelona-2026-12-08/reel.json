@@ -1,0 +1,152 @@
+{
+ "id": "manchester-city-barcelona-2026-12-08",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": [
+  "t1",
+  "t2",
+  "t3"
+ ],
+ "experiment": "format v7 with 2026-12-08 learnings: (a) hook = whole-number count for both clubs (big chances 2 v 3) with the t1 talking point (Maresca's 'six clear chances') named, no xG or decimal spoken or on the cover; (b) the two-sided question as beat 1 itself (by ~4 s), one spoken number per side inside 2 s, 8 words; (c) second surprise (Raphinha 7 shots v all of City 8) on the player beat; (d) under 35 s",
+ "angle_source": "talking_point",
+ "fan_question": "Unlucky, or Donnarumma?",
+ "match": {
+  "pill": "BAR 2–1 MCI · UCL",
+  "league": "UCL"
+ },
+ "beats": [
+  {
+   "say": "Maresca: six clear chances. Data: City two, Barça three.",
+   "emotion": "smug",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "BARCELONA 2–1 MAN CITY · UCL",
+    "text": "\"SIX CLEAR\nCHANCES\"\nBIG CHANCES:\nCITY *2* BARÇA *3*",
+    "stamp": "NICE TRY",
+    "source": "Maresca: BBC Sport, Sky Sports · ESPN team stats"
+   }
+  },
+  {
+   "say": "Unlucky, or Donnarumma? Woodwork twice. BBC rating: five.",
+   "emotion": "neutral",
+   "emote": [
+    [
+     1.4,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "compare",
+    "kicker": "WHO COST CITY?",
+    "teams": [
+     "BAD LUCK",
+     "DONNARUMMA"
+    ],
+    "rows": [
+     {
+      "label": "HIT THE WOODWORK",
+      "a": 2,
+      "b": 0,
+      "fa": "2",
+      "fb": "—"
+     },
+     {
+      "label": "BBC RATING",
+      "a": 0,
+      "b": 5,
+      "fa": "—",
+      "fb": "5"
+     }
+    ],
+    "sub": "Pushed Gordon's cross up for Fermín's 34' header · 2 conceded, 4 saves",
+    "source": "ESPN team stats · BBC Sport ratings · ESPN player stats & report"
+   }
+  },
+  {
+   "say": "Ha! Two wins in eleven for City. Barça? Six straight.",
+   "emotion": "laughing",
+   "emote": [
+    [
+     1.9,
+     "smug"
+    ]
+   ],
+   "hit": true,
+   "card": {
+    "type": "banter",
+    "kicker": "BANTER ALERT",
+    "text": "CITY: *2* WINS\nIN *11*",
+    "stamp": "FULL TIME L",
+    "sub": "All competitions · Barça: 6 wins in a row",
+    "source": "ESPN, BBC Sport, Sky Sports · ESPN results"
+   }
+  },
+  {
+   "say": "Raphinha alone: seven shots. All of City: eight. He scored the winner.",
+   "emotion": "excited",
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "BBC PLAYER OF THE MATCH",
+    "name": "Raphinha",
+    "team": "Barcelona",
+    "stats": [
+     [
+      "shots",
+      "7"
+     ],
+     [
+      "City's shots",
+      "8"
+     ],
+     [
+      "xG",
+      "0.55"
+     ],
+     [
+      "BBC fan rating",
+      "8.22"
+     ]
+    ],
+    "source": "ESPN player & team stats · BBC Sport user ratings"
+   }
+  },
+  {
+   "say": "City's open-play expected goals? Point three nine. Lovely set pieces, though.",
+   "emotion": "laughing",
+   "emote": [
+    [
+     2.4,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "stat",
+    "kicker": "CITY xG FROM OPEN PLAY",
+    "value": "0.39",
+    "unit": "xG",
+    "label": "Barça: *1.25*",
+    "sub": "City's set plays: 0.43 of their 0.82 xG",
+    "source": "BBC Sport Opta stats · ESPN"
+   }
+  },
+  {
+   "say": "Send this to the City fan still blaming the post. So: unlucky, or Donnarumma?",
+   "emotion": "happy",
+   "emote": [
+    [
+     0.2,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "UNLUCKY, OR\n*DONNARUMMA*?",
+    "size": 100,
+    "source": "ESPN · BBC Sport · Sky Sports"
+   }
+  }
+ ]
+}
