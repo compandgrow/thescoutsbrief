@@ -533,6 +533,15 @@
    "mode": "auto",
    "at": "2026-12-09",
    "scheduled_for": "2026-12-09T01:57:00Z"
+  },
+  {
+   "espn_id": "401915284",
+   "reel": "slavia-prague-bayern-munich-2026-12-08",
+   "zernio_post": "6b18aa3a316f7f980f5e8911",
+   "status": "scheduled",
+   "mode": "auto",
+   "at": "2026-12-09",
+   "scheduled_for": "2026-12-09T02:09:00Z"
   }
  ],
  "skipped": [
