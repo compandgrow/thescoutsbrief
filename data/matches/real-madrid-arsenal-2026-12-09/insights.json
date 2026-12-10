@@ -1,0 +1,258 @@
+{
+ "match": {
+  "home": "Arsenal",
+  "away": "Real Madrid",
+  "home_short": "ARS",
+  "away_short": "RMA",
+  "score": "2-4",
+  "competition": "UEFA Champions League",
+  "date": "2026-12-09",
+  "league": "UCL",
+  "venue": "Emirates Stadium",
+  "espn_id": "401915367"
+ },
+ "data_mode": "web (ESPN match/team-stats/player-stats/commentary/report + Guardian report + shared BBC live page with BBC report and Arsenal-only writer ratings, all cached); no official player ratings and no Opta stats for this match, so best/worst are labelled \"Scout's pick\"",
+ "headline": "Real Madrid scored four with their first seven shots (1.04 xG between them) and were 4-2 up by half-time; Arsenal had 17 shots and 50 touches in Madrid's box but only 3 on target, and none of their 10 second-half shots hit the target.",
+ "team_story": [
+  {
+   "label": "Shots on target",
+   "home": "3 of 17",
+   "away": "6 of 11",
+   "why_it_matters": "Arsenal shot more but hit the target 18% of the time; Madrid 55%, and four of their six on target went in.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915367/real-madrid-arsenal (data/research/scrape_c5a82e300dc4.json) Team Stats 'Shots on Goal 3 (18%) / 6 (55%)'; https://www.espn.com/soccer/team-stats/_/gameId/401915367 (data/research/scrape_8233158d818f.json) Shots '3Shots on Goal6', '17Shots11'"
+  },
+  {
+   "label": "xG",
+   "home": 1.21,
+   "away": 1.96,
+   "why_it_matters": "Madrid created more and finished far above it: 4 goals from 1.96 xG (ESPN: 'outperformed their 1.96 xG'). Their four goals were worth 1.04 xG combined.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915367/real-madrid-arsenal (data/research/scrape_c5a82e300dc4.json) Team Stats 'Expected Goals 1.21 / 1.96' and commentary summary 'outperformed their 1.96 xG', 'Arsenal, who recorded an xG of 1.21'; goal xG sum data/matches/real-madrid-arsenal-2026-12-09/shots_espn.json via analysis.py (derived.json RMA_goals_xg_sum 1.04)"
+  },
+  {
+   "label": "Duels won",
+   "home": 22,
+   "away": 43,
+   "why_it_matters": "Madrid won almost twice as many duels: the Guardian headline says they 'outmuscle Arsenal'.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915367/real-madrid-arsenal (data/research/scrape_c5a82e300dc4.json) Team Stats 'Duels Won 22 / 43'; https://www.theguardian.com/football/2026/dec/09/arsenal-real-madrid-champions-league-match-report (data/research/scrape_9ad2cf2168f3.json) headline 'Real Madrid outmuscle Arsenal'"
+  },
+  {
+   "label": "Touches in opposition box",
+   "home": 50,
+   "away": 23,
+   "why_it_matters": "Arsenal lived in Madrid's box (50 touches to 23) and still managed 3 shots on target. Possession was 50/50.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401915367 (data/research/scrape_8233158d818f.json) Attack '50Touches In Opposition Box23'; https://www.espn.co.uk/football/match/_/gameId/401915367/real-madrid-arsenal (data/research/scrape_c5a82e300dc4.json) Team Stats 'Possession 50% / 50%'"
+  }
+ ],
+ "tactical_change": {
+  "team": "Arsenal",
+  "minute": 46,
+  "before": "4-2-3-1",
+  "after": "4-2-3-1 (no formation change in source)",
+  "trigger": "half-time double substitution at 4-2 down: Saliba for Konsa, Guimarães for Lewis-Skelly; then Calafiori for Hincapié and Merino for Ødegaard at 66', Dowman for Madueke at 75'",
+  "effect": "The second-half shift: Madrid went from 7 shots, 1.57 xG and 4 goals in the first half to 4 shots, 0.38 xG and 0 goals in the second. Arsenal shot more after the break (10 vs 7, xG 0.65 vs 0.56) but put none of the 10 on target (first half: 3 on target, 2 goals). Mourinho: 'the second half we controlled the game'. Part of this is score state (Madrid two up).",
+  "evidence": [
+   {
+    "label": "Madrid xG (shot map)",
+    "before": 1.57,
+    "after": 0.38,
+    "source": "data/matches/real-madrid-arsenal-2026-12-09/shots_espn.json via analysis.py (derived.json RMA_1st, RMA_2nd)"
+   },
+   {
+    "label": "Madrid goals",
+    "before": 4,
+    "after": 0,
+    "source": "data/matches/real-madrid-arsenal-2026-12-09/shots_espn.json via analysis.py (derived.json RMA_1st, RMA_2nd); https://www.espn.co.uk/football/report/_/gameId/401915367 (data/research/scrape_73276f8d122e.json) 'after six first-half goals, there would be none in the second'"
+   },
+   {
+    "label": "Arsenal shots on target",
+    "before": 3,
+    "after": 0,
+    "source": "data/matches/real-madrid-arsenal-2026-12-09/shots_espn.json via analysis.py (derived.json ARS_1st, ARS_2nd on_target_shotmap); https://www.espn.com/soccer/team-stats/_/gameId/401915367 (data/research/scrape_8233158d818f.json) 'Shots on Goal' 3 total"
+   },
+   {
+    "label": "Arsenal shots",
+    "before": 7,
+    "after": 10,
+    "source": "data/matches/real-madrid-arsenal-2026-12-09/shots_espn.json via analysis.py (derived.json ARS_1st, ARS_2nd)"
+   },
+   {
+    "label": "Mourinho",
+    "before": null,
+    "after": "'The second half we controlled the game'",
+    "source": "https://www.bbc.com/sport/football/live/cw808jljdgp2t (data/research/scrape_e099df2b1a0f.json) 'Bellingham is not normal' - Mourinho post (TNT Sports)"
+   }
+  ],
+  "confidence": "medium (subs and half splits are hard data; no formation change listed; Madrid's drop is partly score state)"
+ },
+ "best_player": {
+  "name": "Kylian Mbappé",
+  "team": "Real Madrid",
+  "rating": null,
+  "label": "Scout's pick",
+  "stats": [
+   [
+    "goals",
+    "2"
+   ],
+   [
+    "shots on target",
+    "3 of 5"
+   ],
+   [
+    "xG",
+    "0.83"
+   ],
+   [
+    "duels won",
+    "5"
+   ]
+  ],
+  "why": "Scored the opener after 83 seconds and the solo third (Valverde's long clearance, beat Konsa one v one, finished with his left), hit the target with 3 of his 5 shots (most shots and xG on the pitch) and was denied a hat-trick by Raya in stoppage time. ESPN: involved in a goal in 12 consecutive Champions League starts, a competition record; his 22nd goal of the season. BBC user average 8.76, the highest on the pitch.",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401915367 (data/research/scrape_47d29850baf3.json) Real Madrid forwards row 'K. Mbappé: TCH 58, G 2, A 0, xG 0.83, SOG 3, SHOT 5, DUELW 5'; https://www.espn.co.uk/football/match/_/gameId/401915367/real-madrid-arsenal (data/research/scrape_c5a82e300dc4.json) Match Leaders 'K. Mbappé 5 shots, 3 SOG, 0.83 xG'; https://www.espn.co.uk/football/report/_/gameId/401915367 (data/research/scrape_73276f8d122e.json) 'after just 83 seconds', 'his 22nd already this season'; https://www.espn.co.uk/football/commentary/_/gameId/401915367 (data/research/scrape_25a9880ff41e.json) 73' (12 consecutive starts record), 90'+3' 'RAYA DENIES MBAPPE HIS HAT-TRICK'; https://www.bbc.com/sport/football/live/cw808jljdgp2t (data/research/scrape_e099df2b1a0f.json) Player of the match 'K. Mbappé Average rating 8.76' (BBC users' votes); data/matches/real-madrid-arsenal-2026-12-09/shots_espn.json via analysis.py (derived.json players_by_xg)"
+ },
+ "runner_up_best": {
+  "name": "Yan Diomande",
+  "team": "Real Madrid",
+  "rating": null,
+  "label": "Scout's pick (runner-up)",
+  "stats": [
+   [
+    "goals",
+    "1"
+   ],
+   [
+    "assists",
+    "1"
+   ],
+   [
+    "defensive interventions",
+    "8"
+   ],
+   [
+    "duels won",
+    "5"
+   ]
+  ],
+  "why": "Set up Mbappé's opener and scored the second at 4', hit the inside of the post at 56', and made 8 defensive interventions. Started ahead of Vinícius Júnior; Guardian: 'The outstanding Yan Diomande'.",
+  "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401915367 (data/research/scrape_47d29850baf3.json) Real Madrid forwards row 'Y. Diomande: TCH 57, G 1, A 1, xG 0.23, SOG 1, SHOT 2, DINT 8, DUELW 5'; https://www.theguardian.com/football/2026/dec/09/arsenal-real-madrid-champions-league-match-report (data/research/scrape_9ad2cf2168f3.json) 'fully justified his inclusion ahead of Vinícius Júnior', 'The outstanding Yan Diomande', 56' 'against the inside of the near post'; https://www.espn.co.uk/football/match/_/gameId/401915367/real-madrid-arsenal (data/research/scrape_c5a82e300dc4.json) bench list (Vinícius Júnior)"
+ },
+ "worst_player": {
+  "name": "Ezri Konsa",
+  "team": "Arsenal",
+  "rating": 4,
+  "rating_source": "BBC Sport writer mark out of 10 (Arsenal only)",
+  "label": "Scout's pick",
+  "stats": [
+   [
+    "minutes",
+    "45 (subbed at half-time)"
+   ],
+   [
+    "BBC rating",
+    "4/10"
+   ],
+   [
+    "touches",
+    "29"
+   ],
+   [
+    "duels won",
+    "3"
+   ]
+  ],
+  "why": "Gave Mbappé room for the opener ('applied no pressure', ESPN) and was beaten one v one for the third ('left on the floor', BBC; 'sent Konsa off towards Holloway Road', Guardian). Replaced by Saliba at half-time. BBC writer 4/10 and the lowest BBC user average on the pitch (3.47). Rival player: play it as laughing banter at Arsenal's defence, not anger.",
+  "anger_worthy": false,
+  "source": "https://www.bbc.com/sport/football/live/cw808jljdgp2t (data/research/scrape_e099df2b1a0f.json) Arsenal ratings 'Ezri Konsa: Lost the physical battle with Mbappe and was left on the floor ... Replaced at half-time. 4', user average 'E. Konsa Average Rating: 3.47'; https://www.espn.co.uk/football/player-stats/_/gameId/401915367 (data/research/scrape_47d29850baf3.json) Arsenal defenders row 'E. Konsa: TCH 29, DINT 4, DUELW 3'; https://www.espn.co.uk/football/report/_/gameId/401915367 (data/research/scrape_73276f8d122e.json) 'Ezri Konsa applied no pressure', 'chastening evening'; https://www.theguardian.com/football/2026/dec/09/arsenal-real-madrid-champions-league-match-report (data/research/scrape_9ad2cf2168f3.json) 'he sent Konsa off towards Holloway Road'; https://www.espn.co.uk/football/match/_/gameId/401915367/real-madrid-arsenal (data/research/scrape_c5a82e300dc4.json) substitutions 'W. Saliba / E. Konsa 45''"
+ },
+ "surprise_stat": {
+  "value": "7",
+  "label": "shots Madrid needed for their four goals",
+  "context": "Real Madrid scored four with their first seven shots, worth 1.04 xG between them, and were 2-0 up after 4 minutes with their first two shots.",
+  "source": "data/matches/real-madrid-arsenal-2026-12-09/shots_espn.json via analysis.py (derived.json RMA_shots_to_4_goals 7, RMA_goals_xg_sum 1.04, RMA_shots_by_first_4_min 2); https://www.espn.co.uk/football/report/_/gameId/401915367 (data/research/scrape_73276f8d122e.json) Diomande 'two minutes and 34 seconds later'"
+ },
+ "records": [
+  {
+   "fact": "Mbappé has been involved in at least one goal in 12 consecutive Champions League starts, beating Ronaldo (11, 2018) and Vinícius (11, 2023) for the longest streak in the competition's history",
+   "source": "https://www.espn.co.uk/football/commentary/_/gameId/401915367 (data/research/scrape_25a9880ff41e.json) 73' (one outlet: ESPN)"
+  },
+  {
+   "fact": "Mbappé has scored in his last eight Champions League games (10 goals); the only other Real player with eight in a row is Cristiano Ronaldo",
+   "source": "https://www.bbc.com/sport/football/live/cw808jljdgp2t (data/research/scrape_e099df2b1a0f.json) 'Mbappe extends scoring streak' (one outlet: BBC)"
+  },
+  {
+   "fact": "Real Madrid: six wins from six in the league phase, top of the table, into the last 16 with two games to spare",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915367/real-madrid-arsenal (data/research/scrape_c5a82e300dc4.json) table 'Real Madrid 6 6 0 0 +12 18'; https://www.espn.co.uk/football/report/_/gameId/401915367 (data/research/scrape_73276f8d122e.json) 'secure a spot in the Round of 16'; https://www.bbc.com/sport/football/live/cw808jljdgp2t (data/research/scrape_e099df2b1a0f.json) report 'won six out of six in the league phase'"
+  },
+  {
+   "fact": "Real Madrid's first ever victory over Arsenal",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915367/real-madrid-arsenal (data/research/scrape_c5a82e300dc4.json) commentary summary 'It was enough for Madrid to record their first ever victory over Arsenal' (one outlet; ESPN H2H last 5 shows no Madrid win)"
+  }
+ ],
+ "table_context": {
+  "fact": "Real Madrid 1st on 18 points (P6 W6, GF 22 GA 10). Arsenal 9th on 11 (W3 D2 L1) and out of the top eight (automatic last-16 places) with two games left.",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401915367/real-madrid-arsenal (data/research/scrape_c5a82e300dc4.json) UEFA Champions League Table; https://www.bbc.com/sport/football/live/cw808jljdgp2t (data/research/scrape_e099df2b1a0f.json) table 'Real Madrid, Position 1, Points 18 / Arsenal, Position 9, Points 11' and report 'Arsenal drop out of the top eight'; https://www.espn.co.uk/football/report/_/gameId/401915367 (data/research/scrape_73276f8d122e.json) 'leaves Mikel Arteta's side ninth'"
+ },
+ "result_context": {
+  "winner": "Real Madrid",
+  "loser": "Arsenal",
+  "banter": true,
+  "banter_by_favourite": true,
+  "favourite_lost": false
+ },
+ "banter_material": [
+  {
+   "fact": "Arsenal took 10 shots in the second half and put none of them on target (Dowman's last-kick effort hit the post)",
+   "source": "data/matches/real-madrid-arsenal-2026-12-09/shots_espn.json via analysis.py (derived.json ARS_2nd shots 10, on_target_shotmap 0); https://www.espn.com/soccer/team-stats/_/gameId/401915367 (data/research/scrape_8233158d818f.json) 'Shots on Goal' 3 (all first half on the shot map); https://www.espn.co.uk/football/commentary/_/gameId/401915367 (data/research/scrape_25a9880ff41e.json) 90'+3' 'DOWMAN HITS THE POST'"
+  },
+  {
+   "fact": "Six games without a win (five draws, then this): Arteta's longest winless run as Arsenal manager",
+   "source": "https://www.bbc.com/sport/football/live/cw808jljdgp2t (data/research/scrape_e099df2b1a0f.json) 'Arteta's longest winless run as Arsenal boss ... They have not won in six games, drawing five in a row'; https://www.theguardian.com/football/2026/dec/09/arsenal-real-madrid-champions-league-match-report (data/research/scrape_9ad2cf2168f3.json) 'Never before in his seven years as manager has his team failed to win in six games'; https://www.espn.co.uk/football/report/_/gameId/401915367 (data/research/scrape_73276f8d122e.json) 'extends their winless streak to six matches'; https://www.espn.com/soccer/team-stats/_/gameId/401915367 (data/research/scrape_8233158d818f.json) last five all draws"
+  },
+  {
+   "fact": "Arsenal lost 43 duels to 22 and had 50 touches in Madrid's box for 3 shots on target",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401915367/real-madrid-arsenal (data/research/scrape_c5a82e300dc4.json) Team Stats 'Duels Won 22 / 43', 'Shots on Goal 3 (18%)'; https://www.espn.com/soccer/team-stats/_/gameId/401915367 (data/research/scrape_8233158d818f.json) '50Touches In Opposition Box23'"
+  },
+  {
+   "fact": "Arsenal conceded four for the first time since 2023 and drop out of the top eight",
+   "source": "https://www.espn.co.uk/football/report/_/gameId/401915367 (data/research/scrape_73276f8d122e.json) 'the first time since 2023 that Arsenal have conceded four goals' (one outlet); https://www.bbc.com/sport/football/live/cw808jljdgp2t (data/research/scrape_e099df2b1a0f.json) report 'Arsenal drop out of the top eight'"
+  },
+  {
+   "fact": "Raya: 5 shots on target faced, 1 save, goals prevented -1.65",
+   "source": "https://www.espn.co.uk/football/player-stats/_/gameId/401915367 (data/research/scrape_47d29850baf3.json) goalkeepers 'D. Raya: GA 4, SV 1, SOGA 5, xGC 1.96, xGOTC 2.35, GP -1.65'"
+  }
+ ],
+ "self_aware_material": [
+  {
+   "fact": "Madrid's xG after the break was 0.38, and Courtois 'looked panicked under the high ball'",
+   "source": "data/matches/real-madrid-arsenal-2026-12-09/shots_espn.json via analysis.py (derived.json RMA_2nd); https://www.theguardian.com/football/2026/dec/09/arsenal-real-madrid-champions-league-match-report (data/research/scrape_9ad2cf2168f3.json)"
+  }
+ ],
+ "quotes": [
+  {
+   "who": "Mikel Arteta (TNT Sports)",
+   "quote": "The amount of goals we have conceded makes life very difficult in any contest.",
+   "source": "https://www.bbc.com/sport/football/live/cw808jljdgp2t (data/research/scrape_e099df2b1a0f.json)"
+  },
+  {
+   "who": "José Mourinho (TNT Sports)",
+   "quote": "Crazy - I told him 'no comment' because you cannot comment on what he did.",
+   "source": "https://www.bbc.com/sport/football/live/cw808jljdgp2t (data/research/scrape_e099df2b1a0f.json)"
+  },
+  {
+   "who": "Matt Upson (BBC Radio 5 Live)",
+   "quote": "You don't leave your centre back, Ezri Konsa, one v one with Kylian Mbappe.",
+   "source": "https://www.bbc.com/sport/football/live/cw808jljdgp2t (data/research/scrape_e099df2b1a0f.json)"
+  }
+ ],
+ "caveats": [
+  "No official player ratings on the web path: best/worst are 'Scout's pick'. BBC writer marks exist for Arsenal only (Konsa 4 is quoted with credit); BBC user averages are fan votes. Minutes inferred from the lineup and substitution list.",
+  "xG: team stats 1.21/1.96; shot-map sums 1.21/1.95; Mbappé 0.83 (player stats) vs 0.82 (shot map). Use the team-stats/player-stats figures.",
+  "Woodwork: Diomande 56' and Dowman 90'+3' are 'Off Target' on the shot map; team stats woodwork 1/1. Say 'hit the post', not 'on target'.",
+  "Lewis-Skelly booking minute not cached (ESPN commentary only from 60'); BBC rating text says he was booked.",
+  "Mbappé streak numbers are single-outlet (ESPN '12 consecutive starts involved'; BBC 'scored in last eight, 10 goals'): different stats, do not mix them.",
+  "'First ever victory over Arsenal' and 'first time since 2023 conceding four' are ESPN-only.",
+  "Madrid's second-half drop is partly score state; confidence medium.",
+  "BBC page is a shared live stream (also Liverpool-Porto); its line-ups section is for Liverpool-Porto, not this match.",
+  "Firecrawl for data/analysis: ESPN team-stats scrape (1) + BBC search (2) + BBC live page scrape (1) via web_data.py = 4 credits; ESPN report, commentary, player stats and Guardian report were free local fetches; no analyst searches."
+ ]
+}

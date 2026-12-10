@@ -1,0 +1,20 @@
+{
+ "espn_id": "401915367",
+ "slug": "real-madrid-arsenal-2026-12-09",
+ "date": "2026-12-09",
+ "teams": [
+  "Arsenal",
+  "Real Madrid"
+ ],
+ "competition": "UEFA Champions League",
+ "watched": [
+  "ARS",
+  "RMA"
+ ],
+ "sources": {
+  "espn_match": "https://www.espn.co.uk/football/match/_/gameId/401915367/real-madrid-arsenal",
+  "espn_team_stats": "https://www.espn.com/soccer/team-stats/_/gameId/401915367",
+  "bbc_match": "https://www.bbc.com/sport/football/live/cw808jljdgp2t"
+ },
+ "shots_parsed": 28
+}

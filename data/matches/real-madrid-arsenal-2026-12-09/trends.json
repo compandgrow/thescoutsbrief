@@ -1,0 +1,152 @@
+{
+ "match": "ARS 2-4 RMA",
+ "generated_at": "2026-12-09T23:58:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "ARS",
+   "type": "form",
+   "claim": "Arsenal have gone six games without a win in all competitions: five draws in a row, then this defeat. It is the longest winless run of Mikel Arteta's time as Arsenal manager.",
+   "numbers": {
+    "games_without_win": 6,
+    "draws_in_a_row_before": 5
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN results via data/form/359.json (LDDDDD, no gaps)",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/359"
+    },
+    {
+     "what": "BBC live: 'Arteta's longest winless run as Arsenal boss ... They have not won in six games, drawing five in a row before losing tonight' (data/research/scrape_e099df2b1a0f.json)",
+     "url": "https://www.bbc.com/sport/football/live/cw808jljdgp2t"
+    },
+    {
+     "what": "Guardian: 'They ended their five-match run of draws in all competitions – just not in the way that Arteta had hoped ... Never before in his seven years as manager has his team failed to win in six games' (data/research/scrape_9ad2cf2168f3.json)",
+     "url": "https://www.theguardian.com/football/2026/dec/09/arsenal-real-madrid-champions-league-match-report"
+    },
+    {
+     "what": "ESPN/PA report: 'extends their winless streak to six matches' (data/research/scrape_73276f8d122e.json)",
+     "url": "https://www.espn.co.uk/football/report/_/gameId/401915367"
+    }
+   ],
+   "hook_angle": "Arsenal finally ended their run of five straight draws. By losing four-two.",
+   "use_for": "hook",
+   "fresh_until": "2026-12-13"
+  },
+  {
+   "id": "t2",
+   "team": "RMA",
+   "type": "milestone",
+   "claim": "Real Madrid have won six out of six in the Champions League league phase, are top of the table on 18 points and are into the last 16 with two games to spare.",
+   "numbers": {
+    "wins": 6,
+    "played": 6,
+    "points": 18,
+    "position": 1
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN UCL table on the match page 'Real Madrid 6 6 0 0 +12 18' (data/research/scrape_c5a82e300dc4.json)",
+     "url": "https://www.espn.co.uk/football/match/_/gameId/401915367/real-madrid-arsenal"
+    },
+    {
+     "what": "BBC report: 'have now won six out of six in the league phase'; BBC table position 1, 18 pts (data/research/scrape_e099df2b1a0f.json)",
+     "url": "https://www.bbc.com/sport/football/live/cw808jljdgp2t"
+    },
+    {
+     "what": "ESPN/PA report: 'secure a spot in the Round of 16' (data/research/scrape_73276f8d122e.json)",
+     "url": "https://www.espn.co.uk/football/report/_/gameId/401915367"
+    }
+   ],
+   "hook_angle": "Six from six. Top of Europe. And Arsenal were the sixth.",
+   "use_for": "context|outro",
+   "fresh_until": "2026-12-16"
+  },
+  {
+   "id": "t3",
+   "team": "ARS",
+   "type": "storyline",
+   "claim": "Arteta's decision to leave Ezri Konsa one v one with Mbappé is being questioned: Mbappé beat Konsa for the third goal and Konsa was taken off at half-time.",
+   "numbers": {
+    "konsa_minutes": 45
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "BBC Radio 5 Live, Matt Upson: 'You don't leave your centre back, Ezri Konsa, one v one with Kylian Mbappe' (data/research/scrape_e099df2b1a0f.json)",
+     "url": "https://www.bbc.com/sport/football/live/cw808jljdgp2t"
+    },
+    {
+     "what": "ESPN (Olley): 'Arteta's tactics will be questioned after this, not least defending one-on-one against a player as dangerous as Mbappé'; video 'Burley criticises Arsenal tactics for marking Mbappé with one player' (data/research/scrape_2aa4887f466c.json)",
+     "url": "https://www.espn.co.uk/football/story/_/id/50734994/champions-league-madrid-kylian-mbappe-rips-arsenal-apart"
+    },
+    {
+     "what": "Guardian: 'Mbappé found himself chasing over halfway for the ball with only Konsa for company ... he sent Konsa off towards Holloway Road' (data/research/scrape_9ad2cf2168f3.json)",
+     "url": "https://www.theguardian.com/football/2026/dec/09/arsenal-real-madrid-champions-league-match-report"
+    }
+   ],
+   "hook_angle": "Arteta left Konsa alone with Mbappé. Forty-five minutes later, Konsa was off.",
+   "use_for": "banter|context",
+   "fresh_until": "2026-12-13"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": [],
+  "status": "Reddit unavailable: `engine/reddit.py match \"Arsenal\" \"Real Madrid\"` -> 'Reddit RSS error 404 on /r/soccer/search'; `engine/reddit.py club ARS` -> 'Reddit RSS error 404 on /r/Gunners/hot/'; `engine/reddit.py club RMA` -> 'Reddit RSS error 404 on /r/realmadrid/hot/' (RSS mode, no API keys). No fan themes captured."
+ },
+ "rejected": [
+  {
+   "claim": "Mbappé involved in a goal in 12 consecutive Champions League starts, a competition record",
+   "reason": "only one outlet (ESPN commentary 73'); kept in insights.json records, not a talking point"
+  },
+  {
+   "claim": "Mbappé scored in his last eight Champions League games (10 goals), joining Ronaldo",
+   "reason": "only one outlet (BBC live); a different stat from ESPN's, do not mix"
+  },
+  {
+   "claim": "Real Madrid's first ever victory over Arsenal",
+   "reason": "only one outlet (ESPN commentary summary)"
+  },
+  {
+   "claim": "Arsenal conceded four in the first half of a home game for the first time since October 1963",
+   "reason": "only one outlet (ESPN story, Olley); ESPN/PA report says only 'first time since 2023 that Arsenal have conceded four goals', so the two ESPN pages give different framings"
+  },
+  {
+   "claim": "Mbappé was 'supposedly half-fit' / an injury doubt before kick-off",
+   "reason": "one outlet, and about fitness: not needed"
+  },
+  {
+   "claim": "Arsenal explored summer deals for Rogers, Vinícius and Álvarez",
+   "reason": "transfer story: never used"
+  },
+  {
+   "claim": "Mourinho's record v Arsenal before kick-off: 12 wins, 3 defeats in 23",
+   "reason": "only one outlet (Guardian)"
+  },
+  {
+   "claim": "Arsenal are four points clear at the top of the Premier League / 'the Premier League champions'",
+   "reason": "not about this match; not needed (ESPN story and BBC each mention it once)"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Arsenal had drawn five in a row: was this the night the run ended?",
+  "data_answer": "It ended, the wrong way: Real Madrid scored four with their first seven shots (1.04 xG between them) and won 43 duels to 22; Arsenal had 17 shots but only 3 on target, and none of their 10 second-half shots hit the target.",
+  "evidence": [
+   "data/form/359.json",
+   "insights.json surprise_stat",
+   "insights.json team_story Shots on target, Duels won",
+   "insights.json banter_material second-half shots"
+  ],
+  "fan_heat": "Reddit unavailable (RSS 404); storyline carried by BBC, Guardian and ESPN",
+  "hook_angle": "Arsenal finally ended their run of five straight draws. By losing four-two.",
+  "why": "No Reddit signal; the six-game winless run is the strongest verified storyline (computed form + 3 trusted outlets), it is pure rival banter, and it lands on the match numbers (4 goals from 7 shots, 0 on target after the break)."
+ },
+ "credits_used": 2,
+ "notes": "Form for 359 (Arsenal) and 86 (Real Madrid) were already cached from the fixture check (0 credits). One news search ('Arsenal Real Madrid', --days 2): 2 credits; it returned BBC videos, the ESPN live blog, the ESPN match page and the Guardian report (already cached free). ESPN analysis story (Olley/Kirkland) was a free local fetch. No paid scrape. Reddit failed (RSS 404 on /r/soccer, /r/Gunners, /r/realmadrid), recorded in fan_buzz.status. Real Madrid form (data/form/86.json): WDWLWW in all competitions, so no clean winning run to claim beyond the Champions League 6/6. Mbappé's ESPN season-goal count ('his 22nd already this season') and ESPN story ('eight in the Champions League this season') are single-outlet; avoid. Next: Arsenal host Bournemouth on Sunday (BBC, Guardian, ESPN); Real Madrid host Osasuna (ESPN commentary)."
+}

@@ -1,0 +1,146 @@
+{
+ "id": "real-madrid-arsenal-2026-12-09",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": [
+  "t1",
+  "t3"
+ ],
+ "experiment": "learnings (j) 2nd test: hook = t1 streak (six games, no win) + shots for both clubs + paradox (out-shot Madrid, still lost), whole numbers, no xG on the cover; beat 1 IS the two-name question (Mbappé or Konsa, t3) with one spoken number per name, starting by about 4 s; banter beat on 0 second-half shots on target; at most 35 s",
+ "angle_source": "talking_point",
+ "fan_question": "Mbappé or Konsa: who decided it?",
+ "match": {
+  "pill": "ARS 2–4 RMA · UCL",
+  "league": "UCL"
+ },
+ "beats": [
+  {
+   "say": "Arsenal out-shot Madrid seventeen to eleven. Six games, no win.",
+   "emotion": "smug",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "ARSENAL 2–4 REAL MADRID · UCL",
+    "text": "ARSENAL *17* SHOTS\nMADRID 11\n6 GAMES, NO WIN",
+    "stamp": "LOVELY SHOOTING",
+    "source": "ESPN team stats · ESPN results (all comps)"
+   }
+  },
+  {
+   "say": "Mbappé or Konsa? Two goals. Forty-five minutes, then off.",
+   "emotion": "neutral",
+   "emote": [
+    [
+     1.2,
+     "shocked"
+    ]
+   ],
+   "card": {
+    "type": "compare",
+    "kicker": "WHO DECIDED IT?",
+    "teams": [
+     "MBAPPÉ",
+     "KONSA"
+    ],
+    "rows": [
+     {
+      "label": "GOALS",
+      "a": 2,
+      "b": 0,
+      "fa": "2",
+      "fb": "—"
+     },
+     {
+      "label": "SUBBED OFF AT",
+      "a": 0,
+      "b": 45,
+      "fa": "—",
+      "fb": "45'"
+     }
+    ],
+    "sub": "Mbappé beat Konsa one v one for goal 3 · Saliba on at half-time",
+    "source": "ESPN player stats · ESPN line-ups · BBC Sport"
+   }
+  },
+  {
+   "say": "Madrid's first seven shots? Four goals. Two inside four minutes.",
+   "emotion": "excited",
+   "hit": true,
+   "card": {
+    "type": "stat",
+    "kicker": "MADRID'S FIRST",
+    "value": "7",
+    "unit": "shots",
+    "label": "*4* goals · 1.04 xG between them",
+    "sub": "2–0 after 4 minutes",
+    "source": "ESPN shot map · ESPN report"
+   }
+  },
+  {
+   "say": "Ha! Arsenal after the break: ten shots. Zero on target.",
+   "emotion": "laughing",
+   "emote": [
+    [
+     2.4,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "banter",
+    "kicker": "BANTER ALERT",
+    "text": "10 SHOTS\n*0* ON TARGET",
+    "stamp": "SECOND HALF",
+    "sub": "Arsenal after half-time · Dowman's last kick hit the post",
+    "source": "ESPN shot map · ESPN team stats · ESPN commentary"
+   }
+  },
+  {
+   "say": "Mbappé: two goals, three on target, and Raya denied the hat-trick.",
+   "emotion": "excited",
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "SCOUT'S PICK: BEST",
+    "name": "Kylian Mbappé",
+    "team": "Real Madrid",
+    "stats": [
+     [
+      "goals",
+      "2"
+     ],
+     [
+      "shots on target",
+      "3 of 5"
+     ],
+     [
+      "xG",
+      "0.83"
+     ],
+     [
+      "duels won",
+      "5"
+     ]
+    ],
+    "source": "ESPN player stats · ESPN commentary"
+   }
+  },
+  {
+   "say": "Madrid: six from six, top of the table. Mbappé or Konsa? Send this to the Arsenal fan still counting those seventeen shots.",
+   "emotion": "happy",
+   "emote": [
+    [
+     0.2,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "MBAPPÉ\nOR *KONSA*?",
+    "size": 120,
+    "sub": "Real Madrid 1st, 6 wins from 6 · Arsenal 9th, out of the top 8",
+    "source": "ESPN / BBC Sport UCL table · ESPN report"
+   }
+  }
+ ]
+}
