@@ -90,8 +90,9 @@
     "kicker": "BANTER ALERT",
     "text": "10 SHOTS\n*0* ON TARGET",
     "stamp": "SECOND HALF",
-    "sub": "Arsenal after half-time · Dowman's last kick hit the post",
-    "source": "ESPN shot map · ESPN team stats · ESPN commentary"
+    "sub": "Arsenal after half-time",
+    "source": "ESPN shot map · ESPN team stats · ESPN commentary",
+    "size": 110
    }
   },
   {
@@ -115,10 +116,6 @@
      [
       "xG",
       "0.83"
-     ],
-     [
-      "duels won",
-      "5"
      ]
     ],
     "source": "ESPN player stats · ESPN commentary"
