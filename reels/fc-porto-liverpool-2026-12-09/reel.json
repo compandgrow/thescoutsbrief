@@ -23,7 +23,8 @@
     "kicker": "LIVERPOOL 1–2 PORTO · UCL",
     "text": "LIV *7* ON TARGET\nPORTO 3\n1ST WIN IN ENGLAND",
     "stamp": "BOTTLED IT",
-    "source": "ESPN team stats · BBC Sport · ESPN report · The Guardian"
+    "source": "ESPN team stats · BBC Sport · ESPN report · The Guardian",
+    "stamp_dy": 40
    }
   },
   {
@@ -75,10 +76,10 @@
    "card": {
     "type": "banter",
     "kicker": "BANTER ALERT",
-    "text": "PORTO: *0*\nON TARGET\nFOR 79 MINUTES",
+    "text": "PORTO: *0* ON TARGET\nFOR 79 MINUTES",
     "stamp": "THEN TWO GOALS",
-    "size": 110,
-    "sub": "From 80': 3 on target, 2 goals · ESPN win probability for Porto after Wirtz's goal: 4.4%",
+    "size": 96,
+    "sub": "From 80': 3 on target, 2 goals",
     "source": "ESPN shot map · ESPN commentary"
    }
   },
@@ -109,10 +110,6 @@
      [
       "goals prevented",
       "+0.81"
-     ],
-     [
-      "goals conceded",
-      "1"
      ]
     ],
     "source": "ESPN player stats · ESPN match leaders"
