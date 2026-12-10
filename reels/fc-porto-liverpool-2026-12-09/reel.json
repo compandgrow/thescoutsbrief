@@ -45,10 +45,10 @@
     ],
     "rows": [
      {
-      "label": "SHOTS ON TARGET",
-      "a": 0,
+      "label": "xG · NONE ON TARGET",
+      "a": 0.91,
       "b": 0,
-      "fa": "0 of 2",
+      "fa": "0.91",
       "fb": "—"
      },
      {
@@ -147,9 +147,7 @@
     "type": "outro",
     "kicker": "@THESCOUTBRIEF",
     "text": "KOUMAS\nOR *ALISSON*?",
-    "size": 120,
-    "sub": "Two defeats in a row · Liverpool 7th on 12 pts · top 8 go straight through",
-    "source": "ESPN results · ESPN / BBC Sport UCL table"
+    "size": 120
    }
   }
  ]
