@@ -23,7 +23,8 @@
     "kicker": "ARSENAL 2–4 REAL MADRID · UCL",
     "text": "ARSENAL *17* SHOTS\nMADRID 11\n6 GAMES, NO WIN",
     "stamp": "LOVELY SHOOTING",
-    "source": "ESPN team stats · ESPN results (all comps)"
+    "source": "ESPN team stats · ESPN results (all comps)",
+    "stamp_dy": 70
    }
   },
   {
@@ -51,6 +52,13 @@
       "fb": "—"
      },
      {
+      "label": "GOAL 3: ONE V ONE",
+      "a": 1,
+      "b": 0,
+      "fa": "WON",
+      "fb": "BEATEN"
+     },
+     {
       "label": "SUBBED OFF AT",
       "a": 0,
       "b": 45,
@@ -58,8 +66,7 @@
       "fb": "45'"
      }
     ],
-    "sub": "Mbappé beat Konsa one v one for goal 3 · Saliba on at half-time",
-    "source": "ESPN player stats · ESPN line-ups · BBC Sport"
+    "source": "ESPN player stats · ESPN line-ups · BBC Sport · The Guardian"
    }
   },
   {
@@ -122,7 +129,7 @@
    }
   },
   {
-   "say": "Madrid: six from six, top of the table. Mbappé or Konsa? Send this to the Arsenal fan still counting those seventeen shots.",
+   "say": "Mbappé or Konsa? Send this to the Arsenal fan still counting those seventeen shots.",
    "emotion": "happy",
    "emote": [
     [
@@ -135,8 +142,7 @@
     "kicker": "@THESCOUTBRIEF",
     "text": "MBAPPÉ\nOR *KONSA*?",
     "size": 120,
-    "sub": "Real Madrid 1st, 6 wins from 6 · Arsenal 9th, out of the top 8",
-    "source": "ESPN / BBC Sport UCL table · ESPN report"
+    "source": "ESPN team stats"
    }
   }
  ]
