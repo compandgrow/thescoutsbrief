@@ -1,14 +1,31 @@
-FIX
+PASS
 
 # Review: fc-porto-liverpool-2026-12-09 (Liverpool 1-2 FC Porto, UCL)
 
-Reviewer, 2026-12-10. Round 1. I checked every number against the cached raw pages in `data/research/` and against `shots_espn.json`, not only against insights.json.
+Reviewer, 2026-12-10. **Round 2. Round 1 was FIX** (two card fixes: the beat-1 compare card recounted the hook's measure, and the outro `sub` was never drawn). Both are fixed in the re-rendered `out/reel.mp4`. I made fresh sheets (review_a.jpg, review_b.jpg) and full-res frames at 0 / 6.5 / 8.5 / 31.5 s (review_t*.jpg) and re-ran every check below.
 
-## Fix list
-1. **Beat 1 (proof / two-name question), compare card: the reason behind the paradox is not on screen.** The `sub` line ("Koumas: 0.91 xG, missed the 0.77 xG chance at 0-0 · Alisson: −1.00 goals prevented") is never drawn, because `templates/match-reel.html` → `build()` ignores `sub` for `compare` cards (the frame at 8.5 s shows only the two rows). So the viewer hears and sees just "Koumas 0 of 2 shots on target / Alisson 1 of 3 saves". That is another count of the hook's own measure (shots on target), which `config/format.json` → `structure[1]` and the learnings beat-1 rule forbid (the liverpool-chelsea failure). The real reason, Koumas wasting 0.91 xG including the biggest chance of the match at 0-0, is missing. Exact change in `reel.json` beat 1 `card.rows[0]`: `{"label": "xG · NONE ON TARGET", "a": 0.91, "b": 0, "fa": "0.91 · 0 of 2", "fb": "—"}`. Optionally add a row `{"label": "BIGGEST CHANCE · 37' AT 0-0", "a": 0.77, "b": 0, "fa": "0.77 xG · WIDE", "fb": "—"}`. Keep the `SAVES` row (fb "1 of 3"). The spoken line can stay as it is ("Zero on target" still matches the card). Fixing the template to render `sub` on compare cards would also work. This needs only a video re-render: no new voice, and the beat timing does not change. Then re-check the frame at about 8 s.
-2. **Beat 5 (outro): the `sub` is also not rendered.** `build()` ignores `sub` for `outro` too. "Two defeats in a row · Liverpool 7th on 12 pts · top 8 go straight through" (t2) is therefore missing from the screen, although reel.json and the card source claim it. Either render it (same template fix as item 1) or delete the `sub` and its source from reel.json so the record matches the film. t2 is in the caption, so this is not a facts problem.
+## Round-1 fixes confirmed
+1. **Beat 1 compare card.** The frame at 8.5 s shows "WHO COST LIVERPOOL? · KOUMAS v ALISSON" with two rows: "xG · NONE ON TARGET: 0.91 / —" and "SAVES: — / 1 of 3". The card now shows *why* each cost Liverpool (Koumas wasted 0.91 xG with nothing on target; Alisson saved 1 of 3), instead of recounting shots on target. It stays in sync with "Zero on target. One save." Numbers re-checked in the raw page ESPN player stats `data/research/scrape_827544db727e.json`:
+   - LIV forwards row 3 (Koumas): TCH 18, xG 0.91, SOG 0, SHOT 2
+   - Alisson keeper row: GA 2, SV 1, SOGA 3, GP −1.00
+   - The figures also match insights.json and shots_espn.json (two Koumas shots, n13 37' off target, 0.77 xG).
+   Nothing is clipped or overlapping.
+2. **Outro.** `sub` and `source` are removed from the beat-5 card in reel.json. The frame at 31.5 s shows only "@THESCOUTBRIEF / KOUMAS OR ALISSON?" with no source line, which is right because the card has no number. Record and film now agree. t2 (7th, 12 pts, two defeats) is still only in the caption and was fact-checked in round 1.
 
-Everything else passes. After items 1-2, re-render and re-run the frame check. No re-script or re-voice is needed.
+## Non-blocking note
+- **Beat 1 record cleanup.** reel.json still has the compare card's `sub` ("Koumas: 0.91 xG, missed the 0.77 xG chance at 0-0 · Alisson: −1.00 goals prevented"). The template does not draw it on compare cards.
+- Every figure in it is verified and also in the caption, so there is no facts risk.
+- For record hygiene, delete it on the next edit, or make `build()` render `sub` for compare and outro cards. This does not block posting.
+
+## No regressions
+- Voice and timing are unchanged: timing.json 35.416 s and the same beat boundaries. Captions stay in sync on every beat in review_a.
+- Frame 0 (cover) still shows the full payoff with the BOTTLED IT stamp.
+- The banter, best-player and Iraola cards are as in round 1: text is readable at phone size (review_b) and nothing is clipped or empty.
+- Specs re-probed on the new MP4: 1080x1920, H.264 + AAC 44.1 kHz stereo, 35.43 s, 6 beats, integrated −14.7 LUFS.
+- caption.txt is unchanged.
+
+---
+Round-1 detail (still valid; re-checked where the cards changed):
 
 ## 1. Facts (raw pages opened)
 | Claim (where) | Raw evidence | OK |
