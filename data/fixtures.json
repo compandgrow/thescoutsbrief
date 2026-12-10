@@ -1,67 +1,6 @@
 {
- "generated": "2026-12-09T23:51:38Z",
+ "generated": "2026-12-10T17:51:46Z",
  "fixtures": [
-  {
-   "espn_id": "401915371",
-   "slug": "rb-leipzig-manchester-united",
-   "date": "2026-12-08",
-   "team": "MUN",
-   "teams_text": [
-    "Manchester United",
-    "RB Leipzig"
-   ],
-   "competition": "UEFA Champions League",
-   "score": null,
-   "watched": [
-    "MUN"
-   ]
-  },
-  {
-   "espn_id": "401915285",
-   "slug": "manchester-city-barcelona",
-   "date": "2026-12-08",
-   "team": "MCI",
-   "teams_text": [
-    "Barcelona",
-    "Manchester City"
-   ],
-   "competition": "UEFA Champions League",
-   "score": null,
-   "watched": [
-    "MCI",
-    "BAR"
-   ]
-  },
-  {
-   "espn_id": "401915284",
-   "slug": "slavia-prague-bayern-munich",
-   "date": "2026-12-08",
-   "team": "BAY",
-   "teams_text": [
-    "Bayern Munich",
-    "Slavia Prague"
-   ],
-   "competition": "UEFA Champions League",
-   "score": null,
-   "watched": [
-    "BAY"
-   ]
-  },
-  {
-   "espn_id": "401915286",
-   "slug": "paris-saint-germain-aston-villa",
-   "date": "2026-12-08",
-   "team": "PSG",
-   "teams_text": [
-    "Aston Villa",
-    "Paris Saint-Germain"
-   ],
-   "competition": "UEFA Champions League",
-   "score": null,
-   "watched": [
-    "PSG"
-   ]
-  },
   {
    "espn_id": "401915369",
    "slug": "fc-porto-liverpool",
