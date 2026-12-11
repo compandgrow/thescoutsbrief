@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 185,
+  "credits": 193,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -7740,6 +7740,146 @@
    {
     "at": "2026-12-10T23:51:34Z",
     "what": "local scrape https://www.espn.co.uk/football/team/fixtures/_/id/160",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-11T17:51:22Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/364",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-11T17:51:22Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/360",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-11T17:51:23Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/382",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-11T17:51:24Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/363",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-11T17:51:24Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/359",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-11T17:51:25Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/367",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-11T17:51:25Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/86",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-11T17:51:26Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/83",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-11T17:51:27Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/132",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-11T17:51:27Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/1068",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-11T17:51:28Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/160",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-11T17:52:07Z",
+    "what": "search footballer fallout manager dropped red card ban this week",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-11T17:52:14Z",
+    "what": "scrape https://apnews.com/article/premier-league-united-pochettino-chelsea-liverpool-city-98959439c66e0c22ea6787e5b46dbfac",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-11T17:52:18Z",
+    "what": "scrape https://apnews.com/article/premier-league-arsenal-tottenham-newcastle-sunderland-fulham-8fe47e58e158db60e7440f370fc8a226",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-11T17:52:35Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/teams/liverpool",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-11T17:52:42Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/teams/chelsea",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-11T17:52:43Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/teams/manchester-united",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-11T17:52:44Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/teams/liverpool",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-11T17:52:45Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/teams/barcelona",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-11T17:52:45Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/teams/atletico-madrid",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-11T17:52:52Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/articles/cmpwg0lqxkd4o",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-11T17:53:03Z",
+    "what": "scrape https://www.bbc.co.uk/sport/football/live/crp3ev58j54lt",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-11T17:53:06Z",
+    "what": "scrape https://www.theguardian.com/football/julian-alvarez",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-11T17:53:07Z",
+    "what": "local scrape https://www.theguardian.com/football/atleticomadrid",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-11T17:53:22Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/_/id/1068/atletico-madrid",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-11T17:53:30Z",
+    "what": "local scrape https://www.espn.co.uk/football/story/_/id/50661968/barcelona-atletico-madrid-raphinha-julian-alvarez",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-11T17:53:42Z",
+    "what": "search Juli\u00e1n Alvarez Barcelona fined approach Atl\u00e9tico apology fans",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-11T17:53:45Z",
+    "what": "local scrape https://www.theguardian.com/football/2026/oct/27/barcelona-fined-503-over-their-approach-for-atletico-madrid-star-alvarez",
     "credits": 0
    }
   ]
