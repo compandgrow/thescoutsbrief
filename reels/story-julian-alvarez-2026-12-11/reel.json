@@ -1,0 +1,182 @@
+{
+ "id": "story-julian-alvarez-2026-12-11",
+ "series": "scout-files",
+ "story_id": "julian-alvarez-2026-12-11",
+ "format_version": "story-2",
+ "experiment": "user 3-Dec structure #3 of 3: contradiction cold open (Atlético's striker, dream = Barcelona) with the name on the card, 9-word new-conflict beat 1 (booed by own fans), two-sided question as the first evidence line (~7 s) with 2030 pinned, repeated in the outro",
+ "presenter": "frog2d",
+ "music": "noir",
+ "match": {
+  "pill": "SCOUT FILES #14 · JULIÁN ÁLVAREZ",
+  "league": "STORY"
+ },
+ "beats": [
+  {
+   "say": "Atlético's striker. His dream? Barcelona.",
+   "caption": "Atlético's striker. His dream? Barcelona.",
+   "emotion": "smug",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "SCOUT FILES #14 · JULIÁN ÁLVAREZ",
+    "text": "ATLÉTICO'S\nSTRIKER.\nHIS DREAM:\n*BARÇA*.",
+    "source": "BBC Sport, Reuters/Guardian, ESPN",
+    "word_at": [
+     0.0,
+     0.75,
+     1.42,
+     1.7,
+     2.21
+    ]
+   },
+   "max_pause": 0.15,
+   "tempo": 1.1
+  },
+  {
+   "say": "Atlético said no. Then his own fans booed him.",
+   "caption": "Atlético said no. Then his own fans booed him.",
+   "emotion": "angry",
+   "card": {
+    "type": "board",
+    "kicker": "THE EVIDENCE",
+    "source": "BBC Sport, Reuters/Guardian, ESPN",
+    "items": [
+     {
+      "kind": "clip",
+      "x": 40,
+      "y": 30,
+      "w": 300,
+      "rot": -3,
+      "beat": 1,
+      "at": 0.0,
+      "head": "'FULFIL HIS DREAM'",
+      "text": "Playing for Barça, he said. Atlético refused to sell.",
+      "sub": "Summer 2026 · BBC, Reuters, ESPN"
+     },
+     {
+      "kind": "note",
+      "x": 385,
+      "y": 30,
+      "w": 280,
+      "size": 90,
+      "rot": 2,
+      "beat": 1,
+      "at": 3.0,
+      "big": "BOOED",
+      "text": "By Atlético's own fans"
+     },
+     {
+      "kind": "note",
+      "x": 715,
+      "y": 30,
+      "w": 285,
+      "size": 100,
+      "rot": 4,
+      "beat": 2,
+      "at": 4.6,
+      "big": "2030",
+      "text": "His contract runs to June"
+     },
+     {
+      "kind": "note",
+      "x": 40,
+      "y": 235,
+      "w": 290,
+      "size": 100,
+      "rot": -2,
+      "beat": 3,
+      "at": 3.4,
+      "big": "€602",
+      "text": "Spanish FA fine on Barça · £503"
+     },
+     {
+      "kind": "stamp",
+      "x": 390,
+      "y": 270,
+      "rot": -8,
+      "beat": 3,
+      "at": 4.8,
+      "text": "FINED",
+      "w": 250
+     },
+     {
+      "kind": "quote",
+      "x": 715,
+      "y": 235,
+      "w": 300,
+      "rot": -2,
+      "beat": 4,
+      "at": 4.6,
+      "text": "It was a *mistake*. I understand why the fans are angry.",
+      "who": "Julián Álvarez, BBC Sport/Reuters, Oct 2026"
+     }
+    ],
+    "strings": [
+     [
+      0,
+      1,
+      0.4
+     ],
+     [
+      1,
+      2,
+      0.4
+     ],
+     [
+      0,
+      3,
+      0.4
+     ],
+     [
+      3,
+      5,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "say": "So, Atlético fans: forgive him, or never? He's signed until twenty thirty.",
+   "caption": "So, Atlético fans: forgive him, or never? He's signed until 2030.",
+   "emotion": "excited"
+  },
+  {
+   "say": "And the wild part? Barcelona got fined for chasing him. Six hundred and two euros.",
+   "caption": "And the wild part? Barcelona got fined for chasing him. €602.",
+   "emotion": "smug",
+   "hit": true,
+   "max_pause": 0.2
+  },
+  {
+   "say": "Then he scored the winner against Deportivo, and said sorry. 'It was a mistake.'",
+   "caption": "Then he scored the winner against Deportivo, and said sorry. 'It was a mistake.'",
+   "emotion": "excited"
+  },
+  {
+   "say": "Barça? Beaten Atlético twice since. Flick: 'That's in the past.'",
+   "caption": "Barça? Beaten Atlético twice since. Flick: 'That's in the past.'",
+   "emotion": "smug",
+   "card": {
+    "type": "stat",
+    "kicker": "SINCE THE SAGA",
+    "value": "2",
+    "unit": "WINS",
+    "label": "*BARÇA* v ATLÉTICO",
+    "sub": "2-1 away on 8 Nov. 2-1 at home on 2 Dec. Flick: *\"That's in the past.\"*",
+    "source": "BBC Sport, ESPN (Flick quote translated)"
+   }
+  },
+  {
+   "say": "Forgive him, or never? Send this to an Atlético fan, and follow for the next Scout File.",
+   "caption": "Forgive him, or never? Send this to an Atlético fan, and follow for the next Scout File.",
+   "emotion": "happy",
+   "card": {
+    "type": "outro",
+    "kicker": "YOUR VERDICT · ÁLVAREZ",
+    "text": "*FORGIVE*\nOR\n*NEVER*?",
+    "size": 130,
+    "source": "BBC Sport, Reuters/Guardian, ESPN"
+   }
+  }
+ ]
+}
