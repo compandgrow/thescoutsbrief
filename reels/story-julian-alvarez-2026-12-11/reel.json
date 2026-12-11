@@ -50,8 +50,7 @@
       "beat": 1,
       "at": 0.0,
       "head": "'FULFIL HIS DREAM'",
-      "text": "Playing for Barça, he said. Atlético refused to sell.",
-      "sub": "Summer 2026 · BBC, Reuters, ESPN"
+      "text": "Playing for Barça, he said. Atlético refused to sell."
      },
      {
       "kind": "note",
@@ -80,7 +79,7 @@
      {
       "kind": "note",
       "x": 40,
-      "y": 235,
+      "y": 250,
       "w": 290,
       "size": 100,
       "rot": -2,
@@ -91,8 +90,8 @@
      },
      {
       "kind": "stamp",
-      "x": 390,
-      "y": 270,
+      "x": 375,
+      "y": 265,
       "rot": -8,
       "beat": 3,
       "at": 4.8,
@@ -102,11 +101,11 @@
      {
       "kind": "quote",
       "x": 715,
-      "y": 235,
+      "y": 250,
       "w": 300,
       "rot": -2,
       "beat": 4,
-      "at": 4.6,
+      "at": 4.9,
       "text": "It was a *mistake*. I understand why the fans are angry.",
       "who": "Julián Álvarez, BBC Sport/Reuters, Oct 2026"
      }
@@ -148,8 +147,8 @@
    "max_pause": 0.2
   },
   {
-   "say": "Then he scored the winner against Deportivo, and said sorry. 'It was a mistake.'",
-   "caption": "Then he scored the winner against Deportivo, and said sorry. 'It was a mistake.'",
+   "say": "Days before that, he scored the winner against Deportivo, and said sorry. 'It was a mistake.'",
+   "caption": "Days before that, he scored the winner against Deportivo, and said sorry. 'It was a mistake.'",
    "emotion": "excited"
   },
   {
