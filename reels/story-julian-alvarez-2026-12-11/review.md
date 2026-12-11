@@ -1,4 +1,37 @@
-FIX
+PASS
+
+# Round 2 (2026-12-11): PASS
+
+I re-reviewed the new out/reel.mp4 (38.80 s). I remade out/review_a.jpg, out/review_b.jpg and out/review_f0.jpg. I added out/review_18_27.jpg (1 fps, 18-27 s) and out/review_board.jpg (the full board at 25.8 s), and read them all.
+
+Both round-1 fixes are done. Nothing new is blocking.
+
+1. **Fix 1 (order of events) done.**
+   - Beat 4's `say` and `caption` now read "Days before that, he scored the winner against Deportivo, and said sorry. 'It was a mistake.'"
+   - That matches the sources: the winner and apology were on Sat 24 Oct (BBC, Guardian/Reuters), and the fine was on Tue 27 Oct.
+   - Beat 4 now runs 19.38-26.16 s (timing.json).
+   - The quote card pins at about 24.3 s (`at` 4.9). The subtitle shows "'IT WAS A MISTAKE.'" at about 25 s, so the card lands just before the line is spoken and stays on screen for about 1.9 s before the cut.
+2. **Fix 2 (board overlap) done.**
+   - The clipping's `sub` line is gone, and the clipping text "Playing for Barça, he said. Atlético refused to sell." is fully readable.
+   - The €602 note and the quote card are at y 250. They only touch paper edges, as pinned notes do, and cover no text.
+   - The FINED stamp (x 375, y 265) sits between the €602 note and the quote card without covering either.
+   - The presenter's hat sits below all the items.
+
+Re-checked from the full checklist:
+- Frame 0 is unchanged: it shows the full "ATLÉTICO'S STRIKER. HIS DREAM: BARÇA." with the name in the kicker and pill.
+- The hook still ends at 2.97 s.
+- 1080x1920, H.264 + AAC.
+- 38.80 s. That is inside the format max of 40 s and the stories max of 45 s.
+- 7 beats and 84 spoken words.
+- Integrated loudness -14.7 LUFS.
+- The caption is unchanged and still ends with the share line.
+- No new facts or quotes were added. Everything else in round 1 still stands.
+
+Not committed, not posted.
+
+---
+
+FIX (round 1, resolved)
 
 # Review: story-julian-alvarez-2026-12-11 (Scout Files #14, Julián Álvarez), round 1
 
