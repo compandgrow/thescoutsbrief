@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 193,
+  "credits": 201,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -8141,6 +8141,36 @@
     "at": "2026-12-12T23:51:22Z",
     "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401876370/paris-fc-paris-saint-germain",
     "credits": 0
+   },
+   {
+    "at": "2026-12-12T23:51:57Z",
+    "what": "scrape https://www.espn.com/soccer/team-stats/_/gameId/401876370",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-12T23:51:59Z",
+    "what": "scrape https://www.espn.com/soccer/team-stats/_/gameId/401878742",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-12T23:52:03Z",
+    "what": "search Manchester City v Chelsea BBC Sport",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-12T23:52:04Z",
+    "what": "search Paris Saint-Germain v Paris FC BBC Sport",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-12T23:52:05Z",
+    "what": "scrape https://www.bbc.com/sport/football/live/cq7025dp5nj2t",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-12T23:52:05Z",
+    "what": "scrape https://www.bbc.com/sport/football/live/ck987m0zml4yt",
+    "credits": 1
    }
   ]
  }
