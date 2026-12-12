@@ -1,52 +1,6 @@
 {
- "generated": "2026-12-10T23:51:34Z",
+ "generated": "2026-12-12T17:51:27Z",
  "fixtures": [
-  {
-   "espn_id": "401915369",
-   "slug": "fc-porto-liverpool",
-   "date": "2026-12-09",
-   "team": "LIV",
-   "teams_text": [
-    "Liverpool",
-    "FC Porto"
-   ],
-   "competition": "UEFA Champions League",
-   "score": null,
-   "watched": [
-    "LIV"
-   ]
-  },
-  {
-   "espn_id": "401915367",
-   "slug": "real-madrid-arsenal",
-   "date": "2026-12-09",
-   "team": "ARS",
-   "teams_text": [
-    "Arsenal",
-    "Real Madrid"
-   ],
-   "competition": "UEFA Champions League",
-   "score": null,
-   "watched": [
-    "ARS",
-    "RMA"
-   ]
-  },
-  {
-   "espn_id": "401915366",
-   "slug": "atletico-madrid-psv-eindhoven",
-   "date": "2026-12-09",
-   "team": "ATM",
-   "teams_text": [
-    "PSV Eindhoven",
-    "Atl\u00e9tico de Madrid"
-   ],
-   "competition": "UEFA Champions League",
-   "score": null,
-   "watched": [
-    "ATM"
-   ]
-  },
   {
    "espn_id": "401878743",
    "slug": "leeds-united-liverpool",
@@ -847,6 +801,21 @@
    ]
   },
   {
+   "espn_id": "401939126",
+   "slug": "arsenal-bradford-city",
+   "date": "2027-01-08",
+   "team": "ARS",
+   "teams_text": [
+    "Bradford City",
+    "Arsenal"
+   ],
+   "competition": "English FA Cup",
+   "score": null,
+   "watched": [
+    "ARS"
+   ]
+  },
+  {
    "espn_id": "401939112",
    "slug": "liverpool-nottingham-forest",
    "date": "2027-01-09",
@@ -859,22 +828,6 @@
    "score": null,
    "watched": [
     "LIV"
-   ]
-  },
-  {
-   "espn_id": "401938986",
-   "slug": "manchester-united-chelsea",
-   "date": "2027-01-09",
-   "team": "MUN",
-   "teams_text": [
-    "Chelsea",
-    "Manchester United"
-   ],
-   "competition": "English FA Cup",
-   "score": null,
-   "watched": [
-    "MUN",
-    "CHE"
    ]
   },
   {
@@ -893,36 +846,6 @@
    ]
   },
   {
-   "espn_id": "401939126",
-   "slug": "arsenal-bradford-city",
-   "date": "2027-01-09",
-   "team": "ARS",
-   "teams_text": [
-    "Bradford City",
-    "Arsenal"
-   ],
-   "competition": "English FA Cup",
-   "score": null,
-   "watched": [
-    "ARS"
-   ]
-  },
-  {
-   "espn_id": "401938982",
-   "slug": "tottenham-hotspur-mansfield-town",
-   "date": "2027-01-09",
-   "team": "TOT",
-   "teams_text": [
-    "Mansfield Town",
-    "Tottenham Hotspur"
-   ],
-   "competition": "English FA Cup",
-   "score": null,
-   "watched": [
-    "TOT"
-   ]
-  },
-  {
    "espn_id": "401884687",
    "slug": "bayern-munich-borussia-monchengladbach",
    "date": "2027-01-09",
@@ -935,6 +858,37 @@
    "score": null,
    "watched": [
     "BAY"
+   ]
+  },
+  {
+   "espn_id": "401938986",
+   "slug": "manchester-united-chelsea",
+   "date": "2027-01-10",
+   "team": "MUN",
+   "teams_text": [
+    "Chelsea",
+    "Manchester United"
+   ],
+   "competition": "English FA Cup",
+   "score": null,
+   "watched": [
+    "MUN",
+    "CHE"
+   ]
+  },
+  {
+   "espn_id": "401938982",
+   "slug": "tottenham-hotspur-mansfield-town",
+   "date": "2027-01-10",
+   "team": "TOT",
+   "teams_text": [
+    "Mansfield Town",
+    "Tottenham Hotspur"
+   ],
+   "competition": "English FA Cup",
+   "score": null,
+   "watched": [
+    "TOT"
    ]
   },
   {
