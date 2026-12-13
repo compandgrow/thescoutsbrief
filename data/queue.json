@@ -1,55 +1,56 @@
 {
- "generated": "2026-12-12T23:51:22Z",
- "ready": [
+ "generated": "2026-12-13T17:51:28Z",
+ "ready": [],
+ "later_today": [
   {
-   "espn_id": "401876370",
-   "slug": "paris-fc-paris-saint-germain",
-   "date": "2026-12-12",
-   "team": "PSG",
+   "espn_id": "401879207",
+   "slug": "manchester-united-crystal-palace",
+   "date": "2026-12-13",
+   "team": "MUN",
    "teams_text": [
-    "Paris Saint-Germain",
-    "Paris FC"
-   ],
-   "competition": "French Ligue 1",
-   "score": "2-0",
-   "watched": [
-    "PSG"
-   ],
-   "favourite_involved": true,
-   "winner_key": "PSG",
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": true,
-   "why": "a favourite played"
-  },
-  {
-   "espn_id": "401878742",
-   "slug": "chelsea-manchester-city",
-   "date": "2026-12-12",
-   "team": "MCI",
-   "teams_text": [
-    "Manchester City",
-    "Chelsea"
+    "Crystal Palace",
+    "Manchester United"
    ],
    "competition": "English Premier League",
-   "score": "3-3",
+   "score": null,
    "watched": [
-    "CHE",
-    "MCI"
+    "MUN"
    ],
-   "favourite_involved": false,
-   "winner_key": null,
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": true,
-   "why": "two watched clubs met"
+   "favourite_involved": true
+  },
+  {
+   "espn_id": "401882769",
+   "slug": "osasuna-real-madrid",
+   "date": "2026-12-13",
+   "team": "RMA",
+   "teams_text": [
+    "Real Madrid",
+    "Osasuna"
+   ],
+   "competition": "Spanish LALIGA",
+   "score": null,
+   "watched": [
+    "RMA"
+   ],
+   "favourite_involved": true
+  },
+  {
+   "espn_id": "401884707",
+   "slug": "bayern-munich-tsg-hoffenheim",
+   "date": "2026-12-13",
+   "team": "BAY",
+   "teams_text": [
+    "TSG Hoffenheim",
+    "Bayern Munich"
+   ],
+   "competition": "German Bundesliga",
+   "score": null,
+   "watched": [
+    "BAY"
+   ],
+   "favourite_involved": true
   }
  ],
- "later_today": [],
  "not_making": [
   {
    "espn_id": "401878743",
@@ -90,6 +91,52 @@
    ],
    "favourite_involved": false,
    "winner_key": "BAR",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
+  },
+  {
+   "espn_id": "401878746",
+   "slug": "afc-bournemouth-arsenal",
+   "date": "2026-12-13",
+   "team": "ARS",
+   "teams_text": [
+    "Arsenal",
+    "AFC Bournemouth"
+   ],
+   "competition": "English Premier League",
+   "score": "4-1",
+   "watched": [
+    "ARS"
+   ],
+   "favourite_involved": false,
+   "winner_key": "ARS",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
+  },
+  {
+   "espn_id": "401882776",
+   "slug": "valencia-atletico-madrid",
+   "date": "2026-12-13",
+   "team": "ATM",
+   "teams_text": [
+    "Atl\u00e9tico de Madrid",
+    "Valencia"
+   ],
+   "competition": "Spanish LALIGA",
+   "score": "2-2",
+   "watched": [
+    "ATM"
+   ],
+   "favourite_involved": false,
+   "winner_key": null,
    "loser_key": null,
    "banter": false,
    "banter_by_favourite": false,
