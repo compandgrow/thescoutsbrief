@@ -26,3 +26,22 @@ Verdict: **FIX** (2 items, both small; every number checked out)
 ## FIX list
 1. Beat 1 (hook, kinetic card): the "SO DOMINANT" stamp sits across the lower half of the third line, "4TH DRAW IN 6". That line is the paradox payoff. It is on frame 0 (the cover) and during the slam at about 4.6 s. At that point the stamp is oversized and clipped off the left edge ("SO" cut off), and it blocks "DRAW IN 6". Earlier reviews removed stamps that covered text. Fix: move the stamp below the third line, shrink it, or drop it. Re-render and confirm frame 0 shows all three lines unobstructed.
 2. Beat 6 (outro) and the caption's last line: "Send this to the City fan who says we did enough." This presents what fans say as fact. trends.json has no fan_buzz (Reddit was unreachable), and "we" is ambiguous in the presenter's voice. Fix: reword so it makes no claim about what fans say. For example: "Send this to the City fan who calls 15 shots dominant." Apply the same change in beat 6's `say` and in the caption.
+
+---
+
+# ROUND 2
+
+Verdict: **PASS**
+
+Fresh frames cut from the new out/reel.mp4 (0 s, 4.6 s, 35 s, and a 4x4 sheet at one frame per 4 s).
+
+## Round 1 fixes
+1. Hook stamp: PASS. Frame 0 and the 4.6 s frame both show all three lines, "CITY 15 SHOTS / CHELSEA 7 / 4TH DRAW IN 6", fully legible. There is no stamp, and no text is clipped or covered. reel.json beat 1 has no stamp field.
+2. Outro and caption fan claim: PASS. Beat 6 `say` and the caption's last line both read "Send this to the City fan who calls fifteen shots dominant." That makes no claim about what fans think. 15 shots matches the BBC stats already verified in round 1.
+
+## Quick re-checks
+- Specs: 1080x1920, H.264 + AAC 44.1 kHz, 38.67 s (max 40; above the 28-35 target, noted only), 6 beats, -14.7 LUFS. Spoken words are about 77 (max 110).
+- Hook: 9 words (max 10). Beat 0 starts at 0.05 s in timing.json and "fifteen" comes within the first second or so (inside payoff_within_s = 3). Frame 0 shows the payoff.
+- Frames: the cards match their captions, there is no clipped text, and the emotions fit. The player card still has the known template overlap, where the presenter's head covers the lower stat tiles. The name, 6.59 rating and "74' header" stay visible, so this is not a fail.
+- Caption: the first line is a question. The numbers are unchanged from round 1. The share line is last before the hashtags.
+- Tone, banter, trends: unchanged from round 1 and still PASS. The "SO DOMINANT" stamp jab is gone; the remaining jabs ("Ha! 3 on target, 3 goals" and the CTA) are number-backed.

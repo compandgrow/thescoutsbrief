@@ -27,3 +27,24 @@ Verdict: FIX (round 1)
 - Contact sheets (review_a.jpg, review_b.jpg, review_f0.png in out/). There is no empty or clipped card at rest. The transient mid-animation frames (the half-drawn compare card, the "OR TORRES?" slam-in, "STEPPED EA...") resolve, apart from the overlaps above. The captions track the speech.
 - Player card overlap (known template behaviour). The presenter's head covers the lower tiles. Goals 1, shots 4 and xG 0.34 stay legible. The "crossbar 1" tile is mostly hidden, but the crossbar is spoken ("a goal, a crossbar, four shots") and is also in the caption, so no important information is lost. Accepted, no fix required.
 - Caption first-line rule. config has debate_question_in_caption_first_line true, but the caption first line is the hook (the caption.first_line rule). The question is the second paragraph, which matches the usual convention. No change.
+
+---
+
+# Round 2
+
+Verdict: FIX (round 2, one item left; escalate to the user if the producer wants to waive it)
+
+## Round 1 items re-checked
+
+1. Hook stamp: FIXED. out/f0.png shows no stamp. All four lines ("ELEVEN CLEAR / 2ND HALF SHOTS / PSG 7 / PARIS FC 6") are fully legible and clear of the presenter's head. Frame 0 is the full hook card.
+2. Hook payoff timing: NOT FIXED ENOUGH. timing.json has beat-level times only (beat 0 = 0.05-4.94 s), so I used voice.wav silence gaps and the caption word highlights in fresh frames. "Eleven clear" is spoken at about 0.1-1.2 s and "seven" at about 1.6-2.0 s, both inside the 3 s `format.json` hook.payoff_within_s. But "shots" is at about 2.4 s, "Paris FC" at about 3.0-3.4 s and "six" at about 3.6-3.9 s. The surprising part is the 7 v 6 pair (PSG barely out-shooting a team that was 2-0 down), and it is not complete until about 3.9 s, roughly 0.9 s late. The wording is an improvement on round 1 (about 5.5 s then), and word count is 10, which is OK. Change: cut "shots" and "Second half" from the spoken line so that "six" lands by 3 s, e.g. "Eleven clear. Seven shots to six, second half." (the caption already uses this) or "Eleven clear. PSG seven, Paris FC six." Keep "2ND HALF SHOTS" on the card, and re-run voice. If the producer deliberately keeps the current line as the learnings (j) experiment, record that waiver in reel.json `experiment` and the user decides, since this is round 2.
+3. Torres set-up: FIXED in the caption ("though he also set up the second (BBC Sport, Reuters)"). Beat 1 framing is acceptable now: the spoken "Three shots, none" reads as shots and goals, the card's GOALS "—" is true, and the caption carries the context. Optional: add "(set up the 2nd)" as a card sub. Not required.
+4. Banter card: FIXED. The sub now reads "Paris FC: 3 league games without a win" and the "STEPPED EARLY" stamp sits clear of it (frame at 18.5 s). The sub is supported by t2 and the form recount, and "still 3rd" is gone.
+
+## Rest, quick re-check
+
+- Numbers on cards, say and caption unchanged and match insights.json (11 clear, 7 v 6 second-half shots, 0.25 v 0.62 xG, 2.43 v 0.47, Ndjantou 4 shots / 1 goal / 0.34, Torres 3 shots / 1.14 xG). Names are as in the data. Sources unchanged, no club-leaning papers, nothing from `rejected`.
+- Caption: present, last content line is the share line before the hashtags, no unsupported claims.
+- Tone and banter: football only, each jab backed by a number or sourced fact, no red lines. Laughing beat present.
+- Specs: 1080x1920, H.264 + AAC, 36.77 s (under the 40 s max, but above the 35 s the experiment aimed for), 6 beats, -14.7 LUFS.
+- Beat 1 (7.8 s mark) and beat 3 frames are clean, with no clipped or overlapping text. Captions track the speech.

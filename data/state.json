@@ -589,6 +589,14 @@
    "mode": "auto",
    "at": "2026-12-11",
    "scheduled_for": "2026-12-11T19:15:22Z"
+  },
+  {
+   "espn_id": "401878742",
+   "reel": "chelsea-manchester-city-2026-12-12",
+   "zernio_post": "6b1de4a8f5efd5aa10680376",
+   "status": "scheduled",
+   "at": "2026-12-13",
+   "scheduled_for": "2026-12-13T01:19:00Z"
   }
  ],
  "skipped": [
@@ -736,6 +744,12 @@
    "espn_id": "401915366",
    "reason": "PSV Eindhoven 1-1 Atlético de Madrid: rival didn't lose to an unwatched club",
    "at": "2026-12-10"
+  },
+  {
+   "espn_id": "401876370",
+   "reel": "paris-fc-paris-saint-germain-2026-12-12",
+   "reason": "reviewer FIX after 2 rounds (hook 'six' lands ~0.9 s after 3 s payoff window); escalated, not posted",
+   "at": "2026-12-13"
   }
  ],
  "escalated": [
