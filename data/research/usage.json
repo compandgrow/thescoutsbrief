@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 201,
+  "credits": 207,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -8170,6 +8170,31 @@
    {
     "at": "2026-12-12T23:52:05Z",
     "what": "scrape https://www.bbc.com/sport/football/live/ck987m0zml4yt",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-12T23:53:10Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/6851",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-12T23:53:28Z",
+    "what": "search Paris Saint-Germain Paris FC",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-12T23:53:41Z",
+    "what": "search Manchester City Chelsea",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-12T23:54:05Z",
+    "what": "scrape https://www.reuters.com/sports/soccer/psg-cruise-derby-win-over-paris-fc-extend-ligue-1-lead-2026-12-12/",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-12T23:54:10Z",
+    "what": "scrape https://www.psg.fr/en/content/six-loyal-supporters-honoured-at-the-parc-des-princes-reactions-paris-saint-germain-paris-fc-ligue-1-20262027",
     "credits": 1
    }
   ]

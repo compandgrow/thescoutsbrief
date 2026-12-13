@@ -1,8 +1,18 @@
 {
  "team_id": "382",
  "source": "https://www.espn.co.uk/football/team/results/_/id/382",
- "fetched_at": "2026-12-09T17:48:03Z",
+ "fetched_at": "2026-12-12T23:51:14Z",
  "last": [
+  {
+   "date": "2026-12-12",
+   "opponent": "Chelsea",
+   "venue": "H",
+   "score": "3-3",
+   "result": "D",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401878742"
+  },
   {
    "date": "2026-12-08",
    "opponent": "Barcelona",
@@ -52,19 +62,9 @@
    "pens": false,
    "competition": "UEFA Champions League",
    "game_id": "401915379"
-  },
-  {
-   "date": "2026-11-21",
-   "opponent": "Fulham",
-   "venue": "H",
-   "score": "1-1",
-   "result": "D",
-   "pens": false,
-   "competition": "English Premier League",
-   "game_id": "401879233"
   }
  ],
- "run_newest_first": "LDWDDD",
+ "run_newest_first": "DLDWDD",
  "wins": 1,
  "draws": 4,
  "losses": 1,

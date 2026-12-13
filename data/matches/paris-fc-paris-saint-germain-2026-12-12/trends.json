@@ -1,0 +1,119 @@
+{
+ "match": "PSG 2-0 PFC",
+ "generated_at": "2026-12-12T23:58:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "PSG",
+   "type": "form",
+   "claim": "PSG have won each of their past 11 Ligue 1 games and are 11 points clear at the top (35 points; Marseille second on 24) going into the winter break.",
+   "numbers": {
+    "league_wins_in_a_row": 11,
+    "points": 35,
+    "points_clear": 11
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "BBC: 'PSG, who have won each of their past 11 league games, continue to cruise at the top'; table PSG 35 pts, Marseille 24 (data/research/scrape_7d41cfe7d672.json)",
+     "url": "https://www.bbc.com/sport/football/live/ck987m0zml4yt"
+    },
+    {
+     "what": "Reuters: 'The victory moves PSG up to 35 points, 11 ahead of Olympique de Marseille' (data/research/scrape_7e3e8ee064df.json)",
+     "url": "https://www.reuters.com/sports/soccer/psg-cruise-derby-win-over-paris-fc-extend-ligue-1-lead-2026-12-12/"
+    },
+    {
+     "what": "ESPN: headline 'PSG go 11 points clear in Ligue 1', and its 4 Dec headline 'Paris Saint-Germain beat Toulouse for 10th straight Ligue 1 win' on the same page (data/research/scrape_7f6baec9e184.json)",
+     "url": "https://www.espn.co.uk/football/match/_/gameId/401876370/paris-fc-paris-saint-germain"
+    }
+   ],
+   "hook_angle": "Eleven points clear, and in the second half Paris FC matched them shot for shot.",
+   "use_for": "hook",
+   "fresh_until": "2026-12-15"
+  },
+  {
+   "id": "t2",
+   "team": "PFC",
+   "type": "form",
+   "claim": "Paris FC have gone three league games without a win (lost at Brest 0-1, drew 0-0 with Le Mans, lost 0-2 at PSG) and are still third on 24 points.",
+   "numbers": {
+    "games_without_win": 3,
+    "points": 24,
+    "position": 3
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN results via data/form/6851.json (L, D, L newest first; the gap 2026-11-07 to 2026-11-22 is outside these three games)",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/6851"
+    },
+    {
+     "what": "Reuters: 'After three games without a win, Paris FC remain third on 24 points' (data/research/scrape_7e3e8ee064df.json)",
+     "url": "https://www.reuters.com/sports/soccer/psg-cruise-derby-win-over-paris-fc-extend-ligue-1-lead-2026-12-12/"
+    }
+   ],
+   "hook_angle": "Third in the table. Three games, no win.",
+   "use_for": "banter|context",
+   "fresh_until": "2026-12-15"
+  },
+  {
+   "id": "t3",
+   "team": "PSG",
+   "type": "milestone",
+   "claim": "The match was the 200th consecutive sell-out at the Parc des Princes.",
+   "numbers": {
+    "consecutive_sellouts": 200
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "PSG official site: 'which was the 200th consecutive sell-out match at the Parc des Princes' (data/research/scrape_82a59ad2a0b0.json)",
+     "url": "https://www.psg.fr/en/content/six-loyal-supporters-honoured-at-the-parc-des-princes-reactions-paris-saint-germain-paris-fc-ligue-1-20262027"
+    }
+   ],
+   "hook_angle": "Two hundred straight sell-outs. Seven second-half shots.",
+   "use_for": "outro",
+   "fresh_until": "2026-12-19"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": []
+ },
+ "rejected": [
+  {
+   "claim": "Paris FC are level on points with second-placed Lyon",
+   "reason": "BBC's own table has Marseille second on 24 and Lyon fourth on 23; Reuters says 11 ahead of Marseille"
+  },
+  {
+   "claim": "Paris FC won both league derbies last season",
+   "reason": "BBC prose conflicts with BBC's head-to-head list (PSG 2-1 Paris FC on 4 Jan 2026): neither used"
+  },
+  {
+   "claim": "PSG's Intercontinental Cup final against Mamelodi Sundowns",
+   "reason": "only a Reuters 'Read next' headline, not read or confirmed by a second outlet"
+  },
+  {
+   "claim": "Ndjantou came through Paris FC's academy",
+   "reason": "BBC only (match-report fact, fine as context in insights, not a talking point)"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Ndjantou or Torres: who won it for PSG?",
+  "data_answer": "Ndjantou scored the second goal and hit the crossbar from four shots; Torres had three shots and no goal but set up Ndjantou's finish. After 2-0 at minute 42, PSG's second half was 7 shots to Paris FC's 6.",
+  "evidence": [
+   "insights.json best_player",
+   "insights.json worst_player",
+   "insights.json team_story second-half shots",
+   "data trends t1"
+  ],
+  "fan_heat": "no Reddit data (Reddit unreachable); angle chosen by Scout from t1 plus the second-half shift",
+  "hook_angle": "Eleven points clear. Second half: seven PSG shots, six for Paris FC.",
+  "why": "stakes (t1) + one whole-number measure for both clubs + a paradox (the runaway leaders were level in the second half)"
+ },
+ "credits_used": 8,
+ "notes": "Reddit: engine/reddit.py match and club PSG both failed with 'Reddit RSS error 404' (no keys, RSS blocked), so fan_buzz is empty and the angle is Scout's own. Form: data/form/160.json (PSG W D W W D W incl. UCL) and data/form/6851.json (gap 2026-11-07 to 2026-11-22 noted; not relied on). Minutes: Reuters says the handball was in the eighth minute and Ndjantou's crossbar shot the 36th; ESPN has 10' for the penalty goal and 35' for the shot, so the script avoids those exact minutes. The credits figure (8) counts this match's team-stats scrape (1), BBC search (2) and scrape (1), the trend search (2), Reuters scrape (1) and psg.fr scrape (1)."
+}

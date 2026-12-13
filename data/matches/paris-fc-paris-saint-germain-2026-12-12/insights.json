@@ -1,0 +1,196 @@
+{
+ "match": {
+  "home": "Paris Saint-Germain",
+  "away": "Paris FC",
+  "home_short": "PSG",
+  "away_short": "PFC",
+  "score": "2-0",
+  "competition": "French Ligue 1",
+  "date": "2026-12-12"
+ },
+ "data_mode": "web (ESPN + BBC + Reuters cached in data/research/); no player ratings, best/worst are Scout's pick",
+ "headline": "Eleven points clear, PSG took 12 shots and 2.43 xG before the break, then managed 7 shots and 0.25 xG after it while Paris FC (6 shots, 0.62 xG) won the second half on chances; the 2-0 came from a retaken penalty and a Ndjantou finish.",
+ "team_story": [
+  {
+   "label": "Second-half shots",
+   "home": 7,
+   "away": 6,
+   "why_it_matters": "After 2-0 at minute 42, PSG's second half was level with Paris FC's on shots (first half: 12 v 6)",
+   "source": "analysis.py derived.json PSG_2nd / PAR_2nd, from shots_espn.json (ESPN shot map, https://www.espn.co.uk/football/match/_/gameId/401876370/paris-fc-paris-saint-germain)"
+  },
+  {
+   "label": "Second-half xG",
+   "home": 0.25,
+   "away": 0.62,
+   "why_it_matters": "Paris FC won the second half on chance quality; PSG's first half was 2.43 v 0.47",
+   "source": "analysis.py derived.json (sum of ESPN shot-map xG per half)"
+  },
+  {
+   "label": "Shots",
+   "home": 19,
+   "away": 12,
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401876370 Shots (data/research/scrape_60aacf8fe45e.json); BBC Match Stats (data/research/scrape_7d41cfe7d672.json)"
+  },
+  {
+   "label": "Shots on target",
+   "home": 5,
+   "away": 3,
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401876370 Shots; https://www.bbc.com/sport/football/live/ck987m0zml4yt Match Stats"
+  },
+  {
+   "label": "Touches in opposition box",
+   "home": 40,
+   "away": 15,
+   "why_it_matters": "PSG owned the box (both ESPN and BBC agree) yet the second half was level on shots",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401876370 Attack; https://www.bbc.com/sport/football/live/ck987m0zml4yt Match Stats 'Total touches inside the opposition box'"
+  },
+  {
+   "label": "xG (match)",
+   "home": 2.7,
+   "away": 1.08,
+   "why_it_matters": "0.79 of PSG's total is the retaken penalty",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401876370/paris-fc-paris-saint-germain Team Stats (data/research/scrape_7f6baec9e184.json)"
+  },
+  {
+   "label": "Possession %",
+   "home": 58,
+   "away": 42,
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401876370/paris-fc-paris-saint-germain Team Stats (BBC: 57.6 v 42.4)"
+  },
+  {
+   "label": "Hit woodwork",
+   "home": 1,
+   "away": 0,
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401876370 Shots; BBC report 'Ndjantou ... hit the crossbar'"
+  }
+ ],
+ "tactical_change": {
+  "team": "PSG",
+  "minute": 42,
+  "before": "4-3-3 (2-0 up, 12 shots in 42 min)",
+  "after": "4-3-3 (three subs 63-76, 7 second-half shots)",
+  "trigger": "score state: 2-0 at minute 42, then Rosenior's double half-time change for Paris FC (Gueu for Matondo and Ikone for Kebbal at 45/46)",
+  "effect": "The second-half shift: PSG shots 12 -> 7 and xG 2.43 -> 0.25, Paris FC shots 6 -> 6 and xG 0.47 -> 0.62. No formation change by either side (PSG 4-3-3, Paris FC 4-2-3-1).",
+  "evidence": [
+   {
+    "label": "PSG shots by half",
+    "before": 12,
+    "after": 7,
+    "source": "analysis.py derived.json PSG_1st/PSG_2nd (ESPN shot map)"
+   },
+   {
+    "label": "PSG xG by half",
+    "before": 2.43,
+    "after": 0.25,
+    "source": "analysis.py derived.json"
+   },
+   {
+    "label": "Paris FC shots by half",
+    "before": 6,
+    "after": 6,
+    "source": "analysis.py derived.json PAR_1st/PAR_2nd"
+   },
+   {
+    "label": "Paris FC xG by half",
+    "before": 0.47,
+    "after": 0.62,
+    "source": "analysis.py derived.json"
+   }
+  ],
+  "confidence": "medium"
+ },
+ "best_player": {
+  "name": "Quentin Ndjantou",
+  "team": "PSG",
+  "rating": null,
+  "stats": [
+   [
+    "goals",
+    "1"
+   ],
+   [
+    "shots",
+    "4"
+   ],
+   [
+    "shots on target",
+    "1"
+   ],
+   [
+    "xG",
+    "0.34"
+   ],
+   [
+    "hit the crossbar",
+    "1"
+   ]
+  ],
+  "why": "Scout's pick (no ratings): scored the second, hit the crossbar, most shots in the match (4); came through Paris FC's academy (BBC).",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401876370/paris-fc-paris-saint-germain Match Leaders (Total Shots 4, 1 SOG, 0.34 xG); https://www.bbc.com/sport/football/live/ck987m0zml4yt report; https://www.reuters.com/sports/soccer/psg-cruise-derby-win-over-paris-fc-extend-ligue-1-lead-2026-12-12/ (crossbar, goal)"
+ },
+ "worst_player": {
+  "name": "Ferran Torres",
+  "team": "PSG",
+  "rating": null,
+  "stats": [
+   [
+    "shots",
+    "3"
+   ],
+   [
+    "shots on target",
+    "1"
+   ],
+   [
+    "goals",
+    "0"
+   ],
+   [
+    "xG",
+    "1.14"
+   ],
+   [
+    "xG of one 7m miss",
+    "0.78"
+   ]
+  ],
+  "why": "Scout's pick (no ratings): 3 shots worth 1.14 xG between them and no goal, including a 7 m effort off target worth 0.78; he did slip the ball back to Ndjantou for the second, and played 70 minutes.",
+  "anger_worthy": false,
+  "source": "analysis.py derived.json players_by_xg (ESPN shot map: 14' 0.78 Off Target 7 m, 29', 32' 0.31 Saved); https://www.reuters.com/sports/soccer/psg-cruise-derby-win-over-paris-fc-extend-ligue-1-lead-2026-12-12/ and https://www.bbc.com/sport/football/live/ck987m0zml4yt (one-two for the second goal); ESPN lineups (off at 70')"
+ },
+ "surprise_stat": {
+  "value": "7 v 6",
+  "label": "second-half shots, PSG v Paris FC",
+  "context": "the league leaders, 11 points clear, were out-chanced in the second half (0.25 v 0.62 xG) after leading 2-0 at minute 42",
+  "source": "analysis.py derived.json (ESPN shot map)"
+ },
+ "result_context": {
+  "winner": "Paris Saint-Germain",
+  "loser": "Paris FC",
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [
+  {
+   "fact": "Paris FC have gone three league games without a win (L Brest 0-1, D Le Mans 0-0, L PSG 0-2) despite being third",
+   "source": "data/form/6851.json (ESPN results, no gap in this stretch); Reuters 'After three games without a win, Paris FC remain third on 24 points'"
+  },
+  {
+   "fact": "Kevin Trapp, a former PSG goalkeeper, saved Vitinha's first penalty but stepped off his line, so it was retaken and scored",
+   "source": "https://www.bbc.com/sport/football/live/ck987m0zml4yt report; https://www.reuters.com/sports/soccer/psg-cruise-derby-win-over-paris-fc-extend-ligue-1-lead-2026-12-12/"
+  },
+  {
+   "fact": "Paris FC had 15 touches in PSG's box against PSG's 40",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401876370 Attack; https://www.bbc.com/sport/football/live/ck987m0zml4yt Match Stats"
+  }
+ ],
+ "caveats": [
+  "No player ratings on the web path: best (Ndjantou) and worst (Torres) are Scout's pick from shots, xG and the match reports; label them so. Torres is not anger_worthy (he also set up the second goal).",
+  "Half-by-half numbers are sums of ESPN shot-map xG per shot: PSG 2.68 and Paris FC 1.09 in total versus ESPN's team figures 2.70 and 1.08. Quote whole-match xG from the team-stats figure and half xG as 'shot-map xG'.",
+  "ESPN lists Big Chances Created 2 v 2 but Missed 3 v 2: do not use big chances.",
+  "Do not use exact minutes for the penalty (ESPN 10', Reuters says handball in the eighth minute) or Ndjantou's crossbar (ESPN 35', Reuters 36th); 'in the first ten minutes' is safe for the penalty.",
+  "BBC says Paris FC are level with 'second-placed Lyon' but BBC's own table has Marseille second on 24; Reuters says PSG are 11 ahead of Marseille. Use Marseille and 11 points only. BBC also says Paris FC won both league derbies last season, but its own H2H list shows PSG won 2-1 on 4 Jan 2026: do not use it.",
+  "Shot-map minute for Paris FC's 45'+2' Kebbal chance (0.26 xG) counts in the first half."
+ ]
+}

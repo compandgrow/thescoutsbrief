@@ -1,0 +1,195 @@
+{
+ "match": {
+  "home": "Manchester City",
+  "away": "Chelsea",
+  "home_short": "MCI",
+  "away_short": "CHE",
+  "score": "3-3",
+  "competition": "English Premier League",
+  "date": "2026-12-12",
+  "espn_id": "401878742"
+ },
+ "headline": "City had fifteen shots to Chelsea's seven and 3.27 expected goals to 1.53, but Chelsea scored with all three of their shots on target and took a point at the Etihad.",
+ "team_story": [
+  {
+   "label": "Shots",
+   "home": 15,
+   "away": 7,
+   "why_it_matters": "City out-shot Chelsea more than two to one and still only drew.",
+   "source": "https://www.bbc.com/sport/football/live/cq7025dp5nj2t (Match Stats > Shots; also ESPN team-stats Shots 15 v 7; cache data/research/scrape_ef5e8f9f88be.json)"
+  },
+  {
+   "label": "Shots on target",
+   "home": 6,
+   "away": 3,
+   "why_it_matters": "Chelsea's three on target were all goals (Colwill 20', Rogers 74', Palmer 78'); City's six produced two goals plus Colwill's own goal.",
+   "source": "https://www.bbc.com/sport/football/live/cq7025dp5nj2t (Match Stats > Shots on target; goals from ESPN timeline; cache data/research/scrape_ef5e8f9f88be.json)"
+  },
+  {
+   "label": "Goalkeeper saves",
+   "home": 0,
+   "away": 4,
+   "why_it_matters": "Donnarumma made no saves; Martinez made four.",
+   "source": "https://www.bbc.com/sport/football/live/cq7025dp5nj2t (Match Stats > Goalkeeper saves; cache data/research/scrape_ef5e8f9f88be.json)"
+  },
+  {
+   "label": "Touches in opposition box",
+   "home": 34,
+   "away": 9,
+   "why_it_matters": "City lived in Chelsea's box (13 corners to 5).",
+   "source": "https://www.bbc.com/sport/football/live/cq7025dp5nj2t (Match Stats > Total touches inside the opposition box; corners 13 v 5; cache data/research/scrape_ef5e8f9f88be.json)"
+  },
+  {
+   "label": "xG (Opta)",
+   "home": 3.27,
+   "away": 1.53,
+   "why_it_matters": "Card only, never lead with it. ESPN commentary also gives City a 78.9% win probability when Ndiaye made it 2-1.",
+   "source": "https://www.bbc.com/sport/football/live/cq7025dp5nj2t (Match Stats > xG 3.2688 v 1.5268; cache data/research/scrape_ef5e8f9f88be.json)"
+  }
+ ],
+ "tactical_change": {
+  "team": "Manchester City",
+  "minute": 46,
+  "before": "4-2-3-1",
+  "after": "4-2-3-1",
+  "trigger": "Half-time substitution (Ndiaye for Semenyo) after trailing 1-0; Chelsea lost Emegha to a hamstring injury at 26'. Shape did not change (both teams listed 4-2-3-1 by BBC), so this is the second-half shift.",
+  "effect": "City's shots went from 4 in the first half to 11 in the second, and on target from 1 to 5; Chelsea's from 3 to 4 (on target 1 to 2).",
+  "evidence": [
+   {
+    "label": "City shots",
+    "before": 4,
+    "after": 11,
+    "source": "data/matches/chelsea-manchester-city-2026-12-12/shots_espn.json via analysis.py -> derived.json (MNC_1st / MNC_2nd; first half = minutes up to 45'+6')"
+   },
+   {
+    "label": "City shots on target",
+    "before": 1,
+    "after": 5,
+    "source": "data/matches/chelsea-manchester-city-2026-12-12/shots_espn.json via analysis.py -> derived.json"
+   },
+   {
+    "label": "Chelsea shots",
+    "before": 3,
+    "after": 4,
+    "source": "data/matches/chelsea-manchester-city-2026-12-12/shots_espn.json via analysis.py -> derived.json"
+   }
+  ],
+  "substitutions": "BBC lineups: Ndiaye for Semenyo 46' (ESPN lists 45'), Cherki for Bouaddi 82'; Chelsea: Welbeck for Emegha 26', Henderson for Welbeck 66', Gusto for Palestra 76' (BBC lineups)",
+  "confidence": "medium"
+ },
+ "best_player": {
+  "name": "Morgan Rogers",
+  "team": "Chelsea",
+  "rating": 6.59,
+  "rating_note": "BBC Sport reader average rating (fan vote, not Opta). Highest of any player in the match; BBC also lists him as Player of the match.",
+  "stats": [
+   [
+    "BBC reader rating",
+    "6.59"
+   ],
+   [
+    "Goal",
+    "1 (74', header)"
+   ],
+   [
+    "Shots",
+    "2"
+   ],
+   [
+    "Premier League appearance",
+    "100th"
+   ]
+  ],
+  "why": "Rogers headed Chelsea level at 74' from a Neto corner, his first headed goal in the top flight, in his 100th Premier League game, against his old club. Shot-map xG for the header was 0.07.",
+  "source": "https://www.bbc.com/sport/football/live/cq7025dp5nj2t (Player ratings: Rogers 6.59; Player of the match; live post 19:54 GMT (100th appearance, first headed goal); shots/xG from shots_espn.json; cache data/research/scrape_ef5e8f9f88be.json)"
+ },
+ "worst_player": {
+  "name": "Marc Guéhi",
+  "team": "Manchester City",
+  "rating": 5.0,
+  "rating_note": "BBC Sport reader average rating (fan vote). Lowest of players with 45+ minutes (Donnarumma 5.02 next). Welbeck 5.12 and Henderson 5.48 played under 45 minutes.",
+  "stats": [
+   [
+    "BBC reader rating",
+    "5.00"
+   ],
+   [
+    "Minutes",
+    "90+"
+   ],
+   [
+    "City goals conceded",
+    "3"
+   ],
+   [
+    "Shots on target faced by City",
+    "3, all goals"
+   ]
+  ],
+  "why": "Lowest reader rating among full-match players in a City defence that conceded with all three Chelsea shots on target. Not a clear individual error: the BBC ex-referee panel said there was no clear and obvious foul by Guéhi on Colwill in the build-up to City's third.",
+  "anger_worthy": false,
+  "source": "https://www.bbc.com/sport/football/live/cq7025dp5nj2t (Player ratings (City tab); live post 19:52 GMT 'Both decisions correct'; cache data/research/scrape_ef5e8f9f88be.json)"
+ },
+ "surprise_stat": {
+  "value": "3 on target, 3 goals",
+  "label": "Chelsea's shots on target and their goals",
+  "context": "Chelsea scored with every shot on target (Colwill 20', Rogers 74', Palmer 78'), while City needed 6 on target and a Colwill own goal for three.",
+  "source": "https://www.bbc.com/sport/football/live/cq7025dp5nj2t (Match Stats > Shots on target 6 v 3; goals from ESPN timeline Colwill 20', Rogers 74', Palmer 78'; cache data/research/scrape_ef5e8f9f88be.json)"
+ },
+ "extra_facts": [
+  {
+   "fact": "Haaland: six shots, three on target, one goal (52'), 1.98 xG by ESPN. His misses: 30' (0.68 xG, saved), 69' (0.47 xG, saved), 90'+11' (0.22 xG, over the bar).",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401878742/chelsea-manchester-city (Match Leaders > Total Shots; shot map; cache data/research/scrape_353decbecf86.json)"
+  },
+  {
+   "fact": "Martinez (Chelsea GK): four saves, seven shots on goal against, 3.41 xG conceded.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401878742/chelsea-manchester-city (Match Leaders > Saves; cache data/research/scrape_353decbecf86.json)"
+  },
+  {
+   "fact": "Chelsea led twice (1-0 at 20', 3-2 at 78') and did not win.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401878742/chelsea-manchester-city (scoring timeline: Colwill 20', Haaland 52', Ndiaye 62', Rogers 74', Palmer 78', Colwill OG 84'; cache data/research/scrape_353decbecf86.json)"
+  },
+  {
+   "fact": "City 13 corners to Chelsea 5; 34 touches in the opposition box to 9.",
+   "source": "https://www.bbc.com/sport/football/live/cq7025dp5nj2t (Match Stats; cache data/research/scrape_ef5e8f9f88be.json)"
+  },
+  {
+   "fact": "Both Chelsea and City goals after 74' arrived inside 10 minutes: 74' Rogers, 78' Palmer (after a long VAR check), 84' Colwill own goal (after VAR). ESPN: 11 minutes of added time.",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401878742/chelsea-manchester-city (commentary FT summary; cache data/research/scrape_353decbecf86.json)"
+  },
+  {
+   "fact": "Maresca after the match: 'Once again I believe we did enough to win the game.' Rogers: 'We couldn't believe he missed. The guy is a freak.' (on Haaland's late miss)",
+   "source": "https://www.bbc.com/sport/football/live/cq7025dp5nj2t (live posts 20:17 and 20:15 GMT; cache data/research/scrape_ef5e8f9f88be.json)"
+  }
+ ],
+ "season_context": [
+  {
+   "fact": "Chelsea have dropped 10 points from winning positions in the Premier League this season; only Fulham (12) and Brentford (11) have dropped more. City: 6.",
+   "source": "https://www.bbc.com/sport/football/live/cq7025dp5nj2t (live post 19:55 GMT and Head to Head > Points dropped from a winning position; cache data/research/scrape_ef5e8f9f88be.json)",
+   "note": "Single outlet (BBC/Opta). Not in trends.json as a talking point; do not use as a hook."
+  },
+  {
+   "fact": "League table after the match (BBC): City 2nd, 28 points; Chelsea 7th, 23 points.",
+   "source": "https://www.bbc.com/sport/football/live/cq7025dp5nj2t (Premier League table / Head to Head; cache data/research/scrape_ef5e8f9f88be.json)",
+   "note": "ESPN and BBC disagree on the gap to leaders Arsenal (ESPN 'could fall six points adrift', BBC 'three points behind'): do not state a gap."
+  }
+ ],
+ "result_context": {
+  "winner": null,
+  "loser": null,
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [],
+ "caveats": [
+  "No Opta/PitchAPI ratings on the web path. Best/worst use BBC Sport reader average ratings (fan vote), labelled as such; present them as 'BBC readers' rating'. Because they are fan ratings, worst_player is not anger_worthy.",
+  "Two xG models disagree: BBC/Opta says City 3.27 v Chelsea 1.53; summing ESPN's shot-map values gives City 3.58 v Chelsea 1.52 (derived.json). Use Opta numbers only on a card and never lead with xG.",
+  "ESPN lists Colwill's 84' own goal as a Chelsea shot row (situation 'Own Goal'); it is a City goal. analysis.py excludes it from Chelsea's shots (7 = BBC and ESPN team stats).",
+  "Substitution minute for Ndiaye: BBC 46', ESPN 45'. Say 'at half-time'.",
+  "Formations: BBC lists 4-2-3-1 for both sides, unchanged. The story is the second-half shift (City 4 shots in the first half, 11 in the second), not a formation change.",
+  "BBC says City are 'three points behind' leaders Arsenal; ESPN says they 'could fall six points adrift' (before Arsenal's game in hand). No gap is stated.",
+  "Off-pitch story about Rogers and Palmer leaving a hotel is excluded (private life, banter red line).",
+  "ESPN team-stats page fetch was blocked once by the agent proxy (403) but the page was cached through the local fetch path; the numbers match the BBC Opta table."
+ ]
+}

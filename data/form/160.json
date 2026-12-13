@@ -1,8 +1,18 @@
 {
  "team_id": "160",
  "source": "https://www.espn.co.uk/football/team/results/_/id/160",
- "fetched_at": "2026-12-08T23:47:54Z",
+ "fetched_at": "2026-12-12T23:51:19Z",
  "last": [
+  {
+   "date": "2026-12-12",
+   "opponent": "Paris FC",
+   "venue": "H",
+   "score": "2-0",
+   "result": "W",
+   "pens": false,
+   "competition": "French Ligue 1",
+   "game_id": "401876370"
+  },
   {
    "date": "2026-12-08",
    "opponent": "Aston Villa",
@@ -52,24 +62,12 @@
    "pens": false,
    "competition": "French Ligue 1",
    "game_id": "401876398"
-  },
-  {
-   "date": "2026-11-07",
-   "opponent": "Troyes",
-   "venue": "H",
-   "score": "1-0",
-   "result": "W",
-   "pens": false,
-   "competition": "French Ligue 1",
-   "game_id": "401876407"
   }
  ],
- "run_newest_first": "DWWDWW",
+ "run_newest_first": "WDWWDW",
  "wins": 4,
  "draws": 2,
  "losses": 0,
- "gaps": [
-  "2026-11-07 to 2026-11-21"
- ],
+ "gaps": [],
  "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
 }

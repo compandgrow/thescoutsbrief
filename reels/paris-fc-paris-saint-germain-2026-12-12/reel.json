@@ -1,0 +1,175 @@
+{
+ "id": "paris-fc-paris-saint-germain-2026-12-12",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": [
+  "t1",
+  "t2"
+ ],
+ "experiment": "learnings (j) 3rd-wave form: hook = t1 stakes (eleven points clear) + one whole-number measure for both clubs (second-half shots 7 v 6) + spoken paradox; no xG on the cover; beat 1 IS the two-name question (Ndjantou or Torres) with a spoken number per name and 'Pick one below.'; share line in outro; under 35 s",
+ "angle_source": "talking_point",
+ "fan_question": "Ndjantou or Torres: who won it for PSG?",
+ "match": {
+  "pill": "PSG 2–0 PFC · LIGUE 1",
+  "league": "Ligue 1"
+ },
+ "beats": [
+  {
+   "say": "Eleven clear. PSG seven shots, Paris FC six. Second half.",
+   "emotion": "smug",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "PSG 2–0 PARIS FC · LIGUE 1",
+    "text": "ELEVEN CLEAR\n2ND HALF SHOTS\nPSG *7*\nPARIS FC 6",
+    "source": "BBC Sport · Reuters · ESPN shot map"
+   }
+  },
+  {
+   "say": "Ndjantou or Torres? Four shots, one goal. Three shots, none. Pick one below.",
+   "emotion": "neutral",
+   "emote": [
+    [
+     1.2,
+     "shocked"
+    ]
+   ],
+   "card": {
+    "type": "compare",
+    "kicker": "WHO WON IT FOR PSG?",
+    "teams": [
+     "NDJANTOU",
+     "TORRES"
+    ],
+    "rows": [
+     {
+      "label": "SHOTS",
+      "a": 4,
+      "b": 3,
+      "fa": "4",
+      "fb": "3"
+     },
+     {
+      "label": "GOALS",
+      "a": 1,
+      "b": 0,
+      "fa": "1",
+      "fb": "—"
+     },
+     {
+      "label": "XG",
+      "a": 0.34,
+      "b": 1.14,
+      "fa": "0.34",
+      "fb": "1.14"
+     }
+    ],
+    "source": "ESPN match leaders · ESPN shot map"
+   }
+  },
+  {
+   "say": "Two-nil by minute forty-two. After the break, Paris FC out-created them.",
+   "emotion": "excited",
+   "pause_after": 0.25,
+   "card": {
+    "type": "compare",
+    "kicker": "AFTER 2–0 AT 42 MINUTES",
+    "teams": [
+     "PSG",
+     "PARIS FC"
+    ],
+    "rows": [
+     {
+      "label": "1ST HALF XG",
+      "a": 2.43,
+      "b": 0.47,
+      "fa": "2.43",
+      "fb": "0.47"
+     },
+     {
+      "label": "2ND HALF XG",
+      "a": 0.25,
+      "b": 0.62,
+      "fa": "0.25",
+      "fb": "0.62"
+     },
+     {
+      "label": "2ND HALF SHOTS",
+      "a": 7,
+      "b": 6,
+      "fa": "7",
+      "fb": "6"
+     }
+    ],
+    "source": "ESPN shot map (xG summed per half)"
+   }
+  },
+  {
+   "say": "Ha! Trapp, ex-PSG keeper, saved the penalty. Stepped off his line. Retake. Goal.",
+   "emotion": "laughing",
+   "emote": [
+    [
+     4.6,
+     "smug"
+    ]
+   ],
+   "hit": true,
+   "card": {
+    "type": "banter",
+    "kicker": "BANTER ALERT",
+    "text": "SAVED IT.\n*RETAKEN.*",
+    "stamp": "STEPPED EARLY",
+    "sub": "Paris FC: 3 league games without a win",
+    "source": "BBC Sport · Reuters · ESPN results",
+    "size": 110
+   }
+  },
+  {
+   "say": "Scout's pick: Ndjantou. A goal, a crossbar, four shots.",
+   "emotion": "excited",
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "SCOUT'S PICK: BEST",
+    "name": "Quentin Ndjantou",
+    "team": "Paris Saint-Germain",
+    "stats": [
+     [
+      "goals",
+      "1"
+     ],
+     [
+      "shots",
+      "4"
+     ],
+     [
+      "xG",
+      "0.34"
+     ],
+     [
+      "crossbar",
+      "1"
+     ]
+    ],
+    "source": "ESPN match leaders · BBC Sport · Reuters"
+   }
+  },
+  {
+   "say": "Ndjantou or Torres? Pick one below. Send this to the Marseille fan, eleven points back.",
+   "emotion": "happy",
+   "emote": [
+    [
+     2.4,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "NDJANTOU\nOR *TORRES*?",
+    "size": 120,
+    "source": "Reuters · BBC Sport"
+   }
+  }
+ ]
+}

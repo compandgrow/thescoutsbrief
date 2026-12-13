@@ -1,0 +1,152 @@
+{
+ "id": "chelsea-manchester-city-2026-12-12",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": [
+  "t1",
+  "t2"
+ ],
+ "experiment": "learnings (j) test + (k): hook = t1 (fourth draw in six) + shots for both clubs + paradox, whole numbers, no xG; beat 1 IS the two-name question (Haaland or Martinez) with one spoken number per name, then 'Pick one below.'; beat 2 opens with a whole-number second surprise (3 on target, 3 goals); at most 35 s",
+ "angle_source": "data",
+ "fan_question": "Haaland's misses or Martinez's saves: who took the points?",
+ "match": {
+  "pill": "MCI 3–3 CHE · PL",
+  "league": "PL"
+ },
+ "beats": [
+  {
+   "say": "City: fifteen shots. Chelsea: seven. Fourth draw in six.",
+   "emotion": "smug",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "MAN CITY 3–3 CHELSEA · PL",
+    "text": "CITY *15* SHOTS\nCHELSEA 7\n4TH DRAW IN 6",
+    "source": "BBC Sport Match Stats · ESPN results (all comps)"
+   }
+  },
+  {
+   "say": "Haaland or Martínez? Six shots, one goal. Four saves. Pick one below.",
+   "emotion": "neutral",
+   "emote": [
+    [
+     1.3,
+     "shocked"
+    ]
+   ],
+   "card": {
+    "type": "compare",
+    "kicker": "WHO TOOK THE POINTS?",
+    "teams": [
+     "HAALAND",
+     "MARTÍNEZ"
+    ],
+    "rows": [
+     {
+      "label": "SHOTS",
+      "a": 6,
+      "b": 0,
+      "fa": "6",
+      "fb": "—"
+     },
+     {
+      "label": "GOALS",
+      "a": 1,
+      "b": 0,
+      "fa": "1",
+      "fb": "—"
+     },
+     {
+      "label": "SAVES",
+      "a": 0,
+      "b": 4,
+      "fa": "—",
+      "fb": "4"
+     }
+    ],
+    "source": "ESPN Match Leaders · BBC Sport Match Stats"
+   }
+  },
+  {
+   "say": "Ha! Chelsea: three shots on target. Three goals. Led twice, still no win.",
+   "emotion": "laughing",
+   "emote": [
+    [
+     2.6,
+     "smug"
+    ]
+   ],
+   "hit": true,
+   "card": {
+    "type": "stat",
+    "kicker": "CHELSEA ON TARGET",
+    "value": "3",
+    "unit": "GOALS",
+    "label": "from *3* shots on target",
+    "sub": "led 1–0 and 3–2, still no win",
+    "source": "BBC Sport Match Stats · ESPN timeline"
+   }
+  },
+  {
+   "say": "Then Ndiaye came on at half-time and scored. City: four shots before the break, eleven after.",
+   "emotion": "excited",
+   "card": {
+    "type": "stat",
+    "kicker": "CITY SHOTS AFTER HALF-TIME",
+    "value": "11",
+    "unit": "SHOTS",
+    "label": "after the break · *4* before",
+    "sub": "Ndiaye on at half-time, scored at 62'",
+    "source": "ESPN shot map · BBC Sport lineups"
+   }
+  },
+  {
+   "say": "Best by BBC readers: Rogers. His first headed goal in the top flight.",
+   "emotion": "happy",
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "BBC READERS' TOP RATED",
+    "name": "Morgan Rogers",
+    "team": "Chelsea",
+    "rating": "6.59",
+    "stats": [
+     [
+      "BBC readers' rating",
+      "6.59"
+     ],
+     [
+      "goal",
+      "74' header"
+     ],
+     [
+      "shots",
+      "2"
+     ],
+     [
+      "PL appearance",
+      "100th"
+     ]
+    ],
+    "source": "BBC Sport player ratings (reader vote) · ESPN shot map"
+   }
+  },
+  {
+   "say": "Haaland's misses or Martínez's saves? Send this to the City fan who calls fifteen shots dominant.",
+   "emotion": "smug",
+   "emote": [
+    [
+     0.3,
+     "happy"
+    ]
+   ],
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "HAALAND'S *MISSES*\nOR MARTÍNEZ?",
+    "size": 110,
+    "source": "ESPN · BBC Sport"
+   }
+  }
+ ]
+}

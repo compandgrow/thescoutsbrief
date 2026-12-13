@@ -1,0 +1,75 @@
+{
+ "team_id": "6851",
+ "source": "https://www.espn.co.uk/football/team/results/_/id/6851",
+ "fetched_at": "2026-12-12T23:53:10Z",
+ "last": [
+  {
+   "date": "2026-12-12",
+   "opponent": "Paris Saint-Germain",
+   "venue": "A",
+   "score": "0-2",
+   "result": "L",
+   "pens": false,
+   "competition": "French Ligue 1",
+   "game_id": "401876370"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": "Le Mans",
+   "venue": "H",
+   "score": "0-0",
+   "result": "D",
+   "pens": false,
+   "competition": "French Ligue 1",
+   "game_id": "401876381"
+  },
+  {
+   "date": "2026-11-27",
+   "opponent": "Brest",
+   "venue": "A",
+   "score": "0-1",
+   "result": "L",
+   "pens": false,
+   "competition": "French Ligue 1",
+   "game_id": "401876392"
+  },
+  {
+   "date": "2026-11-22",
+   "opponent": "Angers",
+   "venue": "H",
+   "score": "4-0",
+   "result": "W",
+   "pens": false,
+   "competition": "French Ligue 1",
+   "game_id": "401876397"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": "AJ Auxerre",
+   "venue": "A",
+   "score": "1-0",
+   "result": "W",
+   "pens": false,
+   "competition": "French Ligue 1",
+   "game_id": "401876411"
+  },
+  {
+   "date": "2026-11-01",
+   "opponent": "AS Monaco",
+   "venue": "H",
+   "score": "3-1",
+   "result": "W",
+   "pens": false,
+   "competition": "French Ligue 1",
+   "game_id": "401876415"
+  }
+ ],
+ "run_newest_first": "LDLWWW",
+ "wins": 3,
+ "draws": 1,
+ "losses": 2,
+ "gaps": [
+  "2026-11-07 to 2026-11-22"
+ ],
+ "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
+}

@@ -1,0 +1,101 @@
+{
+ "match": "MCI 3-3 CHE (Premier League, 12 Dec 2026)",
+ "generated_at": "2026-12-13T00:10:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "MCI",
+   "type": "form",
+   "claim": "Manchester City have drawn four of their last six games in all competitions",
+   "numbers": {
+    "draws_in_last_six": 4,
+    "last_six_newest_first": "DLDWDD",
+    "wins": 1,
+    "losses": 1
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN results via data/form/382.json (no gaps)",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/382"
+    }
+   ],
+   "hook_angle": "City: fifteen shots to Chelsea's seven. Fourth draw in six.",
+   "use_for": "hook",
+   "fresh_until": "2026-12-15"
+  },
+  {
+   "id": "t2",
+   "team": "CHE",
+   "type": "storyline",
+   "claim": "Chelsea led twice at the Etihad (1-0 at 20 minutes, 3-2 at 78) and still did not win; all three Chelsea shots on target were goals",
+   "numbers": {
+    "times_led": 2,
+    "shots_on_target": 3,
+    "goals": 3
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN match page timeline and BBC Match Stats (shots on target 6 v 3)",
+     "url": "https://www.espn.co.uk/football/match/_/gameId/401878742/chelsea-manchester-city"
+    },
+    {
+     "what": "BBC Sport match page",
+     "url": "https://www.bbc.com/sport/football/live/cq7025dp5nj2t"
+    }
+   ],
+   "hook_angle": "Chelsea: three shots on target. Three goals. Still no win.",
+   "use_for": "context",
+   "fresh_until": "2026-12-15"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": [],
+  "unavailable": "Reddit RSS returned 404 for r/soccer search, r/MCFC and r/chelseafc (no keys, no access). No fan-buzz data."
+ },
+ "rejected": [
+  {
+   "claim": "Chelsea have dropped 10 points from winning positions, only Fulham and Brentford more",
+   "reason": "one outlet (BBC/Opta only), not official: kept in insights.json season_context as a data point, not a talking point"
+  },
+  {
+   "claim": "City or Chelsea 'won just once in eight Premier League games' (ESPN commentary)",
+   "reason": "ESPN's sentence does not say which club; form file only covers six games"
+  },
+  {
+   "claim": "City are three points behind Arsenal (BBC) / could be six adrift (ESPN)",
+   "reason": "sources disagree, use neither"
+  },
+  {
+   "claim": "Haaland 13 league goals, five clear of Calvert-Lewin",
+   "reason": "BBC golden boot post only, one outlet"
+  },
+  {
+   "claim": "Rogers and Palmer asked to leave a London hotel",
+   "reason": "private life, off-pitch, banter red line; not a trend"
+  },
+  {
+   "claim": "First time Chelsea failed to win after leading twice since April 2024; City first home no-win after scoring three since Dec 2023",
+   "reason": "one outlet (BBC), not verified elsewhere"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "data",
+  "fan_question": "Who took the points: Haaland's misses or Martinez's saves?",
+  "data_answer": "City: fifteen shots, six on target, 34 touches in Chelsea's box. Haaland: six shots, one goal. Martinez: four saves. Chelsea: three on target, three goals.",
+  "evidence": [
+   "insights.json team_story shots/shots on target/saves",
+   "insights.json extra_facts Haaland and Martinez",
+   "data/form/382.json"
+  ],
+  "fan_heat": "none available (Reddit unreachable); question built from Maresca 'we did enough to win' and Rogers 'we couldn't believe he missed' (BBC live posts)",
+  "hook_angle": "City: fifteen shots. Chelsea: seven. Fourth draw in six.",
+  "why": "the match data can settle it: City out-shot Chelsea 15-7 but Chelsea scored with every shot on target"
+ },
+ "credits_used": 2,
+ "notes": "Reddit step run (engine/reddit.py match + club MCI + club CHE): all 404, so no fan_buzz. Form files were already cached (0 credits). One news search (about 2 credits) returned only a BBC highlights video page, no new fact. ESPN says Man City could be six points adrift of Arsenal, BBC says three: neither used. BBC reports 'Ndiaye on at 46'', ESPN 45': say half-time. Ratings in insights.json are BBC reader votes."
+}
