@@ -1,0 +1,73 @@
+{
+ "id": "cole-palmer-2026-12-14",
+ "player": "Cole Palmer",
+ "club_key": "CHE",
+ "angle": "Manchester City gave him two senior appearances' worth of faith and three league starts, he asked to leave for two seasons, they sold him for 42.5m, and within months he was level with Haaland for the Golden Boot and had scored a stoppage-time penalty against City.",
+ "why_now": "evergreen (Reddit digest unavailable today, 404; no trending data used). Chelsea not used in the last story (ATM).",
+ "open_loop": "Cold open: 'Three league starts. Then City sold him for 42.5 million.' Open loop: how did a player Guardiola could not find minutes for end up level with Haaland on goals, and why did he ask to leave for two years?",
+ "beats": [
+  {
+   "slot": "cold_open",
+   "fact": "Manchester City sold Cole Palmer to Chelsea for 42.5m on deadline day in September 2023, after he had started only three Premier League games for City.",
+   "year": "2023",
+   "numbers": {"fee": "42.5m", "league_starts_for_city": 3},
+   "quote": null,
+   "sources": [
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/68852174", "cached": "data/research/scrape_0983e97c54a6.json"},
+    {"outlet": "The Guardian", "url": "https://www.theguardian.com/football/ng-interactive/2024/jun/10/euro-2024-complete-guide-to-all-622-players", "cached": "data/research/search_93e8f8ee6d42.json"}
+   ]
+  },
+  {
+   "slot": "setup",
+   "fact": "Palmer signed a five-year City contract in 2021, when he had made two senior appearances for the club.",
+   "year": "2021",
+   "numbers": {"contract_years": 5, "senior_apps_at_signing": 2},
+   "quote": null,
+   "sources": [
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/68852174", "cached": "data/research/scrape_0983e97c54a6.json"}
+   ]
+  },
+  {
+   "slot": "conflict",
+   "fact": "Guardiola said Palmer had been asking to leave for two seasons, and that in pre-season 2023 he told him to stay because Riyad Mahrez had gone.",
+   "year": "2023",
+   "numbers": {"seasons_asking_to_leave": 2},
+   "quote": "In pre-season I said stay because Riyad [Mahrez] has gone and he said 'no, I want to leave'. After two seasons, what could I say?",
+   "sources": [
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/68852174", "cached": "data/research/scrape_0983e97c54a6.json"}
+   ]
+  },
+  {
+   "slot": "twist",
+   "fact": "Guardiola admitted he had not given Palmer the minutes he wanted, the minutes he now has at Chelsea.",
+   "year": "2024",
+   "numbers": {},
+   "quote": "I said many times, I didn't give him the minutes that he maybe deserved and wanted, the minutes he now has at Chelsea.",
+   "sources": [
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/68852174", "cached": "data/research/scrape_0983e97c54a6.json"}
+   ]
+  },
+  {
+   "slot": "now",
+   "fact": "On 12 November 2023, Palmer's stoppage-time penalty at Stamford Bridge denied City victory in a 4-4 draw. By April 2024 he had 20 Premier League goals, level with Haaland at the top of the Golden Boot standings.",
+   "year": "2023-24",
+   "numbers": {"score": "4-4", "league_goals_april_2024": 20},
+   "quote": null,
+   "sources": [
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/67325041", "cached": "data/research/scrape_d0c8de1c9bfc.json"},
+    {"outlet": "BBC Sport", "url": "https://www.bbc.co.uk/sport/football/68852174", "cached": "data/research/scrape_0983e97c54a6.json"}
+   ]
+  }
+ ],
+ "quotes": [
+  {"text": "In pre-season I said stay because Riyad [Mahrez] has gone and he said 'no, I want to leave'. After two seasons, what could I say?", "who": "Pep Guardiola", "when": "April 2024 (published 19 April 2024)", "where": "Manchester City press conference ahead of FA Cup semi-final, reported by BBC Sport", "source_url": "https://www.bbc.co.uk/sport/football/68852174"},
+  {"text": "I said many times, I didn't give him the minutes that he maybe deserved and wanted, the minutes he now has at Chelsea.", "who": "Pep Guardiola", "when": "April 2024 (published 19 April 2024)", "where": "Manchester City press conference ahead of FA Cup semi-final, reported by BBC Sport", "source_url": "https://www.bbc.co.uk/sport/football/68852174"}
+ ],
+ "outro_question": "Was this Guardiola's biggest sell-on mistake, or did Palmer simply need to leave to become this player?",
+ "rejected": [
+  {"claim": "City were set to release Palmer eight years after he joined until Jason Wilcox insisted on keeping him", "reason": "one source only (Guardian snippet); not confirmed by a second trusted outlet"},
+  {"claim": "Palmer signing, Guardiola quotes, 4-4 penalty and 20 goals each rest on BBC Sport only (two BBC articles); Guardian confirms fee and three league starts only", "reason": "second independent outlet not found within credit budget (Sky and Guardian follow-up searches returned nothing); writer should keep these to quotes attributed to Guardiola/BBC or treat as needing a second source before publishing. Palmer's current-season (2026-27) form was not researched"},
+  {"claim": "Pochettino quotes about managing Palmer's new fame (rest, sleep)", "reason": "borders on private life/lifestyle; not used"}
+ ],
+ "credits_used": 10
+}
