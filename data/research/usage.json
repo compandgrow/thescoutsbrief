@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 228,
+  "credits": 232,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -8591,6 +8591,16 @@
     "at": "2026-12-14T17:51:29Z",
     "what": "local scrape https://www.espn.co.uk/football/team/fixtures/_/id/160",
     "credits": 0
+   },
+   {
+    "at": "2026-12-14T17:52:05Z",
+    "what": "search Chelsea player fallout manager",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-14T17:52:24Z",
+    "what": "search Premier League weekend red card row manager criticised player December 2026",
+    "credits": 2
    }
   ]
  }
