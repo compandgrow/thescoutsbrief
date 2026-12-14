@@ -1,124 +1,25 @@
 {
- "generated": "2026-12-13T23:51:22Z",
- "ready": [
+ "generated": "2026-12-14T17:51:29Z",
+ "ready": [],
+ "later_today": [
   {
-   "espn_id": "401879207",
-   "slug": "manchester-united-crystal-palace",
-   "date": "2026-12-13",
-   "team": "MUN",
+   "espn_id": "401879205",
+   "slug": "tottenham-hotspur-hull-city",
+   "date": "2026-12-14",
+   "team": "TOT",
    "teams_text": [
-    "Crystal Palace",
-    "Manchester United"
+    "Hull City",
+    "Tottenham Hotspur"
    ],
    "competition": "English Premier League",
-   "score": "2-1",
+   "score": null,
    "watched": [
-    "MUN"
+    "TOT"
    ],
-   "favourite_involved": true,
-   "winner_key": null,
-   "loser_key": "MUN",
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": true,
-   "make_reel": true,
-   "why": "a favourite played"
-  },
-  {
-   "espn_id": "401882769",
-   "slug": "osasuna-real-madrid",
-   "date": "2026-12-13",
-   "team": "RMA",
-   "teams_text": [
-    "Real Madrid",
-    "Osasuna"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": "5-0",
-   "watched": [
-    "RMA"
-   ],
-   "favourite_involved": true,
-   "winner_key": "RMA",
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": true,
-   "why": "a favourite played"
-  },
-  {
-   "espn_id": "401884707",
-   "slug": "bayern-munich-tsg-hoffenheim",
-   "date": "2026-12-13",
-   "team": "BAY",
-   "teams_text": [
-    "TSG Hoffenheim",
-    "Bayern Munich"
-   ],
-   "competition": "German Bundesliga",
-   "score": "3-1",
-   "watched": [
-    "BAY"
-   ],
-   "favourite_involved": true,
-   "winner_key": null,
-   "loser_key": "BAY",
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": true,
-   "make_reel": true,
-   "why": "a favourite played"
+   "favourite_involved": false
   }
  ],
- "later_today": [],
  "not_making": [
-  {
-   "espn_id": "401878743",
-   "slug": "leeds-united-liverpool",
-   "date": "2026-12-12",
-   "team": "LIV",
-   "teams_text": [
-    "Liverpool",
-    "Leeds United"
-   ],
-   "competition": "English Premier League",
-   "score": "0-0",
-   "watched": [
-    "LIV"
-   ],
-   "favourite_involved": false,
-   "winner_key": null,
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": false,
-   "why": "rival didn't lose to an unwatched club"
-  },
-  {
-   "espn_id": "401882770",
-   "slug": "barcelona-malaga",
-   "date": "2026-12-12",
-   "team": "BAR",
-   "teams_text": [
-    "M\u00e1laga",
-    "Barcelona"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": "0-6",
-   "watched": [
-    "BAR"
-   ],
-   "favourite_involved": false,
-   "winner_key": "BAR",
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": false,
-   "why": "rival didn't lose to an unwatched club"
-  },
   {
    "espn_id": "401878746",
    "slug": "afc-bournemouth-arsenal",
