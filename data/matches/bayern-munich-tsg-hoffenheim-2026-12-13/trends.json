@@ -1,0 +1,58 @@
+{
+ "match": "TSG 3-1 BAY (Bundesliga, 13 Dec 2026)",
+ "generated_at": "2026-12-13T23:58:00Z",
+ "talking_points": [
+  {"id": "t1", "team": "BAY", "type": "form",
+   "claim": "Bayern have lost back-to-back games in all competitions, conceding eight goals: 3-5 to Slavia Prague, then 1-3 at Hoffenheim",
+   "numbers": {"defeats_in_a_row": 2, "goals_conceded": 8, "goals_scored": 4},
+   "strength": "strong",
+   "sources": [
+    {"what": "ESPN results via data/form/132.json (13 Dec L 1-3 Hoffenheim; 8 Dec L 3-5 Slavia Prague)", "url": "https://www.espn.co.uk/football/team/results/_/id/132"},
+    {"what": "BBC report: 'Bayern's shock 5-3 defeat by Slavia Prague in the Champions League in midweek'", "url": "https://www.bbc.com/sport/football/live/cq7725d16e5kt"}]
+   ,
+   "hook_angle": "Two defeats, eight goals conceded. And Bayern had sixty-two percent of the ball.",
+   "use_for": "hook",
+   "fresh_until": "2026-12-18"},
+  {"id": "t2", "team": "BAY", "type": "milestone",
+   "claim": "It is Bayern's first Bundesliga defeat of the season, leaving them four points behind leaders Borussia Dortmund",
+   "numbers": {"league_played": 13, "won": 7, "drawn": 5, "lost": 1, "bayern_points": 26, "dortmund_points": 30},
+   "strength": "strong",
+   "sources": [
+    {"what": "BBC report: 'suffered their first Bundesliga defeat of the season ... four points behind league leaders Borussia Dortmund'; BBC table: Bayern played 13, won 7, drawn 5, lost 1, 26 pts; Dortmund 30 pts", "url": "https://www.bbc.com/sport/football/live/cq7725d16e5kt"},
+    {"what": "ESPN match page record after the match: Bayern 7-5-1, 26 PTS", "url": "https://www.espn.co.uk/football/match/_/gameId/401884707/bayern-munich-tsg-hoffenheim"}],
+   "hook_angle": "First league defeat of the season, and the numbers say it was deserved.",
+   "use_for": "context|outro",
+   "fresh_until": "2026-12-18"},
+  {"id": "t3", "team": "TSG", "type": "form",
+   "claim": "Hoffenheim have won back-to-back games in all competitions, scoring seven (4-1 at Anderlecht, then 3-1 v Bayern), after a 0-4 home loss to Augsburg on 29 November",
+   "numbers": {"wins_in_a_row": 2, "goals_scored": 7, "goals_conceded": 2},
+   "strength": "strong",
+   "sources": [{"what": "ESPN results via data/form/7911.json (13 Dec W 3-1 Bayern; 10 Dec W 4-1 Anderlecht, Europa League; 5 Dec D 1-1 Freiburg)", "url": "https://www.espn.co.uk/football/team/results/_/id/7911"}],
+   "hook_angle": "Hoffenheim: seven goals in three days.",
+   "use_for": "context",
+   "fresh_until": "2026-12-18"}
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": [],
+  "status": "Reddit step attempted and failed: engine/reddit.py match 'Hoffenheim' 'Bayern Munich' -> 'Reddit RSS error 404 on /r/soccer/search'; engine/reddit.py club BAY -> 'Reddit RSS error 404 on /r/fcbayern/hot/'. No fan themes available."
+ },
+ "rejected": [
+  {"claim": "Bayern 'sink to third in the Bundesliga'", "reason": "ESPN teaser says third, BBC table (updated 13 Dec 21:25) has Bayern 4th on 26 points (Freiburg 27 on 13 games). Contradicting sources: use neither."},
+  {"claim": "Bayern 'caught playing out from the back' for the 65' goal", "reason": "Single outlet's description (ESPN/PA report); opinion about the build-up, not usable as a fact on screen."},
+  {"claim": "Injuries to Kane, Olise and Musiala as the reason for the defeat", "reason": "BBC lists them as absent, but the cause is opinion; also a red line to mock injuries. Context only."}
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Is it the defending, or is it the attack that has gone missing?",
+  "data_answer": "Bayern had 61.6% of the ball and 663 passes but only 2 shots on target against Hoffenheim's 9; after half-time they managed 2 shots worth 0.09 xG. That is eight goals conceded in two defeats.",
+  "evidence": ["insights.json surprise_stat", "insights.json tactical_change.evidence", "insights.json team_story shots on target", "data/form/132.json"],
+  "fan_heat": "No Reddit data (404 on both calls). Angle chosen from the match numbers and the t1 form run.",
+  "hook_angle": "Two defeats, eight goals conceded. And Bayern had sixty-two percent of the ball.",
+  "why": "t1 stakes plus the possession paradox from insights.json; the data can settle whether the ball was the problem (it was not)."
+ },
+ "credits_used": 3,
+ "notes": "Reddit step attempted, unreachable (404 on both calls), so no fan_buzz. One news search ('Hoffenheim Bayern Munich', 2 credits) returned the ESPN/PA report and the fcbayern.com live ticker; the report was scraped (1 credit) and is cached at data/research/scrape_* (https://www.espn.com/soccer/report/_/gameId/401884707). The ESPN report puts Hlozek's 65' goal and Asllani's 85' goal exactly as in the shot map; it dates the second penalty at 30' (shot map and BBC say it came after Brown's 29' goal; the shot map has it at 32'). Avoid the exact minute of the second penalty. Davies' half-time sub: BBC 46', ESPN 45'. Avoid any league position (ESPN 'third' v BBC 4th). Form files: data/form/132.json (LLWWDL newest first) and data/form/7911.json (WWDLWL newest first), no gaps."
+}

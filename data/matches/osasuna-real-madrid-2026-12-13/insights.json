@@ -1,0 +1,169 @@
+{
+ "match": {
+  "home": "Real Madrid",
+  "away": "Osasuna",
+  "home_short": "RMA",
+  "away_short": "OSA",
+  "score": "5-0",
+  "competition": "LaLiga",
+  "date": "2026-12-13"
+ },
+ "data_mode": "web path (ESPN + BBC cached pages, no PitchAPI) - no player ratings; best/worst are Scout's pick. Real Madrid were the home team.",
+ "headline": "Real Madrid had ten shots on target to Osasuna's none (29 shots to 7) and scored four of their five in the second half.",
+ "team_story": [
+  {
+   "label": "Shots on target",
+   "home": 10,
+   "away": 0,
+   "why_it_matters": "Osasuna never tested Courtois",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401882769 Shots (Shots on Goal 10 v 0)"
+  },
+  {
+   "label": "Total shots",
+   "home": 29,
+   "away": 7,
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401882769 Shots"
+  },
+  {
+   "label": "xG",
+   "home": 4.0,
+   "away": 0.87,
+   "why_it_matters": "Madrid created 4.00 expected goals and scored 5; Osasuna created 0.87 xG from 7 shots",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401882769/osasuna-real-madrid Team Stats (Expected Goals)"
+  },
+  {
+   "label": "Touches in opposition box",
+   "home": 61,
+   "away": 13,
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401882769 Attack"
+  },
+  {
+   "label": "Big chances created",
+   "home": 3,
+   "away": 2,
+   "why_it_matters": "close on big chances, nothing on target",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401882769 Attack"
+  },
+  {
+   "label": "Possession %",
+   "home": 64,
+   "away": 36,
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401882769/osasuna-real-madrid Team Stats"
+  }
+ ],
+ "tactical_change": {
+  "team": "Real Madrid (second-half shift; formations did not change)",
+  "minute": 46,
+  "before": "4-2-3-1",
+  "after": "4-2-3-1 (shape unchanged in source)",
+  "trigger": "Osasuna's 5-3-2 lost the booked right wing-back Rosier at half-time (Arguibide on); Madrid scored 4 of 5 after the break",
+  "effect": "Madrid went from 14 shots, 4 on target, 1.34 xG and 1 goal in the first half to 15 shots, 6 on target, 2.67 xG and 4 goals in the second.",
+  "evidence": [
+   {
+    "label": "Shots on target",
+    "before": 4,
+    "after": 6,
+    "source": "derived.json RMA_1st/RMA_2nd (ESPN shot map, https://www.espn.co.uk/football/match/_/gameId/401882769/osasuna-real-madrid)"
+   },
+   {
+    "label": "xG",
+    "before": 1.34,
+    "after": 2.67,
+    "source": "derived.json"
+   },
+   {
+    "label": "Goals",
+    "before": 1,
+    "after": 4,
+    "source": "ESPN match page goals (Mbappe 23' pen; Silva 51', Guler 69', Vinicius 77', Espi 87')"
+   }
+  ],
+  "confidence": "medium (second-half shift, no formation change reported; Osasuna sub minute 45' on ESPN vs 46' on BBC)"
+ },
+ "best_player": {
+  "name": "Arda Güler",
+  "team": "Real Madrid",
+  "rating": null,
+  "stats": [
+   [
+    "goals",
+    "1"
+   ],
+   [
+    "shots",
+    "8"
+   ],
+   [
+    "shots on target",
+    "3"
+   ],
+   [
+    "xG",
+    "0.98"
+   ]
+  ],
+  "why": "Most shots on the pitch (8, Osasuna had 7 as a team), 0.98 xG and a goal at 69'; off at 79'",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401882769/osasuna-real-madrid Match Leaders (Total Shots: A. Güler 8, 3 SOG, 0.98 xG); goal minute from ESPN header; sub minute from BBC lineup"
+ },
+ "worst_player": {
+  "name": "Budimir",
+  "team": "Osasuna",
+  "rating": null,
+  "stats": [
+   [
+    "shots",
+    "2"
+   ],
+   [
+    "shots on target",
+    "0"
+   ],
+   [
+    "xG",
+    "0.14"
+   ],
+   [
+    "minutes",
+    "73"
+   ]
+  ],
+  "why": "Osasuna's lone striker pairing had no shot on target all game; Budimir's two efforts were worth 0.14 xG",
+  "anger_worthy": false,
+  "source": "derived.json players (ESPN shot map); minutes from BBC lineup (Raúl García on for A. Budimir at 73')"
+ },
+ "surprise_stat": {
+  "value": "0",
+  "label": "Osasuna shots on target",
+  "context": "Osasuna had 7 shots and 0.87 xG, none on target; they had 13 touches in Madrid's box to Madrid's 61",
+  "source": "https://www.espn.com/soccer/team-stats/_/gameId/401882769 Shots / Attack"
+ },
+ "result_context": {
+  "winner": "Real Madrid",
+  "loser": "Osasuna",
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [],
+ "jabs_for_wind_up_tone": [
+  {
+   "fact": "Osasuna: 7 shots, 0 on target, 13 touches in Madrid's box",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401882769"
+  },
+  {
+   "fact": "Madrid scored with 5 different players: Mbappé, Bernardo Silva, Güler, Vinícius Júnior, Espí",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401882769/osasuna-real-madrid header goals"
+  },
+  {
+   "fact": "Osasuna keeper Herrera: 5 saves from 10 shots on goal, 4.01 expected goals conceded",
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401882769/osasuna-real-madrid Match Leaders (Saves: 5, 10 SOGA, 4.01 xGC)"
+  }
+ ],
+ "caveats": [
+  "No player ratings on this path; BBC 'Average Rating' is 6.00 for all players (pre-vote), so best and worst are Scout's pick.",
+  "ESPN xG total 4.00 (page) vs 4.01 summing the shot map: use 4.00. Güler xG 0.98 per Match Leaders vs 0.97 summed: use 0.98.",
+  "No commentary cached: goal descriptions, assists and the penalty award are not available.",
+  "Osasuna half-time substitution minute differs (ESPN 45', BBC 46'): say 'at half-time'.",
+  "Reddit unreachable (404), so no fan buzz."
+ ]
+}

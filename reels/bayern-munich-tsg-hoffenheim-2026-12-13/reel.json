@@ -1,0 +1,112 @@
+{
+ "id": "bayern-munich-tsg-hoffenheim-2026-12-13",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": ["t1", "t2"],
+ "experiment": "learnings (j)+(k): hook = whole-number shots on target for both clubs + t1 stakes (second straight defeat), no xG on the cover; beat 1 = new surprise in 7 words (Hlozek 7 shots v all of Bayern 8), beat 2 opens on a whole-number second-half count; favourite lost: no gloating, self-aware dig only; outro question repeated in the caption's first line; at most 35 s",
+ "angle_source": "talking_point",
+ "fan_question": "Bayern's defence, or the attack that vanished?",
+ "match": {
+  "pill": "TSG 3–1 BAY · BUNDESLIGA",
+  "league": "BUNDESLIGA"
+ },
+ "beats": [
+  {
+   "say": "Bayern: two on target. Hoffenheim: nine. Second straight defeat.",
+   "emotion": "shocked",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "HOFFENHEIM 3–1 BAYERN · BUNDESLIGA",
+    "text": "ON TARGET\nBAYERN *2*\nHOFFENHEIM *9*",
+    "stamp": "LOST AGAIN",
+    "source": "ESPN team stats · BBC Sport (Opta)",
+    "size": 100,
+    "stamp_dy": 50,
+    "word_at": [0.0, 0.15, 0.3, 0.9, 1.6, 2.3],
+    "stamp_at": 3.4
+   },
+   "max_pause": 0.25
+  },
+  {
+   "say": "Hlozek: seven shots. Bayern's whole team: eight.",
+   "emotion": "disappointed",
+   "emote": [[1.6, "shocked"]],
+   "card": {
+    "type": "compare",
+    "kicker": "ONE STRIKER v ALL OF BAYERN",
+    "teams": ["HLOZEK", "ALL OF BAYERN"],
+    "rows": [
+     {"label": "SHOTS", "a": 7, "b": 8, "fa": "7", "fb": "8"},
+     {"label": "ON TARGET", "a": 3, "b": 2, "fa": "3", "fb": "2"},
+     {"label": "GOALS", "a": 2, "b": 1, "fa": "2", "fb": "1"}
+    ],
+    "sub": "xG: Hlozek 1.65 · all of Bayern 1.07",
+    "source": "ESPN match leaders · ESPN team stats"
+   },
+   "max_pause": 0.28
+  },
+  {
+   "say": "Second half: Bayern, two shots. Hoffenheim, thirteen. Sixty-two percent of the ball. Lovely.",
+   "emotion": "shocked",
+   "emote": [[3.6, "smug"]],
+   "card": {
+    "type": "compare",
+    "kicker": "SECOND HALF",
+    "teams": ["BAYERN", "HOFFENHEIM"],
+    "rows": [
+     {"label": "SHOTS", "a": 2, "b": 13, "fa": "2", "fb": "13"},
+     {"label": "xG", "a": 0.09, "b": 2.03, "fa": "0.09", "fb": "2.03"}
+    ],
+    "sub": "Bayern: 62% of the ball · 663 passes in the match",
+    "source": "ESPN shot map · BBC Sport (Opta)"
+   },
+   "max_pause": 0.28
+  },
+  {
+   "say": "Two defeats, eight goals conceded. First league defeat of the season. Even I can't defend that.",
+   "emotion": "disappointed",
+   "emote": [[4.4, "angry"]],
+   "slam": [5.6],
+   "card": {
+    "type": "stat",
+    "kicker": "BAYERN · TWO DEFEATS RUNNING",
+    "value": "8",
+    "unit": "GOALS CONCEDED",
+    "label": "*5* v Slavia · *3* v Hoffenheim",
+    "source": "ESPN results · BBC Sport"
+   },
+   "max_pause": 0.3,
+   "tempo": 1.04
+  },
+  {
+   "say": "Scout's pick, worst: Díaz. Gave away the first penalty. Three shots, one on target.",
+   "emotion": "disappointed",
+   "emote": [[2.2, "angry"]],
+   "card": {
+    "type": "player",
+    "verdict": "worst",
+    "kicker": "SCOUT'S PICK: WORST",
+    "name": "Luis Díaz",
+    "team": "Bayern Munich",
+    "stats": [["penalty conceded", "1"], ["shots", "3"], ["on target", "1"]],
+    "source": "BBC Sport · ESPN match leaders"
+   },
+   "max_pause": 0.28
+  },
+  {
+   "say": "Bayern's defence, or the attack that vanished? Send this to a Hoffenheim fan.",
+   "emotion": "happy",
+   "emote": [[0.2, "smug"]],
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "DEFENCE\nOR *ATTACK*?",
+    "size": 120,
+    "source": "ESPN · BBC Sport"
+   },
+   "max_pause": 0.28,
+   "tempo": 1.04
+  }
+ ]
+}

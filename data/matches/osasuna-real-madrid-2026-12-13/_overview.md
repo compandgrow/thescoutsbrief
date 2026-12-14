@@ -1,0 +1,13 @@
+# Real Madrid 5-0 Osasuna - Spanish LALIGA, 13 Dec 2026, Santiago Bernabeu (ESPN id 401882769)
+Data mode: web path (no PitchAPI). No player ratings exist. BBC "Average Rating" is 6.00 for every player (pre-vote, meaningless), so best/worst are "Scout's pick". Note: Real Madrid are the HOME team (queue/slug lists Osasuna first).
+Goals (ESPN match page header): Mbappe 23' (pen), Bernardo Silva 51', Guler 69', Vinicius Junior 77', Carlos Espi 87' (VAR-checked, BBC live text). Five different scorers.
+Formations (ESPN/BBC): Real Madrid 4-2-3-1 (manager Jose Mourinho per BBC), Osasuna 5-3-2 (Jagoba Arrasate). Subs: Madrid 78' Diaz for Mbappe, 79' Espi for Bellingham, 79' Endrick for Guler, 80' Pitarch for B. Silva, 82' Mendy for Carreras; Osasuna Arguibide for Rosier (45'/46', Rosier booked 27'), Del Castillo for Moncayola 58', Raul Garcia for Budimir 73', Yeboah for Boyomo 73', Dubasin for Moro 82'. Cards: Carreras 73' (RMA), Rosier 27', Moro 20' (OSA).
+
+## Cached files (data/research/)
+- scrape_316d05d5bece.json  ESPN match page https://www.espn.co.uk/football/match/_/gameId/401882769/osasuna-real-madrid : score, goals, lineups, Match Leaders (Guler 8 shots / 3 SOG / 0.98 xG; Herrera 5 saves, 10 SOGA, 4.01 xGC), Team Stats (xG 4.00 v 0.87, possession 64/36, shots on goal 10 v 0, big chances 3 v 2, corners 10 v 0, passes 516 (91%) v 259 (81%), duels won 46 v 34, saves 0 v 5, fouls 13 v 17), shot map 36 shots, LALIGA table (Barcelona 48 pts, Real Madrid 40, Osasuna 19, 17/16 played), ESPN news headlines ("scored four times in the second half", "Burley: Real Madrid need to be 'flawless' to catch Barcelona").
+- scrape_10b9f18ea69e.json  ESPN team stats https://www.espn.com/soccer/team-stats/_/gameId/401882769 : shots 29 v 7, shots on goal 10 v 0, blocked 6 v 0, attempts inside box 17 v 7 (outside 12 v 0), touches in opposition box 61 v 13, big chances created 3 v 2, big chances missed 2 v 2, corners 10 v 0, accurate long balls 28 v 15, passes 567 v 321, last five matches.
+- scrape_31cdba10cd33.json  BBC https://www.bbc.com/sport/football/live/c6y972n0812jt : lineups, formations, managers, cards, subs with minutes, live text to 79' plus final minutes, La Liga table with form (Real Madrid 2nd, 40 pts; Osasuna 12th, 19 pts; goals for/against). No Opta stats tab.
+- scrape_d0b9fb396cd3.json  ESPN Malaga 0-6 Barcelona (12 Dec): context for the title race.
+- data/matches/osasuna-real-madrid-2026-12-13/shots_espn.json (parsed shot map), derived.json (from analysis.py: half splits, per-player shots/xG).
+- data/form/86.json (Real Madrid), data/form/97.json (Osasuna): last 6 results incl. this match.
+Missing: ESPN commentary (no goal descriptions/assists for Silva, Guler, Vinicius, penalty award), player stats tables.

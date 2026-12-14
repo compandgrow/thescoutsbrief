@@ -1,0 +1,73 @@
+{
+ "team_id": "384",
+ "source": "https://www.espn.co.uk/football/team/results/_/id/384",
+ "fetched_at": "2026-12-13T23:54:08Z",
+ "last": [
+  {
+   "date": "2026-12-13",
+   "opponent": "Manchester United",
+   "venue": "H",
+   "score": "2-1",
+   "result": "W",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879207"
+  },
+  {
+   "date": "2026-12-10",
+   "opponent": "Jagiellonia Bialystok",
+   "venue": "A",
+   "score": "2-2",
+   "result": "D",
+   "pens": false,
+   "competition": "UEFA Europa League",
+   "game_id": "401915496"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": "Aston Villa",
+   "venue": "A",
+   "score": "3-3",
+   "result": "D",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879215"
+  },
+  {
+   "date": "2026-12-02",
+   "opponent": "Chelsea",
+   "venue": "A",
+   "score": "1-2",
+   "result": "L",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879222"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": "Hull City",
+   "venue": "H",
+   "score": "2-3",
+   "result": "L",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879230"
+  },
+  {
+   "date": "2026-11-26",
+   "opponent": "Real Sociedad",
+   "venue": "H",
+   "score": "2-1",
+   "result": "W",
+   "pens": false,
+   "competition": "UEFA Europa League",
+   "game_id": "401915504"
+  }
+ ],
+ "run_newest_first": "WDDLLW",
+ "wins": 2,
+ "draws": 2,
+ "losses": 2,
+ "gaps": [],
+ "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
+}

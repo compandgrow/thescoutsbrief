@@ -1,7 +1,6 @@
 {
- "generated": "2026-12-13T17:51:28Z",
- "ready": [],
- "later_today": [
+ "generated": "2026-12-13T23:51:22Z",
+ "ready": [
   {
    "espn_id": "401879207",
    "slug": "manchester-united-crystal-palace",
@@ -12,11 +11,18 @@
     "Manchester United"
    ],
    "competition": "English Premier League",
-   "score": null,
+   "score": "2-1",
    "watched": [
     "MUN"
    ],
-   "favourite_involved": true
+   "favourite_involved": true,
+   "winner_key": null,
+   "loser_key": "MUN",
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": true,
+   "make_reel": true,
+   "why": "a favourite played"
   },
   {
    "espn_id": "401882769",
@@ -28,11 +34,18 @@
     "Osasuna"
    ],
    "competition": "Spanish LALIGA",
-   "score": null,
+   "score": "5-0",
    "watched": [
     "RMA"
    ],
-   "favourite_involved": true
+   "favourite_involved": true,
+   "winner_key": "RMA",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": true,
+   "why": "a favourite played"
   },
   {
    "espn_id": "401884707",
@@ -44,13 +57,21 @@
     "Bayern Munich"
    ],
    "competition": "German Bundesliga",
-   "score": null,
+   "score": "3-1",
    "watched": [
     "BAY"
    ],
-   "favourite_involved": true
+   "favourite_involved": true,
+   "winner_key": null,
+   "loser_key": "BAY",
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": true,
+   "make_reel": true,
+   "why": "a favourite played"
   }
  ],
+ "later_today": [],
  "not_making": [
   {
    "espn_id": "401878743",

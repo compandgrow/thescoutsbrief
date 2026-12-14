@@ -1,0 +1,170 @@
+{
+ "id": "osasuna-real-madrid-2026-12-13",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": [
+  "t1"
+ ],
+ "experiment": "learnings (j): hook = whole-number measure for both clubs (shots on target 10 v 0) + t1 title-race stakes named; beat 1 = two-name question with one number per name; 2 jabs on Osasuna numbers; at most 35 s",
+ "angle_source": "talking_point",
+ "fan_question": "Can Madrid catch Barcelona?",
+ "match": {
+  "pill": "RMA 5–0 OSA · LALIGA",
+  "league": "LALIGA"
+ },
+ "beats": [
+  {
+   "say": "Madrid: ten on target. Osasuna: none. Barcelona: still eight clear.",
+   "emotion": "smug",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "SHOTS ON TARGET · RMA 5–0 OSA",
+    "text": "MADRID *10*\nOSASUNA 0\nBARÇA +8",
+    "stamp": "TARGET PRACTICE",
+    "source": "ESPN team stats · ESPN LALIGA table"
+   }
+  },
+  {
+   "say": "Güler or Herrera? Eight shots. Five saves.",
+   "emotion": "neutral",
+   "emote": [
+    [
+     1.3,
+     "shocked"
+    ]
+   ],
+   "card": {
+    "type": "compare",
+    "kicker": "WHO DECIDED IT?",
+    "teams": [
+     "GÜLER",
+     "HERRERA"
+    ],
+    "rows": [
+     {
+      "label": "SHOTS TAKEN / FACED",
+      "a": 8,
+      "b": 10,
+      "fa": "8",
+      "fb": "10"
+     },
+     {
+      "label": "GOALS / CONCEDED",
+      "a": 1,
+      "b": 5,
+      "fa": "1",
+      "fb": "5"
+     },
+     {
+      "label": "SAVES",
+      "a": 0,
+      "b": 5,
+      "fa": "—",
+      "fb": "5"
+     }
+    ],
+    "source": "ESPN match leaders · ESPN shot map"
+   }
+  },
+  {
+   "say": "Four goals after half-time. On target: four, then six.",
+   "emotion": "excited",
+   "hit": true,
+   "card": {
+    "type": "compare",
+    "kicker": "MADRID'S SECOND-HALF SHIFT",
+    "teams": [
+     "1ST HALF",
+     "2ND HALF"
+    ],
+    "rows": [
+     {
+      "label": "GOALS",
+      "a": 1,
+      "b": 4,
+      "fa": "1",
+      "fb": "4"
+     },
+     {
+      "label": "ON TARGET",
+      "a": 4,
+      "b": 6,
+      "fa": "4",
+      "fb": "6"
+     },
+     {
+      "label": "XG",
+      "a": 1.34,
+      "b": 2.67,
+      "fa": "1.34",
+      "fb": "2.67"
+     }
+    ],
+    "source": "ESPN shot map (derived.json) · ESPN match page"
+   }
+  },
+  {
+   "say": "Ha! Osasuna: seven shots, none on target. Thirteen touches in Madrid's box. Sixty-one the other way.",
+   "emotion": "laughing",
+   "emote": [
+    [
+     2.2,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "stat",
+    "kicker": "OSASUNA IN MADRID'S BOX",
+    "value": "13",
+    "unit": "touches",
+    "label": "Madrid had *61* in theirs",
+    "sub": "7 shots · 0 on target",
+    "source": "ESPN team stats"
+   }
+  },
+  {
+   "say": "Güler: one goal, eight shots, three on target. Scout's pick.",
+   "emotion": "excited",
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "SCOUT'S PICK: BEST",
+    "name": "Arda Güler",
+    "team": "Real Madrid",
+    "stats": [
+     [
+      "goals",
+      "1"
+     ],
+     [
+      "shots",
+      "8"
+     ],
+     [
+      "on target",
+      "3"
+     ]
+    ],
+    "source": "ESPN match leaders · ESPN match page"
+   }
+  },
+  {
+   "say": "Barcelona still lead by eight. Can Madrid catch them? Send this to the Barcelona fan who thinks it's over.",
+   "emotion": "happy",
+   "emote": [
+    [
+     0.2,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "CAN MADRID\nCATCH *BARÇA*?",
+    "size": 120,
+    "source": "ESPN LALIGA table · BBC Sport table"
+   }
+  }
+ ]
+}

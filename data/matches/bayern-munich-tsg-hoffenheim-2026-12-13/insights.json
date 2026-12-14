@@ -1,0 +1,36 @@
+{
+ "match": {"home": "TSG Hoffenheim", "away": "Bayern Munich", "home_short": "TSG", "away_short": "BAY", "score": "3-1", "competition": "German Bundesliga", "date": "2026-12-13"},
+ "headline": "Bayern kept 62% of the ball but allowed nine shots on target to their two, and had just two shots after half-time (0.09 xG) in their first Bundesliga defeat of the season.",
+ "team_story": [
+  {"label": "Shots on target", "home": 9, "away": 2, "why_it_matters": "Hoffenheim hit the target four and a half times as often as Bayern, so the 3-1 flatters Bayern if anything.", "source": "https://www.espn.com/soccer/team-stats/_/gameId/401884707 (Shots: Shots on Goal 9 v 2); data/research/scrape_8234280a69ce.json; BBC Opta 'Shots on target' 9 v 2, data/research/scrape_2cf2ee6d1f80.json"},
+  {"label": "Expected goals", "home": 4.11, "away": 1.07, "why_it_matters": "ESPN's xG says Hoffenheim should have scored about four; that is despite a missed penalty (Asllani, 0.79 xG).", "source": "https://www.espn.co.uk/football/match/_/gameId/401884707/bayern-munich-tsg-hoffenheim (Team Stats: Expected Goals 4.11 / 1.07); data/research/scrape_11d720c49491.json; shot-map sums 4.12 v 1.08 via analysis.py"},
+  {"label": "Big chances missed", "home": 6, "away": 1, "why_it_matters": "Hoffenheim wasted six big chances and still won by two, which shows how many Bayern allowed (5 created v 2).", "source": "https://www.espn.com/soccer/team-stats/_/gameId/401884707 (Attack: Big Chances Missed 6 v 1, Big Chances Created 5 v 2); data/research/scrape_8234280a69ce.json"},
+  {"label": "Possession %", "home": 38.4, "away": 61.6, "why_it_matters": "The side with the ball (663 passes v 401) lost; Hoffenheim had 34 touches in Bayern's box to Bayern's 19 in theirs.", "source": "https://www.bbc.com/sport/football/live/cq7725d16e5kt (Match Stats: Overall possession 38.4% v 61.6%, total passes 401 v 663, touches inside the opposition box 34 v 19); data/research/scrape_2cf2ee6d1f80.json"}
+ ],
+ "tactical_change": {
+  "team": "Bayern Munich", "minute": 46, "before": "4-2-3-1", "after": "4-2-3-1",
+  "trigger": "Half-time substitution: Alphonso Davies on for Noah Codjo-Evora (BBC lineups 46'; ESPN lists 45'). No formation change is shown by BBC or ESPN, so this is reported as the second-half shift.",
+  "effect": "Bayern went from 6 shots and 0.99 xG in the first half to 2 shots and 0.09 xG in the second, with none on target. Hoffenheim took 13 second-half shots (2.03 xG) after 6 (2.09 xG, two penalties) in the first.",
+  "evidence": [
+   {"label": "Bayern shots (1st half / 2nd half)", "before": 6, "after": 2, "source": "data/matches/bayern-munich-tsg-hoffenheim-2026-12-13/shots_espn.json via analysis.py (half split at minute 45) -> derived.json BAY_1H/BAY_2H"},
+   {"label": "Bayern xG (1st half / 2nd half)", "before": 0.99, "after": 0.09, "source": "shots_espn.json via analysis.py -> derived.json BAY_1H.xg / BAY_2H.xg"},
+   {"label": "Hoffenheim shots (1st half / 2nd half)", "before": 6, "after": 13, "source": "shots_espn.json via analysis.py -> derived.json TSG_1H/TSG_2H"}
+  ],
+  "confidence": "medium"
+ },
+ "best_player": {"name": "Adam Hlozek", "team": "TSG Hoffenheim", "rating": null, "stats": [["Goals", "2"], ["Shots", "7"], ["Shots on target", "3"], ["xG", "1.65"]], "why": "Scout's pick (no ratings on this data path). Scored a 19th-minute penalty and the 65th-minute second, and led the match in shots, per ESPN Match Leaders (7 shots, 3 SOG, 1.65 xG).", "source": "https://www.espn.co.uk/football/match/_/gameId/401884707/bayern-munich-tsg-hoffenheim (Match Leaders: Total Shots; scorers 'Adam Hlozek - 19' Pen, 65''); data/research/scrape_11d720c49491.json; shot-map sums via analysis.py -> derived.json players_by_xg"},
+ "worst_player": {"name": "Luis Díaz", "team": "Bayern Munich", "rating": null, "stats": [["Penalty conceded", "1 (19')"], ["Shots", "3"], ["Shots on target", "1"], ["xG", "0.28"]], "why": "Scout's pick (no ratings; transparent score = error leading to a goal + attacking output). BBC: Díaz brought down Vladimir Coufal for the penalty that made it 1-0 in the 19th minute. He had 3 shots, one on target, 0.28 xG (ESPN Match Leaders). Played the full match (no substitution in BBC lineups). His three shots (10', 28', 61') were worth 0.12, 0.13 and 0.03 xG.", "anger_worthy": true, "source": "BBC report https://www.bbc.com/sport/football/live/cq7725d16e5kt ('Luis Diaz brought down ex-West Ham defender Vladimir Coufal inside the box'); data/research/scrape_2cf2ee6d1f80.json; ESPN Match Leaders (3 shots, 1 SOG, 0.28 xG) data/research/scrape_11d720c49491.json; shots_espn.json shots 4, 8, 19"},
+ "surprise_stat": {"value": "62% possession, 2 shots on target", "label": "Bayern had 61.6% of the ball and 663 passes, but Hoffenheim had nine shots on target to their two", "context": "Bayern's second-half attack was two shots (Davies 50', Díaz 61') worth 0.09 xG in total.", "source": "BBC Opta Match Stats (possession 38.4% v 61.6%, shots on target 9 v 2, passes 401 v 663), data/research/scrape_2cf2ee6d1f80.json; shots_espn.json shots 13 and 19 via analysis.py"},
+ "result_context": {"winner": "TSG Hoffenheim", "loser": "Bayern Munich", "banter": false, "banter_by_favourite": false, "favourite_lost": true},
+ "banter_material": [],
+ "caveats": [
+  "No player ratings exist on this data path: best/worst are Scout's picks. Worst = Díaz because the BBC report ties him directly to the penalty (an error leading to a goal); his 0.28 xG is the second-highest in Bayern's shot map after Brown (0.57), so the pick rests on the penalty, not on shooting.",
+  "ESPN labels Bayern 'MUN' in the shot map; MUN = Bayern, TSG = Hoffenheim.",
+  "Shot-map on-target count for Hoffenheim is 8 and one shot is tagged Blocked; ESPN team stats and BBC say 9 on target and 0 blocked. The reel uses the team-stat figure (9). xG: team header 4.11 v 1.07, shot-map sums 4.12 v 1.08; the reel uses the header figures.",
+  "Asllani's 32' penalty: ESPN labels it Saved, BBC says Ulreich tipped it over. Say 'Ulreich stopped it' or 'Asllani missed a penalty', not a number.",
+  "Second-half shift is described by shots and xG only: possession is full-match only and no formation change is reported. Davies' half-time entry is context, not proven cause. BBC says 46', ESPN 45': say 'at half-time'.",
+  "League position: ESPN's report teaser says Bayern 'sink to third', BBC's table has Bayern 4th on 26 points (Freiburg 27). Use no position; BBC says 'four points behind league leaders Borussia Dortmund' (26 v 30).",
+  "Injuries (Kane, Olise, Musiala out per BBC) are context only; no mocking.",
+  "No banter: a favourite lost (data/queue.json)."
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "id": "manchester-united-crystal-palace-2026-12-13",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": [
+  "t1",
+  "t2"
+ ],
+ "experiment": "learnings (j)+(k): hook = one whole-number measure for both clubs plus the stakes (bottom club), no xG on the cover; beat 1 IS the two-name question with one number per name and 'Pick one below.'; beat 2 opens with a whole-number surprise (zero corners); favourite lost: no gloating, self-aware dig only; <= 35 s",
+ "angle_source": "data",
+ "fan_question": "Did United deserve more than a defeat at bottom club Palace? (Henderson or Mateta: who won it?)",
+ "match": {
+  "pill": "CRY 2–1 MUN · PL",
+  "league": "PL"
+ },
+ "beats": [
+  {
+   "say": "United: twenty-five shots. Palace: nine. Bottom club won.",
+   "emotion": "shocked",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "PALACE 2–1 MAN UTD · PL",
+    "text": "UNITED SHOTS *25*\nPALACE *9*",
+    "stamp": "BOTTOM CLUB WON",
+    "size": 100,
+    "source": "BBC Sport (Opta) match stats · ESPN",
+    "stamp_dy": 50,
+    "word_at": [
+     0.0,
+     0.2,
+     0.4,
+     1.9,
+     2.3
+    ],
+    "stamp_at": 3.0
+   },
+   "max_pause": 0.25
+  },
+  {
+   "say": "Henderson or Mateta? Seven saves. Two goals. Pick one below.",
+   "emotion": "disappointed",
+   "card": {
+    "type": "compare",
+    "kicker": "WHO WON IT FOR PALACE?",
+    "teams": [
+     "HENDERSON",
+     "MATETA"
+    ],
+    "rows": [
+     {
+      "label": "SAVES",
+      "a": 7,
+      "b": 0,
+      "fa": "7",
+      "fb": "—"
+     },
+     {
+      "label": "GOALS",
+      "a": 0,
+      "b": 2,
+      "fa": "—",
+      "fb": "2"
+     }
+    ],
+    "sub": "United: 8 on target, 1 goal. Henderson faced 3.01 xG.",
+    "source": "ESPN match page (Match Leaders) · ESPN team stats"
+   },
+   "max_pause": 0.28
+  },
+  {
+   "say": "Zero corners. Palace won without one. United had ten. Even I can't defend that.",
+   "emotion": "disappointed",
+   "emote": [
+    [
+     2.8,
+     "smug"
+    ],
+    [
+     4.6,
+     "disappointed"
+    ]
+   ],
+   "card": {
+    "type": "stat",
+    "kicker": "CORNERS WON",
+    "value": "0",
+    "unit": "corners",
+    "label": "Palace's total. *United: 10.*",
+    "sub": "Palace still won 2–1",
+    "source": "ESPN team stats · BBC Sport (Opta)"
+   },
+   "max_pause": 0.28
+  },
+  {
+   "say": "From minute sixty-three, United had sixteen shots. Palace had none.",
+   "emotion": "neutral",
+   "card": {
+    "type": "compare",
+    "kicker": "AFTER DORGU CAME ON FOR HEAVEN (63')",
+    "teams": [
+     "MAN UTD",
+     "PALACE"
+    ],
+    "rows": [
+     {
+      "label": "SHOTS FROM 63'",
+      "a": 16,
+      "b": 0,
+      "fa": "16",
+      "fb": "0"
+     },
+     {
+      "label": "SHOTS BEFORE 63'",
+      "a": 9,
+      "b": 9,
+      "fa": "9",
+      "fb": "9"
+     }
+    ],
+    "sub": "Rashford also came on at half-time",
+    "source": "ESPN shot map (analysis.py) · ESPN lineups"
+   },
+   "max_pause": 0.28
+  },
+  {
+   "say": "Level on eleven points with the bottom club. One win in six. I need a lie down.",
+   "emotion": "disappointed",
+   "emote": [
+    [
+     3.0,
+     "smug"
+    ],
+    [
+     4.4,
+     "disappointed"
+    ]
+   ],
+   "card": {
+    "type": "stat",
+    "kicker": "UNITED, LAST SIX · ALL COMPETITIONS",
+    "value": "1 WIN",
+    "unit": "in 6",
+    "label": "W1 D2 L3, *11 points* each with Palace",
+    "sub": "Palace bottom on goal difference only",
+    "source": "ESPN results (data/form/360.json) · BBC Sport · ESPN"
+   },
+   "max_pause": 0.28
+  },
+  {
+   "say": "Mateta, player of the match. Three on target. Two goals.",
+   "emotion": "disappointed",
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "SCOUT'S PICK: BEST",
+    "name": "Jean-Philippe Mateta",
+    "team": "Crystal Palace",
+    "stats": [
+     [
+      "goals",
+      "2"
+     ],
+     [
+      "shots",
+      "6"
+     ],
+     [
+      "on target",
+      "3"
+     ]
+    ],
+    "source": "ESPN match leaders · BBC Sport player of the match"
+   },
+   "max_pause": 0.28
+  },
+  {
+   "say": "Send this to the Palace fan who's still buzzing. Henderson or Mateta?",
+   "emotion": "happy",
+   "emote": [
+    [
+     0.2,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "HENDERSON\nOR *MATETA*?",
+    "size": 110,
+    "source": "ESPN · BBC Sport"
+   },
+   "max_pause": 0.28
+  }
+ ]
+}

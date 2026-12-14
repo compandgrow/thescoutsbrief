@@ -1,8 +1,18 @@
 {
  "team_id": "86",
  "source": "https://www.espn.co.uk/football/team/results/_/id/86",
- "fetched_at": "2026-12-09T23:51:23Z",
+ "fetched_at": "2026-12-13T23:51:15Z",
  "last": [
+  {
+   "date": "2026-12-13",
+   "opponent": "Osasuna",
+   "venue": "H",
+   "score": "5-0",
+   "result": "W",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882769"
+  },
   {
    "date": "2026-12-09",
    "opponent": "Arsenal",
@@ -52,19 +62,9 @@
    "pens": false,
    "competition": "UEFA Champions League",
    "game_id": "401915298"
-  },
-  {
-   "date": "2026-11-21",
-   "opponent": "Celta Vigo",
-   "venue": "H",
-   "score": "2-1",
-   "result": "W",
-   "pens": false,
-   "competition": "Spanish LALIGA",
-   "game_id": "401882798"
   }
  ],
- "run_newest_first": "WDWLWW",
+ "run_newest_first": "WWDWLW",
  "wins": 4,
  "draws": 1,
  "losses": 1,

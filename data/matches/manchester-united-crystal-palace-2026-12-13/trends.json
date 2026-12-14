@@ -1,0 +1,40 @@
+{
+ "match": "CRY 2-1 MUN",
+ "generated_at": "2026-12-13T23:59:00Z",
+ "talking_points": [
+  {"id": "t1", "team": "MUN", "type": "form",
+   "claim": "Manchester United have won one of their last six games in all competitions (one win, two draws, three defeats)",
+   "numbers": {"last_n": 6, "wins": 1, "draws": 2, "losses": 3},
+   "strength": "strong",
+   "sources": [{"what": "ESPN results via data/form/360.json (L Palace, D Leipzig, W Coventry, L Newcastle, L Brentford, D Sporting)", "url": "https://www.espn.co.uk/football/team/results/_/id/360"}],
+   "hook_angle": "Twenty-five shots, three xG, and one win in six.",
+   "use_for": "context",
+   "fresh_until": "2026-12-20"},
+  {"id": "t2", "team": "MUN", "type": "storyline",
+   "claim": "Palace and United are level on 11 points after 15 games; bottom club Palace are bottom only on goal difference",
+   "numbers": {"points_each": 11, "games": 15},
+   "strength": "medium",
+   "sources": [{"what": "BBC match report: 'moved them level on 11 points with United after 15 games... Palace remain bottom, but only on goal difference'", "url": "https://www.bbc.com/sport/football/live/cj5y1rqxl027t"}, {"what": "ESPN header: both teams 11 PTS; recap: Palace stay 20th on goal difference, United joint-bottom", "url": "https://www.espn.co.uk/football/match/_/gameId/401879207/manchester-united-crystal-palace"}],
+   "hook_angle": "United had the ball, the shots, the xG. Palace got the three points.",
+   "use_for": "outro",
+   "fresh_until": "2026-12-20"}
+ ],
+ "fan_buzz": {"thread": null, "themes": [], "club_subs": []},
+ "rejected": [
+  {"claim": "No clean sheet in 18 matches, longest run since 1964", "reason": "only BBC (one outlet); manager's quote repeats the 18 but the 1964 record is BBC only"},
+  {"claim": "United yet to beat a non-promoted side in the league this season", "reason": "BBC live post only (one outlet)"},
+  {"claim": "Mateta six goals in five games", "reason": "BBC only"}
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "data",
+  "fan_question": "Did United deserve more than a defeat at bottom club Palace?",
+  "data_answer": "By the numbers, yes: 25 shots to 9, 3.01 xG to 1.83, 44 box touches to 17, 10 corners to 0. But Henderson made 7 saves from 8 shots on target faced.",
+  "evidence": ["insights.json team_story", "insights.json best_player Henderson", "BBC Match Stats"],
+  "fan_heat": "n/a, Reddit unreachable",
+  "hook_angle": "Twenty-five shots. Three expected goals. Lost to the bottom club.",
+  "why": "the biggest gap between performance and result; the data settles the 'did they deserve it' argument"
+ },
+ "credits_used": 0,
+ "notes": "Reddit step attempted: engine/reddit.py match 'Crystal Palace' 'Manchester United' and club MUN both returned 'Reddit RSS error 404', so no thread or club buzz is available (ignored per instruction). Form files data/form/360.json and 384.json fetched free (cached ESPN results). Form gaps: none. BBC and ESPN agree on goal minutes 35', 59', 81'."
+}

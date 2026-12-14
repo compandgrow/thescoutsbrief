@@ -1,0 +1,37 @@
+{
+ "match": {"home": "Crystal Palace", "away": "Manchester United", "home_short": "CRY", "away_short": "MUN", "score": "2-1", "competition": "English Premier League", "date": "2026-12-13"},
+ "headline": "Manchester United had 25 shots and 3.01 xG against 9 shots and 1.83 xG, and still lost 2-1 at bottom-of-the-table Crystal Palace.",
+ "team_story": [
+  {"label": "xG", "home": 1.83, "away": 3.01, "why_it_matters": "United created far better chances than the scoreline says.", "source": "ESPN team stats https://www.espn.com/soccer/team-stats/_/gameId/401879207 (Team Stats: Expected Goals 1.83 / 3.01); BBC Match Stats https://www.bbc.com/sport/football/live/cj5y1rqxl027t (xG 1.83 / 3.01)"},
+  {"label": "Shots", "home": 9, "away": 25, "why_it_matters": "A 16-shot gap and no points.", "source": "BBC Match Stats https://www.bbc.com/sport/football/live/cj5y1rqxl027t (Basic Stats: Shots 9 / 25)"},
+  {"label": "Shots on target", "home": 4, "away": 8, "why_it_matters": "Eight on target, one goal: Henderson saved seven.", "source": "ESPN team stats https://www.espn.com/soccer/team-stats/_/gameId/401879207 (Shots on Goal 4 / 8)"},
+  {"label": "Touches in opposition box", "home": 17, "away": 44, "why_it_matters": "United lived in Palace's box.", "source": "BBC Match Stats https://www.bbc.com/sport/football/live/cj5y1rqxl027t (Total touches inside the opposition box 17 / 44)"},
+  {"label": "Possession %", "home": 36, "away": 64, "why_it_matters": "Territory without the reward.", "source": "ESPN team stats https://www.espn.com/soccer/team-stats/_/gameId/401879207 (Possession 36% / 64%)"},
+  {"label": "Corners", "home": 0, "away": 10, "why_it_matters": "Ten corners to nil.", "source": "ESPN team stats https://www.espn.com/soccer/team-stats/_/gameId/401879207 (Corners Won 0 / 10); BBC Match Stats (Corners taken 0 / 10)"}
+ ],
+ "tactical_change": {"team": "Manchester United", "minute": 63, "before": "Heaven at centre-back, Shaw at left-back", "after": "Dorgu on for Heaven, Shaw moves to centre-back (manager: 'only tactical')", "trigger": "Palace's second goal at 59' (Heaven dispossessed by Osorio in his own box, Mateta scored)", "effect": "United's attack surged and Palace went quiet: before the change United had 9 shots (0.91 xG) and Palace 9 shots (1.86 xG); after it United had 16 shots (2.10 xG) and Palace none.", "evidence": [
+  {"label": "United shots before 63' / from 63'", "before": 9, "after": 16, "source": "derived.json (analysis.py) from shots_espn.json, ESPN shot map"},
+  {"label": "United shot xG before 63' / from 63'", "before": 0.91, "after": 2.1, "source": "derived.json (analysis.py) from shots_espn.json"},
+  {"label": "Palace shots before 63' / from 63'", "before": 9, "after": 0, "source": "derived.json (analysis.py) from shots_espn.json"},
+  {"label": "United shots 1st half / 2nd half", "before": 7, "after": 18, "source": "derived.json (analysis.py) from shots_espn.json"}
+ ], "confidence": "medium", "note": "Substitution time 63' (Dorgu for Heaven) from ESPN lineups and BBC lineups; the shape explanation is Pochettino's own quote on the BBC page ('Patrick Dorgu could go in place of Luke Shaw and Shaw can play centre-back'). Rashford also came on at half-time for Zirkzee, so the second-half surge is not solely this change."},
+ "best_player": {"name": "Dean Henderson", "team": "Crystal Palace", "rating": null, "stats": [["Saves", "7"], ["Shots on target faced", "8"], ["xG faced (xGC)", "3.01"], ["Goals conceded", "1"]], "why": "Scout's pick: ESPN lists 7 saves from 8 shots on target faced against 3.01 xG faced; Pochettino said 'Their keeper was the man of the match'. Former United keeper (BBC). BBC fan rating (user average) 7.46. Alternative: Jean-Philippe Mateta, two goals, 6 shots, 3 on target, 1.70 xG (ESPN Match Leaders), BBC fan Player of the match 8.36.", "source": "ESPN match page https://www.espn.co.uk/football/match/_/gameId/401879207/manchester-united-crystal-palace (Match Leaders: Saves 7, 8 SOGA, 3.01 xGC); BBC https://www.bbc.com/sport/football/live/cj5y1rqxl027t (Pochettino quote; Player ratings: Henderson 7.46)"},
+ "alt_best_player": {"name": "Jean-Philippe Mateta", "team": "Crystal Palace", "stats": [["Goals", "2"], ["Shots", "6"], ["Shots on target", "3"], ["xG", "1.70"]], "source": "ESPN match page (Match Leaders: Total Shots 6, 3 SOG, 1.70 xG; goals 35', 59'); BBC Player of the match 8.36 (fan average)"},
+ "worst_player": {"name": "Ayden Heaven", "team": "Manchester United", "rating": 2.72, "rating_label": "BBC fan average rating (not a Scout or Opta rating)", "minutes": 63, "stats": [["BBC fan rating", "2.72"], ["Minutes", "63"], ["Goal conceded after his error", "1 (Mateta, 59')"]], "why": "Scout's pick: BBC report says he was dispossessed by Osorio inside his own box, and Mateta scored the second goal. The same report says he had a clash of heads with Maguire just before, and Pochettino said 'He is not to blame in that situation'.", "anger_worthy": false, "source": "BBC https://www.bbc.com/sport/football/live/cj5y1rqxl027t (match report: 59th minute; Player ratings: Heaven 2.72; Pochettino quotes); ESPN lineups (Heaven subbed off 63')"},
+ "surprise_stat": {"value": "0 corners", "label": "Crystal Palace corners won, against Manchester United's 10", "context": "Palace won the match with no corners and 36% of the ball.", "source": "ESPN team stats https://www.espn.com/soccer/team-stats/_/gameId/401879207 (Corners Won 0 / 10)"},
+ "result_context": {"winner": "Crystal Palace", "loser": "Manchester United", "banter": false, "banter_by_favourite": false, "favourite_lost": true},
+ "banter_material": [],
+ "self_aware_material": [
+  {"fact": "United have not won a league match against a non-promoted side this season; only wins were against Ipswich and Coventry (BBC live post).", "source": "BBC https://www.bbc.com/sport/football/live/cj5y1rqxl027t (21:39 post)"},
+  {"fact": "No clean sheet in 18 matches, their longest run since 1964 (BBC analysis).", "source": "BBC https://www.bbc.com/sport/football/live/cj5y1rqxl027t (Man Utd analysis)"},
+  {"fact": "United are 19th with 11 points after 15 games; Palace 20th with 11 points.", "source": "BBC Head to Head, ESPN header (11 PTS each)"}
+ ],
+ "caveats": [
+  "No official player ratings; best/worst are Scout's picks. The only ratings on the page are BBC Sport user (fan) averages, labelled as such.",
+  "Team xG 1.83 and 3.01 are ESPN/BBC official figures. Half and pre/post-63' splits are summed from per-shot xG in shots_espn.json (Palace sum 1.86, United 3.01), so use them as 'by shot data' figures.",
+  "Stoppage-time shots (45+, 90+) are counted in the 45th and 90th minute buckets.",
+  "BBC shows Palace shots 9, ESPN shot map has 9 Palace shots; United 25 in both.",
+  "Heaven had a head clash before the error and the manager says he is not to blame: no anger, no mocking.",
+  "BBC says Mateta 'six goals in five games'; ESPN/BBC agree on goals at 35', 59', 81'. Mateta's one-on-one at 0-0 was saved by Lammens (BBC analysis)."
+ ]
+}

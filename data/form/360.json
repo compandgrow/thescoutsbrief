@@ -1,8 +1,18 @@
 {
  "team_id": "360",
  "source": "https://www.espn.co.uk/football/team/results/_/id/360",
- "fetched_at": "2026-12-08T23:47:49Z",
+ "fetched_at": "2026-12-13T23:51:12Z",
  "last": [
+  {
+   "date": "2026-12-13",
+   "opponent": "Crystal Palace",
+   "venue": "A",
+   "score": "1-2",
+   "result": "L",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879207"
+  },
   {
    "date": "2026-12-08",
    "opponent": "RB Leipzig",
@@ -52,19 +62,9 @@
    "pens": false,
    "competition": "UEFA Champions League",
    "game_id": "401915373"
-  },
-  {
-   "date": "2026-11-22",
-   "opponent": "Liverpool",
-   "venue": "A",
-   "score": "0-4",
-   "result": "L",
-   "pens": false,
-   "competition": "English Premier League",
-   "game_id": "401878755"
   }
  ],
- "run_newest_first": "DWLLDL",
+ "run_newest_first": "LDWLLD",
  "wins": 1,
  "draws": 2,
  "losses": 3,

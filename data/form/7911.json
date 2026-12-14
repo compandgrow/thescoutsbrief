@@ -1,0 +1,73 @@
+{
+ "team_id": "7911",
+ "source": "https://www.espn.co.uk/football/team/results/_/id/7911",
+ "fetched_at": "2026-12-13T23:53:49Z",
+ "last": [
+  {
+   "date": "2026-12-13",
+   "opponent": "Bayern Munich",
+   "venue": "H",
+   "score": "3-1",
+   "result": "W",
+   "pens": false,
+   "competition": "German Bundesliga",
+   "game_id": "401884707"
+  },
+  {
+   "date": "2026-12-10",
+   "opponent": "Anderlecht",
+   "venue": "A",
+   "score": "4-1",
+   "result": "W",
+   "pens": false,
+   "competition": "UEFA Europa League",
+   "game_id": "401915511"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": "SC Freiburg",
+   "venue": "A",
+   "score": "1-1",
+   "result": "D",
+   "pens": false,
+   "competition": "German Bundesliga",
+   "game_id": "401884715"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": "FC Augsburg",
+   "venue": "H",
+   "score": "0-4",
+   "result": "L",
+   "pens": false,
+   "competition": "German Bundesliga",
+   "game_id": "401884725"
+  },
+  {
+   "date": "2026-11-26",
+   "opponent": "SK Sturm Graz",
+   "venue": "H",
+   "score": "3-1",
+   "result": "W",
+   "pens": false,
+   "competition": "UEFA Europa League",
+   "game_id": "401915515"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": "Eintracht Frankfurt",
+   "venue": "A",
+   "score": "0-1",
+   "result": "L",
+   "pens": false,
+   "competition": "German Bundesliga",
+   "game_id": "401884734"
+  }
+ ],
+ "run_newest_first": "WWDLWL",
+ "wins": 3,
+ "draws": 1,
+ "losses": 2,
+ "gaps": [],
+ "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
+}

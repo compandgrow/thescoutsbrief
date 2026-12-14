@@ -1,0 +1,49 @@
+{
+ "match": "RMA 5-0 OSA (LALIGA, 13 Dec 2026)",
+ "generated_at": "2026-12-13T23:58:00Z",
+ "talking_points": [
+  {"id": "t1", "team": "RMA", "type": "storyline",
+   "claim": "Real Madrid are second in LaLiga on 40 points, eight behind Barcelona on 48, both after 17 games",
+   "numbers": {"rma_points": 40, "barca_points": 48, "gap": 8, "rma_played": 17, "barca_played": 17},
+   "strength": "medium",
+   "sources": [
+    {"what": "ESPN LALIGA table on the match page", "url": "https://www.espn.co.uk/football/match/_/gameId/401882769/osasuna-real-madrid"},
+    {"what": "BBC La Liga table, last updated 13 Dec 21:58", "url": "https://www.bbc.com/sport/football/live/c6y972n0812jt"}],
+   "hook_angle": "Madrid: ten on target. Osasuna: none. Barca: still eight clear.",
+   "use_for": "hook|context|outro",
+   "fresh_until": "2026-12-20"},
+  {"id": "t2", "team": "RMA", "type": "form",
+   "claim": "Real Madrid have won three and drawn one of their last four games in all competitions, since losing to Alaves on 28 Nov",
+   "numbers": {"wins": 3, "draws": 1, "losses": 0, "games": 4},
+   "strength": "strong",
+   "sources": [{"what": "ESPN results via data/form/86.json", "url": "https://www.espn.co.uk/football/team/results/_/id/86"}],
+   "hook_angle": "Four games unbeaten, and the last one five-nil.",
+   "use_for": "context|outro",
+   "fresh_until": "2026-12-16"},
+  {"id": "t3", "team": "OSA", "type": "form",
+   "claim": "Osasuna had won two of their previous three games in all competitions before this 0-5 (3-0 Amorebieta in the Copa, 2-0 Elche; 1-1 Valencia between)",
+   "numbers": {"last_three_before": "W D W", "goals_conceded_now": 5},
+   "strength": "strong",
+   "sources": [{"what": "ESPN results via data/form/97.json (gap 7-22 Nov in the file; only the last 4 games used)", "url": "https://www.espn.co.uk/football/team/results/_/id/97"}],
+   "hook_angle": "",
+   "use_for": "banter",
+   "fresh_until": "2026-12-16"}
+ ],
+ "fan_buzz": {"thread": null, "themes": [{"theme": "Can Madrid still catch Barcelona (ESPN headline 'Burley: Real Madrid need to be flawless to catch Barcelona', on the match page; headline only, not Reddit)", "share": "n/a", "confirmed_by": "ESPN table (t1)", "use_for": "outro question"}], "club_subs": []},
+ "rejected": [
+  {"claim": "Bernabeu outrage over the Negreira case (realmadrid.com news)", "reason": "off-pitch controversy, not testable with match data, outside the football-numbers remit"},
+  {"claim": "Anything from the Reddit fanbase", "reason": "Reddit search and subreddit RSS returned 404 in this sandbox; no fan_buzz available, so nothing is claimed about what fans think"}
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Can Madrid catch Barcelona?",
+  "data_answer": "Madrid had ten shots on target to none and 4.00 xG to 0.87, scored five, and still sit eight points behind Barcelona with the same number of games played.",
+  "evidence": ["insights.json team_story shots on goal", "insights.json team_story xG", "trends.json t1"],
+  "fan_heat": "ESPN carries a 'flawless to catch Barcelona' headline on the match page; no Reddit thread available",
+  "hook_angle": "Madrid: ten on target. Osasuna: none. Barca: still eight clear.",
+  "why": "the dominant-win stat plus the table gap fans are actually discussing"
+ },
+ "credits_used": 2,
+ "notes": "Reddit step attempted: engine/reddit.py match 'Real Madrid' 'Osasuna' -> RSS error 404 on /r/soccer/search; club RMA -> RSS error 404 on /r/realmadrid/hot/. Ignored per instructions. One search (2 credits): returned BBC/ESPN pages already cached plus realmadrid.com items; no new factual claims. ESPN lists the Osasuna substitution at 45', BBC at 46': avoid saying the exact minute (say 'at half-time'). ESPN xG total is 4.00 on the page vs 4.01 from summing the shot map: use 4.00. Real Madrid are the home team."
+}

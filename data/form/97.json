@@ -1,0 +1,75 @@
+{
+ "team_id": "97",
+ "source": "https://www.espn.co.uk/football/team/results/_/id/97",
+ "fetched_at": "2026-12-13T23:53:49Z",
+ "last": [
+  {
+   "date": "2026-12-13",
+   "opponent": "Real Madrid",
+   "venue": "A",
+   "score": "0-5",
+   "result": "L",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882769"
+  },
+  {
+   "date": "2026-12-06",
+   "opponent": "Elche",
+   "venue": "H",
+   "score": "2-0",
+   "result": "W",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882781"
+  },
+  {
+   "date": "2026-12-03",
+   "opponent": "Amorebieta",
+   "venue": "A",
+   "score": "3-0",
+   "result": "W",
+   "pens": false,
+   "competition": "Spanish Copa del Rey",
+   "game_id": "401936418"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": "Valencia",
+   "venue": "A",
+   "score": "1-1",
+   "result": "D",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882787"
+  },
+  {
+   "date": "2026-11-22",
+   "opponent": "M\u00e1laga",
+   "venue": "H",
+   "score": "1-0",
+   "result": "W",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882801"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": "Athletic Club",
+   "venue": "H",
+   "score": "1-1",
+   "result": "D",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882811"
+  }
+ ],
+ "run_newest_first": "LWWDWD",
+ "wins": 3,
+ "draws": 2,
+ "losses": 1,
+ "gaps": [
+  "2026-11-07 to 2026-11-22"
+ ],
+ "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
+}
