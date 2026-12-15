@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 259,
+  "credits": 267,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -8906,6 +8906,46 @@
     "at": "2026-12-15T17:53:24Z",
     "what": "search Richarlison De Zerbi contract leave Tottenham",
     "credits": 2
+   },
+   {
+    "at": "2026-12-15T17:53:35Z",
+    "what": "search Richarlison De Zerbi contract leave Tottenham",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-15T17:53:42Z",
+    "what": "search Richarlison Never again will anyone decide my future",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-15T17:53:53Z",
+    "what": "search Richarlison Never again will anyone decide my future",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-15T17:54:04Z",
+    "what": "search Richarlison Never again will anyone decide my future",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-15T17:54:15Z",
+    "what": "search Richarlison Never again will anyone decide my future",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-15T17:54:29Z",
+    "what": "local scrape https://www.skysports.com/transfer/news/13613290/transfer-news-your-premier-league-clubs-unfinished-business-ahead-of-january-window",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-15T17:54:42Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/videos/cqz0kne3v3lro",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-15T17:54:43Z",
+    "what": "local scrape https://www.theguardian.com/football/series/the-talk",
+    "credits": 0
    }
   ]
  }

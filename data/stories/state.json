@@ -2,7 +2,7 @@
  "done": [
   {
    "id": "marc-andre-ter-stegen-2026-11-11",
-   "player": "Marc-Andr\u00e9 ter Stegen",
+   "player": "Marc-André ter Stegen",
    "club_key": "BAR",
    "zernio_post": "6af4bd472fc32492846e7006",
    "scheduled_for": "2026-11-11T20:08:00Z"
@@ -80,7 +80,7 @@
   },
   {
    "id": "enzo-fernandez-2026-12-04",
-   "player": "Enzo Fern\u00e1ndez",
+   "player": "Enzo Fernández",
    "club_key": "MCI",
    "zernio_post": "6b1303f502383aaffc057875",
    "scheduled_for": "2026-12-04T19:18:00Z"
@@ -94,7 +94,7 @@
   },
   {
    "id": "julian-alvarez-2026-12-11",
-   "player": "Juli\u00e1n \u00c1lvarez",
+   "player": "Julián Álvarez",
    "club_key": "ATM",
    "zernio_post": "6b1c3dbaf1e7ae066880184c",
    "scheduled_for": "2026-12-11T19:15:22Z"
@@ -105,6 +105,11 @@
    "id": "cole-palmer-2026-12-14",
    "date": "2026-12-14",
    "reason": "Gate failed: most beats rest on one outlet (BBC); only fee and starts have 2 outlets. Beat dated Apr 2024. Only 2 of 12 story credits left."
+  },
+  {
+   "date": "2026-12-15",
+   "reason": "no_story: Richarlison/Garnacho failed 2-outlet evidence gate; Reddit digest down, trends stale",
+   "credits_used": 20
   }
  ]
 }

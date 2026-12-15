@@ -1,0 +1,12 @@
+{
+ "status": "no_story",
+ "date": "2026-12-15",
+ "reason": "Only candidate that survived the rules was Richarlison (TOT, frozen out by De Zerbi after a summer standoff; trending in news, not on Reddit). The gate failed: only 'omitted from De Zerbi's Premier League squad' and 'no first-team football since August' have 2 trusted outlets (Sky Sports, ESPN, Guardian). The conflict that carries the story (De Zerbi says he refused a new contract and wanted to leave; Richarlison says 'Never again will anyone decide my future for me'), the Everton refusal, the 2022 fee and the 11 league goals rest on one outlet (Guardian or Sky) each. The ESPN pages were blocked locally (403), and confirming the rest needed more Firecrawl credits than the 12-credit cap allows (20 were already spent on searches). Man United links are transfer rumours and were rejected. data/trends is stale (latest 2026-11-17) and Reddit digest was unavailable. Garnacho (CHE, loan at Aston Villa) was the second option; his Amorim fallout beats are not sourced yet either. A skipped day beats a risky post.",
+ "candidates_considered": ["Richarlison (TOT)", "Alejandro Garnacho (CHE/Aston Villa loan)"],
+ "rejected": [
+  {"claim": "Richarlison refused a new contract and insisted on leaving (De Zerbi's version)", "reason": "one source only (Guardian)"},
+  {"claim": "Richarlison rejected a move to Everton", "reason": "one source only (Sky Sports)"},
+  {"claim": "Richarlison to Man United / Trabzonspor", "reason": "transfer rumour"}
+ ],
+ "credits_used": 20
+}
