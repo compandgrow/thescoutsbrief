@@ -1,7 +1,8 @@
 {
- "generated": "2026-12-15T17:51:34Z",
+ "generated": "2026-12-15T23:51:22Z",
  "ready": [],
- "later_today": [
+ "later_today": [],
+ "not_making": [
   {
    "espn_id": "401932185",
    "slug": "bradford-city-manchester-city",
@@ -12,11 +13,18 @@
     "Bradford City"
    ],
    "competition": "English Carabao Cup",
-   "score": null,
+   "score": "5-0",
    "watched": [
     "MCI"
    ],
-   "favourite_involved": false
+   "favourite_involved": false,
+   "winner_key": "MCI",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
   },
   {
    "espn_id": "401938080",
@@ -28,12 +36,18 @@
     "Barcelona"
    ],
    "competition": "Spanish Copa del Rey",
-   "score": null,
+   "score": "0-3",
    "watched": [
     "BAR"
    ],
-   "favourite_involved": false
+   "favourite_involved": false,
+   "winner_key": "BAR",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
   }
- ],
- "not_making": []
+ ]
 }
