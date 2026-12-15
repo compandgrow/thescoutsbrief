@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 247,
+  "credits": 259,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -8866,6 +8866,46 @@
     "at": "2026-12-15T17:51:34Z",
     "what": "local scrape https://www.espn.co.uk/football/team/fixtures/_/id/160",
     "credits": 0
+   },
+   {
+    "at": "2026-12-15T17:52:09Z",
+    "what": "search Premier League player fallout manager",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-15T17:52:20Z",
+    "what": "search Garnacho Amorim fallout",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-15T17:52:25Z",
+    "what": "local scrape https://www.theguardian.com/football/who-scored-blog/2026/dec/10/forgotten-premier-league-players-move-january-transfer-window",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-15T17:52:33Z",
+    "what": "search Garnacho Amorim Manchester United training with reserves Chelsea move",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-15T17:52:48Z",
+    "what": "search Richarlison De Zerbi Tottenham frozen out",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-15T17:53:03Z",
+    "what": "search Richarlison De Zerbi contract leave Tottenham",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-15T17:53:13Z",
+    "what": "search Richarlison De Zerbi contract leave Tottenham",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-15T17:53:24Z",
+    "what": "search Richarlison De Zerbi contract leave Tottenham",
+    "credits": 2
    }
   ]
  }
