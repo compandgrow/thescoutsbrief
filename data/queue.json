@@ -1,77 +1,39 @@
 {
- "generated": "2026-12-14T23:51:19Z",
- "ready": [
+ "generated": "2026-12-15T17:51:34Z",
+ "ready": [],
+ "later_today": [
   {
-   "espn_id": "401879205",
-   "slug": "tottenham-hotspur-hull-city",
-   "date": "2026-12-14",
-   "team": "TOT",
+   "espn_id": "401932185",
+   "slug": "bradford-city-manchester-city",
+   "date": "2026-12-15",
+   "team": "MCI",
    "teams_text": [
-    "Hull City",
-    "Tottenham Hotspur"
+    "Manchester City",
+    "Bradford City"
    ],
-   "competition": "English Premier League",
-   "score": "2-0",
+   "competition": "English Carabao Cup",
+   "score": null,
    "watched": [
-    "TOT"
+    "MCI"
    ],
-   "favourite_involved": false,
-   "winner_key": null,
-   "loser_key": "TOT",
-   "banter": true,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": true,
-   "why": "a rival lost (banter)"
-  }
- ],
- "later_today": [],
- "not_making": [
-  {
-   "espn_id": "401878746",
-   "slug": "afc-bournemouth-arsenal",
-   "date": "2026-12-13",
-   "team": "ARS",
-   "teams_text": [
-    "Arsenal",
-    "AFC Bournemouth"
-   ],
-   "competition": "English Premier League",
-   "score": "4-1",
-   "watched": [
-    "ARS"
-   ],
-   "favourite_involved": false,
-   "winner_key": "ARS",
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": false,
-   "why": "rival didn't lose to an unwatched club"
+   "favourite_involved": false
   },
   {
-   "espn_id": "401882776",
-   "slug": "valencia-atletico-madrid",
-   "date": "2026-12-13",
-   "team": "ATM",
+   "espn_id": "401938080",
+   "slug": "barcelona-real-zaragoza",
+   "date": "2026-12-15",
+   "team": "BAR",
    "teams_text": [
-    "Atl\u00e9tico de Madrid",
-    "Valencia"
+    "Real Zaragoza",
+    "Barcelona"
    ],
-   "competition": "Spanish LALIGA",
-   "score": "2-2",
+   "competition": "Spanish Copa del Rey",
+   "score": null,
    "watched": [
-    "ATM"
+    "BAR"
    ],
-   "favourite_involved": false,
-   "winner_key": null,
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": false,
-   "why": "rival didn't lose to an unwatched club"
+   "favourite_involved": false
   }
- ]
+ ],
+ "not_making": []
 }
