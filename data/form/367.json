@@ -1,8 +1,18 @@
 {
  "team_id": "367",
  "source": "https://www.espn.co.uk/football/team/results/_/id/367",
- "fetched_at": "2026-12-06T23:48:55Z",
+ "fetched_at": "2026-12-14T23:51:14Z",
  "last": [
+  {
+   "date": "2026-12-14",
+   "opponent": "Hull City",
+   "venue": "A",
+   "score": "0-2",
+   "result": "L",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879205"
+  },
   {
    "date": "2026-12-06",
    "opponent": "Arsenal",
@@ -52,22 +62,12 @@
    "pens": false,
    "competition": "English Premier League",
    "game_id": "401878758"
-  },
-  {
-   "date": "2026-10-31",
-   "opponent": "Crystal Palace",
-   "venue": "H",
-   "score": "2-0",
-   "result": "W",
-   "pens": false,
-   "competition": "English Premier League",
-   "game_id": "401878761"
   }
  ],
- "run_newest_first": "DDWWLW",
- "wins": 3,
+ "run_newest_first": "LDDWWL",
+ "wins": 2,
  "draws": 2,
- "losses": 1,
+ "losses": 2,
  "gaps": [
   "2026-11-07 to 2026-11-21"
  ],

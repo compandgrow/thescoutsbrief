@@ -1,0 +1,139 @@
+{
+ "match": {
+  "home": "Hull City",
+  "away": "Tottenham Hotspur",
+  "home_short": "HUL",
+  "away_short": "TOT",
+  "score": "2-0",
+  "competition": "Premier League",
+  "date": "2026-12-14",
+  "venue": "MKM Stadium"
+ },
+ "data_mode": "web path (PitchAPI not connected): no official player ratings; best/worst are Scout's pick",
+ "headline": "Spurs had 79.6% of the ball, 21 shots to 11 and 39 touches in Hull's box to 8, but lost 2-0: an own goal from Kinsky's intercepted pass and a Kudus handball penalty.",
+ "team_story": [
+  {
+   "label": "Shots",
+   "home": 11,
+   "away": 21,
+   "why_it_matters": "Spurs out-shot Hull almost two to one and lost.",
+   "source": "https://www.bbc.com/sport/football/live/cwlyl7n7j2yet Match Stats 'Shots Hull City 11 Tottenham Hotspur 21' (data/research/scrape_b28fc92b1192.json)"
+  },
+  {
+   "label": "Possession %",
+   "home": 20.4,
+   "away": 79.6,
+   "why_it_matters": "Spurs had four fifths of the ball.",
+   "source": "https://www.bbc.com/sport/football/live/cwlyl7n7j2yet Match Stats 'Overall possession HUL 20.4% TOT 79.6%' (data/research/scrape_b28fc92b1192.json); https://www.espn.com/soccer/team-stats/_/gameId/401879205 'Possession 20% / 80%' (data/research/scrape_eb13a8b38ed8.json)"
+  },
+  {
+   "label": "Touches in opposition box",
+   "home": 8,
+   "away": 39,
+   "why_it_matters": "Spurs lived in Hull's box and still conceded twice from their own mistakes.",
+   "source": "https://www.bbc.com/sport/football/live/cwlyl7n7j2yet Match Stats 'Total touches inside the opposition box Hull City 8 Tottenham Hotspur 39' (data/research/scrape_b28fc92b1192.json)"
+  },
+  {
+   "label": "xG",
+   "home": 1.33,
+   "away": 1.72,
+   "why_it_matters": "Spurs won the xG, but 0.79 of Hull's 1.33 was the penalty.",
+   "source": "https://www.bbc.com/sport/football/live/cwlyl7n7j2yet Match Stats 'xG 1.3268 / 1.7206'; https://www.espn.com/soccer/team-stats/_/gameId/401879205 'Expected Goals 1.33 / 1.72' (data/research/scrape_eb13a8b38ed8.json)"
+  },
+  {
+   "label": "Shots on target",
+   "home": 5,
+   "away": 6,
+   "why_it_matters": "Level on target: the gap was the two gifts.",
+   "source": "https://www.bbc.com/sport/football/live/cwlyl7n7j2yet Match Stats 'Shots on target 5 / 6' (data/research/scrape_b28fc92b1192.json)"
+  }
+ ],
+ "tactical_change": {
+  "team": "Tottenham Hotspur",
+  "minute": 10,
+  "before": "4-2-3-1",
+  "after": "4-2-3-1 (unchanged in source)",
+  "trigger": "no shape change in source; the game turned on two errors",
+  "effect": "Hull scored on 10' (Kinsky pass intercepted, then Crooks' cross deflected in by Kinsky) and 21' (Kudus handled Giles' corner, McBurnie penalty) from two Spurs errors; Spurs then had 79.6% possession.",
+  "evidence": [
+   {
+    "label": "Goals conceded from Spurs errors",
+    "before": 0,
+    "after": 2,
+    "source": "https://www.bbc.com/sport/football/live/cwlyl7n7j2yet report: 'gifted an opener in the 10th minute when Spurs keeper Antonin Kinsky had a pass intercepted and seconds later deflected Matt Crooks' low cross into his own net. Eleven minutes later Mohammed Kudus inexplicably handled Ryan Giles' corner to give Hull a penalty' (data/research/scrape_b28fc92b1192.json)"
+   }
+  ],
+  "confidence": "high"
+ },
+ "best_player": {
+  "name": "Oliver McBurnie",
+  "team": "Hull City",
+  "rating": null,
+  "stats": [
+   [
+    "shots",
+    4
+   ],
+   [
+    "on target",
+    1
+   ],
+   [
+    "goals",
+    1
+   ],
+   [
+    "xG",
+    0.91
+   ]
+  ],
+  "why": "Scout's pick. Scored the 21' penalty (0.79 xG); 0.91 xG from four shots, all before 55'.",
+  "source": "data/matches/tottenham-hotspur-hull-city-2026-12-14/derived.json (analysis.py over shots_espn.json, ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401879205/tottenham-hotspur-hull-city)"
+ },
+ "worst_player": {
+  "name": "Antonín Kinsky",
+  "team": "Tottenham Hotspur",
+  "rating": null,
+  "stats": [
+   [
+    "own goals",
+    1
+   ]
+  ],
+  "why": "Pass intercepted before the 10' opener, then deflected Crooks' cross into his own net (BBC report).",
+  "anger_worthy": false,
+  "source": "https://www.bbc.com/sport/football/live/cwlyl7n7j2yet report (data/research/scrape_b28fc92b1192.json); ESPN 'Antonín Kinsky - 10' OG' (data/research/scrape_eb13a8b38ed8.json)"
+ },
+ "surprise_stat": {
+  "value": "39 v 8",
+  "label": "touches in the opposition box, Spurs v Hull",
+  "context": "Spurs lived in Hull's box and still lost 2-0.",
+  "source": "https://www.bbc.com/sport/football/live/cwlyl7n7j2yet Match Stats (data/research/scrape_b28fc92b1192.json)"
+ },
+ "result_context": {
+  "winner": "Hull City",
+  "loser": "Tottenham Hotspur",
+  "banter": true,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [
+  {
+   "fact": "Spurs: 79.6% possession, 21 shots, 39 touches in Hull's box (Hull 8), and lost 2-0.",
+   "source": "https://www.bbc.com/sport/football/live/cwlyl7n7j2yet Match Stats (data/research/scrape_b28fc92b1192.json)"
+  },
+  {
+   "fact": "Both Hull goals came from Spurs errors: Kinsky's own goal (10') and Kudus' handball penalty (21').",
+   "source": "https://www.bbc.com/sport/football/live/cwlyl7n7j2yet report (data/research/scrape_b28fc92b1192.json)"
+  },
+  {
+   "fact": "Spurs have no win in their last three Premier League games (L, D, D).",
+   "source": "data/form/367.json (ESPN results https://www.espn.co.uk/football/team/results/_/id/367)"
+  }
+ ],
+ "caveats": [
+  "Shot map lists 22 Spurs 'shots' (it counts the own goal); BBC's official 21 is used.",
+  "No player ratings on this path; best player is Scout's pick (McBurnie, shot-map data). McBurnie went off injured after 55' (BBC): never joke about it.",
+  "ESPN and BBC Opta xG match (1.33 / 1.72)."
+ ]
+}

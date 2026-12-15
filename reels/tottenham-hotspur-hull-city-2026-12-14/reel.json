@@ -1,0 +1,140 @@
+{
+ "id": "tottenham-hotspur-hull-city-2026-12-14",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": [
+  "t1",
+  "t2"
+ ],
+ "experiment": "format v7: whole-number count hook for both clubs; beat 1 is the two-name question with one number per name; share CTA in the outro; Reddit unavailable (404) so angle_source=data",
+ "angle_source": "data",
+ "fan_question": "Kinsky or Kudus: who cost Spurs more?",
+ "match": {
+  "pill": "HUL 2–0 TOT · PL",
+  "league": "PL"
+ },
+ "beats": [
+  {
+   "say": "Spurs: twenty-one shots. Hull: eleven. Hull won two-nil.",
+   "emotion": "smug",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "HULL 2–0 TOTTENHAM · PL",
+    "text": "SPURS: *21*\nSHOTS\nHULL: *11*",
+    "stamp": "LOVELY PASSING",
+    "source": "BBC Sport Opta match stats"
+   }
+  },
+  {
+   "say": "Kinsky or Kudus? One own goal. One handball penalty. Pick one below.",
+   "emotion": "neutral",
+   "emote": [
+    [
+     1.0,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "compare",
+    "kicker": "WHO COST SPURS MORE?",
+    "teams": [
+     "KINSKY",
+     "KUDUS"
+    ],
+    "rows": [
+     {
+      "label": "OWN GOALS",
+      "a": 1,
+      "b": 0,
+      "fa": "1",
+      "fb": "—"
+     },
+     {
+      "label": "HANDBALL PENALTIES",
+      "a": 0,
+      "b": 1,
+      "fa": "—",
+      "fb": "1"
+     }
+    ],
+    "sub": "Goals at 10' and 21': both from Spurs errors",
+    "source": "BBC Sport match report · ESPN"
+   }
+  },
+  {
+   "say": "Ha! Nearly eighty percent of the ball. Thirty-nine touches in Hull's box. Hull had eight.",
+   "emotion": "laughing",
+   "emote": [
+    [
+     2.2,
+     "smug"
+    ]
+   ],
+   "hit": true,
+   "card": {
+    "type": "banter",
+    "kicker": "BANTER ALERT",
+    "text": "SPURS: *39*\nTOUCHES IN BOX\nHULL: *8*",
+    "sub": "Spurs had 79.6% possession",
+    "source": "BBC Sport Opta match stats"
+   }
+  },
+  {
+   "say": "Hull are sixth. Spurs have no win in three league games.",
+   "emotion": "smug",
+   "card": {
+    "type": "stat",
+    "kicker": "SPURS: LAST THREE IN THE LEAGUE",
+    "value": "0",
+    "unit": "wins",
+    "label": "Lost, drew, drew",
+    "sub": "Hull moved up to sixth",
+    "source": "ESPN results · BBC Sport · ESPN"
+   }
+  },
+  {
+   "say": "Scout's pick: McBurnie. Four shots. One goal, a penalty Spurs gifted him.",
+   "emotion": "excited",
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "SCOUT'S PICK: BEST",
+    "name": "Oliver McBurnie",
+    "team": "Hull City",
+    "stats": [
+     [
+      "shots",
+      "4"
+     ],
+     [
+      "goals",
+      "1"
+     ],
+     [
+      "xG",
+      "0.91"
+     ]
+    ],
+    "source": "ESPN shot map"
+   }
+  },
+  {
+   "say": "Send this to the Spurs fan who counts possession. Kinsky or Kudus?",
+   "emotion": "happy",
+   "emote": [
+    [
+     0.2,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "KINSKY\nOR *KUDUS*?",
+    "size": 120,
+    "source": "BBC Sport · ESPN"
+   }
+  }
+ ]
+}

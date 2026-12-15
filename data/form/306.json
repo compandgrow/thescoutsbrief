@@ -1,0 +1,75 @@
+{
+ "team_id": "306",
+ "source": "https://www.espn.co.uk/football/team/results/_/id/306",
+ "fetched_at": "2026-12-14T23:52:49Z",
+ "last": [
+  {
+   "date": "2026-12-14",
+   "opponent": "Tottenham Hotspur",
+   "venue": "H",
+   "score": "2-0",
+   "result": "W",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879205"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": "AFC Bournemouth",
+   "venue": "A",
+   "score": "2-0",
+   "result": "W",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879216"
+  },
+  {
+   "date": "2026-12-02",
+   "opponent": "Nottingham Forest",
+   "venue": "H",
+   "score": "1-1",
+   "result": "D",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879220"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": "Crystal Palace",
+   "venue": "A",
+   "score": "3-2",
+   "result": "W",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879230"
+  },
+  {
+   "date": "2026-11-22",
+   "opponent": "Brighton & Hove Albion",
+   "venue": "H",
+   "score": "2-0",
+   "result": "W",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879234"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": "Arsenal",
+   "venue": "A",
+   "score": "0-1",
+   "result": "L",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401878760"
+  }
+ ],
+ "run_newest_first": "WWDWWL",
+ "wins": 4,
+ "draws": 1,
+ "losses": 1,
+ "gaps": [
+  "2026-11-07 to 2026-11-22"
+ ],
+ "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
+}

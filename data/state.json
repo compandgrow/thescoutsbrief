@@ -621,6 +621,14 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-14T02:03:00Z",
    "at": "2026-12-14"
+  },
+  {
+   "id": "tottenham-hotspur-hull-city-2026-12-14",
+   "espn_id": "401879205",
+   "zernio_post": "6b20859f0f69ad2cd9031f5e",
+   "mode": "auto",
+   "scheduled_for": "2026-12-15T01:11:00Z",
+   "posted_at": "2026-12-15T00:11:00Z"
   }
  ],
  "skipped": [

@@ -1,0 +1,74 @@
+{
+ "match": "HUL 2-0 TOT",
+ "generated_at": "2026-12-14T23:58:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "TOT",
+   "type": "form",
+   "claim": "Spurs have no win in their last three Premier League games (L, D, D)",
+   "numbers": {
+    "winless": 3
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN results via data/form/367.json",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/367"
+    }
+   ],
+   "hook_angle": "Spurs: twenty-one shots, eleven for Hull. Winless in three.",
+   "use_for": "context",
+   "fresh_until": "2026-12-20"
+  },
+  {
+   "id": "t2",
+   "team": "HUL",
+   "type": "milestone",
+   "claim": "Hull moved up to sixth in the Premier League",
+   "numbers": {
+    "position": 6
+   },
+   "strength": "medium",
+   "sources": [
+    {
+     "what": "BBC Sport live page",
+     "url": "https://www.bbc.com/sport/football/live/cwlyl7n7j2yet"
+    },
+    {
+     "what": "ESPN match page commentary ('Hull stun Tottenham to go sixth')",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401879205"
+    }
+   ],
+   "hook_angle": "Sixth place Hull beat Spurs with eight touches in the box.",
+   "use_for": "context",
+   "fresh_until": "2026-12-20"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": []
+ },
+ "rejected": [
+  {
+   "claim": "Spurs won five of past eight (BBC)",
+   "reason": "one outlet; ESPN form list has a gap"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "data",
+  "fan_question": "Kinsky or Kudus: who cost Spurs more?",
+  "data_answer": "Own goal after an intercepted pass (Kinsky) v handball penalty (Kudus): one goal each, and Spurs had 79.6% of the ball.",
+  "evidence": [
+   "insights.json banter_material",
+   "BBC report"
+  ],
+  "fan_heat": "Reddit unreachable (404)",
+  "hook_angle": "Spurs: twenty-one shots. Hull: eleven. Hull won.",
+  "why": "data paradox plus a two-name question"
+ },
+ "credits_used": 0,
+ "notes": "Reddit RSS returned 404 so there is no fan_buzz. Form fetched free. BBC page found via 1 search (credits in usage.json)."
+}
