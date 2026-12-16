@@ -1,0 +1,167 @@
+{
+ "id": "story-joao-cancelo-2026-12-16",
+ "series": "scout-files",
+ "story_id": "joao-cancelo-2026-12-16",
+ "format_version": "story-2",
+ "experiment": "user 3-Dec structure #4: news-led hook (three assists, then red), plain-fact beat 1 (glasses gesture), two-sided question as beat 2 with new numbers, repeated in outro",
+ "presenter": "frog2d",
+ "music": "noir",
+ "match": {
+  "pill": "SCOUT FILES #15 · CANCELO",
+  "league": "STORY"
+ },
+ "beats": [
+  {
+   "say": "Cancelo. Three assists. Then a straight red card.",
+   "emotion": "shocked",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "SCOUT FILES #15 · CANCELO",
+    "text": "THREE ASSISTS.\nTHEN A\n*RED CARD*.",
+    "source": "BBC Sport, ESPN",
+    "size": 100
+   },
+   "max_pause": 0.15,
+   "tempo": 1.1,
+   "caption": "Cancelo. Three assists. Then a straight red card."
+  },
+  {
+   "say": "A glasses gesture at the referee. Sixty-sixth minute. Off.",
+   "emotion": "disappointed",
+   "card": {
+    "type": "board",
+    "kicker": "THE EVIDENCE",
+    "source": "BBC Sport, ESPN, Guardian",
+    "items": [
+     {
+      "kind": "quote",
+      "x": 30,
+      "y": 20,
+      "w": 480,
+      "rot": -2,
+      "beat": 1,
+      "at": 0.4,
+      "text": "…a *glasses gesture* towards me…",
+      "who": "Referee's match report, ESPN, Dec 2026"
+     },
+     {
+      "kind": "note",
+      "x": 540,
+      "y": 20,
+      "w": 210,
+      "size": 90,
+      "rot": 3,
+      "beat": 1,
+      "at": 2.4,
+      "big": "66'",
+      "text": "Straight red card"
+     },
+     {
+      "kind": "note",
+      "x": 790,
+      "y": 20,
+      "w": 220,
+      "size": 90,
+      "rot": -3,
+      "beat": 2,
+      "at": 3.0,
+      "big": "2029",
+      "text": "3rd stint at Barça. Signed to 2029"
+     },
+     {
+      "kind": "note",
+      "x": 30,
+      "y": 265,
+      "w": 200,
+      "size": 100,
+      "rot": -2,
+      "beat": 3,
+      "at": 1.4,
+      "big": "2",
+      "text": "Premier League titles at City"
+     },
+     {
+      "kind": "clip",
+      "x": 300,
+      "y": 265,
+      "w": 270,
+      "rot": 2,
+      "beat": 3,
+      "at": 5.2,
+      "head": "JAN 2023",
+      "text": "Out of favour at City. Loaned to Bayern.",
+      "sub": "BBC Sport, Guardian"
+     },
+     {
+      "kind": "quote",
+      "x": 690,
+      "y": 265,
+      "w": 330,
+      "rot": -2,
+      "beat": 4,
+      "at": 2.6,
+      "text": "*Maybe he will stay, maybe he will go on loan.*",
+      "who": "Pep Guardiola, BBC Sport, Aug 2024"
+     }
+    ],
+    "strings": [
+     [
+      0,
+      1,
+      0.4
+     ],
+     [
+      1,
+      2,
+      0.4
+     ],
+     [
+      2,
+      3,
+      0.4
+     ],
+     [
+      3,
+      4,
+      0.4
+     ],
+     [
+      4,
+      5,
+      0.4
+     ]
+    ]
+   },
+   "caption": "A glasses gesture at the referee. Sixty-sixth minute. Off."
+  },
+  {
+   "say": "Barça's edge, or the reason he keeps leaving? Third stint. Signed to twenty twenty-nine.",
+   "emotion": "smug",
+   "caption": "Barça's edge, or the reason he keeps leaving? Third stint. Signed to twenty twenty-nine."
+  },
+  {
+   "say": "Rewind to City. Two league titles. Then, January twenty twenty-three: out of favour, loaned to Bayern.",
+   "emotion": "shocked",
+   "caption": "Rewind to City. Two league titles. Then, January twenty twenty-three: out of favour, loaned to Bayern."
+  },
+  {
+   "say": "Still no answer. Guardiola, August twenty twenty-four: 'Maybe he will stay, maybe he will go on loan.'",
+   "emotion": "excited",
+   "hit": true,
+   "caption": "Still no answer. Guardiola, August twenty twenty-four: 'Maybe he will stay, maybe he will go on loan.'"
+  },
+  {
+   "say": "Permanent at Barça, August twenty twenty-six: 'It's my dream.' Edge, or exit? Send this to the Barça fan who has a view. Follow for the next Scout File.",
+   "emotion": "happy",
+   "card": {
+    "type": "outro",
+    "kicker": "YOUR VERDICT · CANCELO",
+    "text": "*EDGE*\nOR\n*EXIT*?",
+    "size": 130,
+    "source": "BBC Sport, ESPN, Guardian"
+   },
+   "caption": "Permanent at Barça, August twenty twenty-six: 'It's my dream.' Edge, or exit? Send this to the Barça fan who has a view. Follow for the next Scout File."
+  }
+ ]
+}

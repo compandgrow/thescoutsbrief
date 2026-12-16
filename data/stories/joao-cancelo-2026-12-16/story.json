@@ -1,0 +1,227 @@
+{
+ "id": "joao-cancelo-2026-12-16",
+ "player": "João Cancelo",
+ "club_key": "BAR",
+ "angle": "Three assists in one Copa del Rey half, then a straight red card for a glasses gesture at the referee: the same Cancelo who was shipped out of Manchester City at the height of his powers and has now come back to Barcelona for a third time.",
+ "why_now": "In the news this week: 15 Dec 2026, Real Zaragoza 0-3 Barcelona (Copa del Rey). BBC and ESPN both lead on his three assists and his red card. Reddit digest was down (404) and data/trends is stale (latest 2026-11-17), so this is news-led, not Reddit-led.",
+ "open_loop": "Cold open: three assists in 12 minutes of play for Barcelona. Then a straight red for putting both hands to his eyes at the referee. How does a player this good keep ending up in these stories? It starts at Manchester City in January 2023.",
+ "beats": [
+  {
+   "slot": "cold_open",
+   "fact": "On 15 Dec 2026 Cancelo set up all three Barcelona goals in a 3-0 Copa del Rey win at third-tier Real Zaragoza (Jesus twice, Adeyemi once), then was shown a straight red card in the 66th minute for a glasses gesture aimed at the referee. The referee's report says he made the gesture 'by placing both hands at eye level, as a sign of disapproval towards one of my decisions'.",
+   "year": "2026",
+   "numbers": {
+    "assists": 3,
+    "red_card_minute": 66,
+    "score": "Real Zaragoza 0-3 Barcelona",
+    "competition": "Copa del Rey last 32"
+   },
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/live/cxzd9e84615dt",
+     "cached": "data/research/scrape_ccb1789b1246.json"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/50792852/barcelona-joao-calncelo-red-card-real-zaragoza-referee",
+     "cached": "data/research/search_867b3ec680d7.json"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/50792711/players-ok-barcelona-bus-vandalized-copa-del-rey",
+     "cached": "data/research/search_867b3ec680d7.json"
+    }
+   ]
+  },
+  {
+   "slot": "setup",
+   "fact": "Three years earlier he was one of Pep Guardiola's key players at Manchester City: two Premier League titles, named in the PFA Premier League team of the year in each of the last two seasons, and a new five-year deal signed in February 2022 (to 2027).",
+   "year": "2022",
+   "numbers": {
+    "league_titles": 2,
+    "contract_to": 2027,
+    "signed_from_juventus_fee_gbp_m": 60
+   },
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/64452933",
+     "cached": "data/research/scrape_9bc056705cb2.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2023/jan/31/joao-cancelo-bayern-munich-move-manchester-city",
+     "cached": "data/research/scrape_b822863f5cf6.json"
+    }
+   ]
+  },
+  {
+   "slot": "conflict",
+   "fact": "Then, on deadline day in January 2023, City loaned him to Bayern Munich with a EUR 70m option to buy. He had started only three of City's 10 games since the World Cup, had lost his place to teenager Rico Lewis and an in-form Nathan Ake, and had not played since the derby defeat at Manchester United. BBC called it 'a transfer no-one saw coming 48 hours ago'.",
+   "year": "2023",
+   "numbers": {
+    "option_to_buy_eur_m": 70,
+    "starts_since_world_cup": 3,
+    "games_since_world_cup": 10
+   },
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/64463460",
+     "cached": "data/research/scrape_364783bac19c.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2023/jan/31/joao-cancelo-bayern-munich-move-manchester-city",
+     "cached": "data/research/scrape_b822863f5cf6.json"
+    }
+   ]
+  },
+  {
+   "slot": "twist",
+   "fact": "It never got fixed. After the Bayern loan he spent 2023-24 on loan at Barcelona, and when summer 2024 came Guardiola, asked about him, said: 'He's training with us. We will see. Maybe he will stay, maybe he will go on loan. I don't know yet.' (quote: BBC only; the loan facts have BBC and Guardian).",
+   "year": "2024",
+   "numbers": {
+    "loan_seasons_at_barca_before_2026": 1
+   },
+   "quote": {
+    "text": "He's training with us. We will see. Maybe he will stay, maybe he will go on loan. I don't know yet.",
+    "who": "Pep Guardiola",
+    "when": "16 August 2024",
+    "where": "Man City press conference ahead of the Chelsea game (BBC Sport)"
+   },
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c2l1zg1n02yo",
+     "cached": "data/research/scrape_acf9023fd780.json"
+    },
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.com/sport/football/articles/c20j30vnxkmo",
+     "cached": "data/research/scrape_340723c1d359.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2023/aug/28/joao-cancelo-to-complete-loan-move-from-manchester-city-to-barcelona",
+     "cached": "data/research/scrape_4b2142c87d0b.json"
+    }
+   ]
+  },
+  {
+   "slot": "now",
+   "fact": "In August 2026 he came back to Barcelona on a permanent three-year deal after Al-Hilal terminated his contract: his third stint at the club, and the first permanent one. 'It's my dream,' he said. Barcelona's own announcement has him signed until 30 June 2029. Four months later he was sent off for the glasses gesture and, per ESPN, apologised to coach Hansi Flick.",
+   "year": "2026",
+   "numbers": {
+    "stints_at_barca": 3,
+    "contract_years": 3,
+    "contract_until": "2029-06-30"
+   },
+   "quote": {
+    "text": "It's my dream. I'm where I want to be and I am very happy. I like the club, I identify with it. I feel loved here and I promise to give everything for this club.",
+    "who": "Joao Cancelo",
+    "when": "20 August 2026",
+    "where": "on rejoining Barcelona (BBC Sport)"
+   },
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.com/sport/football/articles/c20j30vnxkmo",
+     "cached": "data/research/scrape_340723c1d359.json"
+    },
+    {
+     "outlet": "FC Barcelona (official)",
+     "url": "https://www.fcbarcelona.com/en/news/4562497/joao-cancelo-a-culer-until-2029",
+     "cached": "data/research/search_a0ef54a11711.json"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/50792852/barcelona-joao-calncelo-red-card-real-zaragoza-referee",
+     "cached": "data/research/search_867b3ec680d7.json"
+    }
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "text": "Cancelo was sent off for making a glasses gesture towards me by placing both hands at eye level, as a sign of disapproval towards one of my decisions.",
+   "who": "Alejandro Quintero Gonzalez (referee, match report)",
+   "when": "15-16 December 2026",
+   "where": "Real Zaragoza 0-3 Barcelona, Copa del Rey (ESPN)",
+   "source_url": "https://www.espn.com/soccer/story/_/id/50792852/barcelona-joao-calncelo-red-card-real-zaragoza-referee"
+  },
+  {
+   "text": "It's my dream.",
+   "who": "Joao Cancelo",
+   "when": "20 August 2026",
+   "where": "on rejoining Barcelona permanently (BBC Sport)",
+   "source_url": "https://www.bbc.com/sport/football/articles/c20j30vnxkmo"
+  },
+  {
+   "text": "He's training with us. We will see. Maybe he will stay, maybe he will go on loan. I don't know yet.",
+   "who": "Pep Guardiola",
+   "when": "16 August 2024",
+   "where": "Man City press conference (BBC Sport)",
+   "source_url": "https://www.bbc.co.uk/sport/football/articles/c2l1zg1n02yo"
+  },
+  {
+   "text": "I think Manchester City were a bit ungrateful to me when they said that because I was a very important player in the years I was there. I never failed in my commitment to the club, to the fans. I always gave everything.",
+   "who": "Joao Cancelo",
+   "when": "March 2024",
+   "where": "interview with A Bola, reported by Guardian/PA. SINGLE OUTLET: use only as his attributed words, optional, and never the 'lies' wording or anything after it about his home.",
+   "source_url": "https://www.theguardian.com/football/2024/mar/24/lies-told-joao-cancelo-blasts-manchester-city"
+  }
+ ],
+ "outro_question": "Three assists and a red card in the same match: is Cancelo's edge exactly what Barcelona signed him for, or the reason three clubs have let him go?",
+ "rejected": [
+  {
+   "claim": "Guardiola was 'disappointed by Cancelo's attitude' and allowed him to leave because of it",
+   "reason": "one outlet only (Guardian, 'it is understood'); BBC says only that he was unhappy at limited game time. Do not say attitude."
+  },
+  {
+   "claim": "Stories that Cancelo was a disruptive influence in the dressing room",
+   "reason": "unattributed reports, one outlet (Guardian/PA); also a cruelty/rumour red line"
+  },
+  {
+   "claim": "The December 2021 attack/robbery at his home and his quote about leaving his wife and daughter",
+   "reason": "private life and criminal matter: red line (config never)"
+  },
+  {
+   "claim": "Cancelo said 'lies were told' about City",
+   "reason": "one outlet, and 'liar' framing is on the never list; not used in any beat"
+  },
+  {
+   "claim": "Bayern declined the EUR 70m option to buy him",
+   "reason": "one outlet only (Guardian)"
+  },
+  {
+   "claim": "Barcelona 'not interested in taking Cancelo back' in summer 2024",
+   "reason": "one outlet only (BBC)"
+  },
+  {
+   "claim": "Cancelo apologised to Hansi Flick after the red card",
+   "reason": "ESPN only (BBC/other outlet not fetched; ESPN pages blocked locally, text taken from the cached search snippet). Beat 5 mentions it: drop that clause unless a second outlet is added."
+  },
+  {
+   "claim": "The red card was 'for mocking the referee'",
+   "reason": "BBC says the referee 'appeared to indicate' the gesture; ESPN headline says 'mocking'. Use the referee's report wording only, not 'mocking'."
+  },
+  {
+   "claim": "Why Cancelo left Al-Hilal / Barcelona third-source details",
+   "reason": "ESPN 'a source confirmed'; BBC says mutually terminated. Use BBC wording only."
+  },
+  {
+   "claim": "Cancelo left City for Al-Hilal on a three-year deal in 2024; Guardiola said no enquiries had come in",
+   "reason": "one outlet each (BBC); kept out of beat 4"
+  },
+  {
+   "claim": "Cancelo said City were 'ungrateful' (March 2024)",
+   "reason": "one outlet (Guardian/PA); only in the optional quote, not in any beat"
+  }
+ ],
+ "credits_used": 10
+}

@@ -98,6 +98,13 @@
    "club_key": "ATM",
    "zernio_post": "6b1c3dbaf1e7ae066880184c",
    "scheduled_for": "2026-12-11T19:15:22Z"
+  },
+  {
+   "id": "joao-cancelo-2026-12-16",
+   "player": "João Cancelo",
+   "club_key": "BAR",
+   "zernio_post": "6b22d5f0092dbee5056758c2",
+   "scheduled_for": "2026-12-16T19:18:00Z"
   }
  ],
  "skipped": [

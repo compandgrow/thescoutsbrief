@@ -45,9 +45,12 @@ def cmd_due():
         t = ts(d.get("published_at") or d.get("scheduled_for"))
         if not t or now() - t < dt.timedelta(hours=24):
             continue
-        if os.path.exists(os.path.join(PERF, f"{d['reel']}.review.md")):
+        rid = d.get("reel") or d.get("id")
+        if not rid:
             continue
-        out.append({"reel": d["reel"], "zernio_post": d["zernio_post"], "posted": t.isoformat() + "Z",
+        if os.path.exists(os.path.join(PERF, f"{rid}.review.md")):
+            continue
+        out.append({"reel": rid, "zernio_post": d["zernio_post"], "posted": t.isoformat() + "Z",
                     "hours_since": round((now() - t).total_seconds() / 3600, 1)})
     print(json.dumps(out, indent=1))
 
