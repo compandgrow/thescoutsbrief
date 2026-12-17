@@ -9336,6 +9336,76 @@
     "at": "2026-12-16T23:55:44Z",
     "what": "local scrape https://www.espn.co.uk/football/story/_/id/50800613/2026-intercontinental-cup-final-psg-mamelodi-sundowns",
     "credits": 0
+   },
+   {
+    "at": "2026-12-17T17:51:30Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/364",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-17T17:51:31Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/360",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-17T17:51:32Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/382",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-17T17:51:32Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/363",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-17T17:51:33Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/359",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-17T17:51:33Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/367",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-17T17:51:34Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/86",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-17T17:51:35Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/83",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-17T17:51:35Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/132",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-17T17:51:36Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/1068",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-17T17:51:37Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/160",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-17T17:51:37Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401932187/afc-bournemouth-liverpool",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-17T17:51:38Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401938081/atletico-madrid-arosa",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-17T17:51:39Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401938083/real-madrid-real-avila",
+    "credits": 0
    }
   ]
  }

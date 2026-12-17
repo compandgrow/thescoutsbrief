@@ -1,78 +1,25 @@
 {
- "generated": "2026-12-16T23:51:44Z",
- "ready": [
+ "generated": "2026-12-17T17:51:39Z",
+ "ready": [],
+ "later_today": [
   {
-   "espn_id": "401931554",
-   "slug": "mamelodi-sundowns-paris-saint-germain",
-   "date": "2026-12-16",
-   "team": "PSG",
+   "espn_id": "401938083",
+   "slug": "real-madrid-real-avila",
+   "date": "2026-12-17",
+   "team": "RMA",
    "teams_text": [
-    "Paris Saint-Germain",
-    "Mamelodi Sundowns"
-   ],
-   "competition": "FIFA Intercontinental Cup",
-   "score": "2-0",
-   "watched": [
-    "PSG"
-   ],
-   "favourite_involved": true,
-   "winner_key": "PSG",
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": true,
-   "why": "a favourite played"
-  }
- ],
- "later_today": [],
- "not_making": [
-  {
-   "espn_id": "401932185",
-   "slug": "bradford-city-manchester-city",
-   "date": "2026-12-15",
-   "team": "MCI",
-   "teams_text": [
-    "Manchester City",
-    "Bradford City"
-   ],
-   "competition": "English Carabao Cup",
-   "score": "5-0",
-   "watched": [
-    "MCI"
-   ],
-   "favourite_involved": false,
-   "winner_key": "MCI",
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": false,
-   "why": "rival didn't lose to an unwatched club"
-  },
-  {
-   "espn_id": "401938080",
-   "slug": "barcelona-real-zaragoza",
-   "date": "2026-12-15",
-   "team": "BAR",
-   "teams_text": [
-    "Real Zaragoza",
-    "Barcelona"
+    "Real \u00c1vila",
+    "Real Madrid"
    ],
    "competition": "Spanish Copa del Rey",
-   "score": "0-3",
+   "score": null,
    "watched": [
-    "BAR"
+    "RMA"
    ],
-   "favourite_involved": false,
-   "winner_key": "BAR",
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": false,
-   "why": "rival didn't lose to an unwatched club"
-  },
+   "favourite_involved": true
+  }
+ ],
+ "not_making": [
   {
    "espn_id": "401932187",
    "slug": "afc-bournemouth-liverpool",
