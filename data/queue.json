@@ -1,39 +1,6 @@
 {
- "generated": "2026-12-16T17:51:32Z",
- "ready": [],
- "later_today": [
-  {
-   "espn_id": "401932187",
-   "slug": "afc-bournemouth-liverpool",
-   "date": "2026-12-16",
-   "team": "LIV",
-   "teams_text": [
-    "Liverpool",
-    "AFC Bournemouth"
-   ],
-   "competition": "English Carabao Cup",
-   "score": null,
-   "watched": [
-    "LIV"
-   ],
-   "favourite_involved": false
-  },
-  {
-   "espn_id": "401938081",
-   "slug": "atletico-madrid-arosa",
-   "date": "2026-12-16",
-   "team": "ATM",
-   "teams_text": [
-    "Arosa",
-    "Atl\u00e9tico de Madrid"
-   ],
-   "competition": "Spanish Copa del Rey",
-   "score": null,
-   "watched": [
-    "ATM"
-   ],
-   "favourite_involved": false
-  },
+ "generated": "2026-12-16T23:51:44Z",
+ "ready": [
   {
    "espn_id": "401931554",
    "slug": "mamelodi-sundowns-paris-saint-germain",
@@ -44,13 +11,21 @@
     "Mamelodi Sundowns"
    ],
    "competition": "FIFA Intercontinental Cup",
-   "score": null,
+   "score": "2-0",
    "watched": [
     "PSG"
    ],
-   "favourite_involved": true
+   "favourite_involved": true,
+   "winner_key": "PSG",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": true,
+   "why": "a favourite played"
   }
  ],
+ "later_today": [],
  "not_making": [
   {
    "espn_id": "401932185",
@@ -91,6 +66,52 @@
    ],
    "favourite_involved": false,
    "winner_key": "BAR",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
+  },
+  {
+   "espn_id": "401932187",
+   "slug": "afc-bournemouth-liverpool",
+   "date": "2026-12-16",
+   "team": "LIV",
+   "teams_text": [
+    "Liverpool",
+    "AFC Bournemouth"
+   ],
+   "competition": "English Carabao Cup",
+   "score": "4-2",
+   "watched": [
+    "LIV"
+   ],
+   "favourite_involved": false,
+   "winner_key": "LIV",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
+  },
+  {
+   "espn_id": "401938081",
+   "slug": "atletico-madrid-arosa",
+   "date": "2026-12-16",
+   "team": "ATM",
+   "teams_text": [
+    "Arosa",
+    "Atl\u00e9tico de Madrid"
+   ],
+   "competition": "Spanish Copa del Rey",
+   "score": "0-5",
+   "watched": [
+    "ATM"
+   ],
+   "favourite_involved": false,
+   "winner_key": "ATM",
    "loser_key": null,
    "banter": false,
    "banter_by_favourite": false,

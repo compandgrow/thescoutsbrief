@@ -1,21 +1,6 @@
 {
- "generated": "2026-12-15T17:51:34Z",
+ "generated": "2026-12-16T23:51:44Z",
  "fixtures": [
-  {
-   "espn_id": "401879205",
-   "slug": "tottenham-hotspur-hull-city",
-   "date": "2026-12-14",
-   "team": "TOT",
-   "teams_text": [
-    "Hull City",
-    "Tottenham Hotspur"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "TOT"
-   ]
-  },
   {
    "espn_id": "401932185",
    "slug": "bradford-city-manchester-city",
@@ -710,6 +695,21 @@
    ]
   },
   {
+   "espn_id": "401882739",
+   "slug": "levante-real-madrid",
+   "date": "2027-01-09",
+   "team": "RMA",
+   "teams_text": [
+    "Real Madrid",
+    "Levante"
+   ],
+   "competition": "Spanish LALIGA",
+   "score": null,
+   "watched": [
+    "RMA"
+   ]
+  },
+  {
    "espn_id": "401884687",
    "slug": "bayern-munich-borussia-monchengladbach",
    "date": "2027-01-09",
@@ -722,6 +722,21 @@
    "score": null,
    "watched": [
     "BAY"
+   ]
+  },
+  {
+   "espn_id": "401882744",
+   "slug": "racing-santander-atletico-madrid",
+   "date": "2027-01-09",
+   "team": "ATM",
+   "teams_text": [
+    "Atl\u00e9tico de Madrid",
+    "Racing Santander"
+   ],
+   "competition": "Spanish LALIGA",
+   "score": null,
+   "watched": [
+    "ATM"
    ]
   },
   {
@@ -756,21 +771,6 @@
    ]
   },
   {
-   "espn_id": "401882739",
-   "slug": "levante-real-madrid",
-   "date": "2027-01-10",
-   "team": "RMA",
-   "teams_text": [
-    "Real Madrid",
-    "Levante"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": null,
-   "watched": [
-    "RMA"
-   ]
-  },
-  {
    "espn_id": "401882740",
    "slug": "barcelona-osasuna",
    "date": "2027-01-10",
@@ -783,21 +783,6 @@
    "score": null,
    "watched": [
     "BAR"
-   ]
-  },
-  {
-   "espn_id": "401882744",
-   "slug": "racing-santander-atletico-madrid",
-   "date": "2027-01-10",
-   "team": "ATM",
-   "teams_text": [
-    "Atl\u00e9tico de Madrid",
-    "Racing Santander"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": null,
-   "watched": [
-    "ATM"
    ]
   },
   {

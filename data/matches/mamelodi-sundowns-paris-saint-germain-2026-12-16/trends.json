@@ -1,0 +1,119 @@
+{
+ "match": "PSG 2-0 Mamelodi Sundowns (FIFA Intercontinental Cup final)",
+ "generated_at": "2026-12-16T23:58:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "PSG",
+   "type": "storyline",
+   "claim": "Sundowns defended deep in a 5-4-1 and PSG needed until the 87th minute to make it 2-0, despite 21 shots to 2",
+   "numbers": {
+    "psg_shots": 21,
+    "sundowns_shots": 2,
+    "sundowns_clearances": 27,
+    "first_sundowns_shot_on_target_minute": 63,
+    "second_goal_minute": 87
+   },
+   "strength": "medium",
+   "sources": [
+    {
+     "what": "BBC report: 'did not have a shot on target until the 63rd minute'; BBC Match Stats (shots, clearances)",
+     "url": "https://www.bbc.com/sport/football/live/crz9d77wkvyxt"
+    },
+    {
+     "what": "ESPN headline in match-page news block: 'PSG win Intercontinental Cup despite strong Downs defence' (data/research/scrape_ef6dbe4fdaa8.json)",
+     "url": "https://www.espn.com/espn/story/_/id/50796767/paris-saint-germain-vs-mamelodi-sundowns-fifa-intercontinental-cup-final-live-happens"
+    }
+   ],
+   "hook_angle": "21 shots to 2, and it still took PSG until the 87th minute.",
+   "use_for": "hook",
+   "fresh_until": "2026-12-18"
+  },
+  {
+   "id": "t2",
+   "team": "PSG",
+   "type": "form",
+   "claim": "PSG are unbeaten in their last six in all competitions (four wins, two draws), and four of those six were 2-0 wins",
+   "numbers": {
+    "wins": 4,
+    "draws": 2,
+    "losses": 0,
+    "two_nil_wins": 4
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "computed from data/form/160.json (https://www.espn.co.uk/football/team/results/_/id/160); no gaps listed",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/160"
+    }
+   ],
+   "hook_angle": "Fourth 2-0 win in PSG's last six, and this one had 21 shots.",
+   "use_for": "context",
+   "fresh_until": "2026-12-18"
+  },
+  {
+   "id": "t3",
+   "team": "PSG",
+   "type": "milestone",
+   "claim": "PSG retained the Intercontinental Cup, having also won it last year",
+   "numbers": {},
+   "strength": "medium",
+   "sources": [
+    {
+     "what": "BBC: 'PSG - who also won this competition last season'",
+     "url": "https://www.bbc.com/sport/football/live/crz9d77wkvyxt"
+    },
+    {
+     "what": "ESPN/AP recap: 'retain the Intercontinental Cup crown'",
+     "url": "https://www.espn.co.uk/football/report/_/gameId/401931554"
+    }
+   ],
+   "hook_angle": "Back-to-back Intercontinental Cups, and Sundowns managed 2 shots.",
+   "use_for": "outro",
+   "fresh_until": "2026-12-18"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": []
+ },
+ "rejected": [
+  {
+   "claim": "Torres' 100th club goal, 10th for PSG this season, and he scored the World Cup final winner",
+   "reason": "only one outlet (ESPN News Services/AP, data/research/scrape_cba7f4f83a62.json); BBC confirms only the 44' goal. Usable only if the scriptwriter accepts a single wire source; not passed as a talking point."
+  },
+  {
+   "claim": "PSG currently hold Ligue 1, Champions League, Uefa Super Cup and Intercontinental Cup",
+   "reason": "BBC only; ESPN story only backs Champions League holders and Ligue 1 leaders, not the Super Cup"
+  },
+  {
+   "claim": "Sundowns the third African club to reach a FIFA club competition final; European clubs have won the last 14 finals",
+   "reason": "single outlet (ESPN story)"
+  },
+  {
+   "claim": "Sundowns' form (lost one of last six / four wins in a row)",
+   "reason": "form file has a gap 2026-10-31 to 2026-11-28 and the Palmeiras result is a shoot-out win (0-0, pens), officially a draw"
+  },
+  {
+   "claim": "Fan themes from r/soccer and club subs",
+   "reason": "Reddit RSS returned 404, no data"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": null,
+  "data_answer": "PSG had 21 shots to Sundowns' 2 and 205 final-third passes to 7, but only 6 shots were on target and Sundowns' 5-4-1 made 27 clearances, so it stayed 1-0 until Ndjantou's 87th-minute goal.",
+  "evidence": [
+   "insights.json team_story shots, shots on target, final-third passes, clearances",
+   "BBC report (first Sundowns shot on target 63')",
+   "insights.json tactical_change (5 of 7 late attempts by substitutes)"
+  ],
+  "fan_heat": "unknown: Reddit unavailable (404)",
+  "hook_angle": "21 shots to 2, and it still took PSG until the 87th minute.",
+  "why": "strongest storyline that two outlets back and the data settles; no fan theme available"
+ },
+ "credits_used": 2,
+ "notes": "Reddit RSS 404 on /r/soccer search and /r/psg: fan_buzz skipped, no fan-sourced angle. Credits: form 160 and 7084 free (0), one search 'Paris Saint-Germain Mamelodi Sundowns' --limit 5 --days 2 = 2 credits (returned only nav-menu snippets, 3 ESPN URLs), one free local scrape of the ESPN story. Scriptwriter: Torres' goal is 44' (ESPN, BBC agree) and Ndjantou 87' (agree); BBC says Torres tapped in from a Nuno Mendes cross, ESPN story says 'cross from the left'. Do not mix ESPN and BBC for tackles/clearances/passes (use BBC). Shoot-out: Sundowns beat Palmeiras 0-0 on pens on 2026-12-12 (data/form/7084.json), officially a draw. Banter flags are all false: no banter on Sundowns."
+}

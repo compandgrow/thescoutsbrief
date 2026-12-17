@@ -1,0 +1,143 @@
+{
+ "match": {
+  "home": "Paris Saint-Germain",
+  "away": "Mamelodi Sundowns",
+  "home_short": "PSG",
+  "away_short": "MSU",
+  "score": "2-0",
+  "competition": "FIFA Intercontinental Cup, Final",
+  "date": "2026-12-16"
+ },
+ "data_mode": "web path (no PitchAPI): ESPN + BBC/Opta cached pages; no xG, no player ratings. Best/worst are Scout's pick. One source per stat (BBC/Opta used for all team stats below).",
+ "headline": "PSG had 21 shots to 2, 48 touches in the box to 3 and 205 final-third passes to 7, yet a 5-4-1 block with 27 clearances kept it 1-0 until the 87th minute.",
+ "team_story": [
+  {
+   "label": "Shots",
+   "home": 21,
+   "away": 2,
+   "why_it_matters": "Total dominance of volume: ten times as many shots.",
+   "source": "data/research/scrape_c7dbf3425147.json data.markdown (https://www.bbc.com/sport/football/live/crz9d77wkvyxt) -> Match Stats / Attack / Shots"
+  },
+  {
+   "label": "Shots on target",
+   "home": 6,
+   "away": 1,
+   "why_it_matters": "Only 6 of 21 hit the target and Sundowns' first shot on target came in the 63rd minute (Matuludi, straight at Safonov), which is why it stayed 1-0 so long.",
+   "source": "data/research/scrape_c7dbf3425147.json data.markdown (https://www.bbc.com/sport/football/live/crz9d77wkvyxt) -> Match Stats / Shots on target; first-SOT minute: BBC report text"
+  },
+  {
+   "label": "Successful final-third passes",
+   "home": 205,
+   "away": 7,
+   "why_it_matters": "Sundowns almost never got the ball into PSG's end; the game was played in one half.",
+   "source": "data/research/scrape_c7dbf3425147.json data.markdown (https://www.bbc.com/sport/football/live/crz9d77wkvyxt) -> In-depth / Distribution / Successful final third passes"
+  },
+  {
+   "label": "Clearances",
+   "home": 5,
+   "away": 27,
+   "why_it_matters": "Sundowns' 5-4-1 absorbed the pressure: 27 clearances and 17 tackles (vs PSG 7) kept the margin to two goals.",
+   "source": "data/research/scrape_c7dbf3425147.json data.markdown (https://www.bbc.com/sport/football/live/crz9d77wkvyxt) -> In-depth / Defence / Total clearances (tackles 7-17 same section)"
+  }
+ ],
+ "tactical_change": {
+  "team": "Paris Saint-Germain",
+  "minute": 58,
+  "before": "4-3-3",
+  "after": "4-3-3 (no shape change stated by any source)",
+  "trigger": "Double substitution at 58': Akliouche on for Torres, Godts on for Dembele (ESPN lists the player on first; confirmed for 84' Ndjantou for Mayulu by BBC live text). Followed by Ruiz on for Zaire-Emery 67' and Ndjantou on for Mayulu 84'.",
+  "effect": "No half-by-half split exists in the cache (no shot map, no first-half events), so a before/after comparison is not possible. What the cache does show: in the only live-text window available (79' to 90'+5) PSG made 7 attempts, 5 of them by substitutes (Godts, Ndjantou, Ruiz x3) and 6 of 7 involved a substitute as shooter or assister, including the 87' winner-sealing goal (Ndjantou, assisted by Godts) and the 90'+3 chance (Ruiz, assisted by Godts).",
+  "evidence": [
+   {
+    "label": "PSG attempts 79'-90'+5",
+    "before": null,
+    "after": 7,
+    "source": "derived.json (analysis.py) from data/research/scrape_c7dbf3425147.json data.markdown (https://www.bbc.com/sport/football/live/crz9d77wkvyxt) -> Live Text"
+   },
+   {
+    "label": "of which by substitutes",
+    "before": null,
+    "after": 5,
+    "source": "derived.json (analysis.py); subs from data/research/scrape_ef6dbe4fdaa8.json data.markdown (https://www.espn.co.uk/football/match/_/gameId/401931554/mamelodi-sundowns-paris-saint-germain) -> Substitutions"
+   },
+   {
+    "label": "Sundowns first shot on target (minute)",
+    "before": null,
+    "after": 63,
+    "source": "data/research/scrape_c7dbf3425147.json data.markdown (https://www.bbc.com/sport/football/live/crz9d77wkvyxt) -> report text"
+   }
+  ],
+  "confidence": "low (substitution minutes sourced; effect only measurable for the last ~17 minutes; formation after the subs not stated)"
+ },
+ "best_player": {
+  "name": "Ferran Torres",
+  "team": "Paris Saint-Germain",
+  "rating": null,
+  "label": "Scout's pick",
+  "stats": [
+   [
+    "Goals",
+    "1 (44', tap-in from a Nuno Mendes cross)"
+   ],
+   [
+    "Club career goals",
+    "100th (ESPN)"
+   ],
+   [
+    "Goals for PSG this season",
+    "10th (ESPN)"
+   ],
+   [
+    "Minutes",
+    "58 (subbed off at 58', ESPN match page)"
+   ]
+  ],
+  "why": "Scored the opener that decided the final against a 5-4-1 block, and it was his 100th club goal. Chosen on goal contribution since there are no ratings; runner-up Vitinha, 107 accurate passes from 115 (ESPN Match Leaders).",
+  "source": "data/research/scrape_c7dbf3425147.json data.markdown (https://www.bbc.com/sport/football/live/crz9d77wkvyxt) -> report (44' goal); data/research/scrape_cba7f4f83a62.json data.markdown (https://www.espn.co.uk/football/story/_/id/50800613/2026-intercontinental-cup-final-psg-mamelodi-sundowns) -> 100th club goal / 10th of season; data/research/scrape_ef6dbe4fdaa8.json data.markdown (https://www.espn.co.uk/football/match/_/gameId/401931554/mamelodi-sundowns-paris-saint-germain) -> Substitutions (58')"
+ },
+ "worst_player": {
+  "name": "Joao Neves",
+  "team": "Paris Saint-Germain",
+  "rating": null,
+  "label": "Scout's pick",
+  "stats": [
+   [
+    "Shots",
+    "4 (most of any player in the match)"
+   ],
+   [
+    "Shots on target",
+    "0"
+   ],
+   [
+    "Goals",
+    "0"
+   ]
+  ],
+  "why": "Match leader in shots (4) but none on target in a 2-0 win; no substitution listed so he is assumed to have played the full match. Mild: this is the least-bad worst, chosen on wasted attacking output only because there are no ratings or per-player duel/possession data.",
+  "anger_worthy": false,
+  "source": "data/research/scrape_ef6dbe4fdaa8.json data.markdown (https://www.espn.co.uk/football/match/_/gameId/401931554/mamelodi-sundowns-paris-saint-germain) -> Match Leaders / Total Shots (4, 0 SOG, 0 G); not in Substitutions list"
+ },
+ "surprise_stat": {
+  "value": "7",
+  "label": "successful final-third passes for Sundowns, against 205 for PSG",
+  "context": "Sundowns still won more tackles (win rate 70.6% vs 28.6%) and cleared 27 times; they defended, almost never attacked.",
+  "source": "data/research/scrape_c7dbf3425147.json data.markdown (https://www.bbc.com/sport/football/live/crz9d77wkvyxt) -> In-depth / Distribution (final third passes) and Defence (tackle win %)"
+ },
+ "result_context": {
+  "winner": "Paris Saint-Germain",
+  "loser": "Mamelodi Sundowns",
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [],
+ "caveats": [
+  "No PitchAPI: no xG, no shot map (shots_espn.json has 0 shots), no player ratings. Best and worst player are Scout's pick built from goal contribution and ESPN Match Leaders only; minutes for Neves inferred from the absence of a substitution.",
+  "Source conflicts, one source used per stat: ESPN vs BBC differ on passes (752 v 750), tackles (2-12 v 7-17) and clearances (4-26 v 5-27). This file uses BBC/Opta for all of them. Possession is 66.8-33.2 (BBC); ESPN rounds to 67-33.",
+  "Substitution direction at 58' is not explicit in the ESPN markdown; the 'player on listed first' reading is confirmed on the 84', 83' (x3) substitutions against BBC live text, and is applied to the 58', 67', 19' and 72' pairs by extension.",
+  "BBC 'Head to Head / Season so far' block (goals 2-2, shots 17-24) is unlabelled and does not match this game: not used.",
+  "Live text cached covers only 79' to 90'+5; first-half events and the Sundowns yellow card (1 per BBC stats) have no player or minute in cache.",
+  "Why Sundowns' Percy Tau came off at 19' (Arthur on) is not stated in the cache; no claim made."
+ ]
+}

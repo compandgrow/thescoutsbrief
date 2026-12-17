@@ -1,0 +1,180 @@
+{
+ "id": "mamelodi-sundowns-paris-saint-germain-2026-12-16",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": [
+  "t1"
+ ],
+ "experiment": "learnings (j)+(k)+(l): hook = two clauses, one whole number per club, 6 words, ends on the second club's number (Sundowns: two); stakes/record on the kicker card; beat 1 IS the two-name question (Torres or Ndjantou) with a spoken number per name and 'Pick one below.'; beat 2 opens with a whole-number surprise; share line in outro; under 35 s",
+ "angle_source": "talking_point",
+ "fan_question": "Torres or Ndjantou: who won it for PSG?",
+ "match": {
+  "pill": "PSG 2–0 MSU · INTERCONTINENTAL CUP",
+  "league": "Intercontinental Cup"
+ },
+ "beats": [
+  {
+   "say": "PSG: twenty-one shots. Sundowns: two.",
+   "emotion": "shocked",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "INTERCONTINENTAL CUP FINAL · PSG 2–0",
+    "text": "PSG *21*\nSUNDOWNS 2",
+    "stamp": "ONE-WAY TRAFFIC",
+    "stamp_dy": 70,
+    "source": "BBC Sport match stats (Opta)"
+   }
+  },
+  {
+   "say": "Torres or Ndjantou? Goals: minute forty-four, minute eighty-seven. Pick one.",
+   "emotion": "neutral",
+   "emote": [
+    [
+     1.4,
+     "excited"
+    ]
+   ],
+   "card": {
+    "type": "compare",
+    "kicker": "WHO WON IT FOR PSG?",
+    "teams": [
+     "TORRES",
+     "NDJANTOU"
+    ],
+    "rows": [
+     {
+      "label": "GOAL MINUTE",
+      "a": 44,
+      "b": 87,
+      "fa": "44'",
+      "fb": "87'"
+     },
+     {
+      "label": "SUB MINUTE",
+      "a": 58,
+      "b": 84,
+      "fa": "OFF 58'",
+      "fb": "ON 84'"
+     }
+    ],
+    "source": "BBC Sport live text · ESPN match page"
+   }
+  },
+  {
+   "say": "Final-third passes: PSG, two hundred and five. Sundowns: seven.",
+   "emotion": "smug",
+   "card": {
+    "type": "compare",
+    "kicker": "WHY IT STAYED 1–0",
+    "teams": [
+     "PSG",
+     "SUNDOWNS"
+    ],
+    "rows": [
+     {
+      "label": "FINAL-THIRD PASSES",
+      "a": 205,
+      "b": 7,
+      "fa": "205",
+      "fb": "7"
+     },
+     {
+      "label": "SHOTS ON TARGET",
+      "a": 6,
+      "b": 1,
+      "fa": "6",
+      "fb": "1"
+     },
+     {
+      "label": "CLEARANCES",
+      "a": 5,
+      "b": 27,
+      "fa": "5",
+      "fb": "27"
+     }
+    ],
+    "source": "BBC Sport match stats (Opta)"
+   }
+  },
+  {
+   "say": "After minute seventy-nine, seven PSG attempts. Five by subs.",
+   "emotion": "excited",
+   "card": {
+    "type": "stat",
+    "kicker": "ATTEMPTS FROM MINUTE 79",
+    "value": "5 of 7",
+    "unit": "BY SUBS",
+    "label": "Godts to *Ndjantou*, 87'",
+    "sub": "Sundowns' first shot on target: minute 63",
+    "source": "BBC Sport live text · ESPN substitutions"
+   }
+  },
+  {
+   "say": "Scout's pick: Torres. Tap-in, minute forty-four. Subbed off at fifty-eight.",
+   "emotion": "happy",
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "SCOUT'S PICK: BEST",
+    "name": "Ferran Torres",
+    "team": "Paris Saint-Germain",
+    "stats": [
+     [
+      "goals",
+      "1"
+     ],
+     [
+      "goal minute",
+      "44'"
+     ],
+     [
+      "minutes",
+      "58"
+     ],
+     [
+      "assist",
+      "Mendes"
+     ]
+    ],
+    "source": "BBC Sport report · ESPN match page"
+   }
+  },
+  {
+   "say": "Neves: four shots, none on target. Ha!",
+   "emotion": "laughing",
+   "emote": [
+    [
+     2.6,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "stat",
+    "kicker": "JOÃO NEVES · SHOTS ON TARGET",
+    "value": "0",
+    "unit": "OF 4 SHOTS",
+    "label": "most shots of *any player*",
+    "sub": "Scout's pick: worst, mildly",
+    "source": "ESPN match leaders"
+   }
+  },
+  {
+   "say": "Torres or Ndjantou? Send this to the Arsenal fan who doubts PSG.",
+   "emotion": "happy",
+   "emote": [
+    [
+     2.4,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "TORRES\nOR *NDJANTOU*?",
+    "size": 120,
+    "source": "BBC Sport · ESPN"
+   }
+  }
+ ]
+}
