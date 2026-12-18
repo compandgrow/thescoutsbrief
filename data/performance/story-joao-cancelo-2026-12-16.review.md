@@ -1,0 +1,14 @@
+# story-joao-cancelo-2026-12-16 — 24 h review (26.0 h after posting)
+Scores: hook 55.1% skipped · held 10.03s of 42.2s (0.239) · 0.0/1k reach (0 shares, 0 saves) · 0 comments · 127 views (reach 110, 3 likes, 0 profile views; follows not returned by Zernio single-post call)
+vs Scout Files median (14 reels incl. this one: skip 53.0%, avg watch 6.81 s, ratio 0.171, views about 130): hook slightly worse (55.1% vs 53.0%; 110 viewers, so within noise), held better (10.03 s and 0.239 vs 6.81 s and 0.171; 3rd-best hold in the series after enzo 11.88 s and neymar 10.73 s), value level (0.0/1k, 0 comments, 0 follows)
+Main reason: the news-led hook said the whole outcome ("Three assists. Then a straight red card.") with no open loop, so 55% swiped in the first seconds, but the 45% who stayed were held to the question (8.9 s); they left 1.1 s into beat 2 ("Third stint. Signed to twenty twenty-nine."), before the City side (two titles, loaned out; 15.4 s) gave the other half of the either/or, so nobody had both sides to answer: 0 comments again.
+Viewers left during: beat 2 "Barça's edge, or the reason he keeps leaving? Third stint. Signed to twenty twenty-nine." (8.9–15.1 s); average watch 10.03 s. Nobody on average reached the City flashback (15.4 s), the Guardiola quote (23.4 s) or the outro (31.1 s).
+What worked:
+- Holding: 10.03 s / 0.239 on a 42 s reel (longest of the recent Scout Files; the 30-40 s target was overshot by 2 s). The plain-fact beat 1 ("A glasses gesture at the referee. Sixty-sixth minute. Off.", 10 words, new fact the hook did not imply) kept the average viewer past 8.6 s, as in neymar and neuer.
+- The two-sided question came at 8.9 s as the first words of beat 2, the form the earlier reviews asked for, and the average viewer reached it (2nd time after enzo).
+- Freshness: news from the night before (Zaragoza 0-3 Barcelona, 15 Dec) in the hook; reach 110, below the series median 122 though, so freshness alone did not lift reach.
+What should have worked:
+- Keep the loop open in the hook: spoken "Cancelo set up three goals. The referee's report: a glasses gesture." Card: kicker `SCOUT FILES #15 · CANCELO`, text `3 ASSISTS.\n1 *GESTURE*.\nRED CARD.` (3 assists, 66th minute, 3-0 at Zaragoza: story.json cold_open). The red card is the answer; the odd cause is the question.
+- Give both sides a number inside the question: "Barça's edge, or the reason he keeps leaving? Three assists tonight. Two titles at City, then loaned out." (story.json: 3 assists; 2 league titles; 3 starts in 10 games before the January 2023 loan). Then the loan, the Guardiola line and "dream" quote as proof for each side.
+- Cut the Guardiola 2024 beat (23.4–30.8 s, never reached) to get to about 35 s.
+Test next time: in a Scout File, the question's first sentence carries one number for each side before 11 s ("Edge or exit? Three assists. Three stints.") so the viewer who reaches the question can answer it without waiting for the flashback.

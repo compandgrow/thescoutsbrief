@@ -1,0 +1,171 @@
+{
+ "id": "real-madrid-real-avila-2026-12-17",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": [
+  "t1",
+  "t2"
+ ],
+ "experiment": "learnings (j): hook = whole-number big chances for both clubs + t1 on the card; beat 1 = two-name question with numbers; jabs on real numbers; under 35 s",
+ "angle_source": "talking_point",
+ "fan_question": "Was it a scare for Real Madrid against a fourth-tier side?",
+ "match": {
+  "pill": "AVI 1–3 RMA · COPA",
+  "league": "COPA"
+ },
+ "beats": [
+  {
+   "say": "Madrid: six big chances. Ávila: one.",
+   "emotion": "smug",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "THIRD WIN IN A ROW · AVI 1–3 RMA",
+    "text": "MADRID *6*\nÁVILA 1",
+    "stamp": "SCARE? WHAT SCARE",
+    "source": "ESPN team stats · ESPN results"
+   }
+  },
+  {
+   "say": "Expected goals: three point four four to two point two one.",
+   "emotion": "neutral",
+   "emote": [
+    [
+     1.0,
+     "shocked"
+    ]
+   ],
+   "card": {
+    "type": "compare",
+    "kicker": "CLOSER THAN 1–3",
+    "teams": [
+     "ÁVILA",
+     "MADRID"
+    ],
+    "rows": [
+     {
+      "label": "XG",
+      "a": 2.21,
+      "b": 3.44,
+      "fa": "2.21",
+      "fb": "3.44"
+     },
+     {
+      "label": "BOX TOUCHES",
+      "a": 18,
+      "b": 46,
+      "fa": "18",
+      "fb": "46"
+     },
+     {
+      "label": "SHOTS ON TARGET",
+      "a": 6,
+      "b": 9,
+      "fa": "6",
+      "fb": "9"
+     }
+    ],
+    "source": "ESPN team stats · BBC Sport match stats"
+   }
+  },
+  {
+   "say": "One-nil at the break, two shots on target. After it: seven. Two goals.",
+   "emotion": "excited",
+   "hit": true,
+   "card": {
+    "type": "compare",
+    "kicker": "MADRID'S SECOND-HALF SHIFT",
+    "teams": [
+     "1ST HALF",
+     "2ND HALF"
+    ],
+    "rows": [
+     {
+      "label": "ON TARGET",
+      "a": 2,
+      "b": 7,
+      "fa": "2",
+      "fb": "7"
+     },
+     {
+      "label": "XG",
+      "a": 0.97,
+      "b": 2.48,
+      "fa": "0.97",
+      "fb": "2.48"
+     },
+     {
+      "label": "BLOCKED SHOTS",
+      "a": 7,
+      "b": 1,
+      "fa": "7",
+      "fb": "1"
+     }
+    ],
+    "source": "ESPN shot map (derived.json) · ESPN match page"
+   }
+  },
+  {
+   "say": "Ha! Ávila: thirty-eight clearances to ten. Even I can't defend Lunin's own goal.",
+   "emotion": "laughing",
+   "emote": [
+    [
+     2.6,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "stat",
+    "kicker": "ÁVILA'S BLOCK",
+    "value": "38",
+    "unit": "clearances",
+    "label": "Madrid made *10*",
+    "sub": "78th of 90 in the fourth tier · Ávila's goal: a Lunin own goal",
+    "source": "BBC Sport match stats and report · ESPN shot map · Real Madrid preview"
+   }
+  },
+  {
+   "say": "Vinícius: one goal, five shots. Scout's pick.",
+   "emotion": "excited",
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "SCOUT'S PICK: BEST",
+    "name": "Vinícius Júnior",
+    "team": "Real Madrid",
+    "stats": [
+     [
+      "goals",
+      "1"
+     ],
+     [
+      "shots",
+      "5"
+     ],
+     [
+      "BBC fans' rating",
+      "8.40"
+     ]
+    ],
+    "source": "BBC Sport fan ratings · ESPN shot map"
+   }
+  },
+  {
+   "say": "Three wins in a row. Scare, or routine? Send this to the Barcelona fan who counted Madrid out.",
+   "emotion": "happy",
+   "emote": [
+    [
+     0.2,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "SCARE,\nOR *ROUTINE*?",
+    "size": 120,
+    "source": "ESPN results (data/form/86.json)"
+   }
+  }
+ ]
+}

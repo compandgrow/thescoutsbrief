@@ -1,0 +1,118 @@
+{
+ "match": "AVI 1-3 RMA (Copa del Rey R32)",
+ "generated_at": "2026-12-17T23:58:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "RMA",
+   "type": "form",
+   "claim": "Real Madrid are unbeaten in their last five in all competitions (four wins, one draw) and have won their last three, scoring 12 and conceding 3",
+   "numbers": {
+    "unbeaten": 5,
+    "wins": 4,
+    "draws": 1,
+    "wins_in_a_row": 3,
+    "goals_for_last_3": 12,
+    "goals_against_last_3": 3,
+    "last_defeat": "2026-11-28 1-2 v Alavés"
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN results via data/form/86.json (3-1 Ávila, 5-0 Osasuna, 4-2 Arsenal, 1-1 Athletic, 4-0 Real Sociedad, 1-2 Alavés), no gaps",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/86"
+    }
+   ],
+   "hook_angle": "Third win in a row, 12 goals scored, and they still made 3.44 xG here.",
+   "use_for": "hook",
+   "fresh_until": "2026-12-20"
+  },
+  {
+   "id": "t2",
+   "team": "AVI",
+   "type": "storyline",
+   "claim": "Ávila are a fourth-tier side, second-to-last in Group 5 of the Segunda Federación with 14 points before the tie; BBC puts them 78th of 90 in the regionalised fourth tier",
+   "numbers": {
+    "points": 14,
+    "wins": 4,
+    "draws": 2,
+    "losses": 9,
+    "rank_in_tier": "78th of 90"
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "Real Madrid official site preview (official source)",
+     "url": "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/avila-real-madrid-arranca-la-copa-del-rey-17-12-2026"
+    },
+    {
+     "what": "BBC Sport report image caption",
+     "url": "https://www.bbc.com/sport/football/live/cqr7gkkr9j8jt"
+    }
+   ],
+   "hook_angle": "A 78th-of-90 side had 6 shots on target against Madrid.",
+   "use_for": "context",
+   "fresh_until": "2026-12-24"
+  },
+  {
+   "id": "t3",
+   "team": "RMA",
+   "type": "form",
+   "claim": "Before this game Madrid had won seven and drawn one of their last eight away matches, scoring 24 goals (this win is the next away result; do not add to the run)",
+   "numbers": {
+    "away_wins": 7,
+    "away_draws": 1,
+    "goals": 24
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "Real Madrid official site preview (pre-match figure)",
+     "url": "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/avila-real-madrid-arranca-la-copa-del-rey-17-12-2026"
+    }
+   ],
+   "hook_angle": "Away from the Bernabéu again, Madrid made 6 big chances to Ávila's 1.",
+   "use_for": "context",
+   "fresh_until": "2026-12-24"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": []
+ },
+ "rejected": [
+  {
+   "claim": "Vinícius has scored four goals in six matches",
+   "reason": "only one outlet (PA via ESPN match page and recap); the Osasuna context ('leave Vini in peace', lost place to Diomande) is ESPN only"
+  },
+  {
+   "claim": "Mourinho made nine changes and rested Mbappé and Bellingham",
+   "reason": "BBC only; ESPN lineup cannot verify the count. Use only as BBC-attributed colour"
+  },
+  {
+   "claim": "Endrick wants to leave Madrid in January",
+   "reason": "transfer-related headline seen on the ESPN match page, only a headline, not a trend we may use"
+  },
+  {
+   "claim": "Ávila unbeaten in their last three official matches / won last three home games",
+   "reason": "official Madrid preview only for the claim; ESPN form file for Ávila has gaps (2026-10-29 to 2026-12-17), so the run cannot be verified"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Was it a scare for Real Madrid against a fourth-tier side?",
+  "data_answer": "Ávila had 15 shots and 2.21 xG, and Fustos hit the bar from a 90'+1 penalty, but Madrid made 6 big chances to Ávila's 1 (3.44 xG v 2.21), had 46 touches in the box to 18 and 7 shots on target after the break.",
+  "evidence": [
+   "insights.json team_story",
+   "insights.json tactical_change",
+   "data/form/86.json"
+  ],
+  "fan_heat": "none: Reddit unreachable (404 on both match search and r/realmadrid)",
+  "hook_angle": "Third win in a row, but Ávila's 15 shots made Madrid work.",
+  "why": "no fan theme available; best form point connects directly to the match data"
+ },
+ "credits_used": 5,
+ "notes": "Reddit RSS returned 404 for `reddit.py match` and `reddit.py club RMA`, so fan_buzz is empty. Form: data/form/86.json and 22439.json written (ESPN; Ávila's file has gaps 2026-12-03 to 2026-12-17 etc., so no Ávila run claimed; both used 0 or cached credits). Searches: 'Real Avila Real Madrid' (search_12edf354b436.json) and 'Real Madrid Mourinho Vinicius' (search_d96f4438fa2d.json); one scrape of the Real Madrid preview (scrape_4800bb9a0e12.json, fell back to Firecrawl). Firecrawl credits for the day went 289 to 294. Conflict for the scriptwriter: BBC report says Fustos scored a penalty; BBC Live Text and ESPN say he hit the bar and Lunin scored an own goal: avoid crediting Fustos. Madrid's 'last eight away' figure is pre-match."
+}

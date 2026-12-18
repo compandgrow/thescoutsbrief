@@ -1,0 +1,179 @@
+{
+ "match": {
+  "home": "Real Ávila",
+  "away": "Real Madrid",
+  "home_short": "AVI",
+  "away_short": "RMA",
+  "score": "1-3",
+  "competition": "Copa del Rey (Round of 32)",
+  "date": "2026-12-17"
+ },
+ "data_mode": "web path (ESPN + BBC cached pages; no PitchAPI, no official ratings) - best/worst are Scout's pick",
+ "headline": "Real Madrid made 6 big chances to Ávila's 1 (3.44 xG v 2.21) and had 46 touches in the box to 18, but needed a second half to turn a 1-0 into 3-0 against a fourth-tier side.",
+ "team_story": [
+  {
+   "label": "xG",
+   "home": 2.21,
+   "away": 3.44,
+   "why_it_matters": "Closer than 1-3 suggests: Ávila were a live opponent until the second half.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401938083 Team Stats (ESPN Expected Goals)"
+  },
+  {
+   "label": "Big chances created",
+   "home": 1,
+   "away": 6,
+   "why_it_matters": "Madrid created the clear chances; Ávila's shot volume was mostly low-value.",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401938083 Team Stats (Big Chances Created)"
+  },
+  {
+   "label": "Touches in opposition box",
+   "home": 18,
+   "away": 46,
+   "why_it_matters": "Madrid lived in Ávila's box despite nine changes.",
+   "source": "https://www.bbc.com/sport/football/live/cqr7gkkr9j8jt Match Stats (Total touches inside the opposition box)"
+  },
+  {
+   "label": "Successful final-third passes",
+   "home": 30,
+   "away": 158,
+   "why_it_matters": "Ávila could barely get the ball into the attacking third; they relied on counters.",
+   "source": "https://www.bbc.com/sport/football/live/cqr7gkkr9j8jt Match Stats > Distribution"
+  },
+  {
+   "label": "Possession %",
+   "home": 31.2,
+   "away": 68.8,
+   "why_it_matters": "Madrid controlled the ball, yet Ávila still had 15 shots (6 on target) v 26 (9).",
+   "source": "https://www.bbc.com/sport/football/live/cqr7gkkr9j8jt Match Stats (Overall possession, Shots, Shots on target)"
+  }
+ ],
+ "tactical_change": {
+  "team": "Real Madrid",
+  "minute": 45,
+  "before": "4-2-3-1",
+  "after": "4-2-3-1 (shape unchanged in source)",
+  "trigger": "Rüdiger on for Tchouaméni at 45'; Bernardo Silva on for Pitarch 64'; Mourinho had made nine changes from the previous game and rested Mbappé and Bellingham (BBC report)",
+  "effect": "The second-half shift: Madrid went from 12 shots, 0.97 xG and 2 on target before the break to 14 shots, 2.48 xG and 7 on target after it, and scored twice (63', 74'). Blocked shots fell from 7 to 1. Ávila's xG, excluding the 90'+1 penalty, fell from 0.89 to 0.57.",
+  "evidence": [
+   {
+    "label": "Madrid shots",
+    "before": 12,
+    "after": 14,
+    "source": "derived.json (analysis.py) from shots_espn.json, ESPN shot map https://www.espn.co.uk/football/match/_/gameId/401938083/real-madrid-real-avila"
+   },
+   {
+    "label": "Madrid xG (shot map)",
+    "before": 0.97,
+    "after": 2.48,
+    "source": "derived.json from shots_espn.json"
+   },
+   {
+    "label": "Madrid shots on target",
+    "before": 2,
+    "after": 7,
+    "source": "derived.json from shots_espn.json"
+   },
+   {
+    "label": "Madrid blocked shots",
+    "before": 7,
+    "after": 1,
+    "source": "derived.json from shots_espn.json"
+   },
+   {
+    "label": "Ávila xG excl. penalty",
+    "before": 0.89,
+    "after": 0.57,
+    "source": "derived.json from shots_espn.json (2nd half 1.36 minus 0.79 penalty, shot n=39)"
+   }
+  ],
+  "confidence": "medium (no formation change in either source; half split is by shot-map minute, stoppage-time shots counted with their half)"
+ },
+ "best_player": {
+  "name": "Vinícius Júnior",
+  "team": "Real Madrid",
+  "rating": null,
+  "stats": [
+   [
+    "goals",
+    "1 (74')"
+   ],
+   [
+    "shots",
+    "5"
+   ],
+   [
+    "xG (shot map)",
+    "0.93"
+   ],
+   [
+    "minutes",
+    "77 (off 77')"
+   ],
+   [
+    "BBC fans' average rating",
+    "8.40 (player of the match)"
+   ]
+  ],
+  "why": "Scout's pick: scored the third, had the second-highest xG of any player in the game, and was the BBC fans' player of the match. Fan rating, not an official one.",
+  "source": "https://www.bbc.com/sport/football/live/cqr7gkkr9j8jt Player of the match / fan ratings; shot map via derived.json; sub minute ESPN https://www.espn.co.uk/football/match/_/gameId/401938083/real-madrid-real-avila"
+ },
+ "worst_player": {
+  "name": "Antonio Molina",
+  "team": "Real Ávila",
+  "rating": null,
+  "stats": [
+   [
+    "shots",
+    "1 (1', 0.35 xG, saved)"
+   ],
+   [
+    "minutes",
+    "55 (off 55')"
+   ],
+   [
+    "BBC fans' average rating",
+    "4.00 (lowest of 32 rated)"
+   ]
+  ],
+  "why": "Scout's pick: Ávila's one early big chance (58 seconds in, 0.35 xG) went straight at Lunin and he never shot again before being taken off at 55'. Low-key, not a disaster: anger_worthy is false.",
+  "anger_worthy": false,
+  "source": "https://www.bbc.com/sport/football/live/cqr7gkkr9j8jt report and fan ratings; shot map via shots_espn.json n=1; sub minute ESPN https://www.espn.co.uk/football/match/_/gameId/401938083/real-madrid-real-avila"
+ },
+ "surprise_stat": {
+  "value": "38 v 10",
+  "label": "clearances, Ávila v Madrid",
+  "context": "Ávila also won 81% of their tackles v Madrid's 53.8%: a deep, resilient block that Madrid still beat 3-1.",
+  "source": "https://www.bbc.com/sport/football/live/cqr7gkkr9j8jt Match Stats > Defence"
+ },
+ "result_context": {
+  "winner": "RMA",
+  "loser": "AVI",
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [],
+ "context": [
+  {
+   "fact": "Ávila are second-to-last in Group 5 of the Segunda Federación with 14 points (4W 2D 9L) before this game",
+   "source": "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/avila-real-madrid-arranca-la-copa-del-rey-17-12-2026 (scrape_4800bb9a0e12.json)"
+  },
+  {
+   "fact": "Avila have the 78th best record of the 90 teams in the regionalised fourth tier; lowest-ranked club left in the Copa",
+   "source": "https://www.bbc.com/sport/football/live/cqr7gkkr9j8jt report (image caption and intro)"
+  },
+  {
+   "fact": "Madrid scored from Dumfries 5', Espí 63', Vinícius 74'; Lunin own goal 90'+1' is Ávila's goal after Fustos hit the bar from a penalty",
+   "source": "https://www.bbc.com/sport/football/live/cqr7gkkr9j8jt Live Text 90'+1; ESPN header and shot map n=39/40"
+  }
+ ],
+ "caveats": [
+  "No official ratings: best/worst are Scout's pick; BBC ratings are fan averages ('BBC fans').",
+  "Conflict: BBC report says Fustos 'scored an injury-time penalty'; BBC Live Text (90'+1: 'Penalty missed! Still Real Ávila 0, Real Madrid 3. Darius Fustos hits the bar') and the ESPN shot map (n=39 Off Target, n=40 Lunin own goal) say the penalty missed and Ávila's goal was an own goal by Lunin. Do not credit Fustos with a goal.",
+  "Team-stat xG (ESPN 2.21 v 3.44) is the headline; the shot-map sums (AVI 2.25, RMA 3.45 excluding the own-goal entry) differ slightly and are used only for half splits and player xG.",
+  "Shot counts: BBC 15 v 26 equals shot map (AVI 15, RMA 26, own goal excluded).",
+  "Yellow-card recipients, BBC starting XI names and Live Text before ~80' are unavailable.",
+  "Mourinho's nine changes and Mbappé/Bellingham rested come from the BBC report only.",
+  "ESPN Match Leaders lists 'O. Oppong' for the player BBC calls Naasei (#40)."
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "team_id": "22439",
+ "source": "https://www.espn.co.uk/football/team/results/_/id/22439",
+ "fetched_at": "2026-12-17T23:54:05Z",
+ "last": [
+  {
+   "date": "2026-12-17",
+   "opponent": "Real Madrid",
+   "venue": "H",
+   "score": "1-3",
+   "result": "L",
+   "pens": false,
+   "competition": "Spanish Copa del Rey",
+   "game_id": "401938083"
+  },
+  {
+   "date": "2026-12-03",
+   "opponent": "Getafe",
+   "venue": "H",
+   "score": "1-0",
+   "result": "W",
+   "pens": false,
+   "competition": "Spanish Copa del Rey",
+   "game_id": "401936420"
+  },
+  {
+   "date": "2026-10-29",
+   "opponent": "Unionistas de Salamanca",
+   "venue": "H",
+   "score": "1-0",
+   "result": "W",
+   "pens": false,
+   "competition": "Spanish Copa del Rey",
+   "game_id": "401928512"
+  },
+  {
+   "date": "2026-08-22",
+   "opponent": "Pozuelo Alarc\u00f3n",
+   "venue": "H",
+   "score": "4-0",
+   "result": "W",
+   "pens": false,
+   "competition": "Club Friendly",
+   "game_id": "401912534"
+  },
+  {
+   "date": "2026-08-08",
+   "opponent": "Unionistas de Salamanca",
+   "venue": "H",
+   "score": "2-0",
+   "result": "W",
+   "pens": false,
+   "competition": "Club Friendly",
+   "game_id": "401906294"
+  }
+ ],
+ "run_newest_first": "LWWWW",
+ "wins": 4,
+ "draws": 0,
+ "losses": 1,
+ "gaps": [
+  "2026-12-03 to 2026-12-17",
+  "2026-10-29 to 2026-12-03",
+  "2026-08-22 to 2026-10-29",
+  "2026-08-08 to 2026-08-22"
+ ],
+ "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
+}
