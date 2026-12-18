@@ -1,0 +1,186 @@
+{
+ "id": "mohamed-salah-2026-12-18",
+ "player": "Mohamed Salah",
+ "club_key": "LIV",
+ "angle": "Double player of the year, benched three games running, he publicly said the club had thrown him under the bus. Slot left him out of the next big game, Liverpool won without him, and months later he announced he was leaving after nine years.",
+ "why_now": "evergreen (Reddit digest and trends unavailable today; trends stale at 2026-11-17). Anniversary: the Leeds interview was 6 Dec 2025, and his Liverpool exit is now complete.",
+ "open_loop": "Cold open: 'It seems like the club has thrown me under the bus.' The player of the year said it about his own club, after three games on the bench. Then Liverpool left him out again, and won. How did it end?",
+ "beats": [
+  {
+   "slot": "cold_open",
+   "fact": "After Liverpool's 3-3 draw at Leeds, Mohamed Salah said: 'It seems like the club has thrown me under the bus.'",
+   "year": "2025",
+   "numbers": {
+    "score": "3-3",
+    "opponent": "Leeds United"
+   },
+   "quote": "It seems like the club has thrown me under the bus.",
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cze8rnx4g7go",
+     "cached": "data/research/scrape_8a6ac2a0dfbb.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2025/dec/06/mohamed-salah-arne-slot-liverpool-thrown-under-the-bus",
+     "cached": "data/research/scrape_3919a09bc2b0.json"
+    }
+   ]
+  },
+  {
+   "slot": "setup",
+   "fact": "Salah, the previous season's PFA and Football Writers' player of the year, was left on the bench for a third straight league game and did not play at Leeds.",
+   "year": "2025",
+   "numbers": {
+    "consecutive_benched_games": 3
+   },
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cze8rnx4g7go",
+     "cached": "data/research/scrape_8a6ac2a0dfbb.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2025/dec/06/mohamed-salah-arne-slot-liverpool-thrown-under-the-bus",
+     "cached": "data/research/scrape_3919a09bc2b0.json"
+    },
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c0q5pv8qlkdo",
+     "cached": "data/research/scrape_9baa1dc6b1f5.json"
+    }
+   ]
+  },
+  {
+   "slot": "conflict",
+   "fact": "Salah said his relationship with head coach Arne Slot had broken down, and hinted the next home game, Brighton, could be his last for Liverpool before the Africa Cup of Nations.",
+   "year": "2025",
+   "numbers": {},
+   "quote": "I said many times before that I had a good relationship with the manager and all of a sudden, we don't have any relationship.",
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cze8rnx4g7go",
+     "cached": "data/research/scrape_8a6ac2a0dfbb.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2025/dec/06/mohamed-salah-arne-slot-liverpool-thrown-under-the-bus",
+     "cached": "data/research/scrape_3919a09bc2b0.json"
+    }
+   ]
+  },
+  {
+   "slot": "twist",
+   "fact": "Slot left Salah out of the Champions League trip to Inter. Liverpool won at the San Siro without him. Salah was then back in the squad for Brighton, and relations were later described as patched up.",
+   "year": "2025",
+   "numbers": {
+    "opponent": "Inter Milan"
+   },
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2025/dec/19/mohamed-salah-apologised-to-liverpool-squad-for-outburst-reveals-curtis-jones",
+     "cached": "data/research/scrape_a69068a5c37e.json"
+    },
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c0q5pv8qlkdo",
+     "cached": "data/research/scrape_9baa1dc6b1f5.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/may/30/a-season-from-hell-how-arne-slots-liverpool-fell-apart-after-death-of-jota",
+     "cached": "data/research/scrape_cfb7fd0b7545.json"
+    }
+   ],
+   "note": "Brighton recall: Guardian 19 Dec 2025; BBC March 2026 confirms he returned to the side after AFCON. Use plain wording, no apology claim."
+  },
+  {
+   "slot": "now",
+   "fact": "In March 2026 Salah announced he would leave Liverpool at the end of the 2025-26 season, after nine years at the club.",
+   "year": "2026",
+   "numbers": {
+    "years_at_club": 9
+   },
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c0e7ww12w2qo",
+     "cached": "data/research/scrape_3c158cb9e2fe.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/may/30/a-season-from-hell-how-arne-slots-liverpool-fell-apart-after-death-of-jota",
+     "cached": "data/research/scrape_cfb7fd0b7545.json"
+    },
+    {
+     "outlet": "liverpoolfc.com (official)",
+     "url": "https://www.liverpoolfc.com/news/mohamed-salah-leave-liverpool-end-season",
+     "cached": "data/research/search_bafb64f8ce00.json"
+    }
+   ],
+   "note": "Guardian gives the date as 24 March; use 'March' only. liverpoolfc.com blocked locally (403), confirmed via search result title/snippet only."
+  }
+ ],
+ "quotes": [
+  {
+   "text": "It seems like the club has thrown me under the bus.",
+   "who": "Mohamed Salah",
+   "when": "6 Dec 2025, after the 3-3 draw",
+   "where": "Elland Road, Leeds, to reporters",
+   "source_url": "https://www.theguardian.com/football/2025/dec/06/mohamed-salah-arne-slot-liverpool-thrown-under-the-bus"
+  },
+  {
+   "text": "I said many times before that I had a good relationship with the manager and all of a sudden, we don't have any relationship.",
+   "who": "Mohamed Salah",
+   "when": "6 Dec 2025, after the 3-3 draw",
+   "where": "Elland Road, Leeds, to reporters",
+   "source_url": "https://www.theguardian.com/football/2025/dec/06/mohamed-salah-arne-slot-liverpool-thrown-under-the-bus"
+  },
+  {
+   "text": "I am not bigger than anyone but I earned my position.",
+   "who": "Mohamed Salah",
+   "when": "6 Dec 2025, after the 3-3 draw",
+   "where": "Elland Road, Leeds, to reporters",
+   "source_url": "https://www.bbc.co.uk/sport/football/articles/cze8rnx4g7go"
+  }
+ ],
+ "outro_question": "Was Slot right to drop him, or did Liverpool handle their greatest modern player badly?",
+ "rejected": [
+  {
+   "claim": "Salah apologised to the Liverpool squad (Curtis Jones, to Sky Sports)",
+   "reason": "one trusted outlet only (Guardian); BBC copy not fetched"
+  },
+  {
+   "claim": "Saudi Pro League interest (Al-Hilal, Al-Ittihad) and a January exit",
+   "reason": "transfer rumour / 'believed to be keen' / 'sources have indicated'"
+  },
+  {
+   "claim": "250 goals in 420 apps at the time, 255 in 435 at the March announcement",
+   "reason": "numbers only from BBC in the cached pages; not cross-confirmed"
+  },
+  {
+   "claim": "First time on the Premier League bench since April 2024",
+   "reason": "one source only (BBC analysis)"
+  },
+  {
+   "claim": "Quote about his kids/his mum",
+   "reason": "private life (never list)"
+  },
+  {
+   "claim": "Salah's current club / where he is now",
+   "reason": "not confirmed from any trusted source in this research"
+  },
+  {
+   "claim": "Guardian columnist verdict ('self-indulgent', 'betrays teammates')",
+   "reason": "opinion, cruel framing; not used"
+  }
+ ],
+ "credits_used": 12
+}

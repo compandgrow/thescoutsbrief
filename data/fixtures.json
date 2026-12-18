@@ -1,81 +1,6 @@
 {
- "generated": "2026-12-16T23:51:44Z",
+ "generated": "2026-12-18T17:51:49Z",
  "fixtures": [
-  {
-   "espn_id": "401932185",
-   "slug": "bradford-city-manchester-city",
-   "date": "2026-12-15",
-   "team": "MCI",
-   "teams_text": [
-    "Manchester City",
-    "Bradford City"
-   ],
-   "competition": "English Carabao Cup",
-   "score": null,
-   "watched": [
-    "MCI"
-   ]
-  },
-  {
-   "espn_id": "401938080",
-   "slug": "barcelona-real-zaragoza",
-   "date": "2026-12-15",
-   "team": "BAR",
-   "teams_text": [
-    "Real Zaragoza",
-    "Barcelona"
-   ],
-   "competition": "Spanish Copa del Rey",
-   "score": null,
-   "watched": [
-    "BAR"
-   ]
-  },
-  {
-   "espn_id": "401932187",
-   "slug": "afc-bournemouth-liverpool",
-   "date": "2026-12-16",
-   "team": "LIV",
-   "teams_text": [
-    "Liverpool",
-    "AFC Bournemouth"
-   ],
-   "competition": "English Carabao Cup",
-   "score": null,
-   "watched": [
-    "LIV"
-   ]
-  },
-  {
-   "espn_id": "401938081",
-   "slug": "atletico-madrid-arosa",
-   "date": "2026-12-16",
-   "team": "ATM",
-   "teams_text": [
-    "Arosa",
-    "Atl\u00e9tico de Madrid"
-   ],
-   "competition": "Spanish Copa del Rey",
-   "score": null,
-   "watched": [
-    "ATM"
-   ]
-  },
-  {
-   "espn_id": "401931554",
-   "slug": "mamelodi-sundowns-paris-saint-germain",
-   "date": "2026-12-16",
-   "team": "PSG",
-   "teams_text": [
-    "Paris Saint-Germain",
-    "Mamelodi Sundowns"
-   ],
-   "competition": "FIFA Intercontinental Cup",
-   "score": null,
-   "watched": [
-    "PSG"
-   ]
-  },
   {
    "espn_id": "401938083",
    "slug": "real-madrid-real-avila",
@@ -635,6 +560,51 @@
    ]
   },
   {
+   "espn_id": "401945482",
+   "slug": "real-madrid-ce-europa",
+   "date": "2027-01-06",
+   "team": "RMA",
+   "teams_text": [
+    "CE Europa",
+    "Real Madrid"
+   ],
+   "competition": "Spanish Copa del Rey",
+   "score": null,
+   "watched": [
+    "RMA"
+   ]
+  },
+  {
+   "espn_id": "401945504",
+   "slug": "barcelona-sporting-gijon",
+   "date": "2027-01-06",
+   "team": "BAR",
+   "teams_text": [
+    "Sporting Gij\u00f3n",
+    "Barcelona"
+   ],
+   "competition": "Spanish Copa del Rey",
+   "score": null,
+   "watched": [
+    "BAR"
+   ]
+  },
+  {
+   "espn_id": "401945503",
+   "slug": "atletico-madrid-rayo-majadahonda",
+   "date": "2027-01-06",
+   "team": "ATM",
+   "teams_text": [
+    "Rayo Majadahonda",
+    "Atl\u00e9tico de Madrid"
+   ],
+   "competition": "Spanish Copa del Rey",
+   "score": null,
+   "watched": [
+    "ATM"
+   ]
+  },
+  {
    "espn_id": "401879170",
    "slug": "newcastle-united-manchester-united",
    "date": "2027-01-07",
@@ -783,6 +753,36 @@
    "score": null,
    "watched": [
     "BAR"
+   ]
+  },
+  {
+   "espn_id": "401945378",
+   "slug": "crystal-palace-liverpool",
+   "date": "2027-01-12",
+   "team": "LIV",
+   "teams_text": [
+    "Liverpool",
+    "Crystal Palace"
+   ],
+   "competition": "English Carabao Cup",
+   "score": null,
+   "watched": [
+    "LIV"
+   ]
+  },
+  {
+   "espn_id": "401945365",
+   "slug": "manchester-city-everton",
+   "date": "2027-01-12",
+   "team": "MCI",
+   "teams_text": [
+    "Everton",
+    "Manchester City"
+   ],
+   "competition": "English Carabao Cup",
+   "score": null,
+   "watched": [
+    "MCI"
    ]
   },
   {
@@ -1524,6 +1524,36 @@
    ]
   },
   {
+   "espn_id": "401945376",
+   "slug": "liverpool-crystal-palace",
+   "date": "2027-02-02",
+   "team": "LIV",
+   "teams_text": [
+    "Crystal Palace",
+    "Liverpool"
+   ],
+   "competition": "English Carabao Cup",
+   "score": null,
+   "watched": [
+    "LIV"
+   ]
+  },
+  {
+   "espn_id": "401945377",
+   "slug": "everton-manchester-city",
+   "date": "2027-02-02",
+   "team": "MCI",
+   "teams_text": [
+    "Manchester City",
+    "Everton"
+   ],
+   "competition": "English Carabao Cup",
+   "score": null,
+   "watched": [
+    "MCI"
+   ]
+  },
+  {
    "espn_id": "401892163",
    "slug": "atletico-madrid-barcelona",
    "date": "2027-02-02",
@@ -1540,21 +1570,6 @@
    ]
   },
   {
-   "espn_id": "401942285",
-   "slug": "bayern-munich-fc-augsburg",
-   "date": "2027-02-02",
-   "team": "BAY",
-   "teams_text": [
-    "FC Augsburg",
-    "Bayern Munich"
-   ],
-   "competition": "German Cup",
-   "score": null,
-   "watched": [
-    "BAY"
-   ]
-  },
-  {
    "espn_id": "401892164",
    "slug": "real-madrid-real-sociedad",
    "date": "2027-02-03",
@@ -1567,6 +1582,21 @@
    "score": null,
    "watched": [
     "RMA"
+   ]
+  },
+  {
+   "espn_id": "401942285",
+   "slug": "bayern-munich-fc-augsburg",
+   "date": "2027-02-03",
+   "team": "BAY",
+   "teams_text": [
+    "FC Augsburg",
+    "Bayern Munich"
+   ],
+   "competition": "German Cup",
+   "score": null,
+   "watched": [
+    "BAY"
    ]
   },
   {
@@ -1634,7 +1664,7 @@
   {
    "espn_id": "401884646",
    "slug": "sv-elversberg-bayern-munich",
-   "date": "2027-02-06",
+   "date": "2027-02-07",
    "team": "BAY",
    "teams_text": [
     "Bayern Munich",

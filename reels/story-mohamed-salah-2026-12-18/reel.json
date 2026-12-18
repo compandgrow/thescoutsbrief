@@ -1,0 +1,145 @@
+{
+ "id": "story-mohamed-salah-2026-12-18",
+ "series": "scout-files",
+ "story_id": "mohamed-salah-2026-12-18",
+ "format_version": "story-2",
+ "experiment": "user 3-Dec structure #5: quoted-verdict hook, plain-fact beat 1, two-sided question as beat 2 with a count per side (no clock times), twist before the exit news",
+ "presenter": "frog2d",
+ "music": "noir",
+ "match": {
+  "pill": "SCOUT FILES #16 · SALAH",
+  "league": "STORY"
+ },
+ "beats": [
+  {
+   "say": "'Thrown under the bus.' Said the player of the year.",
+   "emotion": "shocked",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "SCOUT FILES #16 · SALAH",
+    "text": "'THE CLUB HAS\n*THROWN ME*\nUNDER THE BUS.'",
+    "stamp": "CASE OPEN",
+    "source": "BBC Sport, Guardian",
+    "stamp_dy": 70
+   }
+  },
+  {
+   "say": "A third straight league game on the bench. Then he spoke.",
+   "emotion": "smug",
+   "card": {
+    "type": "board",
+    "kicker": "THE EVIDENCE",
+    "source": "BBC Sport, Guardian",
+    "items": [
+     {
+      "kind": "note",
+      "x": 15,
+      "y": 10,
+      "w": 215,
+      "rot": -4,
+      "at": 0.4,
+      "big": "3",
+      "text": "league games benched",
+      "beat": 1
+     },
+     {
+      "kind": "clip",
+      "x": 560,
+      "y": 10,
+      "w": 440,
+      "rot": 3,
+      "at": 1.8,
+      "head": "LEEDS 3-3 LIVERPOOL",
+      "text": "Salah did not play. Then he spoke to reporters.",
+      "sub": "BBC Sport, Dec 2025",
+      "beat": 1
+     },
+     {
+      "kind": "note",
+      "x": 285,
+      "y": 10,
+      "w": 215,
+      "rot": 3,
+      "at": 0.9,
+      "big": "2",
+      "text": "player of the year awards",
+      "beat": 2
+     },
+     {
+      "kind": "clip",
+      "x": 15,
+      "y": 315,
+      "w": 380,
+      "rot": -3,
+      "at": 2.6,
+      "head": "SLOT'S SIDE",
+      "text": "Three games without Salah",
+      "sub": "BBC Sport",
+      "beat": 2
+     },
+     {
+      "kind": "quote",
+      "x": 560,
+      "y": 280,
+      "w": 430,
+      "rot": -2,
+      "at": 0.3,
+      "text": "'All of a sudden, *we don't have any relationship.*'",
+      "who": "Mohamed Salah, Leeds, Dec 2025",
+      "beat": 3
+     }
+    ],
+    "strings": [
+     [
+      0,
+      1,
+      0.4
+     ],
+     [
+      1,
+      2,
+      0.5
+     ],
+     [
+      2,
+      3,
+      0.5
+     ],
+     [
+      3,
+      4,
+      0.5
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Slot or Salah? Salah: two awards. Slot: three games without him.",
+   "emotion": "excited"
+  },
+  {
+   "say": "'We don't have any relationship.' Brighton, he hinted, could be his last game.",
+   "emotion": "disappointed"
+  },
+  {
+   "say": "Slot left him out at Inter. Liverpool won at the San Siro.",
+   "emotion": "shocked",
+   "hit": true
+  },
+  {
+   "say": "March: Salah announced he'd leave after nine years.",
+   "emotion": "excited"
+  },
+  {
+   "say": "Slot right, or Liverpool wrong? Send this to the Liverpool fan who has a view. Follow for the next Scout File.",
+   "emotion": "happy",
+   "card": {
+    "type": "outro",
+    "kicker": "YOUR VERDICT · SALAH",
+    "text": "SLOT *RIGHT*?\nOR LIVERPOOL\n*WRONG*?",
+    "source": "BBC Sport, Guardian"
+   }
+  }
+ ]
+}

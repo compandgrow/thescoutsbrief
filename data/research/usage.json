@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 294,
+  "credits": 306,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -9521,6 +9521,186 @@
     "at": "2026-12-17T23:54:37Z",
     "what": "search Real Madrid Mourinho Vinicius",
     "credits": 2
+   },
+   {
+    "at": "2026-12-18T17:51:25Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/364",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:51:26Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/360",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:51:27Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/382",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:51:28Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/363",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:51:29Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/359",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:51:30Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/367",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:51:31Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/86",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:51:32Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/83",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:51:33Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/132",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:51:34Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/1068",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:51:35Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/160",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:51:36Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401884700/werder-bremen-bayern-munich",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:51:40Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/fixtures/_/id/364",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:51:41Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/fixtures/_/id/360",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:51:42Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/fixtures/_/id/382",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:51:43Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/fixtures/_/id/363",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:51:44Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/fixtures/_/id/359",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:51:45Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/fixtures/_/id/367",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:51:45Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/fixtures/_/id/86",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:51:46Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/fixtures/_/id/83",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:51:47Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/fixtures/_/id/132",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:51:48Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/fixtures/_/id/1068",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:51:49Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/fixtures/_/id/160",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:52:28Z",
+    "what": "search Premier League player fallout manager",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-18T17:52:35Z",
+    "what": "search Salah thrown under the bus Slot Leeds interview",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-18T17:52:38Z",
+    "what": "search Salah thrown under the bus Slot interview",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-18T17:52:43Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/articles/cze8rnx4g7go",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:52:44Z",
+    "what": "local scrape https://www.theguardian.com/football/2025/dec/06/mohamed-salah-arne-slot-liverpool-thrown-under-the-bus",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:52:56Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/articles/c0q5pv8qlkdo",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:52:57Z",
+    "what": "local scrape https://www.theguardian.com/football/2025/dec/19/mohamed-salah-apologised-to-liverpool-squad-for-outburst-reveals-curtis-jones",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:52:59Z",
+    "what": "local scrape https://www.theguardian.com/football/2026/may/30/a-season-from-hell-how-arne-slots-liverpool-fell-apart-after-death-of-jota",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:53:00Z",
+    "what": "local scrape https://www.theguardian.com/football/2025/dec/07/mohamed-salah-arne-slot-inter-brighton",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-18T17:53:09Z",
+    "what": "search Salah",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-18T17:53:21Z",
+    "what": "search Mohamed Salah to leave Liverpool end of season announcement",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-18T17:53:26Z",
+    "what": "search Mohamed Salah leaves Liverpool 24 March leaving at end of season",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-18T17:53:35Z",
+    "what": "local scrape https://www.bbc.co.uk/sport/football/articles/c0e7ww12w2qo",
+    "credits": 0
    }
   ]
  }
