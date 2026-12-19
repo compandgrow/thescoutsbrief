@@ -1,30 +1,80 @@
 {
- "generated": "2026-12-18T23:51:23Z",
- "ready": [
+ "generated": "2026-12-19T17:51:35Z",
+ "ready": [],
+ "later_today": [
   {
-   "espn_id": "401884700",
-   "slug": "werder-bremen-bayern-munich",
-   "date": "2026-12-18",
-   "team": "BAY",
+   "espn_id": "401879200",
+   "slug": "tottenham-hotspur-liverpool",
+   "date": "2026-12-19",
+   "team": "LIV",
    "teams_text": [
-    "Bayern Munich",
-    "Werder Bremen"
+    "Liverpool",
+    "Tottenham Hotspur"
    ],
-   "competition": "German Bundesliga",
-   "score": "2-0",
+   "competition": "English Premier League",
+   "score": null,
    "watched": [
-    "BAY"
+    "LIV",
+    "TOT"
    ],
-   "favourite_involved": true,
-   "winner_key": "BAY",
+   "favourite_involved": false
+  },
+  {
+   "espn_id": "401882762",
+   "slug": "real-sociedad-barcelona",
+   "date": "2026-12-19",
+   "team": "BAR",
+   "teams_text": [
+    "Barcelona",
+    "Real Sociedad"
+   ],
+   "competition": "Spanish LALIGA",
+   "score": null,
+   "watched": [
+    "BAR"
+   ],
+   "favourite_involved": false
+  },
+  {
+   "espn_id": "401937577",
+   "slug": "paris-saint-germain-saint-pierre-milizac",
+   "date": "2026-12-19",
+   "team": "PSG",
+   "teams_text": [
+    "Saint-Pierre Milizac",
+    "Paris Saint-Germain"
+   ],
+   "competition": "Coupe de France",
+   "score": null,
+   "watched": [
+    "PSG"
+   ],
+   "favourite_involved": true
+  }
+ ],
+ "not_making": [
+  {
+   "espn_id": "401879199",
+   "slug": "hull-city-manchester-city",
+   "date": "2026-12-19",
+   "team": "MCI",
+   "teams_text": [
+    "Manchester City",
+    "Hull City"
+   ],
+   "competition": "English Premier League",
+   "score": "2-1",
+   "watched": [
+    "MCI"
+   ],
+   "favourite_involved": false,
+   "winner_key": "MCI",
    "loser_key": null,
    "banter": false,
    "banter_by_favourite": false,
    "favourite_lost": false,
-   "make_reel": true,
-   "why": "a favourite played"
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
   }
- ],
- "later_today": [],
- "not_making": []
+ ]
 }
