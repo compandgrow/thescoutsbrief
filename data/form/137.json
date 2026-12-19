@@ -1,0 +1,75 @@
+{
+ "team_id": "137",
+ "source": "https://www.espn.co.uk/football/team/results/_/id/137",
+ "fetched_at": "2026-12-18T23:52:27Z",
+ "last": [
+  {
+   "date": "2026-12-18",
+   "opponent": "Bayern Munich",
+   "venue": "A",
+   "score": "0-2",
+   "result": "L",
+   "pens": false,
+   "competition": "German Bundesliga",
+   "game_id": "401884700"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": "Bayer Leverkusen",
+   "venue": "H",
+   "score": "0-3",
+   "result": "L",
+   "pens": false,
+   "competition": "German Bundesliga",
+   "game_id": "401884702"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": "Eintracht Frankfurt",
+   "venue": "A",
+   "score": "1-2",
+   "result": "L",
+   "pens": false,
+   "competition": "German Bundesliga",
+   "game_id": "401884714"
+  },
+  {
+   "date": "2026-11-27",
+   "opponent": "Borussia M\u00f6nchengladbach",
+   "venue": "H",
+   "score": "3-3",
+   "result": "D",
+   "pens": false,
+   "competition": "German Bundesliga",
+   "game_id": "401884720"
+  },
+  {
+   "date": "2026-11-22",
+   "opponent": "Hamburg SV",
+   "venue": "H",
+   "score": "4-0",
+   "result": "W",
+   "pens": false,
+   "competition": "German Bundesliga",
+   "game_id": "401884730"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": "VfB Stuttgart",
+   "venue": "A",
+   "score": "0-1",
+   "result": "L",
+   "pens": false,
+   "competition": "German Bundesliga",
+   "game_id": "401884743"
+  }
+ ],
+ "run_newest_first": "LLLDWL",
+ "wins": 1,
+ "draws": 1,
+ "losses": 4,
+ "gaps": [
+  "2026-11-07 to 2026-11-22"
+ ],
+ "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
+}

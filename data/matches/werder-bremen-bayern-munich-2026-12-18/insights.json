@@ -1,0 +1,17 @@
+{
+ "match": {"home": "Werder Bremen", "away": "Bayern Munich", "home_short": "SVW", "away_short": "BAY", "score": "0-2", "competition": "German Bundesliga", "date": "2026-12-18"},
+ "headline": "Bayern ended a two-defeat run with a 2-0 win: 19 shots to 7 and 52 touches in Bremen's box to 14, but Gnabry had five shots and no goal.",
+ "team_story": [
+  {"label": "Shots", "home": 7, "away": 19, "why_it_matters": "Bayern out-shot Bremen nearly three to one.", "source": "https://www.espn.com/soccer/team-stats/_/gameId/401884700 (Shots: 19 v 7); data/research/scrape_4beee9dc967c.json"},
+  {"label": "Touches in opposition box", "home": 14, "away": 52, "why_it_matters": "Bayern lived in Bremen's box.", "source": "https://www.espn.com/soccer/team-stats/_/gameId/401884700 (Attack: Touches In Opposition Box 52 v 14)"},
+  {"label": "Shots on target", "home": 4, "away": 9, "why_it_matters": "Nine on target for two goals.", "source": "https://www.espn.com/soccer/team-stats/_/gameId/401884700 (Shots on Goal 9 v 4)"},
+  {"label": "Expected goals", "home": 1.07, "away": 1.95, "why_it_matters": "The win was deserved but not a rout; Reis had a 0.56 xG chance saved by Urbig in minute 80.", "source": "https://www.espn.co.uk/football/match/_/gameId/401884700/werder-bremen-bayern-munich (Team Stats: Expected Goals 1.95 / 1.07); shots_espn.json"}
+ ],
+ "tactical_change": {"team": "Bayern Munich", "minute": 46, "before": "4-2-3-1", "after": "4-2-3-1", "trigger": "No formation change shown. Second-half shift.", "effect": "Bayern 12 shots (1.49 xG) in the first half, 7 (0.46 xG) in the second; Bremen 3 (0.27 xG) then 4 (0.80 xG).", "evidence": [{"label": "Bayern shots", "before": 12, "after": 7, "source": "shots_espn.json by minute"}, {"label": "Bremen xG", "before": 0.27, "after": 0.80, "source": "shots_espn.json by minute"}], "confidence": "medium"},
+ "best_player": {"name": "Luis Díaz", "team": "Bayern Munich", "rating": null, "stats": [["goals", "1"], ["shots", "4"], ["box touches", "14"]], "why": "Scored the opener and had the most touches in Bremen's box (14), his first Bayern goal since the 17 Oct hat-trick v Leipzig.", "source": "https://www.bbc.com/sport/football/live/c6vg2y8v72vyt (full-time post, report); shots_espn.json"},
+ "worst_player": {"name": "Serge Gnabry", "team": "Bayern Munich", "rating": null, "stats": [["shots", "5"], ["xG", "0.90"], ["goals", "0"]], "why": "Most shots in the game (5, 0.90 xG), no goal; two attempts cleared off the line.", "anger_worthy": false, "source": "shots_espn.json; https://www.bbc.com/sport/football/live/c6vg2y8v72vyt"},
+ "surprise_stat": {"value": "5 shots, 0 goals", "label": "Gnabry", "context": "Most shots of anyone on the pitch, 0.90 xG, and two cleared off the line.", "source": "shots_espn.json; https://www.bbc.com/sport/football/live/c6vg2y8v72vyt (report)"},
+ "result_context": {"winner": "Bayern Munich", "loser": "Werder Bremen", "banter": false, "banter_by_favourite": false, "favourite_lost": false},
+ "banter_material": [],
+ "caveats": ["No player ratings on the web path: best/worst are Scout's picks.", "ESPN's page shows touches in box for the full match (52 v 14); BBC's live post said 48 v 10 at about 21:03.", "Shots on target is ESPN's 'Shots on Goal'."]
+}

@@ -1,0 +1,49 @@
+{
+ "id": "werder-bremen-bayern-munich-2026-12-18",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": ["t1", "t2"],
+ "experiment": "learnings: hook ends on the second club's number (6 words), stakes on the stamp and in beat 3; beat 1 = two-name question with a count per name + Pick one below; whole numbers only; at most 35 s",
+ "angle_source": "data",
+ "fan_question": "Gnabry or Hein?",
+ "match": {"pill": "SVW 0–2 BAY · BUNDESLIGA", "league": "BUNDESLIGA"},
+ "beats": [
+  {
+   "say": "Bayern: nineteen shots. Bremen: seven.",
+   "emotion": "smug",
+   "hit": true,
+   "card": {"type": "kinetic", "kicker": "BREMEN 0–2 BAYERN · BUNDESLIGA", "text": "SHOTS\nBAYERN *19*\nBREMEN *7*", "stamp": "RUN OVER", "source": "ESPN team stats", "size": 100, "stamp_dy": 50, "word_at": [0.0, 0.15, 0.3, 0.9, 1.6, 2.3], "stamp_at": 3.0},
+   "max_pause": 0.25
+  },
+  {
+   "say": "Gnabry or Hein? Five shots, no goal. Seven saves. Pick one below.",
+   "emotion": "excited",
+   "card": {"type": "compare", "kicker": "GNABRY v HEIN", "teams": ["GNABRY", "HEIN"], "rows": [{"label": "SHOTS / FACED", "a": 5, "b": 9, "fa": "5 shots", "fb": "9 on target"}, {"label": "GOALS / SAVES", "a": 0, "b": 7, "fa": "0 goals", "fb": "7 saves"}], "sub": "Gnabry: 0.90 xG, two attempts cleared off the line", "source": "ESPN shot map · BBC Sport"},
+   "max_pause": 0.28
+  },
+  {
+   "say": "Box touches: fifty-two to fourteen. Nine shots on target to four.",
+   "emotion": "smug",
+   "card": {"type": "compare", "kicker": "WHO LIVED IN THE BOX", "teams": ["BAYERN", "BREMEN"], "rows": [{"label": "BOX TOUCHES", "a": 52, "b": 14, "fa": "52", "fb": "14"}, {"label": "ON TARGET", "a": 9, "b": 4, "fa": "9", "fb": "4"}], "sub": "xG 1.95 v 1.07 · Reis: 0.56 xG chance saved at 80'", "source": "ESPN team stats"},
+   "max_pause": 0.28
+  },
+  {
+   "say": "Two defeats, eight goals conceded. Now a clean sheet. One point behind Dortmund.",
+   "emotion": "happy",
+   "card": {"type": "stat", "kicker": "BAYERN · RUN ENDED", "value": "0", "unit": "GOALS CONCEDED", "label": "after *8* in two defeats · *1* point behind Dortmund", "source": "ESPN results · BBC Sport table"},
+   "max_pause": 0.3
+  },
+  {
+   "say": "Scout's pick: Díaz. First goal since the Leipzig hat-trick. Fourteen box touches.",
+   "emotion": "excited",
+   "card": {"type": "player", "verdict": "best", "kicker": "SCOUT'S PICK: BEST", "name": "Luis Díaz", "team": "Bayern Munich", "stats": [["goals", "1"], ["shots", "4"], ["box touches", "14"]], "source": "BBC Sport · ESPN shot map"},
+   "max_pause": 0.28
+  },
+  {
+   "say": "Slump over, or just Bremen? Send this to a Dortmund fan.",
+   "emotion": "smug",
+   "card": {"type": "outro", "kicker": "@THESCOUTBRIEF", "text": "SLUMP OVER,\nOR *JUST BREMEN*?", "size": 110, "source": "ESPN · BBC Sport"},
+   "max_pause": 0.28
+  }
+ ]
+}

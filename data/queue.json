@@ -1,7 +1,6 @@
 {
- "generated": "2026-12-18T17:51:50Z",
- "ready": [],
- "later_today": [
+ "generated": "2026-12-18T23:51:23Z",
+ "ready": [
   {
    "espn_id": "401884700",
    "slug": "werder-bremen-bayern-munich",
@@ -12,12 +11,20 @@
     "Werder Bremen"
    ],
    "competition": "German Bundesliga",
-   "score": null,
+   "score": "2-0",
    "watched": [
     "BAY"
    ],
-   "favourite_involved": true
+   "favourite_involved": true,
+   "winner_key": "BAY",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": true,
+   "why": "a favourite played"
   }
  ],
+ "later_today": [],
  "not_making": []
 }

@@ -653,6 +653,15 @@
    "mode": "auto",
    "at": "2026-12-18",
    "scheduled_for": "2026-12-18T01:11:00Z"
+  },
+  {
+   "espn_id": "401884700",
+   "reel": "werder-bremen-bayern-munich-2026-12-18",
+   "zernio_post": "6b25c9b58aaa9b33c785276c",
+   "status": "scheduled",
+   "mode": "auto",
+   "at": "2026-12-19",
+   "scheduled_for": "2026-12-19T01:03:00Z"
   }
  ],
  "skipped": [
