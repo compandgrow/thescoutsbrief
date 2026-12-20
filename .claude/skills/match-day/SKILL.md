@@ -34,6 +34,9 @@ Files are the hand-off between agents. Add each finished match to `data/state.js
 ## 1b. Scout Files (player stories, Inspector Croak the frog)
 After the match reels (or straight after setup if no match was ready), when a Scout File is due: follow `.claude/skills/scout-files/SKILL.md` from step 1 (story-scout → story-writer → producer → reviewer → publisher). It is posted through the same publisher and approval mode, and recorded in `data/state.json` and `data/stories/state.json`, which this run commits. One Scout File per run at most.
 
+## 1c. Content-type rotation (config/experiments.json)
+Active experiment: rotate the reel's content type to learn what works. For each match reel: take `order[state.next_index]` as the type (the match-analyst/trend-scout output must support it, else take the next type and record `fallback_from`), pass it to the scriptwriter, and put `"experiment": "<type id>"` in reel.json. After the reel passes review, advance `next_index` (wrap at the end of `order`, round + 1 when it wraps), add the reel to `state.made[<type>]`. Make at most `max_match_reels_per_run` match reels per run (best story first: favourite or biggest rivalry); the rest are logged as skipped "rotation cap". The performance-analyst compares types in learnings.md once each has 3 reels.
+
 ## 2. Approval (config/teams.json → `approval`, currently "auto")
 - `"auto"`: after PASS, the publisher uploads to Zernio and **schedules** the post `post_delay_minutes` (60) ahead. The user is notified with the MP4 and can cancel in Zernio within that hour. Only reels with a reviewer PASS are ever scheduled.
 - `"ask"`: the publisher saves a Zernio **draft** instead; the user publishes.

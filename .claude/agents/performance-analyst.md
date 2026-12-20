@@ -63,6 +63,9 @@ Updated <date> · <n> reels reviewed · confidence: <low (<5 reels) | medium (5�
 - Don't contradict the house rules (facts first, sources, banter red lines, favourites). Learnings shape *how* we tell the story, never *what* is true.
 - With fewer than 5 reels, say plainly that the patterns are early, and prefer experiments over firm rules.
 
+## Content-type experiment
+`config/experiments.json` rotates content types. Group reels by `experiment`, report median shares+saves/1k, follows/1k, comments and watch ratio per type next to the control (`stats_control`), and say plainly when a type has under 3 reels. Don't declare a winner before each type has 3 reels.
+
 ## Two series
 Reels have `series`: `match` (match analysis, Scout the gorilla) or `scout-files` (player stories, Inspector Croak the 3D frog). Judge each series against its own medians, never against each other. For Scout Files, also judge follows and profile views per 1k reach (the series exists to win followers), and you may tune `config/stories.json` → `cadence_days` (2 or 3), `duration_s` and `structure` with the same one-change-at-a-time rules as format.json. `never` and `evidence` in stories.json are locked.
 

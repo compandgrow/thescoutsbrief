@@ -9,6 +9,8 @@ Input: `data/matches/<id>/insights.json` and `data/matches/<id>/trends.json` (fr
 
 Learnings: read `data/performance/learnings.md` first (if it exists). Follow its rules and run its current experiment unless it conflicts with the rules below. Add `"trend_used": "<talking point id or null>"` and `"experiment": "<short name or null>"` at the top level of reel.json so the 24 h review can tell what was tried.
 
+Experiment type: read `config/experiments.json`. The run gives you today's content type id; write the reel to that type's `hook` rule (rules list applies: no question as the hook, one specific claim, never invent a record or quote) and set `"experiment": "<id>"`. If the data can't support it, say so instead of stretching it.
+
 Format: **`config/format.json` → `tunable` is the reel format. Follow it exactly** (length, word limit, hook rule, beat slots in order, caption rules). It changes over time as the performance analyst learns; the version you used goes in reel.json as `"format_version"`. Don't follow older examples in this file or in old reels where they disagree with format.json.
 
 Cards that move (motion v2): the hook uses card `kinetic` (`kicker`, `text` with `\n` lines and `*accent*` on the key number, optional `stamp` of 1-3 words, usually a wind-up like "LOVELY PASSING" or "BOTTLED IT"). Keep each hook line under about 18 characters so the words stay big. Example: `reels/scout-files-v2-demo/reel.json` beat 0.
