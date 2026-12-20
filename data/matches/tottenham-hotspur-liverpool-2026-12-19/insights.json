@@ -1,0 +1,186 @@
+{
+ "match": {
+  "home": "Liverpool",
+  "away": "Tottenham Hotspur",
+  "home_short": "LIV",
+  "away_short": "TOT",
+  "score": "2-1",
+  "competition": "Premier League",
+  "date": "2026-12-19",
+  "venue": "Anfield"
+ },
+ "data_mode": "web path (PitchAPI not connected): no official player ratings; best/worst are Scout's pick, using BBC Sport reader ratings plus the ESPN shot map",
+ "headline": "Spurs had 53% of the ball, 37 touches in Liverpool's box to 34 and won 20 aerial duels to 4, with seven shots on target each, and still lost 2-1 to a Gakpo brace, the winner a header in the 83rd minute.",
+ "team_story": [
+  {
+   "label": "Aerial duels won",
+   "home": 4,
+   "away": 20,
+   "why_it_matters": "Spurs won five times as many aerial duels, and Liverpool's winner was a header.",
+   "source": "https://www.bbc.com/sport/football/live/c6174j4jk17xt Match Stats 'Aerial duels won Liverpool 4 Tottenham Hotspur 20' (data/research/scrape_73d6279b8e3a.json); header: shots_espn.json n=31 situation 'Header', Gakpo 83'"
+  },
+  {
+   "label": "Shots on target",
+   "home": 7,
+   "away": 7,
+   "why_it_matters": "Dead level on target, so the gap was finishing: Liverpool turned 7 into 2 goals, Spurs 7 into 1.",
+   "source": "https://www.bbc.com/sport/football/live/c6174j4jk17xt Match Stats 'Shots on target Liverpool 7 Tottenham Hotspur 7'; https://www.espn.com/soccer/team-stats/_/gameId/401879200 (data/research/scrape_28c309cf27e5.json) 'Shots on Goal 7 / 7'"
+  },
+  {
+   "label": "Possession %",
+   "home": 47,
+   "away": 53,
+   "why_it_matters": "Spurs had more of the ball and lost.",
+   "source": "https://www.bbc.com/sport/football/live/c6174j4jk17xt Match Stats 'Overall possession LIV 47% TOT 53%'"
+  },
+  {
+   "label": "Touches in opposition box",
+   "home": 34,
+   "away": 37,
+   "why_it_matters": "Spurs had more touches in the box too.",
+   "source": "https://www.bbc.com/sport/football/live/c6174j4jk17xt Match Stats 'Total touches inside the opposition box Liverpool 34 Tottenham Hotspur 37'; https://www.espn.com/soccer/team-stats/_/gameId/401879200 (data/research/scrape_28c309cf27e5.json) 'Touches In Opposition Box 34 / 37'"
+  },
+  {
+   "label": "Shots",
+   "home": 21,
+   "away": 18,
+   "why_it_matters": "Liverpool out-shot Spurs by three; the shot gap is small.",
+   "source": "https://www.bbc.com/sport/football/live/c6174j4jk17xt Match Stats 'Shots Liverpool 21 Tottenham Hotspur 18'; https://www.espn.com/soccer/team-stats/_/gameId/401879200 (data/research/scrape_28c309cf27e5.json)"
+  },
+  {
+   "label": "xG",
+   "home": 1.67,
+   "away": 1.47,
+   "why_it_matters": "Liverpool won the xG narrowly (card only, never say decimals).",
+   "source": "https://www.bbc.com/sport/football/live/c6174j4jk17xt Match Stats 'xG Liverpool 1.6703 Tottenham Hotspur 1.4732'; shots_espn.json sums LIV 1.67, TOT 1.48 (analysis.py -> derived.json)"
+  }
+ ],
+ "tactical_change": {
+  "team": "Tottenham Hotspur",
+  "minute": 46,
+  "before": "4-2-3-1",
+  "after": "4-2-3-1 (unchanged in both sources)",
+  "trigger": "no shape change; Spurs dropped the first-half caution after the break (BBC); double sub Tel/Robertson for Marmoush/Udogie at 71'",
+  "effect": "The second-half shift: Spurs went from 4 shots in the first half to 14 in the second; Liverpool from 11 to 10. Spurs scored once (Maddison 55') and conceded Gakpo's header at 83'.",
+  "evidence": [
+   {
+    "label": "Spurs shots, 1st half v 2nd half",
+    "before": 4,
+    "after": 14,
+    "source": "data/matches/tottenham-hotspur-liverpool-2026-12-19/derived.json TOT h1_shots/h2_shots (analysis.py over shots_espn.json)"
+   },
+   {
+    "label": "Liverpool shots, 1st half v 2nd half",
+    "before": 11,
+    "after": 10,
+    "source": "derived.json LIV h1_shots/h2_shots"
+   },
+   {
+    "label": "Spurs xG, 1st half v 2nd half (card only)",
+    "before": 0.61,
+    "after": 0.87,
+    "source": "derived.json TOT h1_xg/h2_xg"
+   }
+  ],
+  "confidence": "medium"
+ },
+ "best_player": {
+  "name": "Cody Gakpo",
+  "team": "Liverpool",
+  "rating": 7.95,
+  "stats": [
+   [
+    "goals",
+    2
+   ],
+   [
+    "shots (most in the match)",
+    6
+   ],
+   [
+    "on target",
+    2
+   ],
+   [
+    "BBC reader rating",
+    7.95
+   ]
+  ],
+  "why": "Scout's pick. Both goals (37', and the 83' header from Barcola's cross), the most shots of any player (6), and the top BBC reader rating. BBC: 'involved in eight goals ... in his past seven appearances against Spurs at Anfield'.",
+  "source": "https://www.bbc.com/sport/football/live/c6174j4jk17xt (data/research/scrape_73d6279b8e3a.json) Player of the match 'C. Gakpo 7.95'; https://www.espn.co.uk/football/match/_/gameId/401879200/tottenham-hotspur-liverpool (data/research/scrape_3e044efc952b.json) 'Cody Gakpo - 37', 83'' and Match Leaders 'Total Shots 6 C. Gakpo'; shots_espn.json n=11, n=31"
+ },
+ "worst_player": {
+  "name": "Dominic Solanke",
+  "team": "Tottenham Hotspur",
+  "rating": 3.57,
+  "stats": [
+   [
+    "shots",
+    3
+   ],
+   [
+    "on target",
+    1
+   ],
+   [
+    "goals",
+    0
+   ],
+   [
+    "BBC reader rating (lowest of 32)",
+    3.57
+   ],
+   [
+    "first-minute miss, xG card only",
+    0.51
+   ]
+  ],
+  "why": "Scout's pick. Sent clear after 39 seconds and slid wide (the best chance of the match, 0.51 xG), lifted a shot over the bar at 88', zero goals from 3 shots, and the lowest BBC reader rating of either side (3.57). Came off at 89' (played 88 minutes).",
+  "anger_worthy": true,
+  "source": "https://www.bbc.com/sport/football/live/c6174j4jk17xt (data/research/scrape_73d6279b8e3a.json) Report 'Spurs squandered a gilt-edged chance ... after just 39 seconds' and 'Solanke 3.57'; shots_espn.json n=1, n=17, n=36 (analysis.py solanke); https://www.espn.co.uk/football/match/_/gameId/401879200/tottenham-hotspur-liverpool (data/research/scrape_3e044efc952b.json) substitutions 'D. Solanke 89''"
+ },
+ "surprise_stat": {
+  "value": "4 v 20",
+  "label": "aerial duels won, Liverpool v Spurs",
+  "context": "Spurs won 20 of the aerial duels to Liverpool's 4, and Liverpool's winner was Gakpo's 83rd-minute header.",
+  "source": "https://www.bbc.com/sport/football/live/c6174j4jk17xt (data/research/scrape_73d6279b8e3a.json) Match Stats 'Aerial duels won'; shots_espn.json n=31 (Header, 83')"
+ },
+ "result_context": {
+  "winner": "Liverpool",
+  "loser": "Tottenham Hotspur",
+  "banter": true,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [
+  {
+   "fact": "Spurs won 20 aerial duels to Liverpool's 4. Gakpo's winner was a header.",
+   "source": "https://www.bbc.com/sport/football/live/c6174j4jk17xt (data/research/scrape_73d6279b8e3a.json) Match Stats 'Aerial duels won'; shots_espn.json n=31"
+  },
+  {
+   "fact": "Spurs had 53% of the ball and 37 touches in Liverpool's box, and lost.",
+   "source": "https://www.bbc.com/sport/football/live/c6174j4jk17xt (data/research/scrape_73d6279b8e3a.json) Match Stats 'Overall possession', 'Total touches inside the opposition box'"
+  },
+  {
+   "fact": "Solanke missed after 39 seconds, zero goals from three shots, and had the lowest BBC reader rating on the pitch (3.57).",
+   "source": "https://www.bbc.com/sport/football/live/c6174j4jk17xt (data/research/scrape_73d6279b8e3a.json) Report and Player ratings; derived.json solanke"
+  },
+  {
+   "fact": "Spurs have lost two league games in a row (Hull 0-2, Liverpool 1-2) and are winless in four (L, L, D, D), 12th with 20 points and a goal difference of 0.",
+   "source": "data/form/367.json run LLDDWW (https://www.espn.co.uk/football/team/results/_/id/367); https://www.bbc.com/sport/football/live/c6174j4jk17xt (data/research/scrape_73d6279b8e3a.json) Premier League Table 'Tottenham Hotspur, Position 12, Points 20', GD 0"
+  },
+  {
+   "fact": "BBC: 'Anfield has not been a happy hunting ground for Tottenham - who have four league wins there in 114 years and none since 2011.' (one outlet, quote only)",
+   "source": "https://www.bbc.com/sport/football/live/c6174j4jk17xt (data/research/scrape_73d6279b8e3a.json) Tottenham analysis"
+  }
+ ],
+ "caveats": [
+  "No official player ratings on the web path. 'Rating' values are BBC Sport reader votes (average of user submissions); say Scout's pick, not 'rating', on screen.",
+  "BBC xG 1.6703 / 1.4732; the ESPN shot map sums to 1.67 / 1.48 (rounding). Use xG on cards only, no decimals spoken.",
+  "ESPN's commentary footer line says 'FULL-TIME: LIVERPOOL 2-0 TOTTENHAM', which contradicts the header 2-1 and BBC: the score is 2-1.",
+  "BBC's report says Gakpo scored 'shortly after the half-hour mark'; ESPN and the BBC momentum table put it at 37'. Use 37'.",
+  "BBC live text is cut at 86'+, so card minutes are unknown. Cards: Liverpool 4 yellows, Spurs 3 (BBC Match Stats); no red cards.",
+  "BBC's head-to-head 'Form guide' competition labels look shifted (it labels Spurs' Hull defeat 'League Cup'); use data/form/*.json for form, not that block.",
+  "Isak 'sixth successive match without a goal' and Gakpo's 'eight goals in seven appearances v Spurs at Anfield' are BBC-only; quote with attribution or leave out unless trend-scout finds a second outlet."
+ ]
+}

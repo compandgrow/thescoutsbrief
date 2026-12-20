@@ -1,0 +1,35 @@
+{
+ "team_id": "134087",
+ "source": "https://www.espn.co.uk/football/team/results/_/id/134087",
+ "fetched_at": "2026-12-19T23:53:42Z",
+ "last": [
+  {
+   "date": "2026-11-28",
+   "opponent": "Stade Pontivy",
+   "venue": "H",
+   "score": "3-2",
+   "result": "W",
+   "pens": false,
+   "competition": "Coupe de France",
+   "game_id": "401934482"
+  },
+  {
+   "date": "2026-11-14",
+   "opponent": "Vitre",
+   "venue": "A",
+   "score": "2-1",
+   "result": "W",
+   "pens": false,
+   "competition": "Coupe de France",
+   "game_id": "401932765"
+  }
+ ],
+ "run_newest_first": "WW",
+ "wins": 2,
+ "draws": 0,
+ "losses": 0,
+ "gaps": [
+  "2026-11-14 to 2026-11-28"
+ ],
+ "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
+}

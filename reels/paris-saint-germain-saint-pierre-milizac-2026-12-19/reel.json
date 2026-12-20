@@ -1,0 +1,153 @@
+{
+ "id": "paris-saint-germain-saint-pierre-milizac-2026-12-19",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": [
+  "t1"
+ ],
+ "experiment": "learnings: whole numbers only, hook = two clauses with a number for each club, beat 1 = two-name question with a count per name + Pick one below; under 35 s; no xG spoken",
+ "angle_source": "data",
+ "fan_question": "Guéguen or Chevalier?",
+ "match": {
+  "pill": "MIL 0–6 PSG · CDF",
+  "league": "CDF"
+ },
+ "beats": [
+  {
+   "say": "PSG: sixteen on target. Milizac: zero.",
+   "emotion": "smug",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "SHOTS ON TARGET · MILIZAC 0–6 PSG",
+    "text": "PSG *16*\nMILIZAC *0*",
+    "stamp": "ONE-WAY TRAFFIC",
+    "source": "BBC Sport match stats",
+    "size": 120,
+    "stamp_dy": 50,
+    "word_at": [
+     0.0,
+     0.5,
+     2.0,
+     2.9
+    ],
+    "stamp_at": 3.3
+   },
+   "max_pause": 0.25
+  },
+  {
+   "say": "Guéguen or Chevalier? Ten saves. None. Pick one below.",
+   "emotion": "excited",
+   "card": {
+    "type": "compare",
+    "kicker": "GUÉGUEN v CHEVALIER",
+    "teams": [
+     "GUÉGUEN",
+     "CHEVALIER"
+    ],
+    "rows": [
+     {
+      "label": "SAVES",
+      "a": 10,
+      "b": 0,
+      "fa": "10",
+      "fb": "0"
+     },
+     {
+      "label": "GOALS CONCEDED",
+      "a": 6,
+      "b": 0,
+      "fa": "6",
+      "fb": "0"
+     }
+    ],
+    "sub": "Guéguen faced 16 shots on target",
+    "source": "BBC Sport · ESPN match leaders"
+   },
+   "max_pause": 0.28
+  },
+  {
+   "say": "Box touches: sixty-eight to five. Shots: thirty-one to four.",
+   "emotion": "smug",
+   "card": {
+    "type": "compare",
+    "kicker": "WHO LIVED IN THE BOX",
+    "teams": [
+     "PSG",
+     "MILIZAC"
+    ],
+    "rows": [
+     {
+      "label": "BOX TOUCHES",
+      "a": 68,
+      "b": 5,
+      "fa": "68",
+      "fb": "5"
+     },
+     {
+      "label": "SHOTS",
+      "a": 31,
+      "b": 4,
+      "fa": "31",
+      "fb": "4"
+     }
+    ],
+    "sub": "Final-third passes: 218 to 26",
+    "source": "BBC Sport match stats"
+   },
+   "max_pause": 0.28
+  },
+  {
+   "say": "Two-nil at half-time, an Akliouche double. Then three subs scored: Torres, Idder, Mayulu. Eighty-second to eighty-ninth minute.",
+   "emotion": "excited",
+   "card": {
+    "type": "stat",
+    "kicker": "PSG · THE BENCH",
+    "value": "3",
+    "unit": "GOALS FROM SUBS",
+    "label": "Torres *82'* · Idder *86'* · Mayulu *89'*",
+    "source": "ESPN match page"
+   },
+   "max_pause": 0.3
+  },
+  {
+   "say": "Scout's pick: Guéguen. Sixteen shots on target. Ten saved. Six went past him.",
+   "emotion": "happy",
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "SCOUT'S PICK: BEST",
+    "name": "Titouan Guéguen",
+    "team": "Saint-Pierre Milizac",
+    "stats": [
+     [
+      "saves",
+      "10"
+     ],
+     [
+      "on target faced",
+      "16"
+     ],
+     [
+      "goals against",
+      "6"
+     ]
+    ],
+    "source": "ESPN match leaders · BBC Sport"
+   },
+   "max_pause": 0.28
+  },
+  {
+   "say": "Guéguen or Akliouche, your man of the match? Send this to a Marseille fan.",
+   "emotion": "smug",
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "GUÉGUEN, OR\n*AKLIOUCHE*?",
+    "size": 110,
+    "source": "ESPN · BBC Sport"
+   },
+   "max_pause": 0.28
+  }
+ ]
+}

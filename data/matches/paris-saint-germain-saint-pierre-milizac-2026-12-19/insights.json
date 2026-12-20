@@ -1,0 +1,169 @@
+{
+ "match": {
+  "home": "Saint-Pierre Milizac",
+  "away": "Paris Saint-Germain",
+  "home_short": "MIL",
+  "away_short": "PSG",
+  "score": "0-6",
+  "competition": "Coupe de France",
+  "date": "2026-12-19"
+ },
+ "data_mode": "web path (no PitchAPI), no player ratings, no shot map/xG: best/worst are Scout's pick",
+ "headline": "Milizac had zero shots on target; PSG had sixteen, and Milizac's keeper made ten saves before conceding six, three of them to substitutes between the 82nd and 89th minute.",
+ "team_story": [
+  {
+   "label": "Shots on target",
+   "home": 0,
+   "away": 16,
+   "why_it_matters": "Milizac never tested Chevalier",
+   "source": "https://www.bbc.com/sport/football/live/c933gkgkxmpnt Basic Stats; same on https://www.espn.com/soccer/team-stats/_/gameId/401937577"
+  },
+  {
+   "label": "Shots",
+   "home": 4,
+   "away": 31,
+   "why_it_matters": "PSG took 31 against 4",
+   "source": "https://www.bbc.com/sport/football/live/c933gkgkxmpnt Basic Stats"
+  },
+  {
+   "label": "Touches in opposition box",
+   "home": 5,
+   "away": 68,
+   "why_it_matters": "the game was played in Milizac's box",
+   "source": "https://www.bbc.com/sport/football/live/c933gkgkxmpnt Basic Stats"
+  },
+  {
+   "label": "Successful final-third passes",
+   "home": 26,
+   "away": 218,
+   "why_it_matters": "territory",
+   "source": "https://www.bbc.com/sport/football/live/c933gkgkxmpnt Distribution"
+  },
+  {
+   "label": "Possession %",
+   "home": 28.9,
+   "away": 71.1,
+   "why_it_matters": "control measure only, do not use as proof",
+   "source": "https://www.bbc.com/sport/football/live/c933gkgkxmpnt Basic Stats"
+  },
+  {
+   "label": "Goalkeeper saves",
+   "home": 10,
+   "away": 0,
+   "why_it_matters": "Guéguen kept it at 2-0 for 54 minutes",
+   "source": "https://www.bbc.com/sport/football/live/c933gkgkxmpnt Basic Stats"
+  }
+ ],
+ "tactical_change": {
+  "team": "Paris Saint-Germain",
+  "minute": 56,
+  "before": "4-3-3",
+  "after": "4-3-3 (shape unchanged in source)",
+  "trigger": "three substitutions: Mayulu for Zaïre-Emery 56', Torres for Fernández 64', Idder for Ndjantou 78'",
+  "effect": "PSG led 2-0 at half-time and 3-0 at 54'; the three substitutes then scored the last three goals at 82', 86' and 89'.",
+  "evidence": [
+   {
+    "label": "Goals by PSG substitutes",
+    "before": 0,
+    "after": 3,
+    "source": "https://www.espn.co.uk/football/match/_/gameId/401937577/paris-saint-germain-saint-pierre-milizac (scorers with minutes; Substitutions in Formations & Lineups)"
+   },
+   {
+    "label": "Goals scored 82'-89'",
+    "before": 0,
+    "after": 3,
+    "source": "https://www.espn.co.uk/football/match/_/gameId/401937577/paris-saint-germain-saint-pierre-milizac scorers; derived.json"
+   }
+  ],
+  "confidence": "medium (formation after the subs not stated; sub-on minutes read from ESPN lineup block)"
+ },
+ "best_player": {
+  "name": "Maghnes Akliouche",
+  "team": "PSG",
+  "rating": null,
+  "stats": [
+   [
+    "goals",
+    "2"
+   ],
+   [
+    "goal minutes",
+    "15' and 36'"
+   ]
+  ],
+  "why": "Scored twice before half-time, both goals of the 2-0 lead",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401937577/paris-saint-germain-saint-pierre-milizac (scorers in header)"
+ },
+ "worst_player": {
+  "name": "Mika Godts",
+  "team": "PSG",
+  "rating": null,
+  "stats": [
+   [
+    "shots",
+    "7"
+   ],
+   [
+    "on target",
+    "4"
+   ],
+   [
+    "goals",
+    "0"
+   ]
+  ],
+  "why": "Seven shots, four on target, no goal: PSG's most wasteful finisher (Scout's pick, mild)",
+  "anger_worthy": false,
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401937577/paris-saint-germain-saint-pierre-milizac Match Leaders (Total Shots: Godts 7, 4 SOG, 0 G)"
+ },
+ "milizac_keeper": {
+  "name": "Titouan Guéguen",
+  "team": "Milizac",
+  "stats": [
+   [
+    "saves",
+    "10"
+   ],
+   [
+    "shots on target faced",
+    "16"
+   ],
+   [
+    "goals conceded",
+    "6"
+   ]
+  ],
+  "why": "Ten saves, six conceded: the busiest player on the pitch",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401937577/paris-saint-germain-saint-pierre-milizac Match Leaders (Saves: Guéguen, 16 SOGA, 6 GA); BBC Basic Stats saves 10"
+ },
+ "surprise_stat": {
+  "value": "0",
+  "label": "shots on target for Milizac",
+  "context": "They had four shots, none on target, and 5 touches in PSG's box against 68 the other way",
+  "source": "https://www.bbc.com/sport/football/live/c933gkgkxmpnt Basic Stats"
+ },
+ "result_context": {
+  "winner": "Paris Saint-Germain",
+  "loser": "Saint-Pierre Milizac",
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [],
+ "context": {
+  "fact": "ESPN/PA describe Milizac as a fifth-tier amateur side; PSG won to reach the round of 32",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401937577/paris-saint-germain-saint-pierre-milizac (PA news item: 'PSG stroll to victory over fifth-tier amateur side Saint-Pierre Milizac')"
+ },
+ "rotation": {
+  "fact": "PSG started Chevalier, Boly, Zabarnyi, Hernández, Digne, Zaïre-Emery, Beraldo, Fernández, Akliouche, Ndjantou, Godts (4-3-3)",
+  "source": "https://www.bbc.com/sport/football/live/c933gkgkxmpnt Team Lineups"
+ },
+ "caveats": [
+  "No player ratings: best/worst are Scout's pick.",
+  "No shot map: no xG, no half split of shots.",
+  "ESPN and BBC disagree on tackle counts (17/9 vs 25/18): not used.",
+  "Live text cached only from 82' to the end; no earlier event detail.",
+  "Sub minutes read from ESPN's lineup block; the second minute printed beside a sub is the goal minute and matches the scorer list.",
+  "No banter: favourite won."
+ ]
+}

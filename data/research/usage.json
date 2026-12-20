@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 318,
+  "credits": 332,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -9885,6 +9885,146 @@
    {
     "at": "2026-12-19T17:52:55Z",
     "what": "local scrape https://www.theguardian.com/football/2026/dec/15/manchester-city-bradford-carabao-cup-quarter-final-match-report",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-19T23:51:14Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/364",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-19T23:51:15Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/360",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-19T23:51:15Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/382",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-19T23:51:16Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/363",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-19T23:51:16Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/359",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-19T23:51:17Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/367",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-19T23:51:18Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/86",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-19T23:51:18Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/83",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-19T23:51:19Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/132",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-19T23:51:20Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/1068",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-19T23:51:20Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/160",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-19T23:51:21Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401879200/tottenham-hotspur-liverpool",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-19T23:51:22Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401879199/hull-city-manchester-city",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-19T23:51:23Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401882762/real-sociedad-barcelona",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-19T23:51:23Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401937577/paris-saint-germain-saint-pierre-milizac",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-19T23:51:37Z",
+    "what": "scrape https://www.espn.com/soccer/team-stats/_/gameId/401937577",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-19T23:51:42Z",
+    "what": "search Saint-Pierre Milizac v Paris Saint-Germain BBC Sport",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-19T23:51:45Z",
+    "what": "scrape https://www.bbc.com/sport/football/live/c933gkgkxmpnt",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-19T23:51:52Z",
+    "what": "scrape https://www.espn.com/soccer/team-stats/_/gameId/401879200",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-19T23:51:58Z",
+    "what": "search Liverpool v Tottenham Hotspur BBC Sport",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-19T23:52:00Z",
+    "what": "scrape https://www.bbc.com/sport/football/live/c6174j4jk17xt",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-19T23:53:42Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/134087",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-19T23:54:23Z",
+    "what": "search Liverpool Tottenham Gakpo Anfield",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-19T23:54:26Z",
+    "what": "search PSG Saint-Pierre Milizac Coupe de France",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-19T23:55:28Z",
+    "what": "local scrape https://www.bbc.com/sport/football/articles/crkgvg1k3qdyo",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-19T23:55:42Z",
+    "what": "search De Zerbi Spurs Liverpool Anfield Solanke Isak",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-19T23:55:46Z",
+    "what": "local scrape https://www.skysports.com/football/news/13623823/liverpool-2-1-tottenham-cody-gakpo-scores-twice-to-haunt-spurs-as-reds-go-third-in-premier-league",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-19T23:55:47Z",
+    "what": "local scrape https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
     "credits": 0
    }
   ]

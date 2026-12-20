@@ -1,40 +1,6 @@
 {
- "generated": "2026-12-19T17:51:35Z",
- "ready": [],
- "later_today": [
-  {
-   "espn_id": "401879200",
-   "slug": "tottenham-hotspur-liverpool",
-   "date": "2026-12-19",
-   "team": "LIV",
-   "teams_text": [
-    "Liverpool",
-    "Tottenham Hotspur"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "LIV",
-    "TOT"
-   ],
-   "favourite_involved": false
-  },
-  {
-   "espn_id": "401882762",
-   "slug": "real-sociedad-barcelona",
-   "date": "2026-12-19",
-   "team": "BAR",
-   "teams_text": [
-    "Barcelona",
-    "Real Sociedad"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": null,
-   "watched": [
-    "BAR"
-   ],
-   "favourite_involved": false
-  },
+ "generated": "2026-12-19T23:51:23Z",
+ "ready": [
   {
    "espn_id": "401937577",
    "slug": "paris-saint-germain-saint-pierre-milizac",
@@ -45,13 +11,45 @@
     "Paris Saint-Germain"
    ],
    "competition": "Coupe de France",
-   "score": null,
+   "score": "0-6",
    "watched": [
     "PSG"
    ],
-   "favourite_involved": true
+   "favourite_involved": true,
+   "winner_key": "PSG",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": true,
+   "why": "a favourite played"
+  },
+  {
+   "espn_id": "401879200",
+   "slug": "tottenham-hotspur-liverpool",
+   "date": "2026-12-19",
+   "team": "LIV",
+   "teams_text": [
+    "Liverpool",
+    "Tottenham Hotspur"
+   ],
+   "competition": "English Premier League",
+   "score": "2-1",
+   "watched": [
+    "LIV",
+    "TOT"
+   ],
+   "favourite_involved": false,
+   "winner_key": "LIV",
+   "loser_key": "TOT",
+   "banter": true,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": true,
+   "why": "two watched clubs met"
   }
  ],
+ "later_today": [],
  "not_making": [
   {
    "espn_id": "401879199",
@@ -69,6 +67,29 @@
    ],
    "favourite_involved": false,
    "winner_key": "MCI",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
+  },
+  {
+   "espn_id": "401882762",
+   "slug": "real-sociedad-barcelona",
+   "date": "2026-12-19",
+   "team": "BAR",
+   "teams_text": [
+    "Barcelona",
+    "Real Sociedad"
+   ],
+   "competition": "Spanish LALIGA",
+   "score": "3-0",
+   "watched": [
+    "BAR"
+   ],
+   "favourite_involved": false,
+   "winner_key": "BAR",
    "loser_key": null,
    "banter": false,
    "banter_by_favourite": false,

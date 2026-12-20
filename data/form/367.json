@@ -1,8 +1,18 @@
 {
  "team_id": "367",
  "source": "https://www.espn.co.uk/football/team/results/_/id/367",
- "fetched_at": "2026-12-14T23:51:14Z",
+ "fetched_at": "2026-12-19T23:51:17Z",
  "last": [
+  {
+   "date": "2026-12-19",
+   "opponent": "Liverpool",
+   "venue": "A",
+   "score": "1-2",
+   "result": "L",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879200"
+  },
   {
    "date": "2026-12-14",
    "opponent": "Hull City",
@@ -52,24 +62,12 @@
    "pens": false,
    "competition": "English Premier League",
    "game_id": "401878754"
-  },
-  {
-   "date": "2026-11-07",
-   "opponent": "Leeds United",
-   "venue": "A",
-   "score": "0-1",
-   "result": "L",
-   "pens": false,
-   "competition": "English Premier League",
-   "game_id": "401878758"
   }
  ],
- "run_newest_first": "LDDWWL",
+ "run_newest_first": "LLDDWW",
  "wins": 2,
  "draws": 2,
  "losses": 2,
- "gaps": [
-  "2026-11-07 to 2026-11-21"
- ],
+ "gaps": [],
  "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
 }

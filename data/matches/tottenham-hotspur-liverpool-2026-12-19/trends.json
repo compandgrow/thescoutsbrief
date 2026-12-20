@@ -1,0 +1,126 @@
+{
+ "match": "LIV 2-1 TOT",
+ "generated_at": "2026-12-19T23:58:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "TOT",
+   "type": "form",
+   "claim": "Spurs have lost two Premier League games in a row (Hull 0-2, Liverpool 1-2) and are winless in four league games (L, L, D, D)",
+   "numbers": {
+    "league_defeats_in_a_row": 2,
+    "winless_league_games": 4
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN results via data/form/367.json (run LLDDWW, newest first, no gaps; all four are English Premier League)",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/367"
+    },
+    {
+     "what": "Sky Sports report: 'Monday's bruising defeat at Hull was compounded' (data/research/scrape_b7faaf95d119.json)",
+     "url": "https://www.skysports.com/football/news/13623823/liverpool-2-1-tottenham-cody-gakpo-scores-twice-to-haunt-spurs-as-reds-go-third-in-premier-league"
+    }
+   ],
+   "hook_angle": "Spurs: fifty-three percent of the ball. Four league games, no win.",
+   "use_for": "hook|banter",
+   "fresh_until": "2026-12-21"
+  },
+  {
+   "id": "t2",
+   "team": "TOT",
+   "type": "storyline",
+   "claim": "Solanke missed a big chance in the opening minute and another late on (88')",
+   "numbers": {
+    "first_miss_minute": 1,
+    "late_miss_minute": 88,
+    "shots": 3,
+    "goals": 0
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "BBC Sport report and ratings: 'Missed a huge chance just 39 seconds in ... and missed another sitter late on' (data/research/scrape_73d6279b8e3a.json, scrape_ccf0409268a3.json)",
+     "url": "https://www.bbc.com/sport/football/articles/crkgvg1k3qdyo"
+    },
+    {
+     "what": "Guardian: 'De Zerbi was left to rue two poor shots from Dominic Solanke, at the start and finish of the contest' (data/research/scrape_4c5afdadc063.json)",
+     "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report"
+    },
+    {
+     "what": "Sky Sports: 'Solanke wasted another big chance, firing the ball high over the crossbar' (data/research/scrape_b7faaf95d119.json)",
+     "url": "https://www.skysports.com/football/news/13623823/liverpool-2-1-tottenham-cody-gakpo-scores-twice-to-haunt-spurs-as-reds-go-third-in-premier-league"
+    }
+   ],
+   "hook_angle": "Solanke: three shots, no goals. Gakpo: six shots, two goals.",
+   "use_for": "context|banter|outro",
+   "fresh_until": "2026-12-21"
+  },
+  {
+   "id": "t3",
+   "team": "LIV",
+   "type": "milestone",
+   "claim": "Gakpo has now scored seven career goals against Spurs",
+   "numbers": {
+    "goals_vs_spurs": 7
+   },
+   "strength": "medium",
+   "sources": [
+    {
+     "what": "Guardian: 'Gakpo scored his seventh career goal against Spurs, heading home an 83rd-minute winner'",
+     "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report"
+    },
+    {
+     "what": "BBC player ratings: 'Has seven goals and three assists as a Liverpool player against Spurs'",
+     "url": "https://www.bbc.com/sport/football/articles/crkgvg1k3qdyo"
+    }
+   ],
+   "hook_angle": "Seven goals against Spurs for Gakpo. Two more today.",
+   "use_for": "context|outro",
+   "fresh_until": "2026-12-21"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": []
+ },
+ "rejected": [
+  {
+   "claim": "Gakpo's Anfield record against Spurs (BBC: five goals and three assists in seven Anfield apps; Sky: fifth and sixth goals in seven games at Anfield)",
+   "reason": "outlets disagree on the Anfield count: use neither; only the career total of seven (t3)"
+  },
+  {
+   "claim": "Spurs have four league wins at Anfield in 114 years, none since 2011; one win in 33 Premier League games there (D10 L22)",
+   "reason": "BBC only (two BBC pages, one outlet); no second outlet or official source found"
+  },
+  {
+   "claim": "Isak has not scored since 25 November / sixth successive match without a goal",
+   "reason": "BBC only; the Guardian and Sky do not give the run"
+  },
+  {
+   "claim": "De Zerbi: 'unfair result ... we didn't deserve to lose' and 'clear penalty' denied",
+   "reason": "Sky quote plus a BBC headline only; the VAR backed no penalty (Guardian), so it is a contested opinion, not a fact"
+  },
+  {
+   "claim": "Liverpool back in the top four / third, five points behind Arsenal",
+   "reason": "true (BBC table, Sky, Guardian) but not a Spurs-banter angle; keep as outro context only"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Gakpo or Solanke: who decided it?",
+  "data_answer": "Gakpo: six shots, two goals, the 83rd-minute header. Solanke: three shots, zero goals, a miss in the opening minute and another at 88'. Spurs won the aerial duels 20 to 4 and the possession 53 to 47 and still lost.",
+  "evidence": [
+   "insights.json best_player / worst_player",
+   "insights.json surprise_stat",
+   "trends t1, t2, t3"
+  ],
+  "fan_heat": "none: Reddit RSS returned 404",
+  "hook_angle": "Spurs won twenty aerial duels. Liverpool: four. Gakpo headed the winner.",
+  "why": "A paradox the numbers settle (aerial duels and possession to Spurs) plus the two names who decided it, backed by 3 outlets on Solanke"
+ },
+ "credits_used": 6,
+ "notes": "Reddit RSS returned 404 for /r/soccer/search, /r/LiverpoolFC/hot and /r/coys/hot: no fan_buzz this match. Form fetched free (data/form/364.json LIV WWDLLW, 367.json TOT LLDDWW, no gaps). Firecrawl: 2 searches (about 2 credits each, 3 calls counted in usage.json incl. one result page) plus 2 free scrapes (Sky, Guardian) and the BBC ratings page (free). Minute conflicts: BBC and Sky say Solanke's miss came after 39 seconds, the Guardian says 40 seconds: say 'in the first minute' or '1 minute'. BBC's report says Gakpo's first goal came 'shortly after the half-hour mark' but ESPN and the BBC momentum table put it at 37'. Guardian: Gakpo's first goal came 'three minutes after' a previous Fernandes giveaway: no need. BBC reporter ratings (Gakpo 8, Isak 4, Solanke 4) differ from the BBC reader ratings in the cached live page (Gakpo 7.95, Isak 4.89, Solanke 3.57): when quoting say 'BBC reader rating' for the live-page numbers."
+}

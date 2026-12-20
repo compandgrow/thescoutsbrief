@@ -1,0 +1,164 @@
+{
+ "id": "tottenham-hotspur-liverpool-2026-12-19",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": [
+  "t1",
+  "t2"
+ ],
+ "experiment": "format v7 + learnings (j)/(k)/(l): whole-number hook for both clubs ending on the result (stakes on the later card), beat 1 = two-name question with a number per name ending 'Pick one below.', beat 2 opens with a whole-number second surprise, no spoken decimals; Reddit unavailable (404) so angle_source=talking_point",
+ "angle_source": "talking_point",
+ "fan_question": "Gakpo or Solanke: who decided it?",
+ "match": {
+  "pill": "LIV 2–1 TOT · PL",
+  "league": "PL"
+ },
+ "beats": [
+  {
+   "say": "Spurs: twenty aerial duels. Liverpool: four. Spurs lost.",
+   "emotion": "smug",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "LIVERPOOL 2–1 TOTTENHAM · PL",
+    "text": "SPURS: *20*\nAERIAL DUELS\nLIVERPOOL: *4*",
+    "stamp": "HEADS UP",
+    "source": "BBC Sport Opta match stats",
+    "stamp_dy": 70
+   },
+   "max_pause": 0.25
+  },
+  {
+   "say": "Gakpo or Solanke? Two goals. Zero. Pick one below.",
+   "emotion": "neutral",
+   "emote": [
+    [
+     1.2,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "compare",
+    "kicker": "WHO DECIDED IT?",
+    "teams": [
+     "GAKPO",
+     "SOLANKE"
+    ],
+    "rows": [
+     {
+      "label": "GOALS",
+      "a": 2,
+      "b": 0,
+      "fa": "2",
+      "fb": "0"
+     },
+     {
+      "label": "SHOTS",
+      "a": 6,
+      "b": 3,
+      "fa": "6",
+      "fb": "3"
+     }
+    ],
+    "sub": "Gakpo: 37' and an 83' header · Solanke: misses in the 1st minute and at 88'",
+    "source": "ESPN shot map · BBC Sport · Guardian"
+   },
+   "max_pause": 0.25
+  },
+  {
+   "say": "Ha! Fifty-three percent of the ball. Thirty-seven touches in the box. Still lost.",
+   "emotion": "laughing",
+   "emote": [
+    [
+     3.0,
+     "smug"
+    ]
+   ],
+   "hit": true,
+   "card": {
+    "type": "banter",
+    "kicker": "BANTER ALERT",
+    "text": "SPURS: *37*\nTOUCHES IN BOX\nLIVERPOOL: *34*",
+    "sub": "Spurs had 53% possession",
+    "source": "BBC Sport Opta match stats"
+   },
+   "max_pause": 0.25
+  },
+  {
+   "say": "Spurs: no win in four league games. Twelfth place.",
+   "emotion": "smug",
+   "card": {
+    "type": "stat",
+    "kicker": "SPURS: LAST FOUR IN THE LEAGUE",
+    "value": "0",
+    "unit": "wins",
+    "label": "Lost, lost, drew, drew",
+    "sub": "12th in the table · 20 points",
+    "source": "ESPN results · BBC Sport table"
+   },
+   "max_pause": 0.25
+  },
+  {
+   "say": "Scout's pick: Gakpo. Two goals. The winner? A header.",
+   "emotion": "excited",
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "SCOUT'S PICK: BEST",
+    "name": "Cody Gakpo",
+    "team": "Liverpool",
+    "stats": [
+     [
+      "shots",
+      "6"
+     ],
+     [
+      "goals",
+      "2"
+     ],
+     [
+      "BBC reader rating",
+      "7.95"
+     ]
+    ],
+    "source": "ESPN shot map · BBC Sport reader ratings"
+   },
+   "max_pause": 0.25
+  },
+  {
+   "say": "Solanke: through on goal, minute one. Wide. Zero from three shots.",
+   "emotion": "angry",
+   "slam": [
+    2.0
+   ],
+   "card": {
+    "type": "stat",
+    "kicker": "SOLANKE · SCOUT'S PICK: WORST",
+    "value": "0",
+    "unit": "goals",
+    "label": "from *three shots*",
+    "sub": "Missed in the first minute and again at 88' · BBC reader rating 3.57, lowest on the pitch",
+    "source": "ESPN shot map · BBC Sport · Guardian · Sky Sports"
+   },
+   "max_pause": 0.25
+  },
+  {
+   "say": "Send this to the Spurs fan who counts aerial duels. Gakpo or Solanke?",
+   "emotion": "happy",
+   "emote": [
+    [
+     0.2,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "GAKPO\nOR *SOLANKE*?",
+    "size": 120,
+    "source": "BBC Sport · ESPN"
+   },
+   "max_pause": 0.25
+  }
+ ]
+}

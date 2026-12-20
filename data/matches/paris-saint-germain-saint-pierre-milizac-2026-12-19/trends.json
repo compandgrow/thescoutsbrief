@@ -1,0 +1,82 @@
+{
+ "match": "MIL 0-6 PSG (Coupe de France, Round of 64)",
+ "generated_at": "2026-12-19T23:58:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "PSG",
+   "type": "form",
+   "claim": "PSG were unbeaten in their six games before this one in all competitions (four wins, two draws)",
+   "numbers": {
+    "games": 6,
+    "wins": 4,
+    "draws": 2,
+    "losses": 0
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN results via data/form/160.json (this match not yet in it)",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/160"
+    }
+   ],
+   "hook_angle": "Unbeaten in six, PSG then took 31 shots against Milizac's four.",
+   "use_for": "context",
+   "fresh_until": "2026-12-22"
+  },
+  {
+   "id": "t2",
+   "team": "MIL",
+   "type": "storyline",
+   "claim": "Milizac, a National 2 side per BBC's form guide, won their last two Coupe de France ties (3-2 v Stade Pontivy, 2-1 at Vitré) before PSG",
+   "numbers": {
+    "cup_wins_in_a_row": 2
+   },
+   "strength": "medium",
+   "sources": [
+    {
+     "what": "ESPN results via data/form/134087.json (gap 14-28 Nov, claim does not span it)",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/134087"
+    },
+    {
+     "what": "BBC form guide",
+     "url": "https://www.bbc.com/sport/football/live/c933gkgkxmpnt"
+    }
+   ],
+   "hook_angle": "Milizac beat Pontivy 3-2 last round. PSG's keeper had nothing to do: zero saves.",
+   "use_for": "context",
+   "fresh_until": "2026-12-22"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": []
+ },
+ "rejected": [
+  {
+   "claim": "Milizac are a fifth-tier amateur side",
+   "reason": "only one outlet (PA headline shown on the ESPN page); BBC says National 2 only via form guide competition label"
+  },
+  {
+   "claim": "Reddit fan themes",
+   "reason": "Reddit RSS returned 404 for /r/soccer/search and /r/psg/hot, no fan buzz available"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "data",
+  "fan_question": "Could a lower-league side get anything out of PSG?",
+  "data_answer": "Milizac had zero shots on target against sixteen, and their keeper made ten saves before conceding six.",
+  "evidence": [
+   "insights.json surprise_stat",
+   "insights.json milizac_keeper",
+   "insights.json tactical_change"
+  ],
+  "fan_heat": "none (Reddit unreachable)",
+  "hook_angle": "PSG: sixteen on target. Milizac: zero.",
+  "why": "biggest numbers in the match; no fan data"
+ },
+ "credits_used": 4,
+ "notes": "Reddit RSS 404 on both match search and r/psg, so no fan_buzz. Form for both clubs from ESPN (free/cached); PSG form excludes this match. One Firecrawl search (4 credits incl. its results) only returned the already-cached BBC page. ESPN says Milizac scorers/keeper numbers: Guéguen 16 shots on target faced, 10 saves, 6 goals against."
+}
