@@ -1,55 +1,41 @@
 {
- "generated": "2026-12-19T23:51:23Z",
- "ready": [
+ "generated": "2026-12-20T17:51:26Z",
+ "ready": [],
+ "later_today": [
   {
-   "espn_id": "401937577",
-   "slug": "paris-saint-germain-saint-pierre-milizac",
-   "date": "2026-12-19",
-   "team": "PSG",
+   "espn_id": "401879204",
+   "slug": "manchester-united-arsenal",
+   "date": "2026-12-20",
+   "team": "MUN",
    "teams_text": [
-    "Saint-Pierre Milizac",
-    "Paris Saint-Germain"
-   ],
-   "competition": "Coupe de France",
-   "score": "0-6",
-   "watched": [
-    "PSG"
-   ],
-   "favourite_involved": true,
-   "winner_key": "PSG",
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": true,
-   "why": "a favourite played"
-  },
-  {
-   "espn_id": "401879200",
-   "slug": "tottenham-hotspur-liverpool",
-   "date": "2026-12-19",
-   "team": "LIV",
-   "teams_text": [
-    "Liverpool",
-    "Tottenham Hotspur"
+    "Arsenal",
+    "Manchester United"
    ],
    "competition": "English Premier League",
-   "score": "2-1",
+   "score": null,
    "watched": [
-    "LIV",
-    "TOT"
+    "ARS",
+    "MUN"
    ],
-   "favourite_involved": false,
-   "winner_key": "LIV",
-   "loser_key": "TOT",
-   "banter": true,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": true,
-   "why": "two watched clubs met"
+   "favourite_involved": true
+  },
+  {
+   "espn_id": "401882763",
+   "slug": "real-madrid-deportivo",
+   "date": "2026-12-20",
+   "team": "RMA",
+   "teams_text": [
+    "Deportivo",
+    "Real Madrid"
+   ],
+   "competition": "Spanish LALIGA",
+   "score": null,
+   "watched": [
+    "RMA"
+   ],
+   "favourite_involved": true
   }
  ],
- "later_today": [],
  "not_making": [
   {
    "espn_id": "401879199",
@@ -90,6 +76,29 @@
    ],
    "favourite_involved": false,
    "winner_key": "BAR",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
+  },
+  {
+   "espn_id": "401882764",
+   "slug": "atletico-madrid-celta-vigo",
+   "date": "2026-12-20",
+   "team": "ATM",
+   "teams_text": [
+    "Celta Vigo",
+    "Atl\u00e9tico de Madrid"
+   ],
+   "competition": "Spanish LALIGA",
+   "score": "0-2",
+   "watched": [
+    "ATM"
+   ],
+   "favourite_involved": false,
+   "winner_key": "ATM",
    "loser_key": null,
    "banter": false,
    "banter_by_favourite": false,
