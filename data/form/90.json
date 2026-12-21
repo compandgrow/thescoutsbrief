@@ -1,0 +1,73 @@
+{
+ "team_id": "90",
+ "source": "https://www.espn.co.uk/football/team/results/_/id/90",
+ "fetched_at": "2026-12-20T23:53:17Z",
+ "last": [
+  {
+   "date": "2026-12-20",
+   "opponent": "Real Madrid",
+   "venue": "H",
+   "score": "0-3",
+   "result": "L",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882763"
+  },
+  {
+   "date": "2026-12-16",
+   "opponent": "Mirand\u00e9s",
+   "venue": "A",
+   "score": "2-1",
+   "result": "W",
+   "pens": false,
+   "competition": "Spanish Copa del Rey",
+   "game_id": "401938084"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": "Athletic Club",
+   "venue": "H",
+   "score": "1-1",
+   "result": "D",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882774"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": "Racing Santander",
+   "venue": "A",
+   "score": "2-1",
+   "result": "W",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882780"
+  },
+  {
+   "date": "2026-12-02",
+   "opponent": "Portugalete",
+   "venue": "A",
+   "score": "3-2",
+   "result": "W",
+   "pens": false,
+   "competition": "Spanish Copa del Rey",
+   "game_id": "401936415"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": "Barcelona",
+   "venue": "H",
+   "score": "1-5",
+   "result": "L",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882794"
+  }
+ ],
+ "run_newest_first": "LWDWWL",
+ "wins": 3,
+ "draws": 1,
+ "losses": 2,
+ "gaps": [],
+ "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
+}

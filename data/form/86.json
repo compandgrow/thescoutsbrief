@@ -1,8 +1,18 @@
 {
  "team_id": "86",
  "source": "https://www.espn.co.uk/football/team/results/_/id/86",
- "fetched_at": "2026-12-17T23:51:16Z",
+ "fetched_at": "2026-12-20T23:51:16Z",
  "last": [
+  {
+   "date": "2026-12-20",
+   "opponent": "Deportivo",
+   "venue": "A",
+   "score": "3-0",
+   "result": "W",
+   "pens": false,
+   "competition": "Spanish LALIGA",
+   "game_id": "401882763"
+  },
   {
    "date": "2026-12-17",
    "opponent": "Real \u00c1vila",
@@ -52,22 +62,12 @@
    "pens": false,
    "competition": "Spanish LALIGA",
    "game_id": "401882698"
-  },
-  {
-   "date": "2026-11-28",
-   "opponent": "Alav\u00e9s",
-   "venue": "H",
-   "score": "1-2",
-   "result": "L",
-   "pens": false,
-   "competition": "Spanish LALIGA",
-   "game_id": "401882789"
   }
  ],
- "run_newest_first": "WWWDWL",
- "wins": 4,
+ "run_newest_first": "WWWWDW",
+ "wins": 5,
  "draws": 1,
- "losses": 1,
+ "losses": 0,
  "gaps": [],
  "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
 }

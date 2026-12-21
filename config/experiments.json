@@ -4,7 +4,12 @@
  "why": "73 reels of stats-first content got ~140 views and almost no shares/saves/follows. Reddit analysis (Nov-Dec 2026, ~10k posts) showed quotes, records/streaks, news with consequences and money-vs-output stats get the reaction; questions and bare opinion do not.",
  "reels_per_type_per_round": 3,
  "max_match_reels_per_run": 1,
- "judge_on": ["shares_saves_per_1k_reach", "follows_per_1k_reach", "comments", "watch_ratio"],
+ "judge_on": [
+  "shares_saves_per_1k_reach",
+  "follows_per_1k_reach",
+  "comments",
+  "watch_ratio"
+ ],
  "rules": [
   "Only the content type changes. Length, voice, music, presenter, banter red lines and sourced-numbers rules stay as in format.json.",
   "Never invent a record, streak or quote. If the match cannot support today's type, take the next type in order, set fallback_from on the reel and log it in state.",
@@ -12,13 +17,48 @@
   "Hook = one specific claim: named person or club, a number, a record word, ideally a [source] tag on the cover."
  ],
  "types": [
-  {"id": "record_crisis", "hook": "The biggest streak or unwanted record from data/form or a trusted outlet (e.g. 'seven straight halves conceded'). Evidence rules from trend-scout apply."},
-  {"id": "quote_first", "hook": "Open on a named person's quote from a trusted outlet (card with the source tag), then the number behind it. Needs a verified quote, else fallback."},
-  {"id": "didnt_see", "hook": "One overlooked stat or angle nobody is talking about, with the source tag on the cover; beat 1 shows why it matters."},
-  {"id": "money_output", "hook": "Spend or fee versus output (goals, minutes, points). Only fees a trusted outlet states; else fallback."},
-  {"id": "stats_control", "hook": "Current v7 stats-first format, unchanged. The baseline."},
-  {"id": "scout_file", "hook": "Handled by the Scout Files series (config/stories.json), not the match run. Counts in the rotation when a Scout File is made; tag its reel.json experiment 'scout_file'."}
+  {
+   "id": "record_crisis",
+   "hook": "The biggest streak or unwanted record from data/form or a trusted outlet (e.g. 'seven straight halves conceded'). Evidence rules from trend-scout apply."
+  },
+  {
+   "id": "quote_first",
+   "hook": "Open on a named person's quote from a trusted outlet (card with the source tag), then the number behind it. Needs a verified quote, else fallback."
+  },
+  {
+   "id": "didnt_see",
+   "hook": "One overlooked stat or angle nobody is talking about, with the source tag on the cover; beat 1 shows why it matters."
+  },
+  {
+   "id": "money_output",
+   "hook": "Spend or fee versus output (goals, minutes, points). Only fees a trusted outlet states; else fallback."
+  },
+  {
+   "id": "stats_control",
+   "hook": "Current v7 stats-first format, unchanged. The baseline."
+  },
+  {
+   "id": "scout_file",
+   "hook": "Handled by the Scout Files series (config/stories.json), not the match run. Counts in the rotation when a Scout File is made; tag its reel.json experiment 'scout_file'."
+  }
  ],
- "order": ["record_crisis", "quote_first", "didnt_see", "money_output", "stats_control"],
- "state": {"round": 1, "next_index": 0, "made": {}}
+ "order": [
+  "record_crisis",
+  "quote_first",
+  "didnt_see",
+  "money_output",
+  "stats_control"
+ ],
+ "state": {
+  "round": 1,
+  "next_index": 2,
+  "made": {
+   "record_crisis": [
+    "manchester-united-arsenal-2026-12-20"
+   ],
+   "quote_first": [
+    "real-madrid-deportivo-2026-12-20"
+   ]
+  }
+ }
 }

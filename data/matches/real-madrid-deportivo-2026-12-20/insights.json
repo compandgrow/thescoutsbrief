@@ -1,0 +1,64 @@
+{
+ "match": {"home": "Deportivo", "away": "Real Madrid", "home_short": "DEP", "away_short": "RMA", "score": "0-3", "competition": "LaLiga", "date": "2026-12-20"},
+ "data_mode": "web path (no PitchAPI) - no player ratings; best/worst are Scout's pick",
+ "headline": "Real Madrid and Deportivo each took 14 shots, but Madrid's were worth 3.12 expected goals to Deportivo's 1.23; Madrid won 3-0 to cut Barcelona's lead from 11 points to 8.",
+ "team_story": [
+  {"label": "Shots", "home": 14, "away": 14, "why_it_matters": "equal volume, very different quality", "source": "https://www.bbc.com/sport/football/live/crx2035y84l2t Basic Stats"},
+  {"label": "xG (shot map sum)", "home": 1.23, "away": 3.12, "why_it_matters": "Madrid's 14 shots were worth more than double Deportivo's", "source": "derived.json (analysis.py) from data/matches/real-madrid-deportivo-2026-12-20/shots_espn.json, https://www.espn.co.uk/football/match/_/gameId/401882763/real-madrid-deportivo"},
+  {"label": "Shots on target", "home": 7, "away": 6, "why_it_matters": "Deportivo had more on target but their seven were worth 0.52 xGOT (computed); Madrid's six, 2.48", "source": "https://www.bbc.com/sport/football/live/crx2035y84l2t Basic Stats; xGOT from derived.json"},
+  {"label": "Big chances created", "home": 0, "away": 4, "why_it_matters": "Deportivo created none; Madrid missed 3 more", "source": "https://www.espn.com/soccer/team-stats/_/gameId/401882763 Attack (data/research/scrape_6d7847ac3407.json)"},
+  {"label": "Touches in opposition box", "home": 21, "away": 37, "why_it_matters": "Madrid lived in the box", "source": "https://www.bbc.com/sport/football/live/crx2035y84l2t Basic Stats"},
+  {"label": "Possession %", "home": 44.4, "away": 55.6, "why_it_matters": "control measure only; not for the proof slot", "source": "https://www.bbc.com/sport/football/live/crx2035y84l2t Basic Stats"}
+ ],
+ "tactical_change": {
+  "team": "Real Madrid", "minute": 45, "before": "4-2-3-1", "after": "4-2-3-1 (no shape change reported)",
+  "trigger": "Camavinga replaced by Bernardo Silva at half-time (reason not stated in sources)",
+  "effect": "second-half shift: Madrid 6 shots / 2.15 xG before the break, 8 shots / 0.97 xG after; Deportivo 8 shots / 0.83 xG, then 6 shots / 0.40 xG. Madrid's first-half xG includes the 0.79 penalty.",
+  "evidence": [
+   {"label": "Madrid xG", "before": 2.15, "after": 0.97, "source": "derived.json (RMA_1st, RMA_2nd) from shots_espn.json"},
+   {"label": "Deportivo xG", "before": 0.83, "after": 0.4, "source": "derived.json (DEP_1st, DEP_2nd) from shots_espn.json"}
+  ],
+  "confidence": "low (formation did not change; sub reason unknown; used as the second-half shift only)"
+ },
+ "best_player": {
+  "name": "Kylian Mbappé", "team": "Real Madrid", "rating": null,
+  "stats": [["goals", "2"], ["shots", "6"], ["on target", "4"], ["xG", "1.63"]],
+  "why": "Scored the 20' penalty and the 65' second, set up Bellingham's third (PA: two goals and an assist) on his 28th birthday; has now scored against all 25 La Liga opponents he has faced; 17 La Liga goals this season",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401882763/real-madrid-deportivo Match Leaders + PA blurb; https://www.bbc.com/sport/football/live/crx2035y84l2t (report, image caption 'scored against all 25 opponents he has faced in La Liga', '17 La Liga goals')"
+ },
+ "worst_player": {
+  "name": "Mario Soriano", "team": "Deportivo", "rating": null,
+  "stats": [["minutes", "70"], ["accurate passes", "68 of 73"], ["xG of the goal his pass led to", "0.48"], ["minute", "65'"]],
+  "why": "His misplaced pass went straight to Güler, who played it first time to Mbappé for the second goal (BBC: 'gets his pass all wrong'). Subbed at 70'.",
+  "anger_worthy": false,
+  "source": "https://www.bbc.com/sport/football/live/crx2035y84l2t live text 66 mins; https://www.espn.co.uk/football/match/_/gameId/401882763 Match Leaders (73 passes, 68 accurate) and subs (70'); xG 0.48 from derived.json"
+ },
+ "surprise_stat": {
+  "value": "7",
+  "label": "Deportivo shots on target, one more than Madrid's six, worth 0.52 xGOT in total",
+  "context": "Courtois made 7 saves and Deportivo created 0 big chances",
+  "source": "https://www.bbc.com/sport/football/live/crx2035y84l2t Basic Stats (7 v 6, saves 3 v 7); xGOT 0.52 computed in derived.json (DEP_all.xgot)"
+ },
+ "selection": {
+  "fact": "Mourinho before the match: \"We are playing an extremely important match, and it is crucial to win it\".",
+  "source": "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/deportivo-real-madrid-a-por-la-victoria-en-el-ultimo-partido-del-ano-20-12-2026 (data/research/scrape_e2ed27e77dbe.json)"
+ },
+ "result_context": {"winner": "RMA", "loser": "DEP", "banter": false, "banter_by_favourite": false, "favourite_lost": false},
+ "banter_material": [],
+ "context": [
+  {"fact": "Madrid cut Barcelona's lead to eight points going into the winter break; before the match the BBC had them 11 points behind", "source": "https://www.bbc.com/sport/football/live/crx2035y84l2t (FT text) and https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo"},
+  {"fact": "Table after the match: Barcelona 18 played, 17 wins, 1 loss, 51 points; Real Madrid 18 played, 14 wins, 1 draw, 3 losses, 43 points; Deportivo 13th on 19", "source": "https://www.bbc.com/sport/football/live/crx2035y84l2t Spanish La Liga Table"},
+  {"fact": "Mbappé: 25 goals in 24 games in all competitions for Mourinho's side", "source": "https://www.bbc.com/sport/football/live/crx2035y84l2t report"},
+  {"fact": "Real Madrid unbeaten in their last six in all competitions (5 wins, 1 draw)", "source": "data/form/86.json (https://www.espn.co.uk/football/team/results/_/id/86)"}
+ ],
+ "caveats": [
+  "No player ratings without PitchAPI: best/worst are Scout's pick.",
+  "ESPN match leaders give Mbappé 1.63 xG; the shot-map sum is 1.64 (rounding). Reel uses ESPN's 1.63.",
+  "Shots on target: BBC 7 v 6 (reel uses BBC); the ESPN shot map counts Saved+Goal = 7 v 6, consistent.",
+  "Minutes differ slightly by provider (Mbappé's second: ESPN/BBC report 65', BBC live post 66', Bellingham sub 88' ESPN v 89' BBC): reel uses the ESPN minutes.",
+  "The Real Madrid club page calls this 'Matchday 17' while BBC's table shows 18 played: avoid matchday numbers.",
+  "The BBC pre-match article text was truncated by the scraper; only the lines quoted above were read.",
+  "The Camavinga half-time substitution has no stated reason in any cached source.",
+  "A Mourinho/Endrick quote exists as an ESPN search snippet only (the page is proxy-blocked and transfer-adjacent): not used."
+ ]
+}

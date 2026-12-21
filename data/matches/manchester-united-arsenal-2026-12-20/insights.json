@@ -1,0 +1,174 @@
+{
+ "match": {
+  "home": "Arsenal",
+  "away": "Manchester United",
+  "home_short": "ARS",
+  "away_short": "MUN",
+  "score": "3-2",
+  "competition": "Premier League",
+  "date": "2026-12-20"
+ },
+ "data_mode": "web path (PitchAPI not used; www.espn.com blocked) - no official player ratings; best/worst are Scout's pick",
+ "headline": "United out-shot Arsenal 16 to 11 and out-created them 2.54 xG to 1.09, but lost 3-2 and sit bottom of the Premier League at Christmas for the first time since 1936.",
+ "team_story": [
+  {
+   "label": "Shots",
+   "home": 11,
+   "away": 16,
+   "why_it_matters": "United had more shots than the league leaders and still lost",
+   "source": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt Match Stats (Basic Stats > Shots); same 11/16 in shots_espn.json"
+  },
+  {
+   "label": "xG",
+   "home": 1.09,
+   "away": 2.54,
+   "why_it_matters": "The expected-goals winner lost; Arsenal's first two goals were 0.03 and 0.07 xG",
+   "source": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt Match Stats > Expected > xG; ESPN full-time commentary https://www.espn.co.uk/football/match/_/gameId/401879204/manchester-united-arsenal"
+  },
+  {
+   "label": "Total touches inside the opposition box",
+   "home": 26,
+   "away": 30,
+   "why_it_matters": "United lived in Arsenal's box more than Arsenal did in theirs",
+   "source": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt Match Stats (Basic Stats)"
+  },
+  {
+   "label": "Shots on target",
+   "home": 6,
+   "away": 6,
+   "why_it_matters": "Level on target, so the gap was in what each shot was worth",
+   "source": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt Match Stats (Basic Stats)"
+  },
+  {
+   "label": "Won tackle %",
+   "home": 60,
+   "away": 41.7,
+   "why_it_matters": "Arsenal won the tackles that mattered early; United 41.7%",
+   "source": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt Match Stats > Defence"
+  }
+ ],
+ "tactical_change": {
+  "team": "Arsenal",
+  "minute": 53,
+  "before": "4-2-3-1",
+  "after": "4-2-3-1 (shape unchanged in source)",
+  "trigger": "Score state: Arsenal led 3-1 after Havertz (49'), then Fernandes made it 3-2 (52'); Arteta: 'We had to change something to make us more stable' (subs 75' and 83')",
+  "effect": "the second-half shift: Arsenal had 9 shots (0.41 xG) in the first half and 2 shots (0.66 xG, of which Havertz's goal 0.64) in the second; after 52' they had one shot worth 0.02 xG. United had 7 shots (1.26 xG) before the break and 9 (1.28 xG) after.",
+  "evidence": [
+   {
+    "label": "Arsenal shots",
+    "before": 9,
+    "after": 2,
+    "source": "derived.json (analysis.py on shots_espn.json): first half v second half, goal-inclusive minutes 0-45 / 46-99"
+   },
+   {
+    "label": "Arsenal shots after 52'",
+    "before": null,
+    "after": 1,
+    "source": "derived.json / shots_espn.json (one shot, 0.02 xG, between 53' and full time)"
+   },
+   {
+    "label": "United shots",
+    "before": 7,
+    "after": 9,
+    "source": "derived.json (analysis.py on shots_espn.json)"
+   }
+  ],
+  "confidence": "medium (formation did not change in either source; this is the half-to-half shift)"
+ },
+ "best_player": {
+  "name": "Bruno Fernandes",
+  "team": "Manchester United",
+  "rating": null,
+  "stats": [
+   [
+    "goals",
+    "2"
+   ],
+   [
+    "shots",
+    "5"
+   ],
+   [
+    "on target",
+    "4"
+   ],
+   [
+    "xG",
+    "1.36"
+   ]
+  ],
+  "why": "Scored the penalty (45'+4') and a header (52'); biggest xG on the pitch; BBC readers' top-rated United player (5.73)",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401879204/manchester-united-arsenal (Match Leaders: 5 shots, 4 SOG, 1.36 xG; scorers) and derived.json players_by_xg; BBC reader rating from https://www.bbc.com/sport/football/live/c5j9mkye87kkt Player of the match"
+ },
+ "worst_player": {
+  "name": "Mason Mount",
+  "team": "Manchester United",
+  "rating": 4.05,
+  "stats": [
+   [
+    "BBC reader rating",
+    "4.05"
+   ],
+   [
+    "minutes",
+    "45"
+   ],
+   [
+    "shots",
+    "2"
+   ],
+   [
+    "xG",
+    "0.29"
+   ]
+  ],
+  "why": "Lowest-rated United starter by BBC readers; taken off at half-time for Dorgu. His 0.29 xG from two shots (one saved, one blocked) shows no clear error, so this is a rating, not a charge",
+  "anger_worthy": false,
+  "source": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt Player of the match (BBC Sport users' average, 4.05); ESPN substitutions (Dorgu for Mount 45'); derived.json players_by_xg"
+ },
+ "surprise_stat": {
+  "value": "4 of 34",
+  "label": "clubs bottom of the Premier League at this stage have stayed up",
+  "context": "BBC: 'Of the 34 clubs who have found themselves in the same predicament at this stage of a Premier League season, only four have stayed up'; Sky: 'Only 12 per cent ... have stayed up'. United will be bottom on Christmas Day for the first time since 1936.",
+  "source": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt (match report); https://www.skysports.com/football/news/13626285/arsenal-3-2-man-utd-mauricio-pochettino-says-being-in-bottom-three-at-christmas-a-disaster-as-mikel-arteta-fumes-at-penalty"
+ },
+ "result_context": {
+  "winner": "ARS",
+  "loser": "MUN",
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": true
+ },
+ "banter_material": [],
+ "context": [
+  {
+   "fact": "United 20th with 11 points from 16 games (W2 D5 L9, 21 for, 35 against); Arsenal 1st on 37, six clear",
+   "source": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt Premier League Table; ESPN match page header (2-5-9, 11 PTS / 11-4-1, 37 PTS)"
+  },
+  {
+   "fact": "United have conceded in each of their last six games in all competitions (L Arsenal 2-3, L Palace 1-2, D Leipzig 1-1, W Coventry 3-1, L Newcastle 1-2, L Brentford 0-4): one win in six",
+   "source": "data/form/360.json (ESPN results https://www.espn.co.uk/football/team/results/_/id/360, refreshed 2026-12-20, gaps [])"
+  },
+  {
+   "fact": "Arsenal: first-half 2-0 up (Tzolis 7', Hincapie 32'), then 'a messy performance' with defensive miscommunication and reliance on Raya (4 saves)",
+   "source": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt match report; Match Stats > Goalkeeper saves"
+  },
+  {
+   "fact": "Arteta: 'it became a basketball game'; Pochettino: 'the team is alive' and being in the bottom three is 'a disaster'",
+   "source": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt live text; https://www.skysports.com/football/news/13626285/arsenal-3-2-man-utd-mauricio-pochettino-says-being-in-bottom-three-at-christmas-a-disaster-as-mikel-arteta-fumes-at-penalty"
+  },
+  {
+   "fact": "Single-outlet Opta facts (BBC only, not used on screen): 11 points second fewest after 16 games since 1930-31; conceded in 19 successive games in all competitions; 35 league goals conceded, joint-most at this stage since 1962-63",
+   "source": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt live text and Man Utd analysis"
+  }
+ ],
+ "caveats": [
+  "No official player ratings on the web path: best/worst are Scout's pick; BBC player ratings are reader averages, not an official mark.",
+  "Arsenal xG: BBC/ESPN text 1.09, shot-map sum 1.07; the reel uses 1.09 (BBC and ESPN agree).",
+  "Arsenal won, so no banter beat. banter_material empty on purpose.",
+  "Worst player is a low-confidence pick (reader rating only, no error found); not anger_worthy.",
+  "The ESPN team-stats page (www.espn.com) is blocked by the proxy; team stats come from BBC Opta.",
+  "BBC '34 clubs' may include this season's United; quote it as BBC does."
+ ]
+}

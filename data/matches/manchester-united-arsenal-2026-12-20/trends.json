@@ -1,0 +1,133 @@
+{
+ "match": "ARS 3-2 MUN",
+ "generated_at": "2026-12-20T23:58:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "MUN",
+   "type": "milestone",
+   "claim": "Man United will be bottom of the Premier League on Christmas Day; of 34 clubs bottom at this stage only four have stayed up (Sky: 12 per cent)",
+   "numbers": {
+    "clubs_bottom_at_christmas_stage": 34,
+    "stayed_up": 4,
+    "pct_stayed_up_sky": 12,
+    "united_points": 11,
+    "games": 16
+   },
+   "strength": "medium",
+   "sources": [
+    {
+     "what": "BBC Sport match report: 'Of the 34 clubs who have found themselves in the same predicament at this stage of a Premier League season, only four have stayed up'; first time bottom at Christmas in 90 years / since 1936",
+     "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt",
+     "cache": "data/research/scrape_2652ddf5ea40.json"
+    },
+    {
+     "what": "Sky Sports: 'Only 12 per cent of Premier League teams that were in last place on December 25 have stayed up' (4/34 = 11.8%, consistent)",
+     "url": "https://www.skysports.com/football/news/13626285/arsenal-3-2-man-utd-mauricio-pochettino-says-being-in-bottom-three-at-christmas-a-disaster-as-mikel-arteta-fumes-at-penalty",
+     "cache": "data/research/scrape_0ba37bde6ec7.json"
+    }
+   ],
+   "hook_angle": "United: bottom at Christmas. Four of thirty-four stayed up.",
+   "use_for": "hook",
+   "fresh_until": "2026-12-27"
+  },
+  {
+   "id": "t2",
+   "team": "MUN",
+   "type": "form",
+   "claim": "United have conceded in each of their last six games in all competitions and won one of them",
+   "numbers": {
+    "games_conceded_in": 6,
+    "wins": 1,
+    "draws": 1,
+    "losses": 4
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "ESPN results via data/form/360.json, run LLDWLL newest first, includes this match, gaps []",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/360",
+     "cache": "data/form/360.json"
+    }
+   ],
+   "hook_angle": "Six games, six conceded. One win.",
+   "use_for": "context",
+   "fresh_until": "2026-12-27"
+  },
+  {
+   "id": "t3",
+   "team": "ARS",
+   "type": "pressure",
+   "claim": "Arsenal led 2-0 and 3-1 but had one shot after the 52nd minute; Arteta: 'it became a basketball game'; Richards: 'they disrespected Manchester United'",
+   "numbers": {
+    "arsenal_shots_after_52": 1,
+    "arsenal_xg_of_that_shot": 0.02
+   },
+   "strength": "medium",
+   "sources": [
+    {
+     "what": "ESPN shot map (shots_espn.json): 1 Arsenal shot (0.02 xG) from 53' to full time",
+     "url": "https://www.espn.co.uk/football/match/_/gameId/401879204/manchester-united-arsenal",
+     "cache": "data/matches/manchester-united-arsenal-2026-12-20/shots_espn.json"
+    },
+    {
+     "what": "BBC match report/analysis: second half 'a messy performance', Arsenal 'conjured nothing in the way of attacks'; Arteta quote",
+     "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt",
+     "cache": "data/research/scrape_2652ddf5ea40.json"
+    }
+   ],
+   "hook_angle": "Arsenal: top by six, and one shot after the 52nd minute.",
+   "use_for": "banter",
+   "fresh_until": "2026-12-22"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": [],
+  "note": "Reddit RSS returned 404 for /r/soccer/search, /r/reddevils and /r/Gunners; no fan buzz. Fan argument taken from BBC 'Get Involved' reader comments (a signal only, not quoted): whether United's defence or squad is the problem v Arsenal 'won ugly'."
+ },
+ "rejected": [
+  {
+   "claim": "United have conceded in 19 successive games in all competitions (longest since 22 in 1963-64)",
+   "reason": "BBC (Opta) only; form file covers six games, so computed form supports only the last six (t2)"
+  },
+  {
+   "claim": "11 points is the second fewest after 16 games since 1930-31 (four); 73% of teams on 11 or fewer after 16 games were relegated (36/49)",
+   "reason": "BBC live text (Opta) only, single outlet"
+  },
+  {
+   "claim": "United have conceded 49 goals this season, most in Europe's top five leagues; no away win in 12",
+   "reason": "Sky only; scope differs from BBC's 35 league goals"
+  },
+  {
+   "claim": "35 league goals conceded, joint-most at this stage since 1962-63",
+   "reason": "BBC only for the record; the 35 itself is in the BBC table but the record is single outlet"
+  },
+  {
+   "claim": "Penalty on Maguire was soft (Arteta, Neville)",
+   "reason": "Opinion on a referee decision; would excuse a favourite's defeat and invite a ref row; not used"
+  },
+  {
+   "claim": "ESPN live-blog snippet 'only four teams have avoided ...'",
+   "reason": "truncated search snippet, not relied on"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Can United stay up, or is it too late?",
+  "data_answer": "United out-shot (16 v 11) and out-created (2.54 v 1.09 xG) the league leaders and still lost, because they conceded early from cheap chances (0.03 and 0.07 xG) and have conceded in each of their last six games.",
+  "evidence": [
+   "insights.json team_story shots, xG",
+   "derived.json goals",
+   "data/form/360.json",
+   "BBC + Sky bottom-at-Christmas stat"
+  ],
+  "fan_heat": "no Reddit data (404)",
+  "hook_angle": "United: bottom at Christmas. Four of thirty-four stayed up.",
+  "why": "the biggest unwanted record the result lands in, backed by two outlets; the match data shows the performance was better than the table"
+ },
+ "credits_used": 8,
+ "notes": "Credits: 8 (one Firecrawl search 'Man Utd Arsenal bottom Christmas conceded', --limit 6 --days 2); form refresh for 360/359 and the Sky and ESPN UK scrapes were free local fetches. The data-collector BBC scrape cost 2 more (JS-loaded stats). Reddit 404. Single-outlet Opta records are in rejected so the scriptwriter avoids them (19-game run, second-fewest points). BBC '34 clubs' phrasing is quoted as-is."
+}

@@ -1,0 +1,157 @@
+{
+ "id": "manchester-united-arsenal-2026-12-20",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": [
+  "t1",
+  "t2",
+  "t3"
+ ],
+ "experiment": "record_crisis",
+ "angle_source": "talking_point",
+ "fan_question": "Can United stay up, or is it too late?",
+ "match": {
+  "pill": "ARS 3–2 MUN · PL",
+  "league": "PL"
+ },
+ "beats": [
+  {
+   "say": "United: bottom at Christmas. Four of thirty-four stayed up.",
+   "emotion": "shocked",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "ARSENAL 3–2 MAN UTD · PL",
+    "text": "BOTTOM AT\nCHRISTMAS\n*4* *OF* *34*\nSTAYED UP",
+    "stamp": "GUTTED",
+    "size": 100,
+    "source": "BBC Sport · Sky Sports",
+    "stamp_dy": 70
+   },
+   "max_pause": 0.25
+  },
+  {
+   "say": "They out-shot Arsenal. Sixteen to eleven.",
+   "emotion": "disappointed",
+   "card": {
+    "type": "compare",
+    "kicker": "UNITED OUT-SHOT THE LEADERS",
+    "teams": [
+     "UNITED",
+     "ARSENAL"
+    ],
+    "rows": [
+     {
+      "label": "SHOTS",
+      "a": 16,
+      "b": 11,
+      "fa": "16",
+      "fb": "11"
+     },
+     {
+      "label": "BOX TOUCHES",
+      "a": 30,
+      "b": 26,
+      "fa": "30",
+      "fb": "26"
+     }
+    ],
+    "sub": "xG 2.54 v 1.09 · six shots on target each",
+    "source": "BBC Sport Opta match stats · ESPN"
+   },
+   "max_pause": 0.25
+  },
+  {
+   "say": "Arsenal's first two goals: a three percent chance, then a seven percent one.",
+   "emotion": "disappointed",
+   "card": {
+    "type": "stat",
+    "kicker": "ARSENAL'S FIRST TWO GOALS",
+    "value": "0.10",
+    "unit": "xG COMBINED",
+    "label": "7' Tzolis *0.03* · 32' Hincapié *0.07*",
+    "sub": "United's two: 0.79 (penalty) and 0.47",
+    "source": "ESPN shot map"
+   },
+   "max_pause": 0.25
+  },
+  {
+   "say": "Conceded in each of their last six games. One win. Even I can't defend that.",
+   "emotion": "disappointed",
+   "emote": [
+    [
+     3.6,
+     "smug"
+    ]
+   ],
+   "card": {
+    "type": "stat",
+    "kicker": "UNITED · LAST SIX, ALL COMPETITIONS",
+    "value": "6/6",
+    "unit": "GAMES CONCEDED",
+    "label": "*One* win · one draw · *four* defeats",
+    "sub": "Arsenal 2–3 · Palace 1–2 · Leipzig 1–1 · Coventry 3–1 · Newcastle 1–2 · Brentford 0–4",
+    "source": "ESPN results"
+   },
+   "max_pause": 0.25
+  },
+  {
+   "say": "Scout's pick: Fernandes. Two goals. Five shots, four on target.",
+   "emotion": "excited",
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "SCOUT'S PICK: BEST",
+    "name": "Bruno Fernandes",
+    "team": "Manchester United",
+    "stats": [
+     [
+      "goals",
+      "2"
+     ],
+     [
+      "shots",
+      "5"
+     ],
+     [
+      "on target",
+      "4"
+     ]
+    ],
+    "source": "ESPN match page · shot map"
+   },
+   "max_pause": 0.25
+  },
+  {
+   "say": "Arsenal had one shot after fifty-two minutes. United still lost. Send this to anyone who still thinks United are fine.",
+   "emotion": "disappointed",
+   "card": {
+    "type": "stat",
+    "kicker": "ARSENAL · 53' TO FULL TIME",
+    "value": "1",
+    "unit": "SHOT",
+    "label": "worth *0.02* xG · United still lost 3–2",
+    "source": "ESPN shot map · BBC Sport"
+   },
+   "max_pause": 0.25
+  },
+  {
+   "say": "Stay up, or go down? Pick one below.",
+   "emotion": "neutral",
+   "emote": [
+    [
+     0.3,
+     "disappointed"
+    ]
+   ],
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "STAY UP,\nOR *GO DOWN*?",
+    "size": 120,
+    "source": "BBC Sport · Sky Sports"
+   },
+   "max_pause": 0.25
+  }
+ ]
+}

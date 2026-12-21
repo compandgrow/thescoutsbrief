@@ -1,8 +1,18 @@
 {
  "team_id": "360",
  "source": "https://www.espn.co.uk/football/team/results/_/id/360",
- "fetched_at": "2026-12-13T23:51:12Z",
+ "fetched_at": "2026-12-20T23:51:12Z",
  "last": [
+  {
+   "date": "2026-12-20",
+   "opponent": "Arsenal",
+   "venue": "A",
+   "score": "2-3",
+   "result": "L",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879204"
+  },
   {
    "date": "2026-12-13",
    "opponent": "Crystal Palace",
@@ -52,22 +62,12 @@
    "pens": false,
    "competition": "English Premier League",
    "game_id": "401879226"
-  },
-  {
-   "date": "2026-11-25",
-   "opponent": "Sporting CP",
-   "venue": "A",
-   "score": "2-2",
-   "result": "D",
-   "pens": false,
-   "competition": "UEFA Champions League",
-   "game_id": "401915373"
   }
  ],
- "run_newest_first": "LDWLLD",
+ "run_newest_first": "LLDWLL",
  "wins": 1,
- "draws": 2,
- "losses": 3,
+ "draws": 1,
+ "losses": 4,
  "gaps": [],
  "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
 }

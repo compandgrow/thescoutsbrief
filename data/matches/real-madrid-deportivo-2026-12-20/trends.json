@@ -1,0 +1,63 @@
+{
+ "match": "DEP 0-3 RMA (LaLiga, 20 Dec 2026)",
+ "generated_at": "2026-12-20T23:59:00Z",
+ "talking_points": [
+  {"id": "t1", "team": "RMA", "type": "quote",
+   "claim": "Mourinho before the match: \"We are playing an extremely important match, and it is crucial to win it\"",
+   "numbers": {"result": "3-0"},
+   "strength": "strong",
+   "sources": [{"what": "Real Madrid official site, pre-match article quoting the pre-match press conference (data/research/scrape_e2ed27e77dbe.json)", "url": "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/deportivo-real-madrid-a-por-la-victoria-en-el-ultimo-partido-del-ano-20-12-2026"}],
+   "hook_angle": "\"It is crucial to win it,\" said Mourinho. Madrid won it 3-0.",
+   "use_for": "hook",
+   "fresh_until": "2026-12-22"},
+  {"id": "t2", "team": "RMA", "type": "storyline",
+   "claim": "The win cut Barcelona's lead from 11 points to 8 going into the winter break",
+   "numbers": {"gap_before": 11, "gap_after": 8, "barca_played": 18, "barca_wins": 17, "barca_losses": 1, "barca_points": 51, "rma_points": 43, "rma_losses": 3},
+   "strength": "medium",
+   "sources": [
+    {"what": "BBC match page: FT text 'close to within eight points of Barcelona'; La Liga table (51 v 43)", "url": "https://www.bbc.com/sport/football/live/crx2035y84l2t"},
+    {"what": "BBC pre-match article, 20 Dec 07:45: 'sit 11 points behind Barcelona, albeit with a game in hand against Deportivo' (scrape truncated; sentence read in full)", "url": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo"}],
+   "hook_angle": "Eleven points behind this morning, eight tonight.",
+   "use_for": "context",
+   "fresh_until": "2026-12-27"},
+  {"id": "t3", "team": "RMA", "type": "milestone",
+   "claim": "Kylian Mbappé turned 28 on match day and scored twice and set up the third",
+   "numbers": {"goals": 2, "assists": 1},
+   "strength": "strong",
+   "sources": [
+    {"what": "Real Madrid official site: 'celebrates his 28th birthday today'", "url": "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/deportivo-real-madrid-a-por-la-victoria-en-el-ultimo-partido-del-ano-20-12-2026"},
+    {"what": "ESPN/PA: 'celebrated his 28th birthday with two goals and an assist'", "url": "https://www.espn.co.uk/football/match/_/gameId/401882763/real-madrid-deportivo"},
+    {"what": "BBC live text: Bellingham receives the pass from Mbappe for the 78' goal", "url": "https://www.bbc.com/sport/football/live/crx2035y84l2t"}],
+   "hook_angle": "Birthday boy: two goals, one assist, 1.63 xG.",
+   "use_for": "context",
+   "fresh_until": "2026-12-22"}
+ ],
+ "form": {
+  "RMA": {"file": "data/form/86.json", "run_newest_first": "WWWWDW", "claim": "Unbeaten in their last six in all competitions (5 wins, 1 draw)"},
+  "DEP": {"file": "data/form/90.json", "run_newest_first": "LWDWWL", "claim": "Deportivo: 3 wins, 1 draw, 2 defeats in their last six in all competitions (incl. 1-5 v Barcelona on 29 Nov)"}
+ },
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": [],
+  "note": "Reddit unreachable: engine/reddit.py match 'Deportivo' 'Real Madrid' -> 404 on /r/soccer/search; club RMA -> 404 on /r/realmadrid/hot/; club BAR -> 404 on /r/Barca/hot/. No fan-buzz data."
+ },
+ "rejected": [
+  {"claim": "Mbappé has now scored against all 25 opponents he has faced in La Liga", "reason": "only one outlet (BBC image caption), not corroborated: not used as a record claim"},
+  {"claim": "Mbappé has scored 17 La Liga goals / 25 in 24 games in all competitions", "reason": "BBC only; used nowhere on screen"},
+  {"claim": "Mourinho: door 'even more firmly shut' on Endrick leaving", "reason": "ESPN search snippet only (www.espn.com page blocked), transfer-adjacent, context unreadable"},
+  {"claim": "Madrid 'thriving in Europe, stumbling in La Liga' stat comparisons (44 goals in 17 games, 18.35 shots per game)", "reason": "BBC article truncated by scraper; pre-match numbers (17 games) differ from tonight's 18"}
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Can Real Madrid still catch Barcelona?",
+  "data_answer": "Mourinho called it crucial to win. They did: 14 shots worth 3.12 xG to Deportivo's 1.23 (same 14 shots), and the gap to Barcelona is down from 11 points to 8. Barcelona have one defeat in 18; Madrid have three.",
+  "evidence": ["trends.json t1", "insights.json team_story shots/xG", "trends.json t2", "BBC table"],
+  "fan_heat": "none: Reddit unreachable; angle comes from the table, not fan buzz",
+  "hook_angle": "\"It is crucial to win it,\" said Mourinho. Three-nil.",
+  "why": "quote_first rotation type: verified named quote from the official club site, then the number behind it"
+ },
+ "credits_used": 13,
+ "notes": "Credits: 2 form calls, 2 searches, 2 scrapes (BBC article and the club page; both counted by the usage counter) — the monthly counter went 340 -> 353 during this run, but another match run may have been using it at the same time. Both 'search' and one trusted-site scrape needed Firecrawl. BBC live text gives Mbappé's second at 66 mins in the post, 65th minute in the report; ESPN says 65': use 65. The club page says Matchday 17, BBC's table 18 played: avoid matchday numbers."
+}

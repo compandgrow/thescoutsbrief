@@ -1,8 +1,28 @@
 {
  "team_id": "359",
  "source": "https://www.espn.co.uk/football/team/results/_/id/359",
- "fetched_at": "2026-12-09T23:51:22Z",
+ "fetched_at": "2026-12-20T23:51:15Z",
  "last": [
+  {
+   "date": "2026-12-20",
+   "opponent": "Manchester United",
+   "venue": "H",
+   "score": "3-2",
+   "result": "W",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879204"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": "AFC Bournemouth",
+   "venue": "H",
+   "score": "4-1",
+   "result": "W",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401878746"
+  },
   {
    "date": "2026-12-09",
    "opponent": "Real Madrid",
@@ -42,31 +62,11 @@
    "pens": false,
    "competition": "English Premier League",
    "game_id": "401878753"
-  },
-  {
-   "date": "2026-11-24",
-   "opponent": "Borussia Dortmund",
-   "venue": "H",
-   "score": "1-1",
-   "result": "D",
-   "pens": false,
-   "competition": "UEFA Champions League",
-   "game_id": "401915295"
-  },
-  {
-   "date": "2026-11-21",
-   "opponent": "Newcastle United",
-   "venue": "A",
-   "score": "2-2",
-   "result": "D",
-   "pens": false,
-   "competition": "English Premier League",
-   "game_id": "401879232"
   }
  ],
- "run_newest_first": "LDDDDD",
- "wins": 0,
- "draws": 5,
+ "run_newest_first": "WWLDDD",
+ "wins": 2,
+ "draws": 3,
  "losses": 1,
  "gaps": [],
  "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."

@@ -1,0 +1,130 @@
+{
+ "id": "real-madrid-deportivo-2026-12-20",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": [
+  "t1",
+  "t2",
+  "t3"
+ ],
+ "experiment": "quote_first",
+ "angle_source": "talking_point",
+ "fan_question": "Can Real Madrid still catch Barcelona?",
+ "match": {
+  "pill": "DEP 0–3 RMA · LALIGA",
+  "league": "LALIGA"
+ },
+ "beats": [
+  {
+   "say": "Mourinho: crucial to win it. Three-nil.",
+   "emotion": "smug",
+   "hit": true,
+   "card": {
+    "type": "kinetic",
+    "kicker": "MOURINHO · PRE-MATCH",
+    "text": "\"CRUCIAL\nTO WIN IT.\"\n*3–0*",
+    "stamp": "MISSION DONE",
+    "source": "realmadrid.com · pre-match press conference",
+    "size": 100,
+    "stamp_dy": 30
+   },
+   "max_pause": 0.25
+  },
+  {
+   "say": "Fourteen shots each. Expected goals: three point one two against one point two three.",
+   "emotion": "excited",
+   "card": {
+    "type": "compare",
+    "kicker": "SAME SHOTS, DIFFERENT QUALITY",
+    "teams": [
+     "MADRID",
+     "DEPORTIVO"
+    ],
+    "rows": [
+     {
+      "label": "SHOTS",
+      "a": 14,
+      "b": 14,
+      "fa": "14",
+      "fb": "14"
+     },
+     {
+      "label": "xG",
+      "a": 3.12,
+      "b": 1.23,
+      "fa": "3.12",
+      "fb": "1.23"
+     }
+    ],
+    "sub": "Big chances created: Madrid 4, Deportivo 0",
+    "source": "ESPN shot map · BBC Sport (Opta) · ESPN team stats"
+   },
+   "max_pause": 0.28
+  },
+  {
+   "say": "Eleven points behind this morning. Eight now. Send this to the Barca fan who's relaxing.",
+   "emotion": "smug",
+   "card": {
+    "type": "stat",
+    "kicker": "GAP TO BARCELONA",
+    "value": "8",
+    "unit": "POINTS",
+    "label": "was *11* before kick-off · Barca: *17* wins, *1* defeat",
+    "source": "BBC Sport (La Liga table, pre-match article)"
+   },
+   "max_pause": 0.28
+  },
+  {
+   "say": "Scout's pick: Mbappé. Two goals and an assist on his twenty-eighth birthday.",
+   "emotion": "excited",
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "SCOUT'S PICK: BEST",
+    "name": "Kylian Mbappé",
+    "team": "Real Madrid",
+    "stats": [
+     [
+      "goals",
+      "2"
+     ],
+     [
+      "assist",
+      "1"
+     ],
+     [
+      "xG",
+      "1.63"
+     ]
+    ],
+    "source": "ESPN match leaders · BBC Sport · realmadrid.com"
+   },
+   "max_pause": 0.28
+  },
+  {
+   "say": "Ha! Deportivo had seven shots on target. Total value: point five two expected goals.",
+   "emotion": "laughing",
+   "card": {
+    "type": "stat",
+    "kicker": "DEPORTIVO'S 7 SHOTS ON TARGET",
+    "value": "0.52",
+    "unit": "xG ON TARGET",
+    "label": "Courtois: *7* saves · Deportivo: *0* big chances",
+    "source": "ESPN shot map · BBC Sport (Opta) · ESPN team stats"
+   },
+   "max_pause": 0.28
+  },
+  {
+   "say": "Can Madrid still catch Barcelona?",
+   "emotion": "happy",
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "CAN MADRID\nSTILL *CATCH*\nBARCA?",
+    "size": 110,
+    "source": "BBC Sport · ESPN · realmadrid.com"
+   },
+   "max_pause": 0.28
+  }
+ ]
+}
