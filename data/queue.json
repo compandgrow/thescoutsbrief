@@ -1,102 +1,25 @@
 {
- "generated": "2026-12-20T23:51:24Z",
- "ready": [
+ "generated": "2026-12-21T17:51:41Z",
+ "ready": [],
+ "later_today": [
   {
-   "espn_id": "401879204",
-   "slug": "manchester-united-arsenal",
-   "date": "2026-12-20",
-   "team": "MUN",
+   "espn_id": "401879202",
+   "slug": "aston-villa-chelsea",
+   "date": "2026-12-21",
+   "team": "CHE",
    "teams_text": [
-    "Arsenal",
-    "Manchester United"
+    "Chelsea",
+    "Aston Villa"
    ],
    "competition": "English Premier League",
-   "score": "3-2",
+   "score": null,
    "watched": [
-    "ARS",
-    "MUN"
+    "CHE"
    ],
-   "favourite_involved": true,
-   "winner_key": "ARS",
-   "loser_key": "MUN",
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": true,
-   "make_reel": true,
-   "why": "a favourite played"
-  },
-  {
-   "espn_id": "401882763",
-   "slug": "real-madrid-deportivo",
-   "date": "2026-12-20",
-   "team": "RMA",
-   "teams_text": [
-    "Deportivo",
-    "Real Madrid"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": "0-3",
-   "watched": [
-    "RMA"
-   ],
-   "favourite_involved": true,
-   "winner_key": "RMA",
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": true,
-   "why": "a favourite played"
+   "favourite_involved": false
   }
  ],
- "later_today": [],
  "not_making": [
-  {
-   "espn_id": "401879199",
-   "slug": "hull-city-manchester-city",
-   "date": "2026-12-19",
-   "team": "MCI",
-   "teams_text": [
-    "Manchester City",
-    "Hull City"
-   ],
-   "competition": "English Premier League",
-   "score": "2-1",
-   "watched": [
-    "MCI"
-   ],
-   "favourite_involved": false,
-   "winner_key": "MCI",
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": false,
-   "why": "rival didn't lose to an unwatched club"
-  },
-  {
-   "espn_id": "401882762",
-   "slug": "real-sociedad-barcelona",
-   "date": "2026-12-19",
-   "team": "BAR",
-   "teams_text": [
-    "Barcelona",
-    "Real Sociedad"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": "3-0",
-   "watched": [
-    "BAR"
-   ],
-   "favourite_involved": false,
-   "winner_key": "BAR",
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": false,
-   "why": "rival didn't lose to an unwatched club"
-  },
   {
    "espn_id": "401882764",
    "slug": "atletico-madrid-celta-vigo",

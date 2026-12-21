@@ -1,97 +1,6 @@
 {
- "generated": "2026-12-18T17:51:49Z",
+ "generated": "2026-12-21T17:51:41Z",
  "fixtures": [
-  {
-   "espn_id": "401938083",
-   "slug": "real-madrid-real-avila",
-   "date": "2026-12-17",
-   "team": "RMA",
-   "teams_text": [
-    "Real \u00c1vila",
-    "Real Madrid"
-   ],
-   "competition": "Spanish Copa del Rey",
-   "score": null,
-   "watched": [
-    "RMA"
-   ]
-  },
-  {
-   "espn_id": "401884700",
-   "slug": "werder-bremen-bayern-munich",
-   "date": "2026-12-18",
-   "team": "BAY",
-   "teams_text": [
-    "Bayern Munich",
-    "Werder Bremen"
-   ],
-   "competition": "German Bundesliga",
-   "score": null,
-   "watched": [
-    "BAY"
-   ]
-  },
-  {
-   "espn_id": "401879200",
-   "slug": "tottenham-hotspur-liverpool",
-   "date": "2026-12-19",
-   "team": "LIV",
-   "teams_text": [
-    "Liverpool",
-    "Tottenham Hotspur"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "LIV",
-    "TOT"
-   ]
-  },
-  {
-   "espn_id": "401879199",
-   "slug": "hull-city-manchester-city",
-   "date": "2026-12-19",
-   "team": "MCI",
-   "teams_text": [
-    "Manchester City",
-    "Hull City"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "MCI"
-   ]
-  },
-  {
-   "espn_id": "401882762",
-   "slug": "real-sociedad-barcelona",
-   "date": "2026-12-19",
-   "team": "BAR",
-   "teams_text": [
-    "Barcelona",
-    "Real Sociedad"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": null,
-   "watched": [
-    "BAR"
-   ]
-  },
-  {
-   "espn_id": "401937577",
-   "slug": "paris-saint-germain-saint-pierre-milizac",
-   "date": "2026-12-19",
-   "team": "PSG",
-   "teams_text": [
-    "Saint-Pierre Milizac",
-    "Paris Saint-Germain"
-   ],
-   "competition": "Coupe de France",
-   "score": null,
-   "watched": [
-    "PSG"
-   ]
-  },
   {
    "espn_id": "401879204",
    "slug": "manchester-united-arsenal",
@@ -707,6 +616,21 @@
    "score": null,
    "watched": [
     "ATM"
+   ]
+  },
+  {
+   "espn_id": "401947452",
+   "slug": "paris-saint-germain-concarneau",
+   "date": "2027-01-09",
+   "team": "PSG",
+   "teams_text": [
+    "Concarneau",
+    "Paris Saint-Germain"
+   ],
+   "competition": "Coupe de France",
+   "score": null,
+   "watched": [
+    "PSG"
    ]
   },
   {
