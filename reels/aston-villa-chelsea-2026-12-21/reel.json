@@ -1,0 +1,139 @@
+{
+  "id": "aston-villa-chelsea-2026-12-21",
+  "format_version": 7,
+  "trend_used": "t1",
+  "trends_used": [
+    "t1",
+    "t2"
+  ],
+  "experiment": "didnt_see",
+  "angle_source": "data",
+  "fan_question": "Bad luck, or no ideas?",
+  "match": {
+    "pill": "CHE 0–2 AVL · PL",
+    "league": "PL"
+  },
+  "beats": [
+    {
+      "say": "Chelsea: nineteen shots. Villa: eight. Villa's were better.",
+      "emotion": "smug",
+      "card": {
+        "type": "kinetic",
+        "kicker": "CHELSEA 0–2 ASTON VILLA · PL",
+        "text": "CHELSEA: *19* SHOTS\nVILLA: *8*\nBUT BETTER",
+        "stamp": "ALL NOISE",
+        "source": "BBC Sport Opta: xG 1.12 v 1.56",
+        "stamp_dy": 30
+      },
+      "max_pause": 0.25,
+      "hit": true
+    },
+    {
+      "say": "Alysson or Suzuki? Two goals. Five saves. Pick one below.",
+      "emotion": "neutral",
+      "card": {
+        "type": "compare",
+        "kicker": "WHO WON IT FOR VILLA?",
+        "teams": [
+          "ALYSSON",
+          "SUZUKI"
+        ],
+        "rows": [
+          {
+            "label": "GOALS",
+            "a": 2,
+            "b": 0,
+            "fa": "2",
+            "fb": "0"
+          },
+          {
+            "label": "SAVES",
+            "a": 0,
+            "b": 5,
+            "fa": "0",
+            "fb": "5"
+          }
+        ],
+        "sub": "Villa down to ten from 55'",
+        "source": "BBC Sport · ESPN"
+      },
+      "max_pause": 0.25
+    },
+    {
+      "say": "Chelsea's best chance all night? Stoppage time. Barely one in five.",
+      "emotion": "shocked",
+      "card": {
+        "type": "stat",
+        "kicker": "CHELSEA'S BEST CHANCE",
+        "value": "0.21",
+        "unit": "xG",
+        "label": "Welbeck, *90+2'*",
+        "sub": "Alysson's second goal: a 0.60 chance",
+        "source": "ESPN shot map"
+      },
+      "max_pause": 0.25
+    },
+    {
+      "say": "Ha! Forty crosses. Thirty-two Villa clearances. Lovely crossing. Wrong heads.",
+      "emotion": "laughing",
+      "card": {
+        "type": "banter",
+        "kicker": "BANTER ALERT",
+        "text": "CHELSEA: *40*\nCROSSES\nVILLA CLEARED *32*",
+        "sub": "Villa: 10 men from 55'",
+        "source": "BBC Sport Opta match stats"
+      },
+      "max_pause": 0.25,
+      "hit": true
+    },
+    {
+      "say": "The bargain: Alysson. Ten and a half million pounds. Six goals in four league games.",
+      "emotion": "excited",
+      "card": {
+        "type": "player",
+        "verdict": "best",
+        "kicker": "SCOUT'S PICK: BEST",
+        "name": "Alysson",
+        "team": "Aston Villa",
+        "stats": [
+          [
+            "goals tonight",
+            "2"
+          ],
+          [
+            "fee",
+            "£10.5M"
+          ],
+          [
+            "goals, last 4 league games",
+            "6"
+          ],
+          [
+            "BBC reader rating",
+            "8.40"
+          ]
+        ],
+        "source": "BBC Sport"
+      },
+      "max_pause": 0.25
+    },
+    {
+      "say": "Alonso says bump in the road. That's seven league defeats. Send this to your Chelsea mate.",
+      "emotion": "happy",
+      "card": {
+        "type": "outro",
+        "kicker": "@THESCOUTBRIEF",
+        "text": "BAD LUCK\nOR *NO IDEAS*?",
+        "size": 120,
+        "source": "BBC Sport · Sky Sports"
+      },
+      "max_pause": 0.25,
+      "emote": [
+        [
+          0.2,
+          "smug"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+ "match": {
+  "home": "Chelsea",
+  "away": "Aston Villa",
+  "home_short": "CHE",
+  "away_short": "AVL",
+  "score": "0-2",
+  "competition": "Premier League",
+  "date": "2026-12-21"
+ },
+ "data_mode": "web path (no PitchAPI); no expert player ratings",
+ "headline": "Chelsea took 19 shots to Villa's 8 but Villa's were worth more (1.56 xG v 1.12) and Chelsea lost 0-2.",
+ "team_story": [
+  {
+   "label": "Shots",
+   "home": 19,
+   "away": 8,
+   "source": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt Match Stats"
+  },
+  {
+   "label": "xG",
+   "home": 1.12,
+   "away": 1.56,
+   "source": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt Match Stats"
+  },
+  {
+   "label": "Shots on target",
+   "home": 5,
+   "away": 3,
+   "source": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt Match Stats"
+  },
+  {
+   "label": "Touches in opposition box",
+   "home": 43,
+   "away": 18,
+   "source": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt Match Stats"
+  },
+  {
+   "label": "Total crosses",
+   "home": 40,
+   "away": 3,
+   "source": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt Match Stats"
+  },
+  {
+   "label": "Clearances",
+   "home": 5,
+   "away": 32,
+   "source": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt Match Stats"
+  },
+  {
+   "label": "Goalkeeper saves",
+   "home": 1,
+   "away": 5,
+   "source": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt Match Stats"
+  },
+  {
+   "label": "Corners",
+   "home": 8,
+   "away": 0,
+   "source": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt Match Stats"
+  },
+  {
+   "label": "Possession %",
+   "home": 68.1,
+   "away": 31.9,
+   "source": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt Match Stats"
+  }
+ ],
+ "tactical_change": {
+  "team": "Aston Villa",
+  "minute": 55,
+  "before": "11 men",
+  "after": "10 men",
+  "trigger": "Joao Gomes second yellow",
+  "effect": "Chelsea had 11 shots (0.83 xG) from 55' onwards, Villa 2 (0.37)",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401879202/aston-villa-chelsea shot map; analysis.py",
+  "confidence": "high"
+ },
+ "best_player": {
+  "name": "Alysson",
+  "team": "Aston Villa",
+  "rating": 8.4,
+  "stats": [
+   [
+    "goals",
+    "2"
+   ],
+   [
+    "fee",
+    "£10.5m"
+   ],
+   [
+    "league goals in last 4",
+    "6"
+   ],
+   [
+    "BBC users' rating",
+    "8.40"
+   ]
+  ],
+  "why": "Both goals; player of the match",
+  "source": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt report and Player Ratings"
+ },
+ "worst_player": {
+  "name": null,
+  "why": "not used",
+  "anger_worthy": false
+ },
+ "surprise_stat": {
+  "value": "0.21",
+  "label": "Chelsea's best single chance (xG), Welbeck at 90+2'",
+  "context": "Alysson's 37' chance was 0.60",
+  "source": "https://www.espn.co.uk/football/match/_/gameId/401879202/aston-villa-chelsea shot map"
+ },
+ "result_context": {
+  "winner": "AVL",
+  "loser": "CHE",
+  "banter": true,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [
+  {
+   "fact": "40 crosses, 32 Villa clearances, no goal",
+   "source": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt Match Stats"
+  },
+  {
+   "fact": "Chelsea's seventh league defeat in 16",
+   "source": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt table; ESPN record 7-2-7"
+  }
+ ],
+ "context": [
+  {
+   "fact": "Villa unbeaten in 12 Premier League games",
+   "source": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt"
+  },
+  {
+   "fact": "Alonso to Sky Sports: \"It's a bump in the road\"",
+   "source": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt"
+  },
+  {
+   "fact": "Chelsea had two goals disallowed for offside",
+   "source": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt"
+  }
+ ],
+ "caveats": [
+  "No Reddit access (RSS 404).",
+  "ESPN shot-map xG sums (1.14 v 1.55) differ slightly from BBC/Opta (1.12 v 1.56); team totals use BBC, single chances use ESPN.",
+  "BBC user ratings are reader votes."
+ ]
+}

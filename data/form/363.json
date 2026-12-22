@@ -1,8 +1,18 @@
 {
  "team_id": "363",
  "source": "https://www.espn.co.uk/football/team/results/_/id/363",
- "fetched_at": "2026-12-12T23:51:15Z",
+ "fetched_at": "2026-12-21T23:51:19Z",
  "last": [
+  {
+   "date": "2026-12-21",
+   "opponent": "Aston Villa",
+   "venue": "H",
+   "score": "0-2",
+   "result": "L",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879202"
+  },
   {
    "date": "2026-12-12",
    "opponent": "Manchester City",
@@ -52,24 +62,12 @@
    "pens": false,
    "competition": "English Premier League",
    "game_id": "401879236"
-  },
-  {
-   "date": "2026-11-08",
-   "opponent": "Sunderland",
-   "venue": "A",
-   "score": "0-1",
-   "result": "L",
-   "pens": false,
-   "competition": "English Premier League",
-   "game_id": "401879239"
   }
  ],
- "run_newest_first": "DWWLLL",
+ "run_newest_first": "LDWWLL",
  "wins": 2,
  "draws": 1,
  "losses": 3,
- "gaps": [
-  "2026-11-08 to 2026-11-21"
- ],
+ "gaps": [],
  "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
 }

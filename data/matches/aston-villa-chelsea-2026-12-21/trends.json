@@ -1,0 +1,64 @@
+{
+ "match": "CHE 0-2 AVL",
+ "generated_at": "2026-12-22T00:00:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "CHE",
+   "type": "form",
+   "claim": "Chelsea's seventh league defeat in 16",
+   "numbers": {
+    "league_defeats": 7,
+    "played": 16
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "BBC league table",
+     "url": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt"
+    },
+    {
+     "what": "ESPN record 7-2-7",
+     "url": "https://www.espn.com/soccer/team-stats/_/gameId/401879202"
+    }
+   ],
+   "use_for": "outro",
+   "fresh_until": "2026-12-24"
+  },
+  {
+   "id": "t2",
+   "team": "CHE",
+   "type": "quote",
+   "claim": "Alonso to Sky Sports: \"It's a bump in the road\"",
+   "strength": "medium",
+   "sources": [
+    {
+     "what": "BBC live, quoting Sky Sports",
+     "url": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt"
+    }
+   ],
+   "use_for": "outro",
+   "fresh_until": "2026-12-24"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": []
+ },
+ "rejected": [
+  {
+   "claim": "Guardian live headline showing 1-2",
+   "reason": "disallowed goals listed as goals in a search snippet"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "data",
+  "fan_question": "Bad luck, or no ideas?",
+  "data_answer": "19 shots but 1.12 xG to Villa's 1.56",
+  "hook_angle": "Chelsea had 19 shots. Villa's 8 were better."
+ },
+ "credits_used": 6,
+ "notes": "Reddit step attempted: RSS returned 404 for r/soccer search and r/chelseafc, so no fan buzz. Form in data/form/363.json and 362.json."
+}

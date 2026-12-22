@@ -1,8 +1,28 @@
 {
  "team_id": "362",
  "source": "https://www.espn.co.uk/football/team/results/_/id/362",
- "fetched_at": "2026-12-08T23:51:24Z",
+ "fetched_at": "2026-12-21T23:52:09Z",
  "last": [
+  {
+   "date": "2026-12-21",
+   "opponent": "Chelsea",
+   "venue": "A",
+   "score": "2-0",
+   "result": "W",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879202"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": "Coventry City",
+   "venue": "A",
+   "score": "6-0",
+   "result": "W",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879208"
+  },
   {
    "date": "2026-12-08",
    "opponent": "Paris Saint-Germain",
@@ -42,32 +62,12 @@
    "pens": false,
    "competition": "English Premier League",
    "game_id": "401878752"
-  },
-  {
-   "date": "2026-11-24",
-   "opponent": "Galatasaray",
-   "venue": "A",
-   "score": "0-1",
-   "result": "L",
-   "pens": false,
-   "competition": "UEFA Champions League",
-   "game_id": "401915300"
-  },
-  {
-   "date": "2026-11-21",
-   "opponent": "Sunderland",
-   "venue": "H",
-   "score": "0-0",
-   "result": "D",
-   "pens": false,
-   "competition": "English Premier League",
-   "game_id": "401878756"
   }
  ],
- "run_newest_first": "DDWDLD",
- "wins": 1,
- "draws": 4,
- "losses": 1,
+ "run_newest_first": "WWDDWD",
+ "wins": 3,
+ "draws": 3,
+ "losses": 0,
  "gaps": [],
  "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
 }

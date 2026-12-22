@@ -1,7 +1,6 @@
 {
- "generated": "2026-12-21T17:51:41Z",
- "ready": [],
- "later_today": [
+ "generated": "2026-12-21T23:51:29Z",
+ "ready": [
   {
    "espn_id": "401879202",
    "slug": "aston-villa-chelsea",
@@ -12,13 +11,21 @@
     "Aston Villa"
    ],
    "competition": "English Premier League",
-   "score": null,
+   "score": "0-2",
    "watched": [
     "CHE"
    ],
-   "favourite_involved": false
+   "favourite_involved": false,
+   "winner_key": null,
+   "loser_key": "CHE",
+   "banter": true,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": true,
+   "why": "a rival lost (banter)"
   }
  ],
+ "later_today": [],
  "not_making": [
   {
    "espn_id": "401882764",
