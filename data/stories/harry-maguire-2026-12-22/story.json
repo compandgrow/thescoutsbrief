@@ -1,0 +1,173 @@
+{
+ "id": "harry-maguire-2026-12-22",
+ "player": "Harry Maguire",
+ "club_key": "MUN",
+ "angle": "The captain United stripped of the armband, with a West Ham move agreed, is now the man Arsenal's manager warns his players not to touch",
+ "why_now": "In the news: won the penalty at Arsenal on 20 Dec 2026, and Arteta said afterwards he had warned his players about touching him (no Reddit signal; digest 404)",
+ "open_loop": "Before kick-off, Arsenal's manager told his players: don't touch him. Three years earlier, his own club had taken the armband off him.",
+ "beats": [
+  {
+   "slot": "cold_open",
+   "fact": "Mikel Arteta said he had warned his Arsenal players not to touch Harry Maguire before the 20 December 2026 match",
+   "year": "2026",
+   "numbers": {
+    "clips": 7
+   },
+   "quote": "I showed them [his players] seven clips and said don't touch him [Harry Maguire] because it could happen, I had a feeling.",
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt",
+     "cached": "data/research/scrape_2652ddf5ea40.json"
+    }
+   ]
+  },
+  {
+   "slot": "setup",
+   "fact": "In July 2023 Erik ten Hag took the Manchester United captaincy off Maguire",
+   "year": "2023",
+   "numbers": {
+    "transfer_fee_2019": "£80m"
+   },
+   "quote": "whilst I'm personally extremely disappointed, I will continue to give my all every time I wear the shirt",
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/38020128/harry-maguire-stripped-man-united-captaincy-ten-hag",
+     "cached": "data/research/scrape_4d3ee915a1ed.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2023/jul/16/harry-maguire-stripped-manchester-united-captaincy-erik-ten-hag",
+     "cached": "data/research/scrape_52d2c83db597.json"
+    },
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.com/sport/football/articles/cn7n4x4n032o",
+     "cached": "data/research/scrape_288ecda9208f.json"
+    }
+   ]
+  },
+  {
+   "slot": "conflict",
+   "fact": "In August 2023 a move to West Ham was agreed, but Maguire stayed at Manchester United",
+   "year": "2023",
+   "numbers": {},
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.com/sport/football/articles/cn7n4x4n032o",
+     "cached": "data/research/scrape_288ecda9208f.json"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/38201271/west-ham-move-harry-maguire-opts-man-utd-stay-sources",
+     "cached": "data/research/scrape_d5b65b0fef3e.json"
+    }
+   ]
+  },
+  {
+   "slot": "twist",
+   "fact": "On 17 April 2025 Maguire headed the 121st-minute winner as United beat Lyon 5-4 on the night, 7-6 on aggregate, in the Europa League quarter-final",
+   "year": "2025",
+   "numbers": {
+    "minute": 121,
+    "score": "5-4",
+    "aggregate": "7-6"
+   },
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com/sports/soccer/maguires-121st-minute-winner-sends-man-utd-through-europa-league-semis-2025-04-17/",
+     "cached": "data/research/scrape_cf0494cd9d18.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2025/apr/17/manchester-united-lyon-europa-league-match-report",
+     "cached": "data/research/scrape_bb5128232e30.json"
+    },
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.com/sport/football/articles/cwyq7jnn5nvo",
+     "cached": "data/research/scrape_f76e1e1e4600.json"
+    }
+   ]
+  },
+  {
+   "slot": "now",
+   "fact": "At Arsenal on 20 December 2026 Gabriel fouled Maguire for a United penalty, which Bruno Fernandes scored; United lost 3-2",
+   "year": "2026",
+   "numbers": {
+    "score": "3-2 to Arsenal"
+   },
+   "quote": "It is never a penalty in this league.",
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt",
+     "cached": "data/research/scrape_2652ddf5ea40.json"
+    },
+    {
+     "outlet": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13626285/arsenal-3-2-man-utd-mauricio-pochettino-says-being-in-bottom-three-at-christmas-a-disaster-as-mikel-arteta-fumes-at-penalty",
+     "cached": null,
+     "note": "cited for the penalty (Gabriel on Maguire) in data/matches/manchester-united-arsenal-2026-12-20/; not re-fetched today, cache file not on disk"
+    }
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "text": "I showed them [his players] seven clips and said don't touch him [Harry Maguire] because it could happen, I had a feeling.",
+   "who": "Mikel Arteta",
+   "when": "20 December 2026",
+   "where": "post-match, after Arsenal 3-2 Manchester United",
+   "source_url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt"
+  },
+  {
+   "text": "whilst I'm personally extremely disappointed, I will continue to give my all every time I wear the shirt",
+   "who": "Harry Maguire",
+   "when": "16 July 2023",
+   "where": "his post on Twitter",
+   "source_url": "https://www.espn.com/soccer/story/_/id/38020128/harry-maguire-stripped-man-united-captaincy-ten-hag"
+  },
+  {
+   "text": "It is never a penalty in this league.",
+   "who": "Mikel Arteta",
+   "when": "20 December 2026",
+   "where": "post-match",
+   "source_url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt"
+  }
+ ],
+ "outro_question": "Stripped as captain, then still there: the best comeback at United? Yes or no?",
+ "writer_notes": "Cold open suggestion (max 10 words): \"'Don't touch him.' Arteta meant Harry Maguire.\" Beat 1 (max 12 words): \"In 2023, United took the captaincy off him.\" Do not say the seven clips were all of Maguire. Do not say he was dropped from the club or transfer-listed. No 'soft penalty' jab needed. Keep the captaincy quote and Arteta's long quote on cards. The bracketed words in Arteta's quote are BBC's.",
+ "rejected": [
+  {
+   "claim": "West Ham fee of about £30m",
+   "reason": "one outlet only (ESPN, attributed to sources)"
+  },
+  {
+   "claim": "New one-year contract signed in April 2026",
+   "reason": "one outlet only (BBC)"
+  },
+  {
+   "claim": "Started all 10 matches under Michael Carrick",
+   "reason": "one outlet, a BBC podcast preview"
+  },
+  {
+   "claim": "Most expensive defender in world football",
+   "reason": "one outlet, dated 2023; may not still be true"
+  },
+  {
+   "claim": "Anything about Maguire off the pitch",
+   "reason": "never list: private life and legal matters"
+  },
+  {
+   "claim": "Penalty was soft / refereeing controversy as the angle",
+   "reason": "opinion; not needed for the story"
+  }
+ ],
+ "credits_used": 12
+}

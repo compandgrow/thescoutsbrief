@@ -302,7 +302,8 @@ function drawBoard(s, t, cover) {
   if (s.ext) {
     const [x0, y0, x1, y1] = s.ext, m = 16;
     const lo = (a, b) => (a <= b ? [a, b] : [(a + b) / 2, (a + b) / 2]);
-    const [txa, txb] = lo(1040 - m - x1 * z, m - x0 * z), [tya, tyb] = lo(600 - m - y1 * z, m - y0 * z);
+    const H = c.safe_h || 600;                                   // card "safe_h": keep items above a tall host (frog hat)
+    const [txa, txb] = lo(1040 - m - x1 * z, m - x0 * z), [tya, tyb] = lo(H - m - y1 * z, m - y0 * z);
     tx = Math.min(txb, Math.max(txa, tx)); ty = Math.min(tyb, Math.max(tya, ty));
   }
   const cam = s.el.querySelector(".cam");

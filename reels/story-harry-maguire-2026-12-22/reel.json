@@ -1,0 +1,198 @@
+{
+ "id": "story-harry-maguire-2026-12-22",
+ "series": "scout-files",
+ "story_id": "harry-maguire-2026-12-22",
+ "format_version": "story-2",
+ "experiment": "quoted-warning hook, plain-conflict beat 1, Arteta quote held back to the end",
+ "presenter": "frog2d",
+ "music": "noir",
+ "match": {
+  "pill": "SCOUT FILES #16 · MAGUIRE",
+  "league": "STORY"
+ },
+ "beats": [
+  {
+   "say": "'Don't touch him.' Arteta meant Harry Maguire.",
+   "emotion": "shocked",
+   "hit": true,
+   "max_pause": 0.2,
+   "card": {
+    "type": "kinetic",
+    "kicker": "SCOUT FILES #16 · MAGUIRE",
+    "text": "HARRY MAGUIRE.\n'DON'T TOUCH *HIM*.'",
+    "stamp": "CASE OPEN",
+    "source": "BBC Sport",
+    "stamp_dy": 55
+   }
+  },
+  {
+   "say": "In twenty twenty-three, United took the captaincy off him.",
+   "emotion": "disappointed",
+   "max_pause": 0.2,
+   "card": {
+    "type": "board",
+    "kicker": "THE EVIDENCE",
+    "source": "BBC Sport, ESPN, Guardian, Reuters",
+    "items": [
+     {
+      "kind": "note",
+      "x": 30,
+      "y": 30,
+      "w": 260,
+      "size": 96,
+      "rot": -3,
+      "beat": 1,
+      "at": 0.2,
+      "big": "£80m",
+      "text": "Fee in 2019"
+     },
+     {
+      "kind": "quote",
+      "x": 335,
+      "y": 25,
+      "w": 675,
+      "rot": 1.5,
+      "beat": 1,
+      "at": 1.3,
+      "text": "…I will continue to *give my all* every time I wear the shirt",
+      "who": "Harry Maguire, on Twitter, July 2023"
+     },
+     {
+      "kind": "clip",
+      "x": 30,
+      "y": 238,
+      "w": 330,
+      "rot": 2,
+      "beat": 2,
+      "at": 0.3,
+      "head": "WEST HAM",
+      "text": "Move agreed. He stayed at United.",
+      "sub": "August 2023"
+     },
+     {
+      "kind": "note",
+      "x": 400,
+      "y": 238,
+      "w": 250,
+      "size": 96,
+      "rot": -2,
+      "beat": 3,
+      "at": 0.9,
+      "big": "121'",
+      "text": "Winner v Lyon"
+     },
+     {
+      "kind": "stamp",
+      "x": 730,
+      "y": 280,
+      "rot": -9,
+      "beat": 3,
+      "at": 3.0,
+      "text": "7-6"
+     }
+    ],
+    "strings": [
+     [
+      0,
+      1,
+      0.4
+     ],
+     [
+      1,
+      2,
+      0.4
+     ],
+     [
+      2,
+      3,
+      0.4
+     ]
+    ],
+    "safe_h": 430
+   }
+  },
+  {
+   "say": "Then a West Ham move was agreed. He stayed.",
+   "emotion": "smug",
+   "max_pause": 0.2
+  },
+  {
+   "say": "April twenty twenty-five, minute one hundred and twenty-one: Maguire heads the winner against Lyon.",
+   "emotion": "excited",
+   "hit": true,
+   "max_pause": 0.15
+  },
+  {
+   "say": "December twenty twenty-six: Gabriel fouls him. Penalty United. Arsenal still win.",
+   "emotion": "shocked",
+   "max_pause": 0.15,
+   "card": {
+    "type": "board",
+    "kicker": "THE WARNING",
+    "source": "BBC Sport, Sky Sports",
+    "items": [
+     {
+      "kind": "clip",
+      "x": 40,
+      "y": 30,
+      "w": 540,
+      "rot": -2,
+      "beat": 4,
+      "at": 0.3,
+      "head": "ARSENAL 3-2 UNITED",
+      "text": "Gabriel fouled Maguire. Bruno Fernandes scored the penalty.",
+      "sub": "20 December 2026"
+     },
+     {
+      "kind": "note",
+      "x": 680,
+      "y": 30,
+      "w": 300,
+      "size": 90,
+      "rot": 3,
+      "beat": 5,
+      "at": 1.4,
+      "big": "7",
+      "text": "clips shown"
+     },
+     {
+      "kind": "quote",
+      "x": 40,
+      "y": 215,
+      "w": 960,
+      "rot": -1,
+      "beat": 5,
+      "at": 0.2,
+      "text": "I showed them [his players] seven clips and said *don't touch him* [Harry Maguire] because it could happen, I had a feeling.",
+      "who": "Mikel Arteta, after the match, 20 Dec 2026"
+     }
+    ],
+    "strings": [
+     [
+      0,
+      2,
+      0.4
+     ]
+    ],
+    "safe_h": 430
+   }
+  },
+  {
+   "say": "Arteta said he'd shown his players seven clips, and warned them: don't touch him.",
+   "emotion": "smug",
+   "max_pause": 0.15
+  },
+  {
+   "say": "Stripped as captain, still there. United's best comeback: yes or no? Send this to the United fan who gave up on him. Follow for the next Scout File.",
+   "emotion": "happy",
+   "max_pause": 0.15,
+   "card": {
+    "type": "outro",
+    "kicker": "YOUR VERDICT · MAGUIRE",
+    "text": "UNITED'S\nBEST\n*COMEBACK*?",
+    "size": 130,
+    "source": "BBC Sport, ESPN, Guardian"
+   }
+  }
+ ]
+}

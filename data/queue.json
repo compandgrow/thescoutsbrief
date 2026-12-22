@@ -1,54 +1,6 @@
 {
- "generated": "2026-12-21T23:51:29Z",
- "ready": [
-  {
-   "espn_id": "401879202",
-   "slug": "aston-villa-chelsea",
-   "date": "2026-12-21",
-   "team": "CHE",
-   "teams_text": [
-    "Chelsea",
-    "Aston Villa"
-   ],
-   "competition": "English Premier League",
-   "score": "0-2",
-   "watched": [
-    "CHE"
-   ],
-   "favourite_involved": false,
-   "winner_key": null,
-   "loser_key": "CHE",
-   "banter": true,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": true,
-   "why": "a rival lost (banter)"
-  }
- ],
+ "generated": "2026-12-22T17:56:44Z",
+ "ready": [],
  "later_today": [],
- "not_making": [
-  {
-   "espn_id": "401882764",
-   "slug": "atletico-madrid-celta-vigo",
-   "date": "2026-12-20",
-   "team": "ATM",
-   "teams_text": [
-    "Celta Vigo",
-    "Atl\u00e9tico de Madrid"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": "0-2",
-   "watched": [
-    "ATM"
-   ],
-   "favourite_involved": false,
-   "winner_key": "ATM",
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": false,
-   "why": "rival didn't lose to an unwatched club"
-  }
- ]
+ "not_making": []
 }

@@ -707,6 +707,15 @@
    "mode": "auto",
    "at": "2026-12-22",
    "scheduled_for": "2026-12-22T01:06:00Z"
+  },
+  {
+   "reel": "story-harry-maguire-2026-12-22",
+   "series": "scout-files",
+   "zernio_post": "6b2abf94c611403b6ebdc8d8",
+   "status": "scheduled",
+   "mode": "auto",
+   "at": "2026-12-22",
+   "scheduled_for": "2026-12-22T19:21:00Z"
   }
  ],
  "skipped": [

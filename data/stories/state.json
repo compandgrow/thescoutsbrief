@@ -2,7 +2,7 @@
  "done": [
   {
    "id": "marc-andre-ter-stegen-2026-11-11",
-   "player": "Marc-Andr\u00e9 ter Stegen",
+   "player": "Marc-André ter Stegen",
    "club_key": "BAR",
    "zernio_post": "6af4bd472fc32492846e7006",
    "scheduled_for": "2026-11-11T20:08:00Z"
@@ -80,7 +80,7 @@
   },
   {
    "id": "enzo-fernandez-2026-12-04",
-   "player": "Enzo Fern\u00e1ndez",
+   "player": "Enzo Fernández",
    "club_key": "MCI",
    "zernio_post": "6b1303f502383aaffc057875",
    "scheduled_for": "2026-12-04T19:18:00Z"
@@ -94,17 +94,24 @@
   },
   {
    "id": "julian-alvarez-2026-12-11",
-   "player": "Juli\u00e1n \u00c1lvarez",
+   "player": "Julián Álvarez",
    "club_key": "ATM",
    "zernio_post": "6b1c3dbaf1e7ae066880184c",
    "scheduled_for": "2026-12-11T19:15:22Z"
   },
   {
    "id": "joao-cancelo-2026-12-16",
-   "player": "Jo\u00e3o Cancelo",
+   "player": "João Cancelo",
    "club_key": "BAR",
    "zernio_post": "6b22d5f0092dbee5056758c2",
    "scheduled_for": "2026-12-16T19:18:00Z"
+  },
+  {
+   "id": "harry-maguire-2026-12-22",
+   "player": "Harry Maguire",
+   "club_key": "MUN",
+   "zernio_post": "6b2abf94c611403b6ebdc8d8",
+   "scheduled_for": "2026-12-22T19:21:00Z"
   }
  ],
  "skipped": [
