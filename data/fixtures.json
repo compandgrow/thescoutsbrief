@@ -1,67 +1,6 @@
 {
- "generated": "2026-12-21T17:51:41Z",
+ "generated": "2026-12-23T17:51:43Z",
  "fixtures": [
-  {
-   "espn_id": "401879204",
-   "slug": "manchester-united-arsenal",
-   "date": "2026-12-20",
-   "team": "MUN",
-   "teams_text": [
-    "Arsenal",
-    "Manchester United"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "MUN",
-    "ARS"
-   ]
-  },
-  {
-   "espn_id": "401882763",
-   "slug": "real-madrid-deportivo",
-   "date": "2026-12-20",
-   "team": "RMA",
-   "teams_text": [
-    "Deportivo",
-    "Real Madrid"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": null,
-   "watched": [
-    "RMA"
-   ]
-  },
-  {
-   "espn_id": "401882764",
-   "slug": "atletico-madrid-celta-vigo",
-   "date": "2026-12-20",
-   "team": "ATM",
-   "teams_text": [
-    "Celta Vigo",
-    "Atl\u00e9tico de Madrid"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": null,
-   "watched": [
-    "ATM"
-   ]
-  },
-  {
-   "espn_id": "401879202",
-   "slug": "aston-villa-chelsea",
-   "date": "2026-12-21",
-   "team": "CHE",
-   "teams_text": [
-    "Chelsea",
-    "Aston Villa"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "CHE"
-   ]
-  },
   {
    "espn_id": "401878733",
    "slug": "liverpool-hull-city",
@@ -424,6 +363,21 @@
    ]
   },
   {
+   "espn_id": "401945503",
+   "slug": "atletico-madrid-rayo-majadahonda",
+   "date": "2027-01-05",
+   "team": "ATM",
+   "teams_text": [
+    "Rayo Majadahonda",
+    "Atl\u00e9tico de Madrid"
+   ],
+   "competition": "Spanish Copa del Rey",
+   "score": null,
+   "watched": [
+    "ATM"
+   ]
+  },
+  {
    "espn_id": "401879171",
    "slug": "manchester-city-leeds-united",
    "date": "2027-01-06",
@@ -484,36 +438,6 @@
    ]
   },
   {
-   "espn_id": "401945504",
-   "slug": "barcelona-sporting-gijon",
-   "date": "2027-01-06",
-   "team": "BAR",
-   "teams_text": [
-    "Sporting Gij\u00f3n",
-    "Barcelona"
-   ],
-   "competition": "Spanish Copa del Rey",
-   "score": null,
-   "watched": [
-    "BAR"
-   ]
-  },
-  {
-   "espn_id": "401945503",
-   "slug": "atletico-madrid-rayo-majadahonda",
-   "date": "2027-01-06",
-   "team": "ATM",
-   "teams_text": [
-    "Rayo Majadahonda",
-    "Atl\u00e9tico de Madrid"
-   ],
-   "competition": "Spanish Copa del Rey",
-   "score": null,
-   "watched": [
-    "ATM"
-   ]
-  },
-  {
    "espn_id": "401879170",
    "slug": "newcastle-united-manchester-united",
    "date": "2027-01-07",
@@ -526,6 +450,21 @@
    "score": null,
    "watched": [
     "MUN"
+   ]
+  },
+  {
+   "espn_id": "401945504",
+   "slug": "barcelona-sporting-gijon",
+   "date": "2027-01-07",
+   "team": "BAR",
+   "teams_text": [
+    "Sporting Gij\u00f3n",
+    "Barcelona"
+   ],
+   "competition": "Spanish Copa del Rey",
+   "score": null,
+   "watched": [
+    "BAR"
    ]
   },
   {
@@ -680,21 +619,6 @@
    ]
   },
   {
-   "espn_id": "401945378",
-   "slug": "crystal-palace-liverpool",
-   "date": "2027-01-12",
-   "team": "LIV",
-   "teams_text": [
-    "Liverpool",
-    "Crystal Palace"
-   ],
-   "competition": "English Carabao Cup",
-   "score": null,
-   "watched": [
-    "LIV"
-   ]
-  },
-  {
    "espn_id": "401945365",
    "slug": "manchester-city-everton",
    "date": "2027-01-12",
@@ -707,6 +631,21 @@
    "score": null,
    "watched": [
     "MCI"
+   ]
+  },
+  {
+   "espn_id": "401945378",
+   "slug": "crystal-palace-liverpool",
+   "date": "2027-01-13",
+   "team": "LIV",
+   "teams_text": [
+    "Liverpool",
+    "Crystal Palace"
+   ],
+   "competition": "English Carabao Cup",
+   "score": null,
+   "watched": [
+    "LIV"
    ]
   },
   {
@@ -1448,36 +1387,6 @@
    ]
   },
   {
-   "espn_id": "401945376",
-   "slug": "liverpool-crystal-palace",
-   "date": "2027-02-02",
-   "team": "LIV",
-   "teams_text": [
-    "Crystal Palace",
-    "Liverpool"
-   ],
-   "competition": "English Carabao Cup",
-   "score": null,
-   "watched": [
-    "LIV"
-   ]
-  },
-  {
-   "espn_id": "401945377",
-   "slug": "everton-manchester-city",
-   "date": "2027-02-02",
-   "team": "MCI",
-   "teams_text": [
-    "Manchester City",
-    "Everton"
-   ],
-   "competition": "English Carabao Cup",
-   "score": null,
-   "watched": [
-    "MCI"
-   ]
-  },
-  {
    "espn_id": "401892163",
    "slug": "atletico-madrid-barcelona",
    "date": "2027-02-02",
@@ -1491,6 +1400,21 @@
    "watched": [
     "BAR",
     "ATM"
+   ]
+  },
+  {
+   "espn_id": "401945376",
+   "slug": "liverpool-crystal-palace",
+   "date": "2027-02-03",
+   "team": "LIV",
+   "teams_text": [
+    "Crystal Palace",
+    "Liverpool"
+   ],
+   "competition": "English Carabao Cup",
+   "score": null,
+   "watched": [
+    "LIV"
    ]
   },
   {
@@ -1524,19 +1448,18 @@
    ]
   },
   {
-   "espn_id": "401878712",
-   "slug": "liverpool-arsenal",
-   "date": "2027-02-06",
-   "team": "LIV",
+   "espn_id": "401945377",
+   "slug": "everton-manchester-city",
+   "date": "2027-02-04",
+   "team": "MCI",
    "teams_text": [
-    "Arsenal",
-    "Liverpool"
+    "Manchester City",
+    "Everton"
    ],
-   "competition": "English Premier League",
+   "competition": "English Carabao Cup",
    "score": null,
    "watched": [
-    "LIV",
-    "ARS"
+    "MCI"
    ]
   },
   {
@@ -1556,21 +1479,6 @@
    ]
   },
   {
-   "espn_id": "401879150",
-   "slug": "manchester-city-fulham",
-   "date": "2027-02-06",
-   "team": "MCI",
-   "teams_text": [
-    "Fulham",
-    "Manchester City"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "MCI"
-   ]
-  },
-  {
    "espn_id": "401879149",
    "slug": "tottenham-hotspur-ipswich-town",
    "date": "2027-02-06",
@@ -1583,6 +1491,37 @@
    "score": null,
    "watched": [
     "TOT"
+   ]
+  },
+  {
+   "espn_id": "401878712",
+   "slug": "liverpool-arsenal",
+   "date": "2027-02-07",
+   "team": "LIV",
+   "teams_text": [
+    "Arsenal",
+    "Liverpool"
+   ],
+   "competition": "English Premier League",
+   "score": null,
+   "watched": [
+    "LIV",
+    "ARS"
+   ]
+  },
+  {
+   "espn_id": "401879150",
+   "slug": "manchester-city-fulham",
+   "date": "2027-02-07",
+   "team": "MCI",
+   "teams_text": [
+    "Fulham",
+    "Manchester City"
+   ],
+   "competition": "English Premier League",
+   "score": null,
+   "watched": [
+    "MCI"
    ]
   },
   {
@@ -1616,6 +1555,21 @@
    ]
   },
   {
+   "espn_id": "401879142",
+   "slug": "brighton-hove-albion-manchester-united",
+   "date": "2027-02-09",
+   "team": "MUN",
+   "teams_text": [
+    "Manchester United",
+    "Brighton & Hove Albion"
+   ],
+   "competition": "English Premier League",
+   "score": null,
+   "watched": [
+    "MUN"
+   ]
+  },
+  {
    "espn_id": "401879145",
    "slug": "liverpool-coventry-city",
    "date": "2027-02-10",
@@ -1628,21 +1582,6 @@
    "score": null,
    "watched": [
     "LIV"
-   ]
-  },
-  {
-   "espn_id": "401879142",
-   "slug": "brighton-hove-albion-manchester-united",
-   "date": "2027-02-10",
-   "team": "MUN",
-   "teams_text": [
-    "Manchester United",
-    "Brighton & Hove Albion"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "MUN"
    ]
   },
   {
@@ -1679,7 +1618,7 @@
   {
    "espn_id": "401878706",
    "slug": "arsenal-ipswich-town",
-   "date": "2027-02-10",
+   "date": "2027-02-11",
    "team": "ARS",
    "teams_text": [
     "Ipswich Town",
@@ -1767,36 +1706,6 @@
    ]
   },
   {
-   "espn_id": "401878703",
-   "slug": "hull-city-liverpool",
-   "date": "2027-02-20",
-   "team": "LIV",
-   "teams_text": [
-    "Liverpool",
-    "Hull City"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "LIV"
-   ]
-  },
-  {
-   "espn_id": "401879134",
-   "slug": "manchester-united-nottingham-forest",
-   "date": "2027-02-20",
-   "team": "MUN",
-   "teams_text": [
-    "Nottingham Forest",
-    "Manchester United"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "MUN"
-   ]
-  },
-  {
    "espn_id": "401879135",
    "slug": "newcastle-united-manchester-city",
    "date": "2027-02-20",
@@ -1842,21 +1751,6 @@
    ]
   },
   {
-   "espn_id": "401879137",
-   "slug": "tottenham-hotspur-brighton-hove-albion",
-   "date": "2027-02-20",
-   "team": "TOT",
-   "teams_text": [
-    "Brighton & Hove Albion",
-    "Tottenham Hotspur"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "TOT"
-   ]
-  },
-  {
    "espn_id": "401884628",
    "slug": "fc-augsburg-bayern-munich",
    "date": "2027-02-20",
@@ -1884,6 +1778,36 @@
    "score": null,
    "watched": [
     "PSG"
+   ]
+  },
+  {
+   "espn_id": "401878703",
+   "slug": "hull-city-liverpool",
+   "date": "2027-02-21",
+   "team": "LIV",
+   "teams_text": [
+    "Liverpool",
+    "Hull City"
+   ],
+   "competition": "English Premier League",
+   "score": null,
+   "watched": [
+    "LIV"
+   ]
+  },
+  {
+   "espn_id": "401879134",
+   "slug": "manchester-united-nottingham-forest",
+   "date": "2027-02-21",
+   "team": "MUN",
+   "teams_text": [
+    "Nottingham Forest",
+    "Manchester United"
+   ],
+   "competition": "English Premier League",
+   "score": null,
+   "watched": [
+    "MUN"
    ]
   },
   {
@@ -1932,6 +1856,21 @@
    ]
   },
   {
+   "espn_id": "401879137",
+   "slug": "tottenham-hotspur-brighton-hove-albion",
+   "date": "2027-02-22",
+   "team": "TOT",
+   "teams_text": [
+    "Brighton & Hove Albion",
+    "Tottenham Hotspur"
+   ],
+   "competition": "English Premier League",
+   "score": null,
+   "watched": [
+    "TOT"
+   ]
+  },
+  {
    "espn_id": "401879129",
    "slug": "liverpool-tottenham-hotspur",
    "date": "2027-02-27",
@@ -1945,22 +1884,6 @@
    "watched": [
     "LIV",
     "TOT"
-   ]
-  },
-  {
-   "espn_id": "401878697",
-   "slug": "arsenal-manchester-united",
-   "date": "2027-02-27",
-   "team": "MUN",
-   "teams_text": [
-    "Manchester United",
-    "Arsenal"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "MUN",
-    "ARS"
    ]
   },
   {
@@ -1979,21 +1902,6 @@
    ]
   },
   {
-   "espn_id": "401879133",
-   "slug": "chelsea-aston-villa",
-   "date": "2027-02-27",
-   "team": "CHE",
-   "teams_text": [
-    "Aston Villa",
-    "Chelsea"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "CHE"
-   ]
-  },
-  {
    "espn_id": "401884618",
    "slug": "bayern-munich-rb-leipzig",
    "date": "2027-02-27",
@@ -2006,6 +1914,37 @@
    "score": null,
    "watched": [
     "BAY"
+   ]
+  },
+  {
+   "espn_id": "401878697",
+   "slug": "arsenal-manchester-united",
+   "date": "2027-02-28",
+   "team": "MUN",
+   "teams_text": [
+    "Manchester United",
+    "Arsenal"
+   ],
+   "competition": "English Premier League",
+   "score": null,
+   "watched": [
+    "MUN",
+    "ARS"
+   ]
+  },
+  {
+   "espn_id": "401879133",
+   "slug": "chelsea-aston-villa",
+   "date": "2027-02-28",
+   "team": "CHE",
+   "teams_text": [
+    "Aston Villa",
+    "Chelsea"
+   ],
+   "competition": "English Premier League",
+   "score": null,
+   "watched": [
+    "CHE"
    ]
   },
   {
