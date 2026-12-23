@@ -1,5 +1,5 @@
 # What works on @thescoutbrief
-Updated 2026-12-23 · 79 reels reviewed (65 `match`, 14 `scout-files`) · confidence: high for match reels (15+), medium for Scout Files
+Updated 2026-12-23 · 80 reels reviewed (65 `match`, 15 `scout-files`) · confidence: high for match reels (15+), medium for Scout Files
 Older review-by-review notes are in the `*.review.md` files and in git history.
 
 ## Rules (strongest evidence first)
@@ -19,8 +19,7 @@ Older review-by-review notes are in the `*.review.md` files and in git history.
 - Share line: 0 shares on 24 v7 match reels (medians; 2 saves). Decision for the user: drop it, or move it to where viewers still are. Format v7 is not changed while the content-type test runs.
 
 ## Channel baseline
-2026-12-23 (`performance.py table`, 79 reels): views 139 · reach 127 · avg watch 6.82 s · ratio 0.199 · skip 54% · shares+saves 0.0/1k · follows 0.
-Per-series lines below are from 2026-12-22 (before villa-chelsea).
-`match` (64): views 143 · reach 133 · avg watch 6.76 s · ratio 0.205 · skip 54.4% · comments 1 in total.
-`scout-files` (14): views 130.5 · reach 120 · avg watch 6.81 s · ratio 0.171 · skip 53.0% · comments 0 · follows 0.
+2026-12-23 (`performance.py table`, 80 reels): views 139 · reach 127 · avg watch 6.83 s · ratio 0.197 · skip 54.1% · shares+saves 0.0/1k.
+`match` (65): views 146 · reach 134 · avg watch 6.82 s · ratio 0.207 · skip 54.2%.
+`scout-files` (15): views 130 · reach 119 · avg watch 6.83 s · ratio 0.174 · skip 53.4% · follows 0.
 Format v7 match (24): views 123.5 · reach 112 · avg watch 6.75 s · ratio 0.207 · skip 53.05%. Format v6 (4): skip 46.2% · 8.58 s · ratio 0.232.

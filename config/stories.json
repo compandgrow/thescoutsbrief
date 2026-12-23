@@ -107,7 +107,8 @@
    },
    "why": "Across 9 Scout Files the spoken hooks that left a contradiction open held best: manuel-neuer 'Bayern fans held signs: No Neuer. Thirteen league titles later…' 41.1% skip (channel best), bruno-fernandes 'Player of the year. Then benched.' 44.3%, dowman 52.6%, kane 53.4%; closed statements did worst: raphinha 'Two red cards… both sent off.' 64.6%, ter-stegen bare fact 68.8%. The old note ('most dramatic moment first') let a writer state the whole outcome. Only change after the setup test (structure[1]) was judged and kept; duration_s and cadence_days unchanged.",
    "compare_on": "skip rate, avg watch s, watch ratio, follows + profile views per 1k reach against kane, isak, manuel-neuer (skip 53.4%, avg watch 6.56 s, ratio 0.168)",
-   "judge_after_reels": 3
+   "judge_after_reels": 3,
+   "judged": "2026-12-23, after the first 3 reels (neymar, enzo-fernandez, declan-rice): kept. Against kane, isak, manuel-neuer: median skip 45.5% vs 53.4%, avg watch 10.73 s vs 6.56 s, ratio 0.29 vs 0.168 (all better), shares+saves 0 vs 0 median, follows none. The later three (alvarez, cancelo, maguire) were weaker on skip (47.5-55.8%) and watch (6.67-10.03 s)."
   }
  ],
  "hook_styles": [
