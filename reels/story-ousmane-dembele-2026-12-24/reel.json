@@ -1,0 +1,189 @@
+{
+ "id": "story-ousmane-dembele-2026-12-24",
+ "series": "scout-files",
+ "story_id": "ousmane-dembele-2026-12-24",
+ "format_version": "story-2",
+ "experiment": "left-out-then-tears open loop, two-sided question in beat 1",
+ "presenter": "frog2d",
+ "music": "noir",
+ "match": {
+  "pill": "SCOUT FILES #17 · DEMBÉLÉ",
+  "league": "STORY"
+ },
+ "beats": [
+  {
+   "say": "Dembélé. Dropped. Then, tears.",
+   "emotion": "shocked",
+   "hit": true,
+   "max_pause": 0.2,
+   "card": {
+    "type": "kinetic",
+    "kicker": "SCOUT FILES #17 · DEMBÉLÉ",
+    "text": "DEMBÉLÉ.\nDROPPED.\nTHEN *TEARS*.",
+    "stamp": "CASE OPEN",
+    "source": "The Guardian, BBC Sport",
+    "stamp_dy": 55,
+    "size": 96
+   }
+  },
+  {
+   "say": "Big game at Arsenal. Left at home. Fair, or madness?",
+   "emotion": "smug",
+   "max_pause": 0.15,
+   "card": {
+    "type": "board",
+    "kicker": "THE EVIDENCE",
+    "source": "The Guardian, ESPN, BBC Sport",
+    "safe_h": 430,
+    "items": [
+     {
+      "kind": "clip",
+      "x": 30,
+      "y": 30,
+      "w": 330,
+      "rot": -3,
+      "beat": 1,
+      "at": 0.2,
+      "head": "PSG SQUAD",
+      "text": "Dembélé left out for Arsenal.",
+      "sub": "October 2024"
+     },
+     {
+      "kind": "quote",
+      "x": 390,
+      "y": 25,
+      "w": 620,
+      "rot": 1.5,
+      "beat": 2,
+      "at": 0.3,
+      "text": "If someone doesn't comply or respect the *expectations of the team*, it means they are not prepared to play.",
+      "who": "Luis Enrique, press conference, 30 Sept 2024"
+     },
+     {
+      "kind": "quote",
+      "x": 30,
+      "y": 250,
+      "w": 560,
+      "rot": -1.5,
+      "beat": 3,
+      "at": 0.3,
+      "text": "There are *no problems* between us.",
+      "who": "Luis Enrique, same day"
+     },
+     {
+      "kind": "stamp",
+      "x": 610,
+      "y": 318,
+      "w": 0,
+      "rot": -9,
+      "beat": 3,
+      "at": 3.0,
+      "text": "BEATEN"
+     }
+    ],
+    "strings": [
+     [
+      0,
+      1,
+      0.4
+     ],
+     [
+      0,
+      2,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Luis Enrique's reason: respect the expectations of the team, or you're not ready to play.",
+   "emotion": "angry",
+   "max_pause": 0.15
+  },
+  {
+   "say": "No feud, he insisted. Then PSG went to Arsenal without Dembélé, and lost.",
+   "emotion": "disappointed",
+   "max_pause": 0.15
+  },
+  {
+   "say": "Then came a new position: through the middle.",
+   "emotion": "excited",
+   "hit": true,
+   "max_pause": 0.15,
+   "card": {
+    "type": "board",
+    "kicker": "THE TWIST",
+    "source": "ESPN, BBC Sport",
+    "safe_h": 430,
+    "items": [
+     {
+      "kind": "note",
+      "x": 40,
+      "y": 30,
+      "w": 360,
+      "rot": -2,
+      "beat": 4,
+      "at": 0.3,
+      "big": "NEW",
+      "text": "role: false nine",
+      "size": 96
+     },
+     {
+      "kind": "clip",
+      "x": 450,
+      "y": 35,
+      "w": 540,
+      "rot": 2,
+      "beat": 5,
+      "at": 0.3,
+      "head": "CHAMPIONS LEAGUE",
+      "text": "PSG are champions of Europe.",
+      "sub": "2025"
+     },
+     {
+      "kind": "note",
+      "x": 200,
+      "y": 268,
+      "w": 560,
+      "rot": -1,
+      "beat": 5,
+      "at": 2.0,
+      "big": "BALLON D'OR",
+      "text": "Ousmane Dembélé, September 2025",
+      "size": 84
+     }
+    ],
+    "strings": [
+     [
+      0,
+      1,
+      0.4
+     ],
+     [
+      1,
+      2,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "say": "PSG won the Champions League. And in September twenty twenty-five, the Ballon d'Or was his.",
+   "emotion": "laughing",
+   "hit": true,
+   "max_pause": 0.15
+  },
+  {
+   "say": "So did dropping him make him? Send this to the friend who calls it madness. Follow for the next Scout File.",
+   "emotion": "happy",
+   "max_pause": 0.15,
+   "card": {
+    "type": "outro",
+    "kicker": "YOUR VERDICT · DEMBÉLÉ",
+    "text": "DID THE\nAXE *MAKE*\nHIM?",
+    "size": 130,
+    "source": "The Guardian, ESPN, BBC Sport"
+   }
+  }
+ ]
+}

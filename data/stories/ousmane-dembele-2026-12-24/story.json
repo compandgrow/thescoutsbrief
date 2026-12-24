@@ -1,0 +1,141 @@
+{
+ "id": "ousmane-dembele-2026-12-24",
+ "player": "Ousmane Dembélé",
+ "club_key": "PSG",
+ "angle": "Left out by his own coach for a Champions League trip to Arsenal, he won the Ballon d'Or less than a year later",
+ "why_now": "evergreen (no Reddit trend signal: digest 404); PSG favourite, last file was Man United",
+ "open_loop": "His coach dropped him for Arsenal. Less than a year later he was in tears on a stage.",
+ "beats": [
+  {
+   "slot": "cold_open",
+   "fact": "Luis Enrique left Dembélé out of the PSG squad for the Champions League match at Arsenal, 1 October 2024",
+   "year": "2024",
+   "numbers": {},
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2024/sep/30/boost-for-arsenal-as-luis-enrique-omits-ousmane-dembele-from-psg-squad",
+     "cached": "data/research/scrape_e5cdf5097753.json"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/46350636/the-henry-switch-helped-dembele-win-ballon-dor",
+     "cached": "data/research/scrape_367269432945.json"
+    }
+   ]
+  },
+  {
+   "slot": "setup",
+   "fact": "Luis Enrique tied it to the team's expectations",
+   "year": "2024",
+   "numbers": {},
+   "quote": "If someone doesn't comply or respect the expectations of the team, it means they are not prepared to play.",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2024/sep/30/boost-for-arsenal-as-luis-enrique-omits-ousmane-dembele-from-psg-squad",
+     "cached": "data/research/scrape_e5cdf5097753.json"
+    }
+   ]
+  },
+  {
+   "slot": "conflict",
+   "fact": "He denied a problem between them; PSG played at Arsenal without Dembélé and were beaten",
+   "year": "2024",
+   "numbers": {},
+   "quote": "There are no problems between us. That is completely false. This is simply about the responsibilities of the player.",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2024/sep/30/boost-for-arsenal-as-luis-enrique-omits-ousmane-dembele-from-psg-squad",
+     "cached": "data/research/scrape_e5cdf5097753.json"
+    },
+    {
+     "outlet": "The Guardian (live, 1 Oct 2024)",
+     "url": "https://www.theguardian.com/football/live/2024/oct/01/arsenal-v-paris-saint-germain-champions-league-live",
+     "cached": "data/research/search_9fbe992b605c.json"
+    },
+    {
+     "outlet": "BBC Sport (live)",
+     "url": "https://www.bbc.com/sport/football/live/clyzn1k8578t",
+     "cached": "data/research/search_dfff507719bc.json"
+    }
+   ]
+  },
+  {
+   "slot": "twist",
+   "fact": "Under Luis Enrique Dembélé moved from the right wing into a central role (false nine); PSG won the Champions League in 2025",
+   "year": "2025",
+   "numbers": {},
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/46350636/the-henry-switch-helped-dembele-win-ballon-dor",
+     "cached": "data/research/scrape_367269432945.json"
+    },
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.com/sport/football/articles/crmexzp11x3o",
+     "cached": "data/research/scrape_43d5265e0d8a.json"
+    }
+   ]
+  },
+  {
+   "slot": "now",
+   "fact": "Dembélé won the Ballon d'Or in September 2025 and cried on stage",
+   "year": "2025",
+   "numbers": {},
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.com/sport/football/articles/crmexzp11x3o",
+     "cached": "data/research/scrape_43d5265e0d8a.json"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/46350636/the-henry-switch-helped-dembele-win-ballon-dor",
+     "cached": "data/research/scrape_367269432945.json"
+    }
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "text": "If someone doesn't comply or respect the expectations of the team, it means they are not prepared to play.",
+   "who": "Luis Enrique",
+   "when": "30 September 2024",
+   "where": "press conference at the Emirates",
+   "source_url": "https://www.theguardian.com/football/2024/sep/30/boost-for-arsenal-as-luis-enrique-omits-ousmane-dembele-from-psg-squad"
+  },
+  {
+   "text": "There are no problems between us. That is completely false. This is simply about the responsibilities of the player.",
+   "who": "Luis Enrique",
+   "when": "30 September 2024",
+   "where": "press conference at the Emirates",
+   "source_url": "https://www.theguardian.com/football/2024/sep/30/boost-for-arsenal-as-luis-enrique-omits-ousmane-dembele-from-psg-squad"
+  }
+ ],
+ "outro_question": "Did dropping him make him?",
+ "rejected": [
+  {
+   "claim": "goals/assists totals for 2024-25",
+   "reason": "ESPN says 37/15, BBC says 35/14: use neither"
+  },
+  {
+   "claim": "four goals in six Ligue 1 games before being dropped",
+   "reason": "one outlet only"
+  },
+  {
+   "claim": "disagreement detail after Rennes match",
+   "reason": "French media report; manager denied"
+  },
+  {
+   "claim": "marriage, child, injuries",
+   "reason": "private life / health"
+  }
+ ],
+ "credits_used": 13
+}

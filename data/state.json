@@ -884,6 +884,13 @@
    "series": "scout-files",
    "reason": "two reviewer FIX rounds used (board layout only; facts verified); round-2 layout fixes applied and re-rendered but not re-reviewed; not posted, awaiting user",
    "at": "2026-12-08"
+  },
+  {
+   "id": "ousmane-dembele-2026-12-24",
+   "reel": "story-ousmane-dembele-2026-12-24",
+   "series": "scout-files",
+   "reason": "two reviewer FIX rounds used (cover stamp and board layout; facts verified); final cover fix re-rendered but not re-reviewed; not posted, awaiting user",
+   "at": "2026-12-24"
   }
  ]
 }

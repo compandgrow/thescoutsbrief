@@ -135,6 +135,12 @@
    "date": "2026-12-21",
    "reason": "no trending signal (Reddit digest down) and no player story passed the rules",
    "credits_used": 10
+  },
+  {
+   "id": "ousmane-dembele-2026-12-24",
+   "date": "2026-12-24",
+   "reason": "two reviewer FIX rounds used (cover stamp and board layout; facts verified); final cover fix re-rendered but not re-reviewed; not posted, awaiting user",
+   "credits_used": 13
   }
  ]
 }
