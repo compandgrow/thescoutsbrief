@@ -1,0 +1,166 @@
+{
+ "id": "eberechi-eze-2026-12-25",
+ "player": "Eberechi Eze",
+ "club_key": "ARS",
+ "angle": "Released by Arsenal at 13 and let go again and again, he was almost a Tottenham player until Arsenal came back for him, then he hit a hat-trick against Spurs",
+ "why_now": "evergreen (no Reddit signal; digest 404). Light current peg only: he is at an Arsenal side whose form is being questioned this week (The Guardian, 24 Dec 2026)",
+ "open_loop": "Tottenham felt they had a deal for him. Then the club that released him at 13 came calling.",
+ "beats": [
+  {
+   "slot": "cold_open",
+   "fact": "In August 2025 Tottenham felt they had an agreement to sign Eze, then Arsenal hijacked the move",
+   "year": "2025",
+   "numbers": {},
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13390844/eberechi-eze-transfer-news-arsenal-agree-lb67-5m-deal-to-sign-crystal-palace-forward-after-hijacking-tottenham-move",
+     "cached": "data/research/scrape_a50764a34c35.json"
+    },
+    {
+     "outlet": "Premier League (official)",
+     "url": "https://www.premierleague.com/en/news/4461646/eze-hits-hat-trick-as-arsenal-thrash-spurs-to-go-six-points-clear",
+     "cached": "data/research/scrape_f593a8ae477c.json"
+    }
+   ]
+  },
+  {
+   "slot": "setup",
+   "fact": "Arsenal released Eze from their academy when he was 13",
+   "year": null,
+   "numbers": {
+    "age": 13
+   },
+   "quote": "So, the moment that I got released, a huge chunk of my identity was gone.",
+   "sources": [
+    {
+     "outlet": "Premier League (official)",
+     "url": "https://www.premierleague.com/en/news/4387283/ezes-incredible-journey-of-rejection-and-resilience",
+     "cached": "data/research/scrape_86beee7c0275.json"
+    },
+    {
+     "outlet": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13390844/eberechi-eze-transfer-news-arsenal-agree-lb67-5m-deal-to-sign-crystal-palace-forward-after-hijacking-tottenham-move",
+     "cached": "data/research/scrape_a50764a34c35.json"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/46067571/ezes-long-journey-back-arsenal-shows-why-never-give-up",
+     "cached": "data/research/scrape_690c731229ea.json"
+    }
+   ]
+  },
+  {
+   "slot": "conflict",
+   "fact": "He was then let go by Fulham, Reading and Millwall before QPR took him on",
+   "year": null,
+   "numbers": {
+    "further_clubs_that_let_him_go": 3
+   },
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "Premier League (official)",
+     "url": "https://www.premierleague.com/en/news/4387283/ezes-incredible-journey-of-rejection-and-resilience",
+     "cached": "data/research/scrape_86beee7c0275.json"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/46067571/ezes-long-journey-back-arsenal-shows-why-never-give-up",
+     "cached": "data/research/scrape_690c731229ea.json"
+    }
+   ]
+  },
+  {
+   "slot": "twist",
+   "fact": "He went from QPR to Crystal Palace in 2020, and in August 2025 Arsenal agreed a £67.5m deal to bring him back",
+   "year": "2025",
+   "numbers": {
+    "fee": "£67.5m (£60m plus £7.5m add-ons)"
+   },
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13390844/eberechi-eze-transfer-news-arsenal-agree-lb67-5m-deal-to-sign-crystal-palace-forward-after-hijacking-tottenham-move",
+     "cached": "data/research/scrape_a50764a34c35.json"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/46067571/ezes-long-journey-back-arsenal-shows-why-never-give-up",
+     "cached": "data/research/scrape_690c731229ea.json"
+    },
+    {
+     "outlet": "Premier League (official)",
+     "url": "https://www.premierleague.com/en/news/4387283/ezes-incredible-journey-of-rejection-and-resilience",
+     "cached": "data/research/scrape_86beee7c0275.json"
+    }
+   ]
+  },
+  {
+   "slot": "now",
+   "fact": "On 23 November 2025 Eze scored a hat-trick as Arsenal beat Tottenham 4-1",
+   "year": "2025",
+   "numbers": {
+    "goals": 3,
+    "score": "4-1"
+   },
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "Premier League (official)",
+     "url": "https://www.premierleague.com/en/news/4461646/eze-hits-hat-trick-as-arsenal-thrash-spurs-to-go-six-points-clear",
+     "cached": "data/research/scrape_f593a8ae477c.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2025/nov/23/arsenals-eberechi-eze-finds-own-plane-just-above-ground-level-to-sink-spurs",
+     "cached": "data/research/scrape_b907e0a999e3.json"
+    }
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "text": "So, the moment that I got released, a huge chunk of my identity was gone.",
+   "who": "Eberechi Eze",
+   "when": "looking back on his release (interview date not given)",
+   "where": "told englandfootball.com, as quoted by premierleague.com",
+   "source_url": "https://www.premierleague.com/en/news/4387283/ezes-incredible-journey-of-rejection-and-resilience"
+  }
+ ],
+ "outro_question": "Best thing Spurs never signed? Yes or no?",
+ "writer_notes": "Cold open suggestion (max 10 words): \"Spurs thought they had him. Then Arsenal called.\" Do not give away the hat-trick in the hook. Beat 1 (max 12 words): \"Arsenal had already released him once, aged thirteen.\" Say Spurs 'felt they had' a deal, never that he had signed. The quote goes on the card (starts 'So,' in the source; trim only with an ellipsis). The hat-trick was last season (Nov 2025), not this week. The stamp can be HAT-TRICK.",
+ "rejected": [
+  {
+   "claim": "Joined Arsenal's academy at age nine",
+   "reason": "one outlet only (premierleague.com feature, not needed)"
+  },
+  {
+   "claim": "Cried in his room for a week after the release",
+   "reason": "one outlet, and it mentions family; not needed"
+  },
+  {
+   "claim": "Arsenal hijacked the move because Kai Havertz was injured",
+   "reason": "one outlet; injury detail not needed"
+  },
+  {
+   "claim": "Achilles rupture on the day of his England call-up",
+   "reason": "health; not needed"
+  },
+  {
+   "claim": "Scored in the 1-1 draw at Brentford",
+   "reason": "one outlet (BBC live page), match date not confirmed"
+  },
+  {
+   "claim": "Arsenal won the Premier League last season",
+   "reason": "seen in one outlet only; not needed"
+  },
+  {
+   "claim": "Job outside football while at youth level",
+   "reason": "private/money outside football"
+  }
+ ],
+ "credits_used": 12
+}

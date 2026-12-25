@@ -1,0 +1,218 @@
+{
+ "id": "story-eberechi-eze-2026-12-25",
+ "series": "scout-files",
+ "story_id": "eberechi-eze-2026-12-25",
+ "format_version": "story-2",
+ "experiment": "scout_file",
+ "presenter": "frog2d",
+ "music": "noir",
+ "match": {
+  "pill": "SCOUT FILES #17 · EZE",
+  "league": "STORY"
+ },
+ "beats": [
+  {
+   "say": "Spurs thought they had Eze. Then Arsenal.",
+   "emotion": "shocked",
+   "max_pause": 0.15,
+   "hit": true,
+   "pause_after": 0.15,
+   "tempo": 1.11,
+   "card": {
+    "type": "kinetic",
+    "kicker": "SCOUT FILES #17 · EZE",
+    "text": "SPURS THOUGHT\nTHEY HAD *EZE*.\nTHEN ARSENAL.",
+    "size": 96,
+    "stamp": "CASE OPEN",
+    "stamp_dy": 55,
+    "source": "Sky Sports, Premier League",
+    "word_at": [
+     0,
+     0.2,
+     0.4,
+     0.6,
+     0.8,
+     1.0,
+     1.5,
+     1.7
+    ],
+    "stamp_at": 2.0
+   }
+  },
+  {
+   "say": "Arsenal had already released him once, aged thirteen.",
+   "emotion": "smug",
+   "max_pause": 0.15,
+   "pause_after": 0.2,
+   "tempo": 1.08,
+   "card": {
+    "type": "board",
+    "kicker": "THE EVIDENCE",
+    "source": "Premier League, ESPN, Sky Sports",
+    "safe_h": 430,
+    "items": [
+     {
+      "kind": "note",
+      "x": 30,
+      "y": 30,
+      "w": 300,
+      "size": 96,
+      "rot": -3,
+      "beat": 1,
+      "at": 0.3,
+      "big": "13",
+      "text": "Age released"
+     },
+     {
+      "kind": "quote",
+      "x": 370,
+      "y": 28,
+      "w": 640,
+      "rot": 1.2,
+      "beat": 1,
+      "at": 0.8,
+      "text": "So, the moment that I got released, a huge chunk of my *identity* was gone.",
+      "who": "Eberechi Eze, to England Football"
+     },
+     {
+      "kind": "clip",
+      "x": 30,
+      "y": 250,
+      "w": 590,
+      "rot": -1.5,
+      "beat": 2,
+      "at": 0.3,
+      "head": "FULHAM, READING, MILLWALL",
+      "text": "Let go again."
+     },
+     {
+      "kind": "clip",
+      "x": 665,
+      "y": 250,
+      "w": 345,
+      "rot": 2,
+      "beat": 3,
+      "at": 0.2,
+      "head": "THEN QPR",
+      "text": "Palace, 2020."
+     }
+    ],
+    "strings": [
+     [
+      1,
+      2,
+      0.3
+     ],
+     [
+      2,
+      3,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Then Fulham, Reading and Millwall let him go too.",
+   "emotion": "disappointed",
+   "max_pause": 0.15,
+   "pause_after": 0.2
+  },
+  {
+   "say": "QPR took him on. Crystal Palace signed him in twenty twenty.",
+   "emotion": "neutral",
+   "max_pause": 0.15,
+   "pause_after": 0.25
+  },
+  {
+   "say": "August twenty twenty-five: Spurs felt they had a deal. Arsenal hijacked it, for up to sixty-seven and a half million pounds.",
+   "emotion": "shocked",
+   "max_pause": 0.15,
+   "hit": true,
+   "pause_after": 0.2,
+   "card": {
+    "type": "board",
+    "kicker": "THE HIJACK",
+    "source": "Sky Sports, Premier League, Guardian",
+    "safe_h": 430,
+    "items": [
+     {
+      "kind": "clip",
+      "x": 30,
+      "y": 30,
+      "w": 470,
+      "rot": -2,
+      "beat": 4,
+      "at": 2.2,
+      "head": "SPURS THOUGHT SO",
+      "text": "They felt they had an agreement with Eze and Palace.",
+      "sub": "August 2025"
+     },
+     {
+      "kind": "clip",
+      "x": 540,
+      "y": 30,
+      "w": 470,
+      "rot": 2,
+      "beat": 4,
+      "at": 4.5,
+      "head": "ARSENAL: £67.5M",
+      "text": "Deal agreed: £60m plus £7.5m add-ons.",
+      "sub": "August 2025"
+     },
+     {
+      "kind": "note",
+      "x": 40,
+      "y": 236,
+      "w": 345,
+      "size": 78,
+      "rot": -3,
+      "beat": 5,
+      "at": 0.6,
+      "big": "4-1",
+      "text": "Arsenal v Spurs, Nov 2025"
+     },
+     {
+      "kind": "stamp",
+      "x": 420,
+      "y": 262,
+      "rot": -8,
+      "beat": 5,
+      "at": 1.7,
+      "text": "HAT-TRICK"
+     }
+    ],
+    "strings": [
+     [
+      0,
+      1,
+      0.3
+     ],
+     [
+      0,
+      2,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Three months later: an Eze hat-trick. Against Spurs!",
+   "emotion": "excited",
+   "max_pause": 0.15,
+   "hit": true,
+   "pause_after": 0.3
+  },
+  {
+   "say": "Best thing Spurs never signed? Yes or no? Send this to a Spurs fan. Follow for the next Scout File.",
+   "emotion": "happy",
+   "max_pause": 0.15,
+   "card": {
+    "type": "outro",
+    "kicker": "YOUR VERDICT · EZE",
+    "text": "BEST THING\nSPURS NEVER\n*SIGNED*?",
+    "size": 120,
+    "source": "Sky Sports, Premier League, Guardian"
+   }
+  }
+ ]
+}

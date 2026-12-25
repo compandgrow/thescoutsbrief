@@ -716,6 +716,15 @@
    "mode": "auto",
    "at": "2026-12-22",
    "scheduled_for": "2026-12-22T19:21:00Z"
+  },
+  {
+   "reel": "story-eberechi-eze-2026-12-25",
+   "series": "scout-files",
+   "zernio_post": "6b2eb2fd1afec45be7ed7137",
+   "status": "scheduled",
+   "mode": "auto",
+   "at": "2026-12-25",
+   "scheduled_for": "2026-12-25T19:16:00Z"
   }
  ],
  "skipped": [
