@@ -1,7 +1,8 @@
 {
- "generated": "2026-12-26T17:51:43Z",
+ "generated": "2026-12-26T23:51:46Z",
  "ready": [],
- "later_today": [
+ "later_today": [],
+ "not_making": [
   {
    "espn_id": "401878732",
    "slug": "manchester-city-newcastle-united",
@@ -12,11 +13,18 @@
     "Manchester City"
    ],
    "competition": "English Premier League",
-   "score": null,
+   "score": "1-2",
    "watched": [
     "MCI"
    ],
-   "favourite_involved": false
+   "favourite_involved": false,
+   "winner_key": "MCI",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
   },
   {
    "espn_id": "401878733",
@@ -28,14 +36,19 @@
     "Liverpool"
    ],
    "competition": "English Premier League",
-   "score": null,
+   "score": "1-1",
    "watched": [
     "LIV"
    ],
-   "favourite_involved": false
-  }
- ],
- "not_making": [
+   "favourite_involved": false,
+   "winner_key": null,
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
+  },
   {
    "espn_id": "401878731",
    "slug": "afc-bournemouth-tottenham-hotspur",

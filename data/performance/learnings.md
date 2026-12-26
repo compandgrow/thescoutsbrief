@@ -1,5 +1,5 @@
 # What works on @thescoutbrief
-Updated 2026-12-23 · 80 reels reviewed (65 `match`, 15 `scout-files`) · confidence: high for match reels (15+), medium for Scout Files
+Updated 2026-12-26 · 81 reels reviewed (65 `match`, 16 `scout-files`) · confidence: high for match reels (15+), medium for Scout Files
 Older review-by-review notes are in the `*.review.md` files and in git history.
 
 ## Rules (strongest evidence first)
@@ -9,7 +9,7 @@ Older review-by-review notes are in the `*.review.md` files and in git history.
 - **When the hook holds, make the two-name question beat 1, with one whole number per name, starting by about 5 s.** Evidence: slavia-bayern 11.12 s, psg-villa 11.67 s, leipzig-united 8.0 s, villa-chelsea 9.03 s; 0 comments on all four, so it helps holding only. Confidence: medium (holding), low (comments)
 - **Post match reels the night of the match (about 01 UTC), not the next evening.** Evidence: 48 reels at 01-02 UTC: reach 133, ratio 0.215; 13 at 19-20 UTC: reach 119, ratio 0.181 (lateness and slot are mixed up). Confidence: medium
 - **When the favourite loses, use one clean measure for both clubs or a broken record, no gloating.** Evidence: newcastle-united 41.6% skip v alaves-real-madrid (one club's half) 65.7%, manchester-united-chelsea (decimals) 66.9%. Confidence: medium
-- **Scout Files: the spoken hook is a contradiction or open loop, never the full outcome; beat 1 is one plain new conflict of at most 12 words.** Evidence: manuel-neuer 41.1%, neymar 41.7% v raphinha 64.6%, ter-stegen 68.8%; enzo-fernandez beat 1 held 11.88 s, declan-rice (known fee) 6.95 s. Confidence: medium
+- **Scout Files: the spoken hook is a contradiction or open loop, never the full outcome; beat 1 is one plain new conflict of at most 12 words.** Evidence: manuel-neuer 41.1%, neymar 41.7% v raphinha 64.6%, ter-stegen 68.8%; enzo-fernandez beat 1 held 11.88 s, declan-rice (known fee) 6.95 s; eberechi-eze open loop 47.1% skip, 7.83 s, left during the backstory before the payoff. Confidence: medium
 - **Scout Files: ask the two-sided question inside beat 1 (before 6 s), with a number for each side, on a fallout people take sides on.** Evidence: questions at about 30 s were never reached; rice and alvarez left before theirs (9.4 s, 7.7 s); isak's two-sided fallout got 3 of the series' 3 shares. Confidence: low
 
 ## Experiments to run next
@@ -21,5 +21,5 @@ Older review-by-review notes are in the `*.review.md` files and in git history.
 ## Channel baseline
 2026-12-23 (`performance.py table`, 80 reels): views 139 · reach 127 · avg watch 6.83 s · ratio 0.197 · skip 54.1% · shares+saves 0.0/1k.
 `match` (65): views 146 · reach 134 · avg watch 6.82 s · ratio 0.207 · skip 54.2%.
-`scout-files` (15): views 130 · reach 119 · avg watch 6.83 s · ratio 0.174 · skip 53.4% · follows 0.
+`scout-files` (16, 2026-12-26): views 130 · reach 118.5 · avg watch 6.89 s · ratio 0.174 · skip 53.0% · follows 0.
 Format v7 match (24): views 123.5 · reach 112 · avg watch 6.75 s · ratio 0.207 · skip 53.05%. Format v6 (4): skip 46.2% · 8.58 s · ratio 0.232.
