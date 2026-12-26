@@ -1,21 +1,6 @@
 {
- "generated": "2026-12-25T23:51:53Z",
+ "generated": "2026-12-26T17:51:43Z",
  "fixtures": [
-  {
-   "espn_id": "401878733",
-   "slug": "liverpool-hull-city",
-   "date": "2026-12-26",
-   "team": "LIV",
-   "teams_text": [
-    "Hull City",
-    "Liverpool"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "LIV"
-   ]
-  },
   {
    "espn_id": "401878732",
    "slug": "manchester-city-newcastle-united",
@@ -29,6 +14,21 @@
    "score": null,
    "watched": [
     "MCI"
+   ]
+  },
+  {
+   "espn_id": "401878733",
+   "slug": "liverpool-hull-city",
+   "date": "2026-12-26",
+   "team": "LIV",
+   "teams_text": [
+    "Hull City",
+    "Liverpool"
+   ],
+   "competition": "English Premier League",
+   "score": null,
+   "watched": [
+    "LIV"
    ]
   },
   {

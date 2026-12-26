@@ -1,6 +1,63 @@
 {
- "generated": "2026-12-25T23:51:53Z",
+ "generated": "2026-12-26T17:51:43Z",
  "ready": [],
- "later_today": [],
- "not_making": []
+ "later_today": [
+  {
+   "espn_id": "401878732",
+   "slug": "manchester-city-newcastle-united",
+   "date": "2026-12-26",
+   "team": "MCI",
+   "teams_text": [
+    "Newcastle United",
+    "Manchester City"
+   ],
+   "competition": "English Premier League",
+   "score": null,
+   "watched": [
+    "MCI"
+   ],
+   "favourite_involved": false
+  },
+  {
+   "espn_id": "401878733",
+   "slug": "liverpool-hull-city",
+   "date": "2026-12-26",
+   "team": "LIV",
+   "teams_text": [
+    "Hull City",
+    "Liverpool"
+   ],
+   "competition": "English Premier League",
+   "score": null,
+   "watched": [
+    "LIV"
+   ],
+   "favourite_involved": false
+  }
+ ],
+ "not_making": [
+  {
+   "espn_id": "401878731",
+   "slug": "afc-bournemouth-tottenham-hotspur",
+   "date": "2026-12-26",
+   "team": "TOT",
+   "teams_text": [
+    "Tottenham Hotspur",
+    "AFC Bournemouth"
+   ],
+   "competition": "English Premier League",
+   "score": "1-0",
+   "watched": [
+    "TOT"
+   ],
+   "favourite_involved": false,
+   "winner_key": "TOT",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
+  }
+ ]
 }
