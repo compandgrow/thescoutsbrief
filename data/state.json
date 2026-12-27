@@ -725,6 +725,14 @@
    "mode": "auto",
    "at": "2026-12-25",
    "scheduled_for": "2026-12-25T19:16:00Z"
+  },
+  {
+   "reel": "story-gianluigi-donnarumma-2026-12-27",
+   "series": "scout-files",
+   "zernio_post": "6b3156f58baa41ac22e82fac",
+   "mode": "auto",
+   "scheduled_for": "2026-12-27T19:20:00Z",
+   "at": "2026-12-27"
   }
  ],
  "skipped": [

@@ -1,0 +1,252 @@
+{
+ "id": "story-gianluigi-donnarumma-2026-12-27",
+ "series": "scout-files",
+ "story_id": "gianluigi-donnarumma-2026-12-27",
+ "format_version": "story-2",
+ "experiment": "scout_file",
+ "presenter": "frog2d",
+ "music": "noir",
+ "match": {
+  "pill": "SCOUT FILES #18 · DONNARUMMA",
+  "league": "STORY"
+ },
+ "beats": [
+  {
+   "say": "He won the Champions League. PSG dropped him.",
+   "emotion": "shocked",
+   "max_pause": 0.15,
+   "pause_after": 0.15,
+   "hit": true,
+   "tempo": 1.14,
+   "card": {
+    "type": "kinetic",
+    "kicker": "SCOUT FILES #18 · DONNARUMMA",
+    "text": "HE WON THE\n*CHAMPIONS LEAGUE*.\nPSG\nDROPPED HIM.",
+    "size": 68,
+    "stamp": "CASE OPEN",
+    "stamp_dy": 30,
+    "source": "BBC Sport, AP",
+    "word_at": [
+     0,
+     0.2,
+     0.4,
+     0.6,
+     0.9,
+     1.6,
+     2.0,
+     2.3
+    ],
+    "stamp_at": 2.2
+   }
+  },
+  {
+   "say": "They won it again without him. So were they right?",
+   "emotion": "smug",
+   "max_pause": 0.15,
+   "pause_after": 0.2,
+   "tempo": 1.08,
+   "card": {
+    "type": "board",
+    "kicker": "THE EVIDENCE",
+    "source": "AP, ESPN, BBC Sport",
+    "safe_h": 430,
+    "items": [
+     {
+      "kind": "note",
+      "x": 30,
+      "y": 30,
+      "w": 300,
+      "size": 72,
+      "rot": -3,
+      "beat": 1,
+      "at": 0.1,
+      "big": "2025",
+      "text": "Won it with him"
+     },
+     {
+      "kind": "note",
+      "x": 370,
+      "y": 30,
+      "w": 300,
+      "size": 72,
+      "rot": 2,
+      "beat": 1,
+      "at": 0.9,
+      "big": "2026",
+      "text": "Won it without him"
+     },
+     {
+      "kind": "quote",
+      "x": 30,
+      "y": 240,
+      "w": 600,
+      "rot": -1.2,
+      "beat": 2,
+      "at": 0.3,
+      "text": "Unfortunately someone has decided that I can *no longer be part of the group*…",
+      "who": "Donnarumma, August 2025"
+     },
+     {
+      "kind": "quote",
+      "x": 670,
+      "y": 240,
+      "w": 340,
+      "rot": 1.5,
+      "beat": 3,
+      "at": 0.3,
+      "text": "We were looking for a *different type* of goalkeeper.",
+      "who": "Luis Enrique, 2025"
+     }
+    ],
+    "strings": [
+     [
+      0,
+      1,
+      0.3
+     ],
+     [
+      0,
+      2,
+      0.3
+     ],
+     [
+      2,
+      3,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "say": "He said someone had decided he was out.",
+   "emotion": "disappointed",
+   "max_pause": 0.15,
+   "pause_after": 0.2
+  },
+  {
+   "say": "Luis Enrique wanted a different type of keeper.",
+   "emotion": "neutral",
+   "max_pause": 0.15,
+   "pause_after": 0.2
+  },
+  {
+   "say": "In came Chevalier. Who then lost the job too. Lovely planning.",
+   "emotion": "smug",
+   "max_pause": 0.15,
+   "pause_after": 0.2,
+   "hit": true,
+   "card": {
+    "type": "board",
+    "kicker": "THE TWIST",
+    "source": "AP, ESPN",
+    "safe_h": 430,
+    "items": [
+     {
+      "kind": "clip",
+      "x": 30,
+      "y": 40,
+      "w": 450,
+      "rot": -2,
+      "beat": 4,
+      "at": 0.2,
+      "head": "THE NEW KEEPER",
+      "text": "Lucas Chevalier joins PSG.",
+      "sub": "2025"
+     },
+     {
+      "kind": "clip",
+      "x": 540,
+      "y": 40,
+      "w": 470,
+      "rot": 2,
+      "beat": 4,
+      "at": 1.8,
+      "head": "CHEVALIER BENCHED",
+      "text": "Matvei Safonov takes over as No. 1.",
+      "sub": "2025-26"
+     },
+     {
+      "kind": "stamp",
+      "x": 300,
+      "y": 215,
+      "rot": -8,
+      "beat": 4,
+      "at": 2.8,
+      "text": "REPLACED"
+     }
+    ],
+    "strings": [
+     [
+      0,
+      1,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Now at City, on Boxing Day, he threw it straight to Newcastle. Goal.",
+   "emotion": "shocked",
+   "max_pause": 0.15,
+   "pause_after": 0.2,
+   "hit": true,
+   "card": {
+    "type": "board",
+    "kicker": "BOXING DAY",
+    "source": "BBC Sport, Sky Sports",
+    "safe_h": 430,
+    "items": [
+     {
+      "kind": "clip",
+      "x": 30,
+      "y": 30,
+      "w": 570,
+      "rot": -2,
+      "beat": 5,
+      "at": 0.1,
+      "head": "NEWCASTLE 1-2 MAN CITY",
+      "text": "His throw goes to Jacob Murphy, who scores.",
+      "sub": "26 December 2026"
+     },
+     {
+      "kind": "quote",
+      "x": 200,
+      "y": 250,
+      "w": 700,
+      "rot": 1.2,
+      "beat": 6,
+      "at": 1.0,
+      "text": "Probably I need to think to *give him some rest*.",
+      "who": "Enzo Maresca, 26 December"
+     }
+    ],
+    "strings": [
+     [
+      0,
+      1,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "say": "City still won. But his manager says he may rest him.",
+   "emotion": "disappointed",
+   "max_pause": 0.15,
+   "pause_after": 0.3
+  },
+  {
+   "say": "Did PSG get it right? Yes or no? Send this to a PSG fan. Follow for the next Scout File.",
+   "emotion": "happy",
+   "max_pause": 0.15,
+   "pause_after": 0.2,
+   "card": {
+    "type": "outro",
+    "kicker": "YOUR VERDICT · DONNARUMMA",
+    "text": "DID PSG GET\nIT *RIGHT*?",
+    "size": 120,
+    "source": "BBC Sport, AP, ESPN, Sky Sports"
+   }
+  }
+ ]
+}

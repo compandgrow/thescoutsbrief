@@ -1,0 +1,191 @@
+{
+ "id": "gianluigi-donnarumma-2026-12-27",
+ "player": "Gianluigi Donnarumma",
+ "club_key": "PSG",
+ "angle": "He helped PSG win their first Champions League, was left out of their squad weeks later and left for Man City. PSG retained the trophy without him, the keeper bought to replace him lost the job, and now City's manager says he may need a rest.",
+ "why_now": "In the news: on 26 Dec 2026 his error gifted Newcastle a goal in City's 2-1 win and Enzo Maresca said he may give him a rest (BBC Sport, Sky Sports). City play Everton on Tuesday 29 Dec.",
+ "open_loop": "He won the Champions League. Then PSG dropped him.",
+ "beats": [
+  {
+   "slot": "cold_open",
+   "fact": "Donnarumma was part of PSG's first Champions League win in 2025; in August 2025 PSG left him out of their UEFA Super Cup squad against Tottenham",
+   "year": "2025",
+   "numbers": {},
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.com/sport/football/articles/cyvn6nn0yljo",
+     "cached": "data/research/scrape_d34b72eb0606.json"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/45958747/gianluigi-donnarumma-psg-exit-disappointed-luis-enrique",
+     "cached": "data/research/scrape_3fa5486a3fbd.json"
+    },
+    {
+     "outlet": "AP",
+     "url": "https://apnews.com/article/psg-donnarumma-dropped-a6a5d4639e302fa734a8fc9c63729a9a",
+     "cached": "data/research/scrape_002a4a23801a.json"
+    }
+   ]
+  },
+  {
+   "slot": "setup",
+   "fact": "Donnarumma said publicly that someone had decided he could no longer be part of the group; PSG went on to retain the Champions League in 2026, beating Arsenal on penalties in the final",
+   "year": "2025-2026",
+   "numbers": {},
+   "quote": "Unfortunately someone has decided that I can no longer be part of the group and contribute to the team's success.",
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/45958747/gianluigi-donnarumma-psg-exit-disappointed-luis-enrique",
+     "cached": "data/research/scrape_3fa5486a3fbd.json"
+    },
+    {
+     "outlet": "AP",
+     "url": "https://apnews.com/article/psg-donnarumma-dropped-a6a5d4639e302fa734a8fc9c63729a9a",
+     "cached": "data/research/scrape_002a4a23801a.json"
+    },
+    {
+     "outlet": "AP",
+     "url": "https://apnews.com/live/champions-league-final-2026-paris-saint-germain-arsenal-updates",
+     "cached": "data/research/search_bd2024b5a398.json"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/49489607/2026-fc-100-donnarumma-best-goalkeepers-men-soccer",
+     "cached": "data/research/search_d88c4ceadaf6.json"
+    }
+   ]
+  },
+  {
+   "slot": "conflict",
+   "fact": "Luis Enrique took responsibility for the decision and said he wanted a different type of goalkeeper; he had signed Lucas Chevalier",
+   "year": "2025",
+   "numbers": {},
+   "quote": "We were looking for a different type of goalkeeper.",
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.com/sport/football/articles/cyvn6nn0yljo",
+     "cached": "data/research/scrape_d34b72eb0606.json"
+    },
+    {
+     "outlet": "AP",
+     "url": "https://apnews.com/article/psg-donnarumma-dropped-a6a5d4639e302fa734a8fc9c63729a9a",
+     "cached": "data/research/scrape_002a4a23801a.json"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/45958747/gianluigi-donnarumma-psg-exit-disappointed-luis-enrique",
+     "cached": "data/research/scrape_3fa5486a3fbd.json"
+    }
+   ]
+  },
+  {
+   "slot": "twist",
+   "fact": "The replacement did not keep the job: Chevalier was dropped around December 2025 and Matvei Safonov became PSG's No. 1",
+   "year": "2025-2026",
+   "numbers": {},
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "AP",
+     "url": "https://apnews.com/article/psg-safonov-goalkeeper-champions-league-a093ed8891e7dfe2807aeaa06c937b86",
+     "cached": "data/research/scrape_791516d60228.json"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/49489607/2026-fc-100-donnarumma-best-goalkeepers-men-soccer",
+     "cached": "data/research/search_d88c4ceadaf6.json"
+    }
+   ]
+  },
+  {
+   "slot": "now",
+   "fact": "On 26 December 2026 Donnarumma's throw went to Jacob Murphy, who scored; City still won 2-1 and Maresca said he may need to give him a rest",
+   "year": "2026",
+   "numbers": {
+    "score": "2-1"
+   },
+   "quote": "give him some rest",
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.com/sport/articles/cv366e94dpn1o",
+     "cached": "data/research/scrape_4165279c4f1c.json"
+    },
+    {
+     "outlet": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
+     "cached": "data/research/scrape_6d525eecabce.json"
+    },
+    {
+     "outlet": "ESPN (PA report)",
+     "url": "https://www.espn.co.uk/football/report/_/gameId/401878732",
+     "cached": "data/research/scrape_13fdef42f0d9.json"
+    }
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "text": "Unfortunately someone has decided that I can no longer be part of the group and contribute to the team's success. I am disappointed and disheartened.",
+   "who": "Gianluigi Donnarumma",
+   "when": "12 August 2025",
+   "where": "his Instagram account",
+   "source_url": "https://www.espn.com/soccer/story/_/id/45958747/gianluigi-donnarumma-psg-exit-disappointed-luis-enrique"
+  },
+  {
+   "text": "We were looking for a different type of goalkeeper.",
+   "who": "Luis Enrique",
+   "when": "12 August 2025",
+   "where": "pre-match news conference in Udine",
+   "source_url": "https://apnews.com/article/psg-donnarumma-dropped-a6a5d4639e302fa734a8fc9c63729a9a"
+  },
+  {
+   "text": "I am 100% responsible for this difficult decision.",
+   "who": "Luis Enrique",
+   "when": "12 August 2025",
+   "where": "to Sky Italy, as quoted by ESPN",
+   "source_url": "https://www.espn.com/soccer/story/_/id/45958747/gianluigi-donnarumma-psg-exit-disappointed-luis-enrique"
+  },
+  {
+   "text": "I am saying that with so many mistakes, probably I need to think to give him some rest.",
+   "who": "Enzo Maresca",
+   "when": "26 December 2026",
+   "where": "post-match news conference after Newcastle 1-2 Man City",
+   "source_url": "https://www.bbc.com/sport/articles/cv366e94dpn1o"
+  }
+ ],
+ "outro_question": "Did PSG get it right? Yes or no?",
+ "writer_notes": "Hook (9 words): \"He won the Champions League. Then PSG dropped him.\" Beat 1 (two-sided, max 12 words): \"PSG won it again without him. So were they right?\" Say 'left out' / 'dropped from the Super Cup squad', not sacked. Maresca has NOT dropped him: say 'may rest him'. Keep the tone respectful, no mocking. 'Now' beat goes stale after City v Everton (29 Dec, 20:15 GMT): re-check the line-up if posting later. 'Yesterday' is only right on 27 Dec; say 'on Boxing Day'. Long quotes go on the card.",
+ "rejected": [
+  {
+   "claim": "PSG wanted him out over a pay rise and new salary structure",
+   "reason": "ESPN 'sources said'; money and rumour"
+  },
+  {
+   "claim": "Chelsea, Man United and Inter expected to bid",
+   "reason": "transfer rumour"
+  },
+  {
+   "claim": "Six errors leading to goals this season, most of any Premier League player",
+   "reason": "BBC and Sky agree on six in all competitions, but Sky also gives four in the league and a BBC column says one counted error was later ruled a foul; not needed"
+  },
+  {
+   "claim": "Donnarumma's penalty saves won the 2025 Champions League on his own",
+   "reason": "opinion; say 'helped PSG win'"
+  },
+  {
+   "claim": "Rulli will start against Everton",
+   "reason": "not confirmed; Maresca said it is not a decision"
+  },
+  {
+   "claim": "City signed him on a five-year deal",
+   "reason": "official page seen as a search snippet only; not needed in a beat"
+  }
+ ],
+ "credits_used": 12
+}

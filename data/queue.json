@@ -1,7 +1,40 @@
 {
- "generated": "2026-12-26T23:51:46Z",
+ "generated": "2026-12-27T18:20:44Z",
  "ready": [],
- "later_today": [],
+ "later_today": [
+  {
+   "espn_id": "401879195",
+   "slug": "nottingham-forest-manchester-united",
+   "date": "2026-12-27",
+   "team": "MUN",
+   "teams_text": [
+    "Manchester United",
+    "Nottingham Forest"
+   ],
+   "competition": "English Premier League",
+   "score": null,
+   "watched": [
+    "MUN"
+   ],
+   "favourite_involved": true
+  },
+  {
+   "espn_id": "401878735",
+   "slug": "arsenal-crystal-palace",
+   "date": "2026-12-27",
+   "team": "ARS",
+   "teams_text": [
+    "Crystal Palace",
+    "Arsenal"
+   ],
+   "competition": "English Premier League",
+   "score": null,
+   "watched": [
+    "ARS"
+   ],
+   "favourite_involved": false
+  }
+ ],
  "not_making": [
   {
    "espn_id": "401878732",
@@ -65,6 +98,29 @@
    ],
    "favourite_involved": false,
    "winner_key": "TOT",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
+  },
+  {
+   "espn_id": "401878736",
+   "slug": "chelsea-coventry-city",
+   "date": "2026-12-27",
+   "team": "CHE",
+   "teams_text": [
+    "Coventry City",
+    "Chelsea"
+   ],
+   "competition": "English Premier League",
+   "score": "1-3",
+   "watched": [
+    "CHE"
+   ],
+   "favourite_involved": false,
+   "winner_key": "CHE",
    "loser_key": null,
    "banter": false,
    "banter_by_favourite": false,
