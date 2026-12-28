@@ -50,8 +50,8 @@
   "stats_control"
  ],
  "state": {
-  "round": 1,
-  "next_index": 3,
+  "round": 2,
+  "next_index": 0,
   "made": {
    "record_crisis": [
     "manchester-united-arsenal-2026-12-20"
@@ -63,8 +63,19 @@
     "aston-villa-chelsea-2026-12-21"
    ],
    "scout_file": [
-    "story-eberechi-eze-2026-12-25", "story-gianluigi-donnarumma-2026-12-27"
+    "story-eberechi-eze-2026-12-25",
+    "story-gianluigi-donnarumma-2026-12-27"
+   ],
+   "stats_control": [
+    "manchester-united-nottingham-forest-2026-12-27"
    ]
-  }
+  },
+  "fallbacks": [
+   {
+    "reel": "manchester-united-nottingham-forest-2026-12-27",
+    "from": "money_output",
+    "reason": "no fee-versus-output figure that would not mislead"
+   }
+  ]
  }
 }

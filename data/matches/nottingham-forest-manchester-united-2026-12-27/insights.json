@@ -1,0 +1,74 @@
+{
+ "match": {
+  "home": "Manchester United",
+  "away": "Nottingham Forest",
+  "home_short": "MUN",
+  "away_short": "NFO",
+  "score": "2-0",
+  "competition": "Premier League",
+  "date": "2026-12-27"
+ },
+ "headline": "Forest had more xG and more shots on target; United scored twice from corners and kept their first league clean sheet of the season",
+ "team_story": [
+  {
+   "label": "xG",
+   "home": 0.58,
+   "away": 1.01,
+   "source": "https://www.bbc.com/sport/football/live/cqkggn2yv8mgt (Match stats)"
+  },
+  {
+   "label": "shots",
+   "home": 16,
+   "away": 13,
+   "source": "https://www.bbc.com/sport/football/live/cqkggn2yv8mgt (Match stats)"
+  },
+  {
+   "label": "shots on target",
+   "home": 3,
+   "away": 4,
+   "source": "https://www.bbc.com/sport/football/live/cqkggn2yv8mgt (Match stats)"
+  }
+ ],
+ "tactical_change": {
+  "note": "Both goals from corners, 47' and 51' (no shape change claimed)",
+  "source": "shots_espn.json; https://www.skysports.com/football/news/13626810/man-utd-2-0-nottingham-forest-marcus-rashford-comes-to-mauricio-pochettinos-aid-as-united-move-out-of-relegation-zone"
+ },
+ "best_player": {
+  "name": "Marcus Rashford",
+  "team": "Manchester United",
+  "rating": 7.12,
+  "stats": [
+   [
+    "goals",
+    1
+   ],
+   [
+    "days since last United goal",
+    756
+   ],
+   [
+    "United career goals",
+    139
+   ]
+  ],
+  "source": "https://www.bbc.com/sport/football/live/cqkggn2yv8mgt (Player of the match 7.12); https://www.espn.com/soccer/report/_/gameId/401879195 (756 days); https://www.bbc.com/sport/football/articles/cqn44m149vjro (139 goals)"
+ },
+ "worst_player": null,
+ "surprise_stat": {
+  "value": 92,
+  "label": "last of the 92 English league clubs to keep a league clean sheet this season",
+  "source": "https://www.skysports.com/football/news/13626810/man-utd-2-0-nottingham-forest-marcus-rashford-comes-to-mauricio-pochettinos-aid-as-united-move-out-of-relegation-zone ; https://www.espn.com/soccer/report/_/gameId/401879195"
+ },
+ "result_context": {
+  "winner": "Manchester United",
+  "loser": "Nottingham Forest",
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [],
+ "caveats": [
+  "BBC rating is a reader average",
+  "United had a clean sheet in Europe earlier this season, so say 'league clean sheet'"
+ ]
+}

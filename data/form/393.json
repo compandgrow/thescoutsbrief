@@ -1,0 +1,73 @@
+{
+ "team_id": "393",
+ "source": "https://www.espn.co.uk/football/team/results/_/id/393",
+ "fetched_at": "2026-12-27T23:53:13Z",
+ "last": [
+  {
+   "date": "2026-12-27",
+   "opponent": "Manchester United",
+   "venue": "A",
+   "score": "0-2",
+   "result": "L",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879195"
+  },
+  {
+   "date": "2026-12-20",
+   "opponent": "Everton",
+   "venue": "H",
+   "score": "2-1",
+   "result": "W",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879198"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": "Sunderland",
+   "venue": "A",
+   "score": "2-2",
+   "result": "D",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401878741"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": "Brighton & Hove Albion",
+   "venue": "H",
+   "score": "0-0",
+   "result": "D",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401878747"
+  },
+  {
+   "date": "2026-12-02",
+   "opponent": "Hull City",
+   "venue": "A",
+   "score": "1-1",
+   "result": "D",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879220"
+  },
+  {
+   "date": "2026-11-27",
+   "opponent": "Chelsea",
+   "venue": "H",
+   "score": "3-2",
+   "result": "W",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879225"
+  }
+ ],
+ "run_newest_first": "LWDDDW",
+ "wins": 2,
+ "draws": 3,
+ "losses": 1,
+ "gaps": [],
+ "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
+}

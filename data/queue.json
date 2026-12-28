@@ -1,7 +1,6 @@
 {
- "generated": "2026-12-27T18:20:53Z",
- "ready": [],
- "later_today": [
+ "generated": "2026-12-27T23:51:51Z",
+ "ready": [
   {
    "espn_id": "401879195",
    "slug": "nottingham-forest-manchester-united",
@@ -12,29 +11,21 @@
     "Nottingham Forest"
    ],
    "competition": "English Premier League",
-   "score": null,
+   "score": "2-0",
    "watched": [
     "MUN"
    ],
-   "favourite_involved": true
-  },
-  {
-   "espn_id": "401878735",
-   "slug": "arsenal-crystal-palace",
-   "date": "2026-12-27",
-   "team": "ARS",
-   "teams_text": [
-    "Crystal Palace",
-    "Arsenal"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "ARS"
-   ],
-   "favourite_involved": false
+   "favourite_involved": true,
+   "winner_key": "MUN",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": true,
+   "why": "a favourite played"
   }
  ],
+ "later_today": [],
  "not_making": [
   {
    "espn_id": "401878732",
@@ -121,6 +112,29 @@
    ],
    "favourite_involved": false,
    "winner_key": "CHE",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
+  },
+  {
+   "espn_id": "401878735",
+   "slug": "arsenal-crystal-palace",
+   "date": "2026-12-27",
+   "team": "ARS",
+   "teams_text": [
+    "Crystal Palace",
+    "Arsenal"
+   ],
+   "competition": "English Premier League",
+   "score": "1-1",
+   "watched": [
+    "ARS"
+   ],
+   "favourite_involved": false,
+   "winner_key": null,
    "loser_key": null,
    "banter": false,
    "banter_by_favourite": false,

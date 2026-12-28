@@ -1,0 +1,142 @@
+{
+ "id": "manchester-united-nottingham-forest-2026-12-27",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": [
+  "t1",
+  "t2",
+  "t3"
+ ],
+ "experiment": "stats_control",
+ "fallback_from": "money_output",
+ "angle_source": "talking_point",
+ "fan_question": "Corner turned, or just two corners?",
+ "match": {
+  "pill": "MUN 2–0 NFO · PL",
+  "league": "PL"
+ },
+ "beats": [
+  {
+   "say": "Ninety-two clubs. United were last to a league clean sheet.",
+   "emotion": "smug",
+   "card": {
+    "type": "kinetic",
+    "kicker": "UNITED 2–0 FOREST · THIS SEASON",
+    "text": "UNITED: *92ND*\nOF 92 FOR A\nLEAGUE CLEAN\nSHEET",
+    "stamp": "AT LAST",
+    "source": "Sky Sports · ESPN",
+    "stamp_dy": 30
+   },
+   "max_pause": 0.25,
+   "hit": true
+  },
+  {
+   "say": "And Forest had more shots on target.",
+   "emotion": "shocked",
+   "card": {
+    "type": "compare",
+    "kicker": "SO WHO CREATED MORE?",
+    "teams": [
+     "UNITED",
+     "FOREST"
+    ],
+    "rows": [
+     {
+      "label": "SHOTS ON TARGET",
+      "a": 3,
+      "b": 4,
+      "fa": "3",
+      "fb": "4"
+     },
+     {
+      "label": "xG",
+      "a": 0.58,
+      "b": 1.01,
+      "fa": "0.58",
+      "fb": "1.01"
+     }
+    ],
+    "source": "BBC Sport Opta"
+   },
+   "max_pause": 0.25
+  },
+  {
+   "say": "The fix? Two corners in four minutes. Open play is so overrated.",
+   "emotion": "smug",
+   "card": {
+    "type": "stat",
+    "kicker": "BOTH GOALS FROM CORNERS",
+    "value": "2",
+    "unit": "goals",
+    "label": "*47'* and *51'*",
+    "sub": "Tielemans, then Rashford",
+    "source": "ESPN shot map · Sky Sports"
+   },
+   "max_pause": 0.25
+  },
+  {
+   "say": "Rashford! His first United goal in seven hundred and fifty-six days.",
+   "emotion": "excited",
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "PLAYER OF THE MATCH",
+    "name": "Rashford",
+    "team": "Manchester United",
+    "stats": [
+     [
+      "goals tonight",
+      "1"
+     ],
+     [
+      "days since last United goal",
+      "756"
+     ],
+     [
+      "United career goals",
+      "139"
+     ],
+     [
+      "BBC reader rating",
+      "7.12"
+     ]
+    ],
+    "source": "BBC Sport · ESPN"
+   },
+   "max_pause": 0.25,
+   "hit": true
+  },
+  {
+   "say": "Forest's five-game unbeaten run? Gone. Send this to your Forest mate.",
+   "emotion": "laughing",
+   "card": {
+    "type": "stat",
+    "kicker": "UNBEATEN RUN: OVER",
+    "value": "5",
+    "unit": "games",
+    "label": "Forest, until *tonight*",
+    "sub": "Send this to your Forest mate",
+    "source": "ESPN"
+   },
+   "max_pause": 0.25
+  },
+  {
+   "say": "United are out of the drop zone, by one point. Corner turned, or just two corners?",
+   "emotion": "happy",
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "CORNER TURNED\nOR *TWO CORNERS*?",
+    "size": 92,
+    "source": "Sky Sports · ESPN"
+   },
+   "max_pause": 0.25,
+   "emote": [
+    [
+     2.5,
+     "smug"
+    ]
+   ]
+  }
+ ]
+}

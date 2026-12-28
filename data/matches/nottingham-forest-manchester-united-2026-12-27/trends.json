@@ -1,0 +1,98 @@
+{
+ "match": "MUN 2-0 NFO",
+ "generated_at": "2026-12-28T00:00:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "MUN",
+   "type": "milestone",
+   "claim": "United were the last of the 92 clubs to keep a league clean sheet this season",
+   "numbers": {
+    "clubs": 92
+   },
+   "strength": "medium",
+   "sources": [
+    {
+     "what": "Sky report",
+     "url": "https://www.skysports.com/football/news/13626810/man-utd-2-0-nottingham-forest-marcus-rashford-comes-to-mauricio-pochettinos-aid-as-united-move-out-of-relegation-zone"
+    },
+    {
+     "what": "ESPN report",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401879195"
+    }
+   ],
+   "use_for": "hook"
+  },
+  {
+   "id": "t2",
+   "team": "MUN",
+   "type": "storyline",
+   "claim": "United moved to 17th, out of the relegation zone, one point above the drop",
+   "numbers": {
+    "position": 17,
+    "margin": 1
+   },
+   "strength": "medium",
+   "sources": [
+    {
+     "what": "Sky report (one point above)",
+     "url": "https://www.skysports.com/football/news/13626810/man-utd-2-0-nottingham-forest-marcus-rashford-comes-to-mauricio-pochettinos-aid-as-united-move-out-of-relegation-zone"
+    },
+    {
+     "what": "ESPN (17th)",
+     "url": "https://global.espn.com/football/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest"
+    }
+   ],
+   "use_for": "context"
+  },
+  {
+   "id": "t3",
+   "team": "NFO",
+   "type": "form",
+   "claim": "Forest's five-match unbeaten run ended",
+   "numbers": {
+    "unbeaten": 5
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "data/form/393.json",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/393"
+    },
+    {
+     "what": "ESPN report",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401879195"
+    }
+   ],
+   "use_for": "context"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": []
+ },
+ "rejected": [
+  {
+   "claim": "Rashford to Bayern",
+   "reason": "transfer rumour"
+  },
+  {
+   "claim": "Rashford night out / discipline",
+   "reason": "off-pitch life"
+  },
+  {
+   "claim": "first shutout in any competition",
+   "reason": "false: clean sheet v Sabah in September (BBC preview)"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Corner turned, or just two corners?",
+  "data_answer": "Two corner goals, but 0.58 xG to Forest's 1.01",
+  "hook_angle": "92 clubs. United were last to a clean sheet."
+ },
+ "credits_used": 0,
+ "notes": "Reddit step attempted: engine/reddit.py match and club MUN returned RSS 404; digest also failed. No fan buzz available."
+}
