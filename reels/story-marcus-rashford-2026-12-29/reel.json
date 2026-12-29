@@ -12,33 +12,27 @@
  },
  "beats": [
   {
-   "say": "Rashford? His old boss would pick a coach, sixty-three, first.",
+   "say": "Rashford? His boss preferred a coach, sixty-three.",
    "emotion": "shocked",
    "max_pause": 0.15,
    "pause_after": 0.2,
    "hit": true,
-   "tempo": 1.11,
+   "tempo": 1.27,
    "card": {
     "type": "kinetic",
     "kicker": "SCOUT FILES #19 · RASHFORD",
-    "text": "RASHFORD?\nHIS OLD BOSS\nWOULD PICK A\nCOACH, *63*, FIRST.",
+    "text": "RASHFORD?\nHIS BOSS\nPREFERRED A\nCOACH, *63*.",
     "size": 72,
-    "stamp": "CASE OPEN",
-    "stamp_dy": 30,
     "source": "The Guardian, BBC Sport",
     "word_at": [
      0,
-     0.4,
-     0.6,
-     0.8,
-     1.0,
-     1.25,
-     1.45,
-     1.6,
-     2.0,
-     2.6
-    ],
-    "stamp_at": 2.2
+     0.7,
+     0.9,
+     1.35,
+     1.95,
+     2.05,
+     2.25
+    ]
    }
   },
   {
@@ -72,7 +66,7 @@
       "beat": 1,
       "at": 2.0,
       "big": "63",
-      "text": "Coach Vital's age",
+      "text": "Goalkeeper coach's age",
       "size": 72,
       "w": 300
      },
@@ -149,7 +143,7 @@
       "y": 282,
       "rot": -6,
       "beat": 4,
-      "at": 1.0,
+      "at": 1.7,
       "text": "HE'S BACK",
       "w": 510
      }
@@ -188,7 +182,7 @@
       "y": 28,
       "rot": -2,
       "beat": 5,
-      "at": 2.8,
+      "at": 5.4,
       "big": "756",
       "text": "Days between United goals",
       "size": 88,

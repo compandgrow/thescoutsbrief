@@ -126,6 +126,13 @@
    "club_key": "PSG",
    "zernio_post": "6b3156f58baa41ac22e82fac",
    "scheduled_for": "2026-12-27T19:20:00Z"
+  },
+  {
+   "id": "marcus-rashford-2026-12-29",
+   "player": "Marcus Rashford",
+   "club_key": "MUN",
+   "zernio_post": "6b33f986fa77c5877ae9a26a",
+   "scheduled_for": "2026-12-29T19:18:00Z"
   }
  ],
  "skipped": [
