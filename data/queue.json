@@ -1,7 +1,8 @@
 {
- "generated": "2026-12-29T17:51:35Z",
+ "generated": "2026-12-29T23:52:19Z",
  "ready": [],
- "later_today": [
+ "later_today": [],
+ "not_making": [
   {
    "espn_id": "401879192",
    "slug": "manchester-city-everton",
@@ -12,11 +13,18 @@
     "Manchester City"
    ],
    "competition": "English Premier League",
-   "score": null,
+   "score": "0-0",
    "watched": [
     "MCI"
    ],
-   "favourite_involved": false
+   "favourite_involved": false,
+   "winner_key": null,
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
   },
   {
    "espn_id": "401879186",
@@ -28,12 +36,18 @@
     "Brighton & Hove Albion"
    ],
    "competition": "English Premier League",
-   "score": null,
+   "score": "1-1",
    "watched": [
     "TOT"
    ],
-   "favourite_involved": false
+   "favourite_involved": false,
+   "winner_key": null,
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
   }
- ],
- "not_making": []
+ ]
 }

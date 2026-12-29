@@ -1,51 +1,6 @@
 {
- "generated": "2026-12-28T23:51:29Z",
+ "generated": "2026-12-29T23:52:19Z",
  "fixtures": [
-  {
-   "espn_id": "401879195",
-   "slug": "nottingham-forest-manchester-united",
-   "date": "2026-12-27",
-   "team": "MUN",
-   "teams_text": [
-    "Manchester United",
-    "Nottingham Forest"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "MUN"
-   ]
-  },
-  {
-   "espn_id": "401878736",
-   "slug": "chelsea-coventry-city",
-   "date": "2026-12-27",
-   "team": "CHE",
-   "teams_text": [
-    "Coventry City",
-    "Chelsea"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "CHE"
-   ]
-  },
-  {
-   "espn_id": "401878735",
-   "slug": "arsenal-crystal-palace",
-   "date": "2026-12-27",
-   "team": "ARS",
-   "teams_text": [
-    "Crystal Palace",
-    "Arsenal"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "ARS"
-   ]
-  },
   {
    "espn_id": "401879192",
    "slug": "manchester-city-everton",
@@ -694,6 +649,21 @@
    ]
   },
   {
+   "espn_id": "401882730",
+   "slug": "real-madrid-malaga",
+   "date": "2027-01-16",
+   "team": "RMA",
+   "teams_text": [
+    "M\u00e1laga",
+    "Real Madrid"
+   ],
+   "competition": "Spanish LALIGA",
+   "score": null,
+   "watched": [
+    "RMA"
+   ]
+  },
+  {
    "espn_id": "401884669",
    "slug": "bayern-munich-eintracht-frankfurt",
    "date": "2027-01-16",
@@ -706,6 +676,21 @@
    "score": null,
    "watched": [
     "BAY"
+   ]
+  },
+  {
+   "espn_id": "401882736",
+   "slug": "real-sociedad-atletico-madrid",
+   "date": "2027-01-16",
+   "team": "ATM",
+   "teams_text": [
+    "Atl\u00e9tico de Madrid",
+    "Real Sociedad"
+   ],
+   "competition": "Spanish LALIGA",
+   "score": null,
+   "watched": [
+    "ATM"
    ]
   },
   {
@@ -739,21 +724,6 @@
    ]
   },
   {
-   "espn_id": "401882730",
-   "slug": "real-madrid-malaga",
-   "date": "2027-01-17",
-   "team": "RMA",
-   "teams_text": [
-    "M\u00e1laga",
-    "Real Madrid"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": null,
-   "watched": [
-    "RMA"
-   ]
-  },
-  {
    "espn_id": "401882733",
    "slug": "elche-barcelona",
    "date": "2027-01-17",
@@ -766,21 +736,6 @@
    "score": null,
    "watched": [
     "BAR"
-   ]
-  },
-  {
-   "espn_id": "401882736",
-   "slug": "real-sociedad-atletico-madrid",
-   "date": "2027-01-17",
-   "team": "ATM",
-   "teams_text": [
-    "Atl\u00e9tico de Madrid",
-    "Real Sociedad"
-   ],
-   "competition": "Spanish LALIGA",
-   "score": null,
-   "watched": [
-    "ATM"
    ]
   },
   {
