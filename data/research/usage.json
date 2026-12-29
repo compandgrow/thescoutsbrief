@@ -4415,7 +4415,7 @@
   ]
  },
  "2026-12": {
-  "credits": 445,
+  "credits": 458,
   "calls": [
    {
     "at": "2026-12-01T17:48:38Z",
@@ -12136,6 +12136,146 @@
     "at": "2026-12-28T23:51:29Z",
     "what": "local scrape https://www.espn.co.uk/football/team/fixtures/_/id/160",
     "credits": 0
+   },
+   {
+    "at": "2026-12-29T17:51:23Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/364",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-29T17:51:24Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/360",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-29T17:51:25Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/382",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-29T17:51:26Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/363",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-29T17:51:27Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/359",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-29T17:51:28Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/367",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-29T17:51:29Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/86",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-29T17:51:30Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/83",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-29T17:51:31Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/132",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-29T17:51:32Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/1068",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-29T17:51:33Z",
+    "what": "local scrape https://www.espn.co.uk/football/team/results/_/id/160",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-29T17:51:34Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401879192/manchester-city-everton",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-29T17:51:35Z",
+    "what": "local scrape https://www.espn.co.uk/football/match/_/gameId/401879186/brighton-hove-albion-tottenham-hotspur",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-29T17:53:09Z",
+    "what": "search Marcus Rashford Barcelona Manchester United December 2026",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-29T17:53:10Z",
+    "what": "search Rashford Amorim 'rather put Vital on the bench'",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-29T17:53:17Z",
+    "what": "scrape https://www.espn.com/soccer/report/_/gameId/401879195",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-29T17:53:18Z",
+    "what": "local scrape https://www.bbc.com/sport/football/articles/c0m1lemv8w7o",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-29T17:53:19Z",
+    "what": "local scrape https://www.theguardian.com/football/2025/jan/26/ruben-amorim-i-would-put-63-year-old-on-bench-instead-of-marcus-rashford",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-29T17:53:20Z",
+    "what": "local scrape https://www.bbc.com/sport/football/articles/cm4gnnn93nzgo",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-29T17:53:22Z",
+    "what": "local scrape https://www.skysports.com/football/news/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-29T17:53:26Z",
+    "what": "scrape https://www.espn.com/soccer/story/_/id/50899934/marcus-rashford-man-united-youri-tielemans",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-29T17:53:48Z",
+    "what": "search Rashford scores first Manchester United goal since December 2024, Forest, Barcelona loan, Amorim",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-29T17:54:03Z",
+    "what": "scrape https://www.reuters.com/sports/soccer/rashford-ends-two-year-goal-drought-man-united-escape-relegation-zone-2026-12-27/",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-29T17:54:04Z",
+    "what": "local scrape https://www.theguardian.com/football/2026/dec/28/marcus-rashford-manchester-united-redemption-arc",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-29T17:54:08Z",
+    "what": "scrape https://www.espn.com/football/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest",
+    "credits": 1
+   },
+   {
+    "at": "2026-12-29T17:54:09Z",
+    "what": "search Rashford free-kick Clasico Barcelona win La Liga title May 2026",
+    "credits": 2
+   },
+   {
+    "at": "2026-12-29T17:54:17Z",
+    "what": "local scrape https://www.skysports.com/football/news/13541602/barcelona-2-0-real-madrid-marcus-rashford-free-kick-helps-the-barca-clinch-laliga-title-with-el-clasico-triumph",
+    "credits": 0
+   },
+   {
+    "at": "2026-12-29T17:54:24Z",
+    "what": "scrape https://www.espn.com/soccer/story/_/id/48736533/marcus-rashford-goal-laliga-clincher-perfect-ending",
+    "credits": 1
    }
   ]
  }

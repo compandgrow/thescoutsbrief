@@ -1,0 +1,183 @@
+{
+ "id": "marcus-rashford-2026-12-29",
+ "player": "Marcus Rashford",
+ "club_key": "MUN",
+ "angle": "His own manager said he'd rather put a 63-year-old goalkeeper coach on the bench. Two loans and a LaLiga title later, he scored for Manchester United again, 756 days after his last goal for them.",
+ "why_now": "in the news: on 27 Dec 2026 Rashford scored his first Manchester United goal in 756 days in a 2-0 win over Nottingham Forest (Reuters, ESPN). Reddit digest unavailable today.",
+ "open_loop": "His manager said he would pick the 63-year-old goalkeeper coach first. So how is he scoring for United again?",
+ "beats": [
+  {
+   "slot": "cold_open",
+   "fact": "In January 2025 Ruben Amorim, then Manchester United manager, said he would put his 63-year-old goalkeeper coach Jorge Vital on the bench before a player who did not give the maximum every day, after leaving Rashford out again",
+   "year": "2025",
+   "numbers": {
+    "coach_age": 63
+   },
+   "quote": "I will put Vital [on the bench] before I put a player that doesn't give the maximum every day so I will not change in that.",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2025/jan/26/ruben-amorim-i-would-put-63-year-old-on-bench-instead-of-marcus-rashford",
+     "cached": "data/research/scrape_2c850bdc9b0b.json"
+    },
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.com/sport/football/articles/c0m1lemv8w7o",
+     "cached": "data/research/scrape_8f22e89462e0.json"
+    }
+   ]
+  },
+  {
+   "slot": "setup",
+   "fact": "Rashford was loaned out, first to Aston Villa and then to Barcelona",
+   "year": "2025",
+   "numbers": {
+    "loans": 2
+   },
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com/sports/soccer/rashford-ends-two-year-goal-drought-man-united-escape-relegation-zone-2026-12-27/",
+     "cached": "data/research/scrape_ff92bf8f6f24.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/dec/28/marcus-rashford-manchester-united-redemption-arc",
+     "cached": "data/research/scrape_01f2f92089c9.json"
+    }
+   ]
+  },
+  {
+   "slot": "conflict",
+   "fact": "On 10 May 2026 Rashford opened the scoring with a free-kick as Barcelona beat Real Madrid 2-0 and clinched the LaLiga title",
+   "year": "2026",
+   "numbers": {
+    "score": "2-0"
+   },
+   "quote": "This is the perfect way I want it to end",
+   "sources": [
+    {
+     "outlet": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13541602/barcelona-2-0-real-madrid-marcus-rashford-free-kick-helps-the-barca-clinch-laliga-title-with-el-clasico-triumph",
+     "cached": "data/research/scrape_314d667dcdea.json"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/48736533/marcus-rashford-goal-laliga-clincher-perfect-ending",
+     "cached": "data/research/scrape_055e8e6fdd1f.json"
+    }
+   ]
+  },
+  {
+   "slot": "twist",
+   "fact": "He did not stay: in summer 2026 he was back at Manchester United and was reintegrated",
+   "year": "2026",
+   "numbers": {},
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "ESPN (PA)",
+     "url": "https://www.espn.com/soccer/story/_/id/50899934/marcus-rashford-man-united-youri-tielemans",
+     "cached": "data/research/scrape_edfbbcb94dc4.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/dec/28/marcus-rashford-manchester-united-redemption-arc",
+     "cached": "data/research/scrape_01f2f92089c9.json"
+    }
+   ]
+  },
+  {
+   "slot": "now",
+   "fact": "On 27 December 2026 he scored against Nottingham Forest in a 2-0 win, his first Manchester United goal in 756 days; Mauricio Pochettino, now the manager, said Rashford can be decisive",
+   "year": "2026",
+   "numbers": {
+    "days_since_last_united_goal": 756,
+    "score": "2-0"
+   },
+   "quote": "Marcus can be decisive for us, scoring goals and always being a threat to the opponent",
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com/sports/soccer/rashford-ends-two-year-goal-drought-man-united-escape-relegation-zone-2026-12-27/",
+     "cached": "data/research/scrape_ff92bf8f6f24.json"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/football/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest",
+     "cached": "data/research/scrape_163fd665baa4.json"
+    },
+    {
+     "outlet": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
+     "cached": "data/research/scrape_3cfdff9caa20.json"
+    }
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "text": "I will put Vital [on the bench] before I put a player that doesn't give the maximum every day so I will not change in that.",
+   "who": "Ruben Amorim",
+   "when": "26 January 2025",
+   "where": "post-match, after Manchester United's 1-0 win at Fulham",
+   "source_url": "https://www.theguardian.com/football/2025/jan/26/ruben-amorim-i-would-put-63-year-old-on-bench-instead-of-marcus-rashford"
+  },
+  {
+   "text": "This is the perfect way I want it to end",
+   "who": "Marcus Rashford",
+   "when": "10 May 2026",
+   "where": "speaking to ESPN after the Clasico at Camp Nou",
+   "source_url": "https://www.espn.com/soccer/story/_/id/48736533/marcus-rashford-goal-laliga-clincher-perfect-ending"
+  },
+  {
+   "text": "Marcus can be decisive for us, scoring goals and always being a threat to the opponent",
+   "who": "Mauricio Pochettino",
+   "when": "27-28 December 2026",
+   "where": "after the 2-0 win over Nottingham Forest",
+   "source_url": "https://www.skysports.com/football/news/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest"
+  }
+ ],
+ "outro_question": "Keep him or cash in: should United let Rashford leave again?",
+ "script_notes": [
+  "Manchester United play Sunderland on Wednesday 30 December (Guardian, ESPN). Check that result before posting; say '27 December', not 'his last match'.",
+  "Amorim's words are about effort on a football level. Do not paraphrase as 'lazy'. BBC has a slightly different wording of the quote; use the Guardian text above verbatim.",
+  "Say 'clinched the title', not 'won the title with that goal'. Barcelona also scored a second (Ferran Torres)."
+ ],
+ "rejected": [
+  {
+   "claim": "Rashford was pictured at a London nightclub and Pochettino spoke to him (BBC, 18 Dec 2026)",
+   "reason": "private life"
+  },
+  {
+   "claim": "Bayern Munich want to loan him",
+   "reason": "transfer gossip / no contact made"
+  },
+  {
+   "claim": "Barcelona opted against triggering the clause to buy him",
+   "reason": "one source only (BBC)"
+  },
+  {
+   "claim": "Hip injury since the World Cup and two months out",
+   "reason": "health; not needed"
+  },
+  {
+   "claim": "Salary figure",
+   "reason": "money outside the story; one source"
+  },
+  {
+   "claim": "Barcelona league assists (7 or 10)",
+   "reason": "outlets give different figures"
+  },
+  {
+   "claim": "It was his first league title",
+   "reason": "one source only (ESPN)"
+  },
+  {
+   "claim": "Dropped by Ten Hag for timekeeping",
+   "reason": "one source only (Guardian); not needed"
+  }
+ ],
+ "credits_used": 13
+}

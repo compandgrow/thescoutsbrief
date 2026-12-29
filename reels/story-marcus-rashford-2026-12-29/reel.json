@@ -1,0 +1,255 @@
+{
+ "id": "story-marcus-rashford-2026-12-29",
+ "series": "scout-files",
+ "story_id": "marcus-rashford-2026-12-29",
+ "format_version": "story-2",
+ "experiment": "scout_file",
+ "presenter": "frog2d",
+ "music": "noir",
+ "match": {
+  "pill": "SCOUT FILES #19 · RASHFORD",
+  "league": "STORY"
+ },
+ "beats": [
+  {
+   "say": "Rashford? His old boss would pick a coach, sixty-three, first.",
+   "emotion": "shocked",
+   "max_pause": 0.15,
+   "pause_after": 0.2,
+   "hit": true,
+   "tempo": 1.11,
+   "card": {
+    "type": "kinetic",
+    "kicker": "SCOUT FILES #19 · RASHFORD",
+    "text": "RASHFORD?\nHIS OLD BOSS\nWOULD PICK A\nCOACH, *63*, FIRST.",
+    "size": 72,
+    "stamp": "CASE OPEN",
+    "stamp_dy": 30,
+    "source": "The Guardian, BBC Sport",
+    "word_at": [
+     0,
+     0.4,
+     0.6,
+     0.8,
+     1.0,
+     1.25,
+     1.45,
+     1.6,
+     2.0,
+     2.6
+    ],
+    "stamp_at": 2.2
+   }
+  },
+  {
+   "say": "Ruben Amorim's reason was effort, every day. Fair, or harsh?",
+   "emotion": "smug",
+   "max_pause": 0.15,
+   "pause_after": 0.2,
+   "tempo": 1.08,
+   "card": {
+    "type": "board",
+    "kicker": "THE EVIDENCE",
+    "source": "The Guardian, BBC Sport, Reuters",
+    "safe_h": 430,
+    "items": [
+     {
+      "kind": "quote",
+      "x": 30,
+      "y": 4,
+      "rot": -0.8,
+      "beat": 1,
+      "at": 0.3,
+      "text": "I will put Vital [on the bench] before I put a player that doesn't give the *maximum every day* so I will not change in that.",
+      "who": "Ruben Amorim, 26 January 2025",
+      "w": 920
+     },
+     {
+      "kind": "note",
+      "x": 40,
+      "y": 278,
+      "rot": -2,
+      "beat": 1,
+      "at": 2.0,
+      "big": "63",
+      "text": "Coach Vital's age",
+      "size": 72,
+      "w": 300
+     },
+     {
+      "kind": "clip",
+      "x": 410,
+      "y": 286,
+      "rot": 1.5,
+      "beat": 2,
+      "at": 0.3,
+      "head": "TWO LOANS",
+      "text": "Aston Villa, then Barcelona.",
+      "w": 550
+     }
+    ],
+    "strings": [
+     [
+      0,
+      1,
+      0.3
+     ],
+     [
+      1,
+      2,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Two loans followed. Aston Villa, then Barcelona.",
+   "emotion": "neutral",
+   "max_pause": 0.15,
+   "pause_after": 0.2
+  },
+  {
+   "say": "May: his free kick against Real Madrid. Barça clinch the title.",
+   "emotion": "excited",
+   "max_pause": 0.15,
+   "pause_after": 0.2,
+   "hit": true,
+   "card": {
+    "type": "board",
+    "kicker": "SPAIN",
+    "source": "Sky Sports, ESPN, The Guardian",
+    "safe_h": 430,
+    "items": [
+     {
+      "kind": "clip",
+      "x": 30,
+      "y": 30,
+      "rot": -1.5,
+      "beat": 3,
+      "at": 0.3,
+      "head": "BARÇA 2-0 REAL MADRID",
+      "text": "Rashford opens the scoring with a free-kick. LaLiga title clinched.",
+      "sub": "10 May 2026",
+      "w": 540
+     },
+     {
+      "kind": "quote",
+      "x": 650,
+      "y": 8,
+      "rot": 1.5,
+      "beat": 3,
+      "at": 2.2,
+      "text": "This is the *perfect way* I want it to end",
+      "who": "Rashford to ESPN",
+      "w": 310
+     },
+     {
+      "kind": "stamp",
+      "x": 40,
+      "y": 282,
+      "rot": -6,
+      "beat": 4,
+      "at": 1.0,
+      "text": "HE'S BACK",
+      "w": 510
+     }
+    ],
+    "strings": [
+     [
+      0,
+      1,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "say": "But here's the twist. He came back to United.",
+   "emotion": "smug",
+   "max_pause": 0.15,
+   "pause_after": 0.2,
+   "hit": true
+  },
+  {
+   "say": "Twenty-seventh of December, against Forest, he scores. His first United goal in seven hundred and fifty-six days.",
+   "emotion": "shocked",
+   "max_pause": 0.15,
+   "pause_after": 0.2,
+   "hit": true,
+   "card": {
+    "type": "board",
+    "kicker": "27 DECEMBER",
+    "source": "Reuters, ESPN, Sky Sports",
+    "safe_h": 430,
+    "items": [
+     {
+      "kind": "note",
+      "x": 30,
+      "y": 28,
+      "rot": -2,
+      "beat": 5,
+      "at": 2.8,
+      "big": "756",
+      "text": "Days between United goals",
+      "size": 88,
+      "w": 420
+     },
+     {
+      "kind": "clip",
+      "x": 530,
+      "y": 32,
+      "rot": 2,
+      "beat": 5,
+      "at": 0.3,
+      "head": "UNITED 2-0 FOREST",
+      "text": "Rashford scores.",
+      "sub": "27 December 2026",
+      "w": 430
+     },
+     {
+      "kind": "quote",
+      "x": 30,
+      "y": 234,
+      "rot": -0.8,
+      "beat": 6,
+      "at": 0.4,
+      "text": "Marcus can be *decisive for us*, scoring goals and always being a threat to the opponent",
+      "who": "Mauricio Pochettino, December 2026",
+      "w": 920
+     }
+    ],
+    "strings": [
+     [
+      1,
+      0,
+      0.3
+     ],
+     [
+      0,
+      2,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "say": "His new manager, Pochettino, says he can be decisive.",
+   "emotion": "excited",
+   "max_pause": 0.15,
+   "pause_after": 0.2
+  },
+  {
+   "say": "So keep him, or cash in? Send this to a City fan who wrote him off. Follow for the next Scout File.",
+   "emotion": "happy",
+   "max_pause": 0.15,
+   "pause_after": 0.2,
+   "card": {
+    "type": "outro",
+    "kicker": "YOUR VERDICT · RASHFORD",
+    "text": "KEEP HIM\nOR *CASH IN*?",
+    "size": 120,
+    "source": "The Guardian, Reuters, ESPN, Sky Sports"
+   }
+  }
+ ]
+}
