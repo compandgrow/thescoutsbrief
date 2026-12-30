@@ -1,53 +1,71 @@
 {
- "generated": "2026-12-29T23:52:19Z",
+ "generated": "2026-12-30T17:52:04Z",
  "ready": [],
- "later_today": [],
- "not_making": [
+ "later_today": [
   {
-   "espn_id": "401879192",
-   "slug": "manchester-city-everton",
-   "date": "2026-12-29",
-   "team": "MCI",
+   "espn_id": "401879194",
+   "slug": "liverpool-aston-villa",
+   "date": "2026-12-30",
+   "team": "LIV",
    "teams_text": [
-    "Everton",
-    "Manchester City"
+    "Aston Villa",
+    "Liverpool"
    ],
    "competition": "English Premier League",
-   "score": "0-0",
+   "score": null,
    "watched": [
-    "MCI"
+    "LIV"
    ],
-   "favourite_involved": false,
-   "winner_key": null,
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": false,
-   "why": "rival didn't lose to an unwatched club"
+   "favourite_involved": false
   },
   {
-   "espn_id": "401879186",
-   "slug": "brighton-hove-albion-tottenham-hotspur",
-   "date": "2026-12-29",
-   "team": "TOT",
+   "espn_id": "401879188",
+   "slug": "sunderland-manchester-united",
+   "date": "2026-12-30",
+   "team": "MUN",
    "teams_text": [
-    "Tottenham Hotspur",
-    "Brighton & Hove Albion"
+    "Manchester United",
+    "Sunderland"
    ],
    "competition": "English Premier League",
-   "score": "1-1",
+   "score": null,
    "watched": [
-    "TOT"
+    "MUN"
    ],
-   "favourite_involved": false,
-   "winner_key": null,
-   "loser_key": null,
-   "banter": false,
-   "banter_by_favourite": false,
-   "favourite_lost": false,
-   "make_reel": false,
-   "why": "rival didn't lose to an unwatched club"
+   "favourite_involved": true
+  },
+  {
+   "espn_id": "401879189",
+   "slug": "chelsea-ipswich-town",
+   "date": "2026-12-30",
+   "team": "CHE",
+   "teams_text": [
+    "Ipswich Town",
+    "Chelsea"
+   ],
+   "competition": "English Premier League",
+   "score": null,
+   "watched": [
+    "CHE"
+   ],
+   "favourite_involved": false
+  },
+  {
+   "espn_id": "401879191",
+   "slug": "arsenal-fulham",
+   "date": "2026-12-30",
+   "team": "ARS",
+   "teams_text": [
+    "Fulham",
+    "Arsenal"
+   ],
+   "competition": "English Premier League",
+   "score": null,
+   "watched": [
+    "ARS"
+   ],
+   "favourite_involved": false
   }
- ]
+ ],
+ "not_making": []
 }
