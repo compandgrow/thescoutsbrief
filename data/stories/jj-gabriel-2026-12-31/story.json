@@ -1,0 +1,223 @@
+{
+ "id": "jj-gabriel-2026-12-31",
+ "player": "JJ Gabriel",
+ "club_key": "RMA",
+ "angle": "He scored a hat-trick for Manchester United's youth team, asked to leave days later without a competitive first-team appearance, and now joins Real Madrid at 16.",
+ "why_now": "Both clubs confirmed the move on 31 December 2026 (manutd.com, BBC, Sky, ESPN). Reddit digest unavailable (404).",
+ "open_loop": "A hat-trick for United. Then he asked to leave. Why?",
+ "beats": [
+  {
+   "slot": "cold_open",
+   "fact": "Gabriel scored a hat-trick for Manchester United's Under-19s in the UEFA Youth League against Sabah FK on 10 September 2026 (5-0); days later (reported 15 September) he asked to leave. It was his last United appearance",
+   "year": "2026",
+   "numbers": {
+    "goals": 3
+   },
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cx2zp5zkl1lo",
+     "cached": "data/research/scrape_c90263247566.json"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.co.uk/football/story/_/id/49894218/jj-gabriel-scores-hat-trick-uefa-youth-league-debut-man-united",
+     "cached": "data/research/scrape_7f06722f3c50.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/sep/15/manchester-united-jj-gabriel-asks-to-leave",
+     "cached": "data/research/scrape_4d1ad007347b.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/nov/17/jj-gabriel-confirms-manchester-united-exit-video",
+     "cached": "data/research/scrape_64a07c16f779.json"
+    },
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro",
+     "cached": "data/research/scrape_f35c05b1f8c0.json"
+    }
+   ]
+  },
+  {
+   "slot": "setup",
+   "fact": "Real Madrid and Manchester United confirmed on 31 December 2026 a deal for the 16-year-old, subject to international clearance and registration; three-year contract; he joins Madrid's youth academy",
+   "year": "2026",
+   "numbers": {
+    "age": 16,
+    "contract_years": 3
+   },
+   "quote": "JJ’s welfare has always remained the club’s absolute priority and everyone at Manchester United wishes him well for the next stage of his career.",
+   "sources": [
+    {
+     "outlet": "Manchester United (official)",
+     "url": "https://www.manutd.com/en/news/jj-gabriel-departs",
+     "cached": "data/research/scrape_824b2062a023.json"
+    },
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro",
+     "cached": "data/research/scrape_f35c05b1f8c0.json"
+    },
+    {
+     "outlet": "Sky Sports",
+     "url": "https://www.skysports.com/transfer/news/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
+     "cached": "data/research/scrape_d3a2a6ae7136.json"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.co.uk/football/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid",
+     "cached": "data/research/scrape_55e044ba60d7.json"
+    }
+   ]
+  },
+  {
+   "slot": "conflict",
+   "fact": "United's youth team had 44 shots in that Sabah game; Sabah had none",
+   "year": "2026",
+   "numbers": {
+    "shots": 44,
+    "score": "5-0"
+   },
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cx2zp5zkl1lo",
+     "cached": "data/research/scrape_c90263247566.json"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.co.uk/football/story/_/id/49894218/jj-gabriel-scores-hat-trick-uefa-youth-league-debut-man-united",
+     "cached": "data/research/scrape_7f06722f3c50.json"
+    }
+   ]
+  },
+  {
+   "slot": "conflict",
+   "fact": "He never played a competitive game for United's first team; United believe they did everything they could to show him a pathway to it",
+   "year": "2026",
+   "numbers": {
+    "competitive_senior_games": 0
+   },
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro",
+     "cached": "data/research/scrape_f35c05b1f8c0.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/nov/17/jj-gabriel-confirms-manchester-united-exit-video",
+     "cached": "data/research/scrape_64a07c16f779.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/sep/15/manchester-united-jj-gabriel-asks-to-leave",
+     "cached": "data/research/scrape_4d1ad007347b.json"
+    },
+    {
+     "outlet": "Sky Sports",
+     "url": "https://www.skysports.com/transfer/news/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
+     "cached": "data/research/scrape_d3a2a6ae7136.json"
+    }
+   ]
+  },
+  {
+   "slot": "conflict",
+   "fact": "He asked to leave a day before United planned to include him in the first-team squad for the Carabao Cup tie v Brighton (16 September 2026). His camp did not believe he would get to play",
+   "year": "2026",
+   "numbers": {},
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/sep/15/manchester-united-jj-gabriel-asks-to-leave",
+     "cached": "data/research/scrape_4d1ad007347b.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/nov/17/jj-gabriel-confirms-manchester-united-exit-video",
+     "cached": "data/research/scrape_64a07c16f779.json"
+    },
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro",
+     "cached": "data/research/scrape_f35c05b1f8c0.json"
+    }
+   ]
+  },
+  {
+   "slot": "twist",
+   "fact": "Last season he became the youngest-ever winner of United's Jimmy Murphy young player of the year award",
+   "year": "2026",
+   "numbers": {},
+   "quote": null,
+   "sources": [
+    {
+     "outlet": "Manchester United (official, search extract)",
+     "url": "https://manutd.com/en/news/jimmy-murphy-player-of-the-year-goes-to-gabriel-2025-26",
+     "cached": "data/research/search_2e7866128dfd.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/sep/15/manchester-united-jj-gabriel-asks-to-leave",
+     "cached": "data/research/scrape_4d1ad007347b.json"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/nov/17/jj-gabriel-confirms-manchester-united-exit-video",
+     "cached": "data/research/scrape_64a07c16f779.json"
+    },
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro",
+     "cached": "data/research/scrape_f35c05b1f8c0.json"
+    }
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "text": "JJ’s welfare has always remained the club’s absolute priority and everyone at Manchester United wishes him well for the next stage of his career.",
+   "who": "Manchester United statement",
+   "when": "31 December 2026",
+   "where": "manutd.com",
+   "source_url": "https://www.manutd.com/en/news/jj-gabriel-departs"
+  }
+ ],
+ "outro_question": "Did United get this wrong, or was Madrid always the dream?",
+ "script_notes": [
+  "He is 16: jabs only at the clubs, never at him; nothing about family.",
+  "Say competitive games: he did play for the first team in an August friendly v Atletico Madrid.",
+  "Deal is confirmed 'subject to international clearance and registration'.",
+  "club_key RMA: the club he is joining. Last story (Rashford) was MUN; this one also involves United, chosen because it is today's confirmed news."
+ ],
+ "rejected": [
+  {
+   "claim": "Fee about £1m",
+   "reason": "disputed by BBC's other sources"
+  },
+  {
+   "claim": "Camp demanded 20 minutes in games",
+   "reason": "one outlet, unnamed sources"
+  },
+  {
+   "claim": "26 goals in 29 games",
+   "reason": "one source only (Guardian)"
+  },
+  {
+   "claim": "Left because he was not in the Champions League squad",
+   "reason": "motive reported second-hand"
+  },
+  {
+   "claim": "Family, relocation, passport",
+   "reason": "private life"
+  }
+ ],
+ "credits_used": 12
+}

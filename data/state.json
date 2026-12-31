@@ -760,6 +760,15 @@
    "mode": "auto",
    "at": "2026-12-31",
    "scheduled_for": "2026-12-31T01:19:00Z"
+  },
+  {
+   "reel": "story-jj-gabriel-2026-12-31",
+   "series": "scout-files",
+   "zernio_post": "6b369bcc26b8fe0f4a5806b9",
+   "status": "scheduled",
+   "mode": "auto",
+   "at": "2026-12-31",
+   "scheduled_for": "2026-12-31T19:15:00Z"
   }
  ],
  "skipped": [

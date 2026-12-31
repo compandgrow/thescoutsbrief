@@ -1,0 +1,257 @@
+{
+ "id": "story-jj-gabriel-2026-12-31",
+ "series": "scout-files",
+ "story_id": "jj-gabriel-2026-12-31",
+ "format_version": "story-2",
+ "experiment": "scout_file",
+ "presenter": "frog2d",
+ "music": "noir",
+ "match": {
+  "pill": "SCOUT FILES #20 · JJ GABRIEL",
+  "league": "STORY"
+ },
+ "beats": [
+  {
+   "say": "Gabriel. Hat-trick for United. Then he asked to leave.",
+   "emotion": "shocked",
+   "max_pause": 0.15,
+   "pause_after": 0.4,
+   "hit": true,
+   "tempo": 1.2,
+   "card": {
+    "type": "kinetic",
+    "kicker": "SCOUT FILES #20 · JJ GABRIEL",
+    "text": "GABRIEL.\n*HAT-TRICK*\nFOR UNITED.\nTHEN HE ASKED\nTO *LEAVE*.",
+    "size": 72,
+    "source": "BBC Sport, The Guardian",
+    "word_at": [
+     0,
+     0.7,
+     1.1,
+     1.25,
+     1.72,
+     1.85,
+     1.95,
+     2.2,
+     2.32
+    ]
+   }
+  },
+  {
+   "say": "He's sixteen, and Real Madrid have him. United's mistake, or his dream?",
+   "emotion": "smug",
+   "max_pause": 0.15,
+   "pause_after": 0.2,
+   "tempo": 1.08,
+   "card": {
+    "type": "board",
+    "kicker": "THE EVIDENCE",
+    "source": "Manchester United, BBC Sport, Sky Sports, ESPN",
+    "safe_h": 430,
+    "items": [
+     {
+      "kind": "note",
+      "x": 40,
+      "y": 24,
+      "rot": -2,
+      "beat": 1,
+      "at": 0.3,
+      "big": "16",
+      "text": "Years old",
+      "size": 88,
+      "w": 290
+     },
+     {
+      "kind": "clip",
+      "x": 400,
+      "y": 30,
+      "rot": 1.5,
+      "beat": 2,
+      "at": 1.1,
+      "head": "BOTH CLUBS CONFIRM",
+      "text": "Three-year deal. He joins Real Madrid's academy.",
+      "sub": "31 December 2026, subject to clearance",
+      "w": 560
+     },
+     {
+      "kind": "quote",
+      "x": 30,
+      "y": 240,
+      "rot": -0.8,
+      "beat": 2,
+      "at": 3.0,
+      "text": "…everyone at Manchester United *wishes him well* for the next stage of his career.",
+      "who": "Manchester United statement",
+      "w": 920
+     }
+    ],
+    "strings": [
+     [
+      0,
+      1,
+      0.3
+     ],
+     [
+      1,
+      2,
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "say": "New Year's Eve. Both clubs confirm it. Three years, starting in Madrid's academy.",
+   "emotion": "excited",
+   "max_pause": 0.15,
+   "pause_after": 0.2,
+   "tempo": 1.1
+  },
+  {
+   "say": "Rewind to September. United's kids have forty-four shots against Sabah. He scores three.",
+   "emotion": "neutral",
+   "max_pause": 0.15,
+   "pause_after": 0.2,
+   "card": {
+    "type": "board",
+    "kicker": "SEPTEMBER 2026",
+    "source": "BBC Sport, ESPN, The Guardian, Sky Sports",
+    "safe_h": 430,
+    "items": [
+     {
+      "kind": "clip",
+      "x": 30,
+      "y": 28,
+      "rot": -1.5,
+      "beat": 3,
+      "at": 1.3,
+      "head": "UNITED U19 5-0 SABAH",
+      "text": "44 shots. Gabriel hat-trick.",
+      "sub": "UEFA Youth League, 10 September",
+      "w": 540
+     },
+     {
+      "kind": "note",
+      "x": 640,
+      "y": 24,
+      "rot": 2,
+      "beat": 4,
+      "at": 1.6,
+      "big": "0",
+      "text": "Competitive first-team games",
+      "size": 88,
+      "w": 320
+     },
+     {
+      "kind": "clip",
+      "x": 30,
+      "y": 250,
+      "rot": 1,
+      "beat": 4,
+      "at": 3.6,
+      "head": "UNITED'S VIEW",
+      "text": "They feel they did everything they could to show him a pathway. Squad place planned v Brighton.",
+      "w": 900
+     }
+    ],
+    "strings": [
+     [
+      0,
+      1,
+      0.3
+     ],
+     [
+      1,
+      2,
+      0.3
+     ]
+    ]
+   },
+   "tempo": 1.1
+  },
+  {
+   "say": "Competitive first-team games? Zero. Then he asks to leave, a day before United planned to put him in the squad.",
+   "emotion": "shocked",
+   "max_pause": 0.15,
+   "pause_after": 0.2,
+   "hit": true,
+   "tempo": 1.1
+  },
+  {
+   "say": "But here's the twist. Last season, they named him their youngest ever young player of the year.",
+   "emotion": "excited",
+   "max_pause": 0.15,
+   "pause_after": 0.2,
+   "hit": true,
+   "card": {
+    "type": "board",
+    "kicker": "THE TWIST",
+    "source": "Manchester United, The Guardian, BBC Sport",
+    "safe_h": 430,
+    "items": [
+     {
+      "kind": "clip",
+      "x": 30,
+      "y": 14,
+      "rot": -1.5,
+      "beat": 5,
+      "at": 1.3,
+      "head": "JIMMY MURPHY AWARD",
+      "text": "Youngest-ever winner of United's young player award, 2025-26.",
+      "w": 560
+     },
+     {
+      "kind": "note",
+      "x": 670,
+      "y": 10,
+      "rot": 2,
+      "beat": 6,
+      "at": 1.6,
+      "big": "0",
+      "text": "Competitive debuts",
+      "size": 88,
+      "w": 300
+     },
+     {
+      "kind": "stamp",
+      "x": 30,
+      "y": 205,
+      "rot": -4,
+      "beat": 5,
+      "at": 3.45,
+      "text": "YOUNGEST",
+      "w": 510
+     }
+    ],
+    "strings": [
+     [
+      0,
+      1,
+      0.3
+     ]
+    ]
+   },
+   "tempo": 1.08
+  },
+  {
+   "say": "A trophy, yes. A competitive debut, no. Lovely pathway, that.",
+   "emotion": "smug",
+   "max_pause": 0.15,
+   "pause_after": 0.2,
+   "tempo": 1.06
+  },
+  {
+   "say": "So, did United get this wrong? Send this to a United fan who saw it coming. Follow for the next Scout File.",
+   "emotion": "happy",
+   "max_pause": 0.15,
+   "pause_after": 0.2,
+   "card": {
+    "type": "outro",
+    "kicker": "YOUR VERDICT · JJ GABRIEL",
+    "text": "UNITED'S MISTAKE\nOR *HIS DREAM*?",
+    "size": 96,
+    "source": "Manchester United, BBC Sport, Sky Sports, ESPN, The Guardian"
+   },
+   "tempo": 1.1
+  }
+ ]
+}

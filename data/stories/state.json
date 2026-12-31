@@ -133,6 +133,13 @@
    "club_key": "MUN",
    "zernio_post": "6b33f986fa77c5877ae9a26a",
    "scheduled_for": "2026-12-29T19:18:00Z"
+  },
+  {
+   "id": "jj-gabriel-2026-12-31",
+   "player": "JJ Gabriel",
+   "club_key": "RMA",
+   "zernio_post": "6b369bcc26b8fe0f4a5806b9",
+   "scheduled_for": "2026-12-31T19:15:00Z"
   }
  ],
  "skipped": [
