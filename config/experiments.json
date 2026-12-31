@@ -51,10 +51,11 @@
  ],
  "state": {
   "round": 2,
-  "next_index": 0,
+  "next_index": 1,
   "made": {
    "record_crisis": [
-    "manchester-united-arsenal-2026-12-20"
+    "manchester-united-arsenal-2026-12-20",
+    "sunderland-manchester-united-2026-12-30"
    ],
    "quote_first": [
     "real-madrid-deportivo-2026-12-20"

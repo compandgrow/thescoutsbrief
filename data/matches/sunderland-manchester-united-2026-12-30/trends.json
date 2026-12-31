@@ -1,0 +1,153 @@
+{
+ "match": "MUN 2-0 SUN",
+ "generated_at": "2026-12-31T00:00:00Z",
+ "talking_points": [
+  {
+   "id": "t1",
+   "team": "MUN",
+   "type": "milestone",
+   "claim": "United were bottom of the top flight at Christmas for the first time since 1936 and are now 15th",
+   "numbers": {
+    "since": 1936,
+    "position_now": 15
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "BBC",
+     "url": "https://bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o"
+    },
+    {
+     "what": "Guardian",
+     "url": "https://theguardian.com/football/2026/dec/20/manchester-united-bruno-fernandes-mauricio-pochettino-arsenal-premier-league"
+    },
+    {
+     "what": "Independent",
+     "url": "https://independent.co.uk/sport/football/man-utd-sunderland-premier-league-rashford-fernandes-pochettino-b3110368.html"
+    },
+    {
+     "what": "BBC table",
+     "url": "https://bbc.com/sport/football/live/cm6227gd9776t?page=2"
+    }
+   ],
+   "hook_angle": "Bottom at Christmas. Fifteenth by New Year.",
+   "use_for": "hook",
+   "fresh_until": "2027-01-02"
+  },
+  {
+   "id": "t2",
+   "team": "MUN",
+   "type": "form",
+   "claim": "First back-to-back league wins of the season, in game 18",
+   "numbers": {
+    "league_games": 18,
+    "wins_in_a_row": 2
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "Sky",
+     "url": "https://skysports.com/football/manchester-united-vs-sunderland/report/559621"
+    },
+    {
+     "what": "Guardian",
+     "url": "https://theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report"
+    },
+    {
+     "what": "ESPN",
+     "url": "https://www.espn.co.uk/football/match/_/gameId/401879188/sunderland-manchester-united"
+    },
+    {
+     "what": "ESPN results via data/form/360.json",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/360"
+    }
+   ],
+   "use_for": "context",
+   "fresh_until": "2027-01-02"
+  },
+  {
+   "id": "t3",
+   "team": "MUN",
+   "type": "form",
+   "claim": "Two league clean sheets in two games after none in the first 16",
+   "numbers": {
+    "clean_sheets_last_two": 2,
+    "before": 0,
+    "games_before": 16
+   },
+   "strength": "strong",
+   "sources": [
+    {
+     "what": "Sky: second clean sheet",
+     "url": "https://skysports.com/football/manchester-united-vs-sunderland/report/559621"
+    },
+    {
+     "what": "ESPN results via data/form/360.json",
+     "url": "https://www.espn.co.uk/football/team/results/_/id/360"
+    },
+    {
+     "what": "Sky, last of 92 clubs to a league clean sheet, see 27 Dec reel",
+     "url": "reels/manchester-united-nottingham-forest-2026-12-27/caption.txt"
+    }
+   ],
+   "use_for": "context",
+   "fresh_until": "2027-01-02"
+  },
+  {
+   "id": "t4",
+   "team": "MUN",
+   "type": "form",
+   "claim": "Rashford has scored in both of United's last two games (Forest, Sunderland)",
+   "numbers": {
+    "goals": 2,
+    "games": 2
+   },
+   "strength": "medium",
+   "sources": [
+    {
+     "what": "Sky",
+     "url": "https://skysports.com/football/manchester-united-vs-sunderland/report/559621"
+    },
+    {
+     "what": "Guardian",
+     "url": "https://theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report"
+    }
+   ],
+   "use_for": "context",
+   "fresh_until": "2027-01-02"
+  }
+ ],
+ "fan_buzz": {
+  "thread": null,
+  "themes": [],
+  "club_subs": []
+ },
+ "rejected": [
+  {
+   "claim": "Rashford three assists and two goals in four matches",
+   "reason": "one outlet (BBC)"
+  },
+  {
+   "claim": "seven weeks in the relegation zone",
+   "reason": "one outlet (Sky)"
+  },
+  {
+   "claim": "January striker market",
+   "reason": "transfer talk"
+  }
+ ],
+ "best_angle": "t1",
+ "reel_angle": {
+  "source": "talking_point",
+  "fan_question": "Saved, or just Sunderland?",
+  "data_answer": "15th, 4 points clear, but Sunderland had 0 shots on target",
+  "evidence": [
+   "insights.json context",
+   "insights.json team_story"
+  ],
+  "hook_angle": "Bottom at Christmas. Fifteenth by New Year.",
+  "why": "paradox plus record"
+ },
+ "credits_used": 11,
+ "notes": "Reddit step attempted: RSS returned 404 for r/soccer hot, r/soccer search and r/reddevils, so no fan buzz."
+}

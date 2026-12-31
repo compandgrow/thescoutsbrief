@@ -1,0 +1,130 @@
+{
+ "match": {
+  "home": "Manchester United",
+  "away": "Sunderland",
+  "home_short": "MUN",
+  "away_short": "SUN",
+  "score": "2-0",
+  "competition": "Premier League",
+  "date": "2026-12-30"
+ },
+ "data_mode": "web path (no PitchAPI); no expert player ratings",
+ "headline": "Bottom at Christmas, United are 15th after their first back-to-back league wins of the season; Sunderland had no shot on target.",
+ "team_story": [
+  {
+   "label": "Shots on target",
+   "home": 4,
+   "away": 0,
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401879188/sunderland-manchester-united Team Stats"
+  },
+  {
+   "label": "Shots",
+   "home": 9,
+   "away": 6,
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401879188 Shots"
+  },
+  {
+   "label": "xG",
+   "home": 1.64,
+   "away": 0.33,
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401879188/sunderland-manchester-united Team Stats"
+  },
+  {
+   "label": "Big chances created",
+   "home": 2,
+   "away": 0,
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401879188 Attack"
+  },
+  {
+   "label": "Possession %",
+   "home": 59,
+   "away": 41,
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401879188/sunderland-manchester-united Team Stats"
+  },
+  {
+   "label": "Corners",
+   "home": 1,
+   "away": 5,
+   "source": "https://www.espn.co.uk/football/match/_/gameId/401879188/sunderland-manchester-united Team Stats"
+  }
+ ],
+ "tactical_change": {
+  "team": "Manchester United",
+  "minute": null,
+  "trigger": "none: no formation change found",
+  "effect": "see analysis.py half splits",
+  "confidence": "low"
+ },
+ "best_player": {
+  "name": "Marcus Rashford",
+  "team": "Manchester United",
+  "rating": 8.06,
+  "stats": [
+   [
+    "goal",
+    "1"
+   ],
+   [
+    "assist",
+    "1"
+   ],
+   [
+    "first goal after (seconds)",
+    "101"
+   ],
+   [
+    "goals in last two games",
+    "2"
+   ],
+   [
+    "BBC reader rating",
+    "8.06"
+   ]
+  ],
+  "why": "Scored after 101 seconds, assisted Fernandes' 67th-minute goal",
+  "source": "https://bbc.com/sport/football/live/cm6227gd9776t?page=2 report and Player Ratings; 101 seconds: https://skysports.com/football/manchester-united-vs-sunderland/report/559621 and https://www.espn.co.uk/football/match/_/gameId/401879188/sunderland-manchester-united commentary; assist: https://theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report"
+ },
+ "worst_player": {
+  "name": null,
+  "why": "not used",
+  "anger_worthy": false
+ },
+ "surprise_stat": {
+  "value": "18",
+  "label": "league games United needed for back-to-back wins",
+  "context": "first consecutive league wins this season, last done in the final matches of last season",
+  "source": "https://skysports.com/football/manchester-united-vs-sunderland/report/559621; https://theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report; table 18 played: https://bbc.com/sport/football/live/cm6227gd9776t?page=2"
+ },
+ "result_context": {
+  "winner": "MUN",
+  "loser": "SUN",
+  "banter": false,
+  "banter_by_favourite": false,
+  "favourite_lost": false
+ },
+ "banter_material": [
+  {
+   "fact": "Sunderland: 6 shots, 0 on target",
+   "source": "https://www.espn.com/soccer/team-stats/_/gameId/401879188"
+  },
+  {
+   "fact": "BBC: Roefs' penalty save was arguably the highlight of Sunderland's evening (Fernandes penalty, 25')",
+   "source": "https://bbc.com/sport/football/live/cm6227gd9776t?page=2"
+  }
+ ],
+ "context": [
+  {
+   "fact": "United 15th on 17 points, 4 clear of 18th (13)",
+   "source": "https://bbc.com/sport/football/live/cm6227gd9776t?page=2 table; https://www.espn.co.uk/football/match/_/gameId/401879188/sunderland-manchester-united table"
+  },
+  {
+   "fact": "United's second clean sheet of the season; the first in the league was v Forest on 27 Dec (game 17), so 0 in the first 16",
+   "source": "https://skysports.com/football/manchester-united-vs-sunderland/report/559621; reels/manchester-united-nottingham-forest-2026-12-27 (Sky, 92nd of 92)"
+  }
+ ],
+ "caveats": [
+  "Reddit unreachable (RSS 404).",
+  "BBC ratings are reader votes.",
+  "'Defence' in the reel means clean sheets, a team stat."
+ ]
+}

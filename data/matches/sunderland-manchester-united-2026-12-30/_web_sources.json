@@ -1,0 +1,19 @@
+{
+ "espn_id": "401879188",
+ "slug": "sunderland-manchester-united-2026-12-30",
+ "date": "2026-12-30",
+ "teams": [
+  "Manchester United",
+  "Sunderland"
+ ],
+ "competition": "English Premier League",
+ "watched": [
+  "MUN"
+ ],
+ "sources": {
+  "espn_match": "https://www.espn.co.uk/football/match/_/gameId/401879188/sunderland-manchester-united",
+  "espn_team_stats": "https://www.espn.com/soccer/team-stats/_/gameId/401879188",
+  "bbc_match": "https://bbc.com/sport/football/live/cm6227gd9776t?page=2"
+ },
+ "shots_parsed": 15
+}

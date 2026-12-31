@@ -1,0 +1,138 @@
+{
+ "id": "sunderland-manchester-united-2026-12-30",
+ "format_version": 7,
+ "trend_used": "t1",
+ "trends_used": [
+  "t1",
+  "t2",
+  "t3",
+  "t4"
+ ],
+ "experiment": "record_crisis",
+ "angle_source": "talking_point",
+ "fan_question": "Saved, or just Sunderland?",
+ "match": {
+  "pill": "MUN 2–0 SUN · PL",
+  "league": "PL"
+ },
+ "beats": [
+  {
+   "say": "United: bottom at Christmas. Fifteenth by New Year.",
+   "emotion": "smug",
+   "card": {
+    "type": "kinetic",
+    "kicker": "BOTTOM AT XMAS: FIRST SINCE 1936",
+    "text": "UNITED: BOTTOM\nAT CHRISTMAS.\n*15TH* BY\nNEW YEAR",
+    "stamp": "ALIVE",
+    "size": 100,
+    "source": "BBC Sport · The Guardian",
+    "stamp_dy": 45
+   },
+   "max_pause": 0.25,
+   "hit": true,
+   "tempo": 1.15
+  },
+  {
+   "say": "It took eighteen games to win two straight.",
+   "emotion": "shocked",
+   "card": {
+    "type": "stat",
+    "kicker": "FIRST BACK-TO-BACK LEAGUE WINS",
+    "value": "18",
+    "unit": "GAMES",
+    "label": "to win *two in a row* this season",
+    "sub": "Forest 2–0 · Sunderland 2–0",
+    "source": "Sky Sports · ESPN"
+   },
+   "max_pause": 0.25
+  },
+  {
+   "say": "So who fixed it? Rashford, two goals in two? Or the defence, two clean sheets, after none in sixteen?",
+   "emotion": "smug",
+   "card": {
+    "type": "compare",
+    "kicker": "WHO FIXED IT? LAST TWO GAMES",
+    "teams": [
+     "RASHFORD",
+     "DEFENCE"
+    ],
+    "rows": [
+     {
+      "label": "GOALS v CLEAN SHEETS",
+      "a": 2,
+      "b": 2,
+      "fa": "2",
+      "fb": "2"
+     }
+    ],
+    "sub": "League clean sheets in the first 16 games: 0",
+    "source": "Sky Sports · ESPN"
+   },
+   "max_pause": 0.25
+  },
+  {
+   "say": "Ha! Sunderland had six shots. None on target. Their highlight was saving a penalty.",
+   "emotion": "laughing",
+   "card": {
+    "type": "stat",
+    "kicker": "SUNDERLAND AT OLD TRAFFORD",
+    "value": "0",
+    "unit": "ON TARGET",
+    "label": "from *6* shots",
+    "sub": "Roefs saved Fernandes' penalty, 25'",
+    "source": "ESPN · BBC Sport"
+   },
+   "max_pause": 0.25
+  },
+  {
+   "say": "Rashford! He scored after a hundred and one seconds, then set up Fernandes for the second.",
+   "emotion": "excited",
+   "card": {
+    "type": "player",
+    "verdict": "best",
+    "kicker": "PLAYER OF THE MATCH",
+    "name": "Rashford",
+    "team": "Manchester United",
+    "stats": [
+     [
+      "goal",
+      "1"
+     ],
+     [
+      "assist",
+      "1"
+     ],
+     [
+      "seconds to score",
+      "101"
+     ],
+     [
+      "BBC reader rating",
+      "8.06"
+     ]
+    ],
+    "source": "BBC Sport · Sky Sports"
+   },
+   "max_pause": 0.25,
+   "hit": true
+  },
+  {
+   "say": "Four points clear of the drop. Send this to a Sunderland mate. Saved, or just Sunderland?",
+   "emotion": "happy",
+   "card": {
+    "type": "outro",
+    "kicker": "@THESCOUTBRIEF",
+    "text": "SAVED, OR JUST\n*SUNDERLAND*?",
+    "size": 92,
+    "source": "BBC Sport table"
+   },
+   "max_pause": 0.25,
+   "emote": [
+    [
+     3.2,
+     "smug"
+    ]
+   ]
+  }
+ ]
+}

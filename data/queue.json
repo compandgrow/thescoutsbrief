@@ -1,23 +1,6 @@
 {
- "generated": "2026-12-30T17:52:04Z",
- "ready": [],
- "later_today": [
-  {
-   "espn_id": "401879194",
-   "slug": "liverpool-aston-villa",
-   "date": "2026-12-30",
-   "team": "LIV",
-   "teams_text": [
-    "Aston Villa",
-    "Liverpool"
-   ],
-   "competition": "English Premier League",
-   "score": null,
-   "watched": [
-    "LIV"
-   ],
-   "favourite_involved": false
-  },
+ "generated": "2026-12-30T23:51:36Z",
+ "ready": [
   {
    "espn_id": "401879188",
    "slug": "sunderland-manchester-united",
@@ -28,11 +11,44 @@
     "Sunderland"
    ],
    "competition": "English Premier League",
-   "score": null,
+   "score": "2-0",
    "watched": [
     "MUN"
    ],
-   "favourite_involved": true
+   "favourite_involved": true,
+   "winner_key": "MUN",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": true,
+   "why": "a favourite played"
+  }
+ ],
+ "later_today": [],
+ "not_making": [
+  {
+   "espn_id": "401879194",
+   "slug": "liverpool-aston-villa",
+   "date": "2026-12-30",
+   "team": "LIV",
+   "teams_text": [
+    "Aston Villa",
+    "Liverpool"
+   ],
+   "competition": "English Premier League",
+   "score": "2-5",
+   "watched": [
+    "LIV"
+   ],
+   "favourite_involved": false,
+   "winner_key": "LIV",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
   },
   {
    "espn_id": "401879189",
@@ -44,11 +60,18 @@
     "Chelsea"
    ],
    "competition": "English Premier League",
-   "score": null,
+   "score": "0-4",
    "watched": [
     "CHE"
    ],
-   "favourite_involved": false
+   "favourite_involved": false,
+   "winner_key": "CHE",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
   },
   {
    "espn_id": "401879191",
@@ -60,12 +83,18 @@
     "Arsenal"
    ],
    "competition": "English Premier League",
-   "score": null,
+   "score": "1-2",
    "watched": [
     "ARS"
    ],
-   "favourite_involved": false
+   "favourite_involved": false,
+   "winner_key": "ARS",
+   "loser_key": null,
+   "banter": false,
+   "banter_by_favourite": false,
+   "favourite_lost": false,
+   "make_reel": false,
+   "why": "rival didn't lose to an unwatched club"
   }
- ],
- "not_making": []
+ ]
 }

@@ -1,8 +1,18 @@
 {
  "team_id": "360",
  "source": "https://www.espn.co.uk/football/team/results/_/id/360",
- "fetched_at": "2026-12-27T23:51:14Z",
+ "fetched_at": "2026-12-30T23:51:22Z",
  "last": [
+  {
+   "date": "2026-12-30",
+   "opponent": "Sunderland",
+   "venue": "H",
+   "score": "2-0",
+   "result": "W",
+   "pens": false,
+   "competition": "English Premier League",
+   "game_id": "401879188"
+  },
   {
    "date": "2026-12-27",
    "opponent": "Nottingham Forest",
@@ -52,22 +62,12 @@
    "pens": false,
    "competition": "English Premier League",
    "game_id": "401879210"
-  },
-  {
-   "date": "2026-12-02",
-   "opponent": "Newcastle United",
-   "venue": "A",
-   "score": "1-2",
-   "result": "L",
-   "pens": false,
-   "competition": "English Premier League",
-   "game_id": "401879217"
   }
  ],
- "run_newest_first": "WLLDWL",
- "wins": 2,
+ "run_newest_first": "WWLLDW",
+ "wins": 3,
  "draws": 1,
- "losses": 3,
+ "losses": 2,
  "gaps": [],
  "note": "Shoot-out results count as W/L for the side that won/lost the shoot-out (pens: true); officially a draw. gaps = more than 12 days between results (international break or missing games): don't claim runs across them without a second source."
 }
